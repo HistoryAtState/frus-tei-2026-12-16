@@ -38,7 +38,7 @@ Since releases are automated, a local build can be given its own version, e.g. `
 <last-modified xml:id="data0x2Ffrus1861.xml" seconds_since_epoch="1793156488">2026-10-28T03:01:28Z</last-modified>
 ```
 
-CI ([`HistoryAtState/ci-actions` `last-mod.yml`](https://github.com/HistoryAtState/ci-actions)) updates the entries of the files a branch changes and commits them to that branch. `tools/seed-last-modified.sh` rewrites all of them from the git history.
+CI ([`HistoryAtState/ci-actions` `last-mod.yml`](https://github.com/HistoryAtState/ci-actions)) updates the entries of the files a branch changes and commits them to that branch. It also keeps a `.folder.xml` entry in each folder, with the date of the latest commit that added, changed or deleted a file anywhere below it, so a whole volume can be dated from one entry. `tools/seed-last-modified.sh` rewrites all of them from the git history.
 
 ## Release
 

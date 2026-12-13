@@ -58,6 +58,8 @@ jobs:
     needs: [lint, build]
     with:
       include: 'data/*.xml'
+      # a .folder.xml entry per folder, so a volume is dated from one entry
+      rollup: true
     secrets: inherit
 
   release:
