@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation ob Cuba</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1902-10-27"><hi rendition="#italic">October 27,
-                            1902</hi></date>
+                    <placeName>Legation ob Cuba, Washington</placeName>
+                    <date calendar="gregorian" when="1902-10-27">October 27, 1902</date>
                     <date notAfter="1902-10-27T23:59:59-05:00" notBefore="1902-10-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

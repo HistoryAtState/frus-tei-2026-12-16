@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tirana</hi></placeName>
+                    <placeName>Tirana</placeName>
                     <date calendar="gregorian" when="1946-10-05T12:00:00+01:00">October 5,
                         1946—noon</date>
                     <date notAfter="1946-10-05T06:00:00-05:00" notBefore="1946-10-05T06:00:00-05:00"

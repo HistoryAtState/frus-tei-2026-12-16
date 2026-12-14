@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Vera Cruz</hi></placeName>
-                    <date calendar="gregorian" when="1915-03-12T15:00:00-06:36">
-                        <hi rendition="#italic">March 12, 1915—3 p.m.</hi>
-                    </date>
+                    <placeName>Vera Cruz</placeName>
+                    <date calendar="gregorian" when="1915-03-12T15:00:00-06:36">March 12, 1915—3
+                        p.m.</date>
                     <date notAfter="1915-03-12T16:36:00-05:00" notBefore="1915-03-12T16:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

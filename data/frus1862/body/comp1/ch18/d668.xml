@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Hong Kong,</hi></placeName>
-                    <date calendar="gregorian" when="1861-11-14"><hi rendition="#italic"
-                            >November</hi> 14, 1861.</date>
+                    <placeName>Hong Kong</placeName>
+                    <date calendar="gregorian" when="1861-11-14">November 14, 1861.</date>
                     <date notAfter="1861-11-14T23:59:59-05:00" notBefore="1861-11-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. Burlingame to Mr. Seward.</head>
                 <opener><seg rendition="#float-left">No. 3.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Hong Kong,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Hong Kong</hi></placeName>,
                         <date calendar="gregorian" when="1861-11-14"><hi rendition="#italic"
                                 >November</hi> 14, 1861.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to inform you that I have

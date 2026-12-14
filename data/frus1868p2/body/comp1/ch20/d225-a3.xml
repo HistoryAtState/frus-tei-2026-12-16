@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ke-Kuokoa,</hi></placeName>
-                    <date calendar="gregorian" when="1868-09-12"><hi rendition="#italic"
-                            >September</hi> 12, 1868.</date>
+                    <placeName>Ke-Kuokoa</placeName>
+                    <date calendar="gregorian" when="1868-09-12">September 12, 1868.</date>
                     <date notAfter="1868-09-12T23:59:59-05:00" notBefore="1868-09-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <opener><seg rendition="#center">The coolie question.</seg></opener>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Ke-Kuokoa,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Ke-Kuokoa</hi></placeName>,
                         <date calendar="gregorian" when="1868-09-12"><hi rendition="#italic"
                                 >September</hi> 12, 1868.</date></dateline></opener>
                 <p>The Commercial Advertiser of last week has a leader devoted to the question of

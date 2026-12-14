@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial Legation of Russia to the United
-                            States,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1864-10-16"><hi rendition="#italic"
-                            >October</hi> 16–28, 1864.</date>
+                    <placeName>Imperial Legation of Russia to the United States,
+                        Washington</placeName>
+                    <date calendar="gregorian" when="1864-10-16">October 16–28, 1864.</date>
                     <date notAfter="1864-10-16T23:59:59-05:00" notBefore="1864-10-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Imperial Legation of Russia to the
                                 United States,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-10-16"><hi rendition="#italic"
                                 >October</hi> 16–28, 1864.</date></dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Secretary of State</hi>: In the new exequaturs

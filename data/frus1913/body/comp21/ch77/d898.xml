@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">Nuevo Laredo</hi></placeName>
-                    <date calendar="gregorian" when="1913-03-01T09:00:00-06:40">
-                        <hi rendition="#italic">March 1, 1913—9 a.m.</hi>
-                    </date>
+                    <placeName>American Consulate, Nuevo Laredo</placeName>
+                    <date calendar="gregorian" when="1913-03-01T09:00:00-06:40">March 1, 1913—9
+                        a.m.</date>
                     <date notAfter="1913-03-01T10:40:00-05:00" notBefore="1913-03-01T10:40:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

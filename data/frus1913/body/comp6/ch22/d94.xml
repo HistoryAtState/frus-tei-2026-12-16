@@ -29,9 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Imperial Japanese Embassy,
-                        Washington</hi></placeName>
+                    <placeName>Imperial Japanese Embassy, Washington</placeName>
                     <date/>
                     <date notAfter="1913-04-04T23:59:59-05:00" notBefore="1913-04-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

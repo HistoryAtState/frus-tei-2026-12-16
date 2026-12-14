@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Argentine Republic</hi>,<lb/><hi
-                            rendition="#small-caps">Ministry of Foreign Affairs</hi>,<lb/><hi
-                            rendition="#italic">Buenos Aires</hi></placeName>
-                    <date calendar="gregorian" when="1908-04-04"><hi rendition="#italic">April 4,
-                            1908</hi></date>
+                    <placeName>Argentine Republic, Ministry of Foreign Affairs, Buenos
+                        Aires</placeName>
+                    <date calendar="gregorian" when="1908-04-04">April 4, 1908</date>
                     <date notAfter="1908-04-04T23:59:59-05:00" notBefore="1908-04-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-10-18"><hi rendition="#italic"
-                            >October</hi> 18, 1867.</date>
+                    <placeName>Foreign Office</placeName>
+                    <date calendar="gregorian" when="1867-10-18">October 18, 1867.</date>
                     <date notAfter="1867-10-18T23:59:59-05:00" notBefore="1867-10-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,8 +49,8 @@
                 <head>Lord Stanley to Colonel Stanton</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi>
-                        </placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-10-18"><hi rendition="#italic"
                                 >October</hi> 18, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have received your letter of the 9th

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State for Foreign
-                            Affairs</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-04-18"><hi rendition="#italic">April</hi>
-                        18, 1863.</date>
+                    <placeName>Department of State for Foreign Affairs</placeName>
+                    <date calendar="gregorian" when="1863-04-18">April 18, 1863.</date>
                     <date notAfter="1863-04-18T23:59:59-05:00" notBefore="1863-04-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State for Foreign
-                                Affairs</hi>,</placeName>
+                                Affairs</hi></placeName>,
                         <date calendar="gregorian" when="1863-04-18"><hi rendition="#italic"
                                 >April</hi> 18, 1863.</date></dateline></opener>
                 <p>I had the honor of receiving the note which you were pleased to address to me,

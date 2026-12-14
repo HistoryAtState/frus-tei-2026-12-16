@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi></placeName>
+                    <placeName>Washington</placeName>
                     <date ana="#date_undated-inferred-from-document-head" calendar="gregorian"
                         from="1949-03-01T15:30:00-05:00" to="1949-03-01T16:30:00-05:00"
                         type="conversation-or-meeting-date">undated</date>

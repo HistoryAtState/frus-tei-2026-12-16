@@ -782,7 +782,7 @@
                     <signed>U.S. GRANT.</signed>
                     <lb/>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Executive Mansion,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Executive Mansion</hi></placeName>,
                         <date calendar="gregorian" when="1870-12-05"><hi rendition="#italic"
                                 >December</hi> 5, 1870.</date></dateline></closer>
             </div>

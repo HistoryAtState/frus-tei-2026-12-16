@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Embassy</hi>,<lb/><hi
-                            rendition="#italic">St. Petersburg</hi></placeName>
-                    <date calendar="gregorian" when="1909-08-29"><hi rendition="#italic">August
-                            29</hi> (<hi rendition="#italic">September 11</hi>), <hi
-                            rendition="#italic">1909</hi></date>
+                    <placeName>American Embassy, St. Petersburg</placeName>
+                    <date calendar="gregorian" when="1909-08-29">August 29 (September 11),
+                        1909</date>
                     <date notAfter="1909-08-29T23:59:59-05:00" notBefore="1909-08-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

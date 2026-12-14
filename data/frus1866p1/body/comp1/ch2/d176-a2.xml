@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States of Colombia, Sovereign
-                            State of Panama, Office of the Prefect of the Department</hi>, <hi
-                            rendition="#italic">Colon</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-11-11"><hi rendition="#italic"
-                            >November</hi> 11, 1865.</date>
+                    <placeName>United States of Colombia, Sovereign State of Panama, Office of the
+                        Prefect of the Department, Colon</placeName>
+                    <date calendar="gregorian" when="1865-11-11">November 11, 1865.</date>
                     <date notAfter="1865-11-11T23:59:59-05:00" notBefore="1865-11-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -59,7 +57,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States of Colombia, Sovereign
                                 State of Panama, Office of the Prefect of the Department</hi>, <hi
-                                rendition="#italic">Colon</hi>,</placeName>
+                                rendition="#italic">Colon</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-11"><hi rendition="#italic"
                                 >November</hi> 11, 1865.</date></dateline></opener>
                 <p>The alcalde of this district, who is at present engaged in the investigation of

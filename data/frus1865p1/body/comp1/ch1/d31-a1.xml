@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">International Workingmen’s
-                            Associaton,</hi> 18 <hi rendition="#italic">Greek street, Soho
-                        W.,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-23"><hi rendition="#italic"
-                            >December</hi> 23, 1864</date>
+                    <placeName>International Workingmen’s Associaton, 18 Greek street, Soho
+                        W.</placeName>
+                    <date calendar="gregorian" when="1864-12-23">December 23, 1864</date>
                     <date notAfter="1864-12-23T23:59:59-05:00" notBefore="1864-12-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">International Workingmen’s
                                 Associaton,</hi> 18 <hi rendition="#italic">Greek street, Soho
-                                W.,</hi></placeName>
+                                W.</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-23"><hi rendition="#italic"
                                 >December</hi> 23, 1864</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I am instructed by the central council of

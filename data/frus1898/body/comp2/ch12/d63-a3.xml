@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Third Brigade,<lb/>National
-                            Guard of Pennslyvania</hi>,<lb/><hi rendition="#italic"
-                        >Lebanon</hi></placeName>
-                    <date calendar="gregorian" when="1897-10-20"><hi rendition="#italic">October 20,
-                            1897</hi></date>
+                    <placeName>Headquarters Third Brigade, National Guard of Pennslyvania,
+                        Lebanon</placeName>
+                    <date calendar="gregorian" when="1897-10-20">October 20, 1897</date>
                     <date notAfter="1897-10-20T23:59:59-05:00" notBefore="1897-10-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

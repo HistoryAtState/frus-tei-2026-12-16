@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">In the Senate,</hi></placeName>
-                    <date calendar="gregorian" when="1866-03-09"><hi rendition="#italic">March</hi>
-                        9, 1866,</date>
+                    <placeName>In the Senate</placeName>
+                    <date calendar="gregorian" when="1866-03-09">March 9, 1866</date>
                     <date notAfter="1866-03-09T23:59:59-05:00" notBefore="1866-03-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,9 +53,9 @@
 
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">In the Senate,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">In the Senate</hi></placeName>,
                         <date calendar="gregorian" when="1866-03-09"><hi rendition="#italic"
-                                >March</hi> 9, 1866,</date></dateline></opener>
+                                >March</hi> 9, 1866</date>,</dateline></opener>
                 <p>Senator <hi rendition="#small-caps">Llorente.</hi> * * * * * The part which I
                     consider most important, passing by those general views of which I make little
                     account, in the manifesto to which I refer, is that which has relation to the

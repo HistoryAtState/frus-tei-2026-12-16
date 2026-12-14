@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate-General of the United
-                            States</hi>,<lb/><hi rendition="#italic">Rome</hi></placeName>
-                    <date calendar="gregorian" when="1887-09-27"><hi rendition="#italic"
-                            >September</hi> 27, 1887</date>
+                    <placeName>Consulate-General of the United States, Rome</placeName>
+                    <date calendar="gregorian" when="1887-09-27">September 27, 1887</date>
                     <date notAfter="1887-09-27T23:59:59-05:00" notBefore="1887-09-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Constantinople</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-07-16"><hi rendition="#italic">July</hi>
-                        16, 1861</date>
+                    <placeName>Constantinople</placeName>
+                    <date calendar="gregorian" when="1861-07-16">July 16, 1861</date>
                     <date notAfter="1861-07-16T23:59:59-05:00" notBefore="1861-07-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener><dateline rendition="#float-right"><hi rendition="#small-caps">Legation of
                             the United States of America</hi>,<lb/><placeName><hi
-                                rendition="#italic">Constantinople</hi>,</placeName>
+                                rendition="#italic">Constantinople</hi></placeName>,
                         <date calendar="gregorian" when="1861-07-16"><hi rendition="#italic"
                                 >July</hi> 16, 1861</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Highness</hi>: I have had the honor to receive the

@@ -31,10 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Flag-ship Monocacy</hi> (3d
-                            rate),<lb/><hi rendition="#italic">Yokohama, Japan</hi></placeName>
-                    <date calendar="gregorian" when="1878-10-02"><hi rendition="#italic"
-                            >October</hi> 2, 1878</date>
+                    <placeName>United States Flag-ship Monocacy (3d rate), Yokohama,
+                        Japan</placeName>
+                    <date calendar="gregorian" when="1878-10-02">October 2, 1878</date>
                     <date notAfter="1878-10-02T23:59:59-05:00" notBefore="1878-10-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

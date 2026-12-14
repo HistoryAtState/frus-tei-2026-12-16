@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Société française des Amis de la
-                            Paix</hi><lb/>(<hi rendition="#small-caps">French Society of the Friends
-                            of Peace</hi>),<lb/>8 <hi rendition="#italic">Rue St. Lazare,
-                        Paris</hi></placeName>
+                    <placeName>Société française des Amis de la Paix (French Society of the Friends
+                        of Peace), 8 Rue St. Lazare, Paris</placeName>
                     <date ana="#date_undated-inferred-from-sibling-dates" calendar="gregorian"
                         notAfter="1887-01-26T00:00:00-00:09" notBefore="1887-01-13T23:59:59-00:09"
                         >undated</date>

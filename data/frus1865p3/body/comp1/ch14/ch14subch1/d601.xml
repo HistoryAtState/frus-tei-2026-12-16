@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Attorney General’s
-                        Office</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-12-23"><hi rendition="#italic"
-                            >December</hi> 23, 1865.</date>
+                    <placeName>Attorney General’s Office</placeName>
+                    <date calendar="gregorian" when="1865-12-23">December 23, 1865.</date>
                     <date notAfter="1865-12-23T23:59:59-05:00" notBefore="1865-12-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Attorney General’s
-                            Office</hi>,</placeName>
+                            Office</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-23"><hi rendition="#italic"
                                 >December</hi> 23, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I must ask pardon for my delay, occasioned

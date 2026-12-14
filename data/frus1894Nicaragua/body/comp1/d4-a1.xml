@@ -32,8 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Bluefields</hi>, <hi rendition="#italic"
-                            >Mosquito Reservation, Nicaragua</hi>.</placeName>
+                    <placeName>Bluefields, Mosquito Reservation, Nicaragua.</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" when="1894-02-09">undated</date>
                     <date notAfter="1894-02-09T23:59:59-05:00" notBefore="1894-02-09T00:00:00-05:00"

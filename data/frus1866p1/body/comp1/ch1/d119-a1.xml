@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Senate,</hi></placeName>
-                    <date calendar="gregorian" when="1866-06-12"><hi rendition="#italic">June</hi>
-                        12, 1866.</date>
+                    <placeName>Senate</placeName>
+                    <date calendar="gregorian" when="1866-06-12">June 12, 1866.</date>
                     <date notAfter="1866-06-12T23:59:59-05:00" notBefore="1866-06-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Dixon to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Senate,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Senate</hi></placeName>,
                         <date calendar="gregorian" when="1866-06-12"><hi rendition="#italic"
                                 >June</hi> 12, 1866.</date></dateline></opener>
                 <p>I respectfully call the attention of Mr. Seward to the within, and ask his

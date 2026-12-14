@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Custom-House, Port of Seattle,
-                            Wash.</hi>,<lb/><hi rendition="#italic">Deputy Collector’s
-                        Office</hi></placeName>
-                    <date calendar="gregorian" when="1901-07-03"><hi rendition="#italic">July 3,
-                            1901</hi></date>
+                    <placeName>Custom-House, Port of Seattle, Wash., Deputy Collector’s
+                        Office</placeName>
+                    <date calendar="gregorian" when="1901-07-03">July 3, 1901</date>
                     <date notAfter="1901-07-03T23:59:59-05:00" notBefore="1901-07-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate,
-                        Panama,</hi></placeName>
-                    <date calendar="gregorian" when="1870-09-12"><hi rendition="#italic"
-                            >September</hi> 12, 1870</date>
+                    <placeName>United States Consulate, Panama</placeName>
+                    <date calendar="gregorian" when="1870-09-12">September 12, 1870</date>
                     <date notAfter="1870-09-12T23:59:59-05:00" notBefore="1870-09-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 71.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate,
-                            Panama,</hi></placeName>
+                            Panama</hi></placeName>,
                         <date calendar="gregorian" when="1870-09-12"><hi rendition="#italic"
                                 >September</hi> 12, 1870</date>. (Received September 28,
                         1870.)</dateline></opener>

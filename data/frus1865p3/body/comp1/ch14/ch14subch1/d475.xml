@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New York,</hi></placeName>
-                    <date calendar="gregorian" when="1865-03-02"><hi rendition="#italic">March</hi>
-                        2, 1865.</date>
+                    <placeName>New York</placeName>
+                    <date calendar="gregorian" when="1865-03-02">March 2, 1865.</date>
                     <date notAfter="1865-03-02T23:59:59-05:00" notBefore="1865-03-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Señor Arroyo to Mr. Corwin.—(Confidential.)</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New York,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">New York</hi></placeName>,
                         <date calendar="gregorian" when="1865-03-02"><hi rendition="#italic"
                                 >March</hi> 2, 1865.</date></dateline></opener>
                 <p>My <hi rendition="#small-caps">Dear Sir:</hi> Under date of the 10th of January

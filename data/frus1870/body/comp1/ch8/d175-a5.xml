@@ -79,7 +79,7 @@
                     <signed>LE SOURD.</signed>
                     <lb/>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1870-07-19"><hi rendition="#italic"
                                 >July</hi> 19, 1870.</date></dateline></closer>
             </div>

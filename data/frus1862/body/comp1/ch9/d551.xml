@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New York,</hi></placeName>
-                    <date calendar="gregorian" when="1862-10-09"><hi rendition="#italic"
-                            >October</hi> 9, 1862.</date>
+                    <placeName>New York</placeName>
+                    <date calendar="gregorian" when="1862-10-09">October 9, 1862.</date>
                     <date notAfter="1862-10-09T23:59:59-05:00" notBefore="1862-10-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. Van Limburg to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New York,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">New York</hi></placeName>,
                         <date calendar="gregorian" when="1862-10-09"><hi rendition="#italic"
                                 >October</hi> 9, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have had the honor to receive your two

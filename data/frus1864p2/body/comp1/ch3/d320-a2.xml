@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Fort Warren, Boston
-                        Harbor</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-03-12"><hi rendition="#italic">March</hi>
-                        12,1864.</date>
+                    <placeName>Fort Warren, Boston Harbor</placeName>
+                    <date calendar="gregorian" when="1864-03-12">March 12,1864.</date>
                     <date notAfter="1864-03-12T23:59:59-05:00" notBefore="1864-03-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Fort Warren, Boston
-                            Harbor</hi>,</placeName>
+                            Harbor</hi></placeName>,
                         <date calendar="gregorian" when="1864-03-12"><hi rendition="#italic"
                                 >March</hi> 12,1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord</hi>: As a subject of her Britannic Majesty I

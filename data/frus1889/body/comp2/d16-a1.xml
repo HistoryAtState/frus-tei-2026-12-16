@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>39. <hi rendition="#small-caps">Fourth Place,<lb/>Brooklyn, N.
-                            Y.</hi></placeName>
-                    <date calendar="gregorian" when="1889-08-17"><hi rendition="#italic">August</hi>
-                        17, 1889</date>
+                    <placeName>39. Fourth Place, Brooklyn, N. Y.</placeName>
+                    <date calendar="gregorian" when="1889-08-17">August 17, 1889</date>
                     <date notAfter="1889-08-17T23:59:59-05:00" notBefore="1889-08-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

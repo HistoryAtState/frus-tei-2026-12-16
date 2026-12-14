@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Navy Department</hi>, <hi
-                            rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1871-11-25"><hi rendition="#italic">
-                            November</hi> 25, 1871.</date>
+                    <placeName>Navy Department, Washington</placeName>
+                    <date calendar="gregorian" when="1871-11-25">November 25, 1871.</date>
                     <date notAfter="1871-11-25T23:59:59-05:00" notBefore="1871-11-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Navy Department</hi>, <hi
-                                rendition="#italic">Washington,</hi></placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1871-11-25"><hi rendition="#italic">
                                 November</hi> 25, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I respectfully submit the following report

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Lisbon</hi></placeName>
+                    <placeName>Lisbon</placeName>
                     <date calendar="gregorian" when="1943-04-28T17:00:00+02:00">April 28, 1943—5
                         p.m.</date>
                     <date notAfter="1943-04-28T10:00:00-05:00" notBefore="1943-04-28T10:00:00-05:00"

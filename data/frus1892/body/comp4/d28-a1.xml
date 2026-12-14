@@ -31,10 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Criminal Court of the First
-                            Instance</hi>,<lb/><hi rendition="#italic">Rivas</hi></placeName>
-                    <date calendar="gregorian" when="1885-02-09T11:30:00-05:45"><hi
-                            rendition="#italic">February 9, 1885</hi>, at 11:30 a.m.</date>
+                    <placeName>Criminal Court of the First Instance, Rivas</placeName>
+                    <date calendar="gregorian" when="1885-02-09T11:30:00-05:45">February 9, 1885, at
+                        11:30 a.m.</date>
                     <date notAfter="1885-02-09T12:15:00-05:00" notBefore="1885-02-09T12:15:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

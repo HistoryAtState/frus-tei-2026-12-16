@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Judge Advocate General’s Office,</hi>
-                        <hi rendition="#italic">Washington,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1864-06-30"><hi rendition="#italic">June</hi>
-                        30, 1864.</date>
+                    <placeName>Judge Advocate General’s Office, Washington</placeName>
+                    <date calendar="gregorian" when="1864-06-30">June 30, 1864.</date>
                     <date notAfter="1864-06-30T23:59:59-05:00" notBefore="1864-06-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +53,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Judge Advocate General’s Office,</hi>
-                            <hi rendition="#italic">Washington,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Washington</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1864-06-30"><hi rendition="#italic"
                                 >June</hi> 30, 1864.</date></dateline></opener>
                 <p>In the case of John Hardcastle, a British subject, referred to me for report

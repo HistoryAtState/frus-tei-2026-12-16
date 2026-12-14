@@ -33,8 +33,7 @@
                 <setting>
                     <placeName>New York</placeName>
                     <date calendar="gregorian" from="1964-05-28T18:15:00-04:00"
-                        to="1964-05-28T18:45:00-04:00"><hi rendition="#italic">May 28, 1964</hi>,
-                        6:15–6:45 p.m.</date>
+                        to="1964-05-28T18:45:00-04:00">May 28, 1964, 6:15–6:45 p.m.</date>
                     <date notAfter="1964-05-28T17:45:00-05:00" notBefore="1964-05-28T17:15:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

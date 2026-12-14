@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters of the Insurgent Squadron of
-                            the United States of Brazil</hi>,<lb/><hi rendition="#italic">On board
-                            the Aquidaban at Rio de Janeiro</hi></placeName>
-                    <date calendar="gregorian" when="1893-10-23"><hi rendition="#italic">October 23,
-                            1893</hi></date>
+                    <placeName>Headquarters of the Insurgent Squadron of the United States of
+                        Brazil, On board the Aquidaban at Rio de Janeiro</placeName>
+                    <date calendar="gregorian" when="1893-10-23">October 23, 1893</date>
                     <date notAfter="1893-10-23T23:59:59-05:00" notBefore="1893-10-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tientsin</hi></placeName>
+                    <placeName>Tientsin</placeName>
                     <date calendar="gregorian" when="1948-11-02T12:00:00+08:00">November 2,
                         1948—noon.</date>
                     <date notAfter="1948-11-01T23:00:00-05:00" notBefore="1948-11-01T23:00:00-05:00"

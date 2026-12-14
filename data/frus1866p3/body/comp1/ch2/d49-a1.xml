@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Atoyaquillo, State of
-                        Oaxaca,</hi></placeName>
-                    <date calendar="gregorian" when="1866-02-02"><hi rendition="#italic"
-                            >February</hi> 2, 1866.</date>
+                    <placeName>Atoyaquillo, State of Oaxaca</placeName>
+                    <date calendar="gregorian" when="1866-02-02">February 2, 1866.</date>
                     <date notAfter="1866-02-02T23:59:59-05:00" notBefore="1866-02-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Atoyaquillo, State of
-                            Oaxaca,</hi></placeName>
+                            Oaxaca</hi></placeName>,
                         <date calendar="gregorian" when="1866-02-02"><hi rendition="#italic"
                                 >February</hi> 2, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Very Dear Friend:</hi> I received your estimable

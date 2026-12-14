@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tel Aviv</hi></placeName>
+                    <placeName>Tel Aviv</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date" when="1953-05-13"
                         >May 13, 1953</date>
                     <date notAfter="1953-05-13T23:59:59-05:00" notBefore="1953-05-13T00:00:00-05:00"

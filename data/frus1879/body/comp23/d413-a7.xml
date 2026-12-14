@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of America
-                            at Valparaiso</hi>,</placeName>
-                    <date calendar="gregorian" when="1879-03-01"><hi rendition="#italic">March</hi>
-                        1, 1879</date>
+                    <placeName>Consulate of the United States of America at Valparaiso</placeName>
+                    <date calendar="gregorian" when="1879-03-01">March 1, 1879</date>
                     <date notAfter="1879-03-01T23:59:59-05:00" notBefore="1879-03-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                         register and papers.</hi></head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >Consulate of the United States of America at
-                            Valparaiso</hi>,</placeName><lb/><date calendar="gregorian"
+                            Valparaiso</hi></placeName>,<lb/><date calendar="gregorian"
                             when="1879-03-01"><hi rendition="#italic">March</hi> 1,
                         1879</date>.</dateline></opener>
                 <p rendition="#center">(Form No. 14.)</p>

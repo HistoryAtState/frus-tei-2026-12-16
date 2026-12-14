@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Frigate Numancia,</hi>
-                        <hi rendition="#italic">Bay of Callao,</hi></placeName>
-                    <date calendar="gregorian" when="1866-05-09"><hi rendition="#italic">May</hi> 9,
-                        1866</date>
+                    <placeName>Frigate Numancia, Bay of Callao</placeName>
+                    <date calendar="gregorian" when="1866-05-09">May 9, 1866</date>
                     <date notAfter="1866-05-09T23:59:59-05:00" notBefore="1866-05-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Frigate Numancia,</hi>
-                            <hi rendition="#italic">Bay of Callao,</hi></placeName>
+                            <hi rendition="#italic">Bay of Callao</hi></placeName>,
                         <date calendar="gregorian" when="1866-05-09"><hi rendition="#italic"
                                 >May</hi> 9, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Excellent Sir:</hi> The naval forces under my command

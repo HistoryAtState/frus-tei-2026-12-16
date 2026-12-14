@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Toyko</hi></placeName>
+                    <placeName>Toyko</placeName>
                     <date calendar="gregorian" when="1951-08-21T18:21:00+10:00">21 August 1951—6:21
                         p. m.</date>
                     <date notAfter="1951-08-21T03:21:00-05:00" notBefore="1951-08-21T03:21:00-05:00"

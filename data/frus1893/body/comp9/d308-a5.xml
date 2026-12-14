@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Royalist, at Tarawa Island</hi>,<lb/><hi
-                            rendition="#italic">Gilbert Group</hi></placeName>
-                    <date calendar="gregorian" when="1892-06-08"><hi rendition="#italic">June 8,
-                            1892</hi></date>
+                    <placeName>Royalist, at Tarawa Island, Gilbert Group</placeName>
+                    <date calendar="gregorian" when="1892-06-08">June 8, 1892</date>
                     <date notAfter="1892-06-08T23:59:59-05:00" notBefore="1892-06-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

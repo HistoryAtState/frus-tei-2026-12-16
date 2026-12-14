@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of United States
-                            Attorney,<lb/>Southern District of Iowa</hi>,<lb/><hi
-                            rendition="#italic">Fort Madison, Iowa</hi></placeName>
-                    <date calendar="gregorian" when="1900-11-14"><hi rendition="#italic">November
-                            14, 1900</hi></date>
+                    <placeName>Office of United States Attorney, Southern District of Iowa, Fort
+                        Madison, Iowa</placeName>
+                    <date calendar="gregorian" when="1900-11-14">November 14, 1900</date>
                     <date notAfter="1900-11-14T23:59:59-05:00" notBefore="1900-11-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Dairen</hi></placeName>
+                    <placeName>Dairen</placeName>
                     <date calendar="gregorian" when="1949-09-25T11:00:00+09:00">September 25,
                         1949—11 a. m.</date>
                     <date notAfter="1949-09-24T21:00:00-05:00" notBefore="1949-09-24T21:00:00-05:00"

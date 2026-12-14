@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Madrid</hi></placeName>
+                    <placeName>Madrid</placeName>
                     <date calendar="gregorian" when="1945-02-06T21:00:00+01:00">February 6, 1945—9
                         p.m.</date>
                     <date notAfter="1945-02-06T15:00:00-05:00" notBefore="1945-02-06T15:00:00-05:00"

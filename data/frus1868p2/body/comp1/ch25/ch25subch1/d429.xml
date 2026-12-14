@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Luque,</hi></placeName>
-                    <date calendar="gregorian" when="1868-07-21"><hi rendition="#italic">July</hi>
-                        21, 1868.</date>
+                    <placeName>Luque</placeName>
+                    <date calendar="gregorian" when="1868-07-21">July 21, 1868.</date>
                     <date notAfter="1868-07-21T23:59:59-05:00" notBefore="1868-07-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Señor Benitez to Mr. Washburn.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Luque,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Luque</hi></placeName>,
                         <date calendar="gregorian" when="1868-07-21"><hi rendition="#italic"
                                 >July</hi> 21, 1868.</date></dateline></opener>
                 <p>I have the honor to acknowledge the receipt of your two notes, in which, under

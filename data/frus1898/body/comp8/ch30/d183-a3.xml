@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Colombia</hi>,<lb/><hi
-                            rendition="#italic">Rome</hi></placeName>
-                    <date calendar="gregorian" when="1897-05-12"><hi rendition="#italic">May 12,
-                            1897</hi></date>
+                    <placeName>Legation of Colombia, Rome</placeName>
+                    <date calendar="gregorian" when="1897-05-12">May 12, 1897</date>
                     <date notAfter="1897-05-12T23:59:59-05:00" notBefore="1897-05-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

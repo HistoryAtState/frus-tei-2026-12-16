@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Admiralty,</hi></placeName>
-                    <date calendar="gregorian" when="1861-06-01"><hi rendition="#italic">June</hi>
-                        1, 1861.</date>
+                    <placeName>Admiralty</placeName>
+                    <date calendar="gregorian" when="1861-06-01">June 1, 1861.</date>
                     <date notAfter="1861-06-01T23:59:59-05:00" notBefore="1861-06-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>The Secretary to the Admiralty to Rear-Admiral Sir B. Walker.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Admiralty,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Admiralty</hi></placeName>,
                         <date calendar="gregorian" when="1861-06-01"><hi rendition="#italic"
                                 >June</hi> 1, 1861.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I am commanded by my lords commissioners of

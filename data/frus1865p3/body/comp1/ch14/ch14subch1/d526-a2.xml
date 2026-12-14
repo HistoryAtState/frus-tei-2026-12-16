@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Your House,</hi></placeName>
-                    <date calendar="gregorian" when="1863-04-13"><hi rendition="#italic">April</hi>
-                        13, 1863.</date>
+                    <placeName>Your House</placeName>
+                    <date calendar="gregorian" when="1863-04-13">April 13, 1863.</date>
                     <date notAfter="1863-04-13T23:59:59-05:00" notBefore="1863-04-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[Enclosure No.2.—Translation.—Private.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Your House,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Your House</hi></placeName>,
                         <date calendar="gregorian" when="1863-04-13"><hi rendition="#italic"
                                 >April</hi> 13, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir of my distinguished esteem</hi>: Having

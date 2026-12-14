@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1868-01-27"><hi rendition="#italic"
-                            >January</hi> 27, 1868,</date>
+                    <placeName>Mexico</placeName>
+                    <date calendar="gregorian" when="1868-01-27">January 27, 1868</date>
                     <date notAfter="1868-01-27T23:59:59-05:00" notBefore="1868-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,9 +53,9 @@
                 <head>Señor Lerdo de Tejada to Mr. Plumb.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Mexico,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1868-01-27"><hi rendition="#italic"
-                                >January</hi> 27, 1868,</date></dateline></opener>
+                                >January</hi> 27, 1868</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> I have received the unofficial letter
                     you have been pleased to address to me, under date of the 22d instant, with
                     reference to the case of certain merchants arrested in the city of San Luis

@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Oriental Consulate-General of the
-                            Republic of Uruguay</hi>,<lb/><hi rendition="#italic">Washington, D.
-                            C.</hi></placeName>
-                    <date calendar="gregorian" when="1898-06-10"><hi rendition="#italic">June 10,
-                            1898</hi></date>
+                    <placeName>Oriental Consulate-General of the Republic of Uruguay, Washington, D.
+                        C.</placeName>
+                    <date calendar="gregorian" when="1898-06-10">June 10, 1898</date>
                     <date notAfter="1898-06-10T23:59:59-05:00" notBefore="1898-06-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

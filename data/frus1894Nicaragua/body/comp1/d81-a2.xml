@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">In the River Escondido,
-                        At—</hi></placeName>
-                    <date calendar="gregorian" when="1894-07-12T12:00:00-05:45"><hi
-                            rendition="#italic">On the afternoon of the 12th day of July,
-                        1894</hi></date>
+                    <placeName>In the River Escondido, At—</placeName>
+                    <date calendar="gregorian" when="1894-07-12T12:00:00-05:45">On the afternoon of
+                        the 12th day of July, 1894</date>
                     <date notAfter="1894-07-12T12:45:00-05:00" notBefore="1894-07-12T12:45:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

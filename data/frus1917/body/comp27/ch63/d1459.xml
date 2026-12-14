@@ -29,13 +29,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Legation</hi>, <lb/>
-                        <hi rendition="#italic">San Salvador</hi>
-                    </placeName>
+                    <placeName>American Legation, San Salvador</placeName>
                     <date ana="#date_undated-inferred-from-outside-research" calendar="gregorian"
                         notAfter="1917-06-07T23:59:59-05:56" notBefore="1917-06-06T20:45:00-05:56"
-                        when="1917-06-06"><hi rendition="#italic">undated</hi></date>
+                        when="1917-06-06">undated</date>
                     <date notAfter="1917-06-08T00:55:59-05:00" notBefore="1917-06-06T21:41:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

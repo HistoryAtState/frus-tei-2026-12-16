@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Staff Officer British
-                            Contingent,<lb/>China Field Force</hi></placeName>
-                    <date calendar="gregorian" when="1901-06-10"><hi rendition="#italic">June 10,
-                            1901</hi></date>
+                    <placeName>Headquarters Staff Officer British Contingent, China Field
+                        Force</placeName>
+                    <date calendar="gregorian" when="1901-06-10">June 10, 1901</date>
                     <date notAfter="1901-06-10T23:59:59-05:00" notBefore="1901-06-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Quito,</hi></placeName>
-                    <date calendar="gregorian" when="1866-04-25"><hi rendition="#italic">April</hi>
-                        25, 1866</date>
+                    <placeName>Quito</placeName>
+                    <date calendar="gregorian" when="1866-04-25">April 25, 1866</date>
                     <date notAfter="1866-04-25T23:59:59-05:00" notBefore="1866-04-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <head>Mr. Bustamente to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Quito,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Quito</hi></placeName>,
                         <date calendar="gregorian" when="1866-04-25"><hi rendition="#italic"
                                 >April</hi> 25, 1866</date>.</dateline></opener>
                 <p>I have the honor to transmit to you a certified copy of the despatch of this

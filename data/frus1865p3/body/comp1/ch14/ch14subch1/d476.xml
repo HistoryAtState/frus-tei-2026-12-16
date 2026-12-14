@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,
-                        Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-03-13"><hi rendition="#italic">March</hi>
-                        13, 1865.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1865-03-13">March 13, 1865.</date>
                     <date notAfter="1865-03-13T23:59:59-05:00" notBefore="1865-03-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State,
-                            Washington,</hi></placeName>
+                            Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-03-13"><hi rendition="#italic"
                                 >March</hi> 13, 1865.</date></dateline></opener>
                 <p>Mr. Seward read to Mr. Corwin as follows:</p>

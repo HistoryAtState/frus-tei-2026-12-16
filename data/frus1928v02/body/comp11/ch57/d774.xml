@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Addis Ababa</hi></placeName>
-                    <date calendar="gregorian" when="1928-10-17T11:00:00+02:35"><hi
-                            rendition="#italic">October 17, 1928—11 a.m.</hi></date>
+                    <placeName>Addis Ababa</placeName>
+                    <date calendar="gregorian" when="1928-10-17T11:00:00+02:35">October 17, 1928—11
+                        a.m.</date>
                     <date notAfter="1928-10-17T03:25:00-05:00" notBefore="1928-10-17T03:25:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

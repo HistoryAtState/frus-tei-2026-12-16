@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Executive Department, State of
-                            Louisiana</hi>,<lb/><hi rendition="#italic">Baton Rouge</hi></placeName>
-                    <date calendar="gregorian" when="1891-12-02"><hi rendition="#italic">December 2,
-                            1890</hi>.</date>
+                    <placeName>Executive Department, State of Louisiana, Baton Rouge</placeName>
+                    <date calendar="gregorian" when="1891-12-02">December 2, 1890.</date>
                     <date notAfter="1891-12-02T23:59:59-05:00" notBefore="1891-12-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

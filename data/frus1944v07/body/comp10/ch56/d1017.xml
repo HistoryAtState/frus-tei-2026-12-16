@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Quito</hi></placeName>
+                    <placeName>Quito</placeName>
                     <date calendar="gregorian" when="1944-06-03T13:00:00-05:00">June 3, 1944—1
                         p.m.</date>
                     <date notAfter="1944-06-03T13:00:00-05:00" notBefore="1944-06-03T13:00:00-05:00"

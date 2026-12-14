@@ -31,13 +31,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps"><placeName type="venue">National
-                                Palace</placeName>,<lb/>Office of the Secretary of Foreign
-                            Relations,<lb/>Republic of Guatemala</hi>, <lb/>
-                        <placeName type="city"><hi rendition="#italic"
-                        >Guatemala</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1898-04-27"><hi rendition="#italic">April 27,
-                            1898</hi></date>
+                    <placeName><placeName type="venue">National Palace</placeName>, Office of the
+                        Secretary of Foreign Relations, Republic of Guatemala, <placeName
+                        type="city">Guatemala</placeName></placeName>
+                    <date calendar="gregorian" when="1898-04-27">April 27, 1898</date>
                     <date notAfter="1898-04-27T23:59:59-05:00" notBefore="1898-04-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

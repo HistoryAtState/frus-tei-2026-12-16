@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Agency of the Consulate-General of the
-                            United States in Egypt</hi>,<lb/><hi rendition="#italic"
-                        >Cairo</hi></placeName>
-                    <date calendar="gregorian" when="1875-07-15"><hi rendition="#italic">July</hi>
-                        15, 1875</date>
+                    <placeName>Agency of the Consulate-General of the United States in Egypt,
+                        Cairo</placeName>
+                    <date calendar="gregorian" when="1875-07-15">July 15, 1875</date>
                     <date notAfter="1875-07-15T23:59:59-05:00" notBefore="1875-07-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs</hi>,<lb/><hi
-                            rendition="#italic">Tarma</hi></placeName>
-                    <date calendar="gregorian" when="1885-09-15"><hi rendition="#italic"
-                            >September</hi> 15, 1885</date>
+                    <placeName>Ministry of Foreign Affairs, Tarma</placeName>
+                    <date calendar="gregorian" when="1885-09-15">September 15, 1885</date>
                     <date notAfter="1885-09-15T23:59:59-05:00" notBefore="1885-09-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

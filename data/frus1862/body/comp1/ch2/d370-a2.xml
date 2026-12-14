@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New Orleans</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-07-24"><hi rendition="#italic">July</hi>
-                        24, 1862.</date>
+                    <placeName>New Orleans</placeName>
+                    <date calendar="gregorian" when="1862-07-24">July 24, 1862.</date>
                     <date notAfter="1862-07-24T23:59:59-05:00" notBefore="1862-07-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Dupasseur &amp; Co. to Count Mejan.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New Orleans</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">New Orleans</hi></placeName>,
                         <date calendar="gregorian" when="1862-07-24"><hi rendition="#italic"
                                 >July</hi> 24, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> On the 14th of April last we purchased of

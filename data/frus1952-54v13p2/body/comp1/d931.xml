@@ -30,10 +30,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Phnom Penh</hi></placeName>
+                    <placeName>Phnom Penh</placeName>
                     <date><date calendar="gregorian" when="1954-05-28T17:00:00+07:00">May 28, 1954—5
-                            p.m.</date><lb/>[Received <date calendar="gregorian"
-                            when="1954-05-29T09:16:00+07:00">May 29—9:16 a.m.</date></date>
+                        p.m.</date> [Received <date calendar="gregorian"
+                        when="1954-05-29T09:16:00+07:00">May 29—9:16 a.m.</date></date>
                     <date notAfter="1954-05-28T05:00:00-05:00" notBefore="1954-05-28T05:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

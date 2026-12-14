@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters in Pera-Cué,</hi>
-                        <hi rendition="#italic">Before Humaita,</hi></placeName>
-                    <date calendar="gregorian" when="1868-05-23"><hi rendition="#italic">May</hi>
-                        23, 1868.</date>
+                    <placeName>Headquarters in Pera-Cué, Before Humaita</placeName>
+                    <date calendar="gregorian" when="1868-05-23">May 23, 1868.</date>
                     <date notAfter="1868-05-23T23:59:59-05:00" notBefore="1868-05-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters in Pera-Cué,</hi>
-                            <hi rendition="#italic">Before Humaita,</hi></placeName>
+                            <hi rendition="#italic">Before Humaita</hi></placeName>,
                         <date calendar="gregorian" when="1868-05-23"><hi rendition="#italic"
                                 >May</hi> 23, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Illustrious Sir:</hi> I acknowledge the receipt of

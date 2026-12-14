@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Spain at Washington</hi>, <hi
-                            rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-10-21"><hi rendition="#italic"
-                            >October</hi> 21, 1865.</date>
+                    <placeName>Legation of Spain at Washington, Washington</placeName>
+                    <date calendar="gregorian" when="1865-10-21">October 21, 1865.</date>
                     <date notAfter="1865-10-21T23:59:59-05:00" notBefore="1865-10-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of Spain at Washington</hi>,
-                                <hi rendition="#italic">Washington</hi>,</placeName>
+                                <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-21"><hi rendition="#italic"
                                 >October</hi> 21, 1865.</date></dateline></opener>
                 <p>The undersigned, minister plenipotentiary of lier Catholic Majesty, has the honor

@@ -32,8 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Holland House, Bury Street, E. C.</hi>
-                        3</placeName>
+                    <placeName>Holland House, Bury Street, E. C. 3</placeName>
                     <date calendar="gregorian" when="1919-08-14">14 August, 1919</date>
                     <date notAfter="1919-08-14T23:59:59-05:00" notBefore="1919-08-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

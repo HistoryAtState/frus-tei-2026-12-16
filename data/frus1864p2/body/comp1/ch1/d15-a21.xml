@@ -33,9 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Havana,</hi></placeName>
-                    <date calendar="gregorian" when="1864-04-26"><hi rendition="#italic">April</hi>
-                        26, 1864.</date>
+                    <placeName>Havana</placeName>
+                    <date calendar="gregorian" when="1864-04-26">April 26, 1864.</date>
                     <date notAfter="1864-04-26T23:59:59-05:00" notBefore="1864-04-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                         of Cuba, political department.</hi></head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Havana,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Havana</hi></placeName>,
                         <date calendar="gregorian" when="1864-04-26"><hi rendition="#italic"
                                 >April</hi> 26, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Your Excellency:</hi> In reply to your communication

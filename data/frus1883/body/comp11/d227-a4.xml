@@ -31,10 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Commonwealth of Massachusetts, Executive
-                            Department</hi>,<lb/><hi rendition="#italic">Boston</hi></placeName>
-                    <date calendar="gregorian" when="1883-04-23"><hi rendition="#italic">April</hi>
-                        23, 1883</date>
+                    <placeName>Commonwealth of Massachusetts, Executive Department,
+                        Boston</placeName>
+                    <date calendar="gregorian" when="1883-04-23">April 23, 1883</date>
                     <date notAfter="1883-04-23T23:59:59-05:00" notBefore="1883-04-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

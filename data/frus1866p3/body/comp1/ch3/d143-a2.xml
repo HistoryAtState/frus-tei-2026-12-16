@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Caracas</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-11-25"><hi rendition="#italic"
-                            >November</hi> 25, 1865—</date>
+                    <placeName>Caracas</placeName>
+                    <date calendar="gregorian" when="1865-11-25">November 25, 1865—</date>
                     <date notAfter="1865-11-25T23:59:59-05:00" notBefore="1865-11-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <head>Mr. Seijas to Mr. Culver</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Caracas</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Caracas</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-25"><hi rendition="#italic"
                                 >November</hi> 25, 1865—</date></dateline></opener>
                 <p rendition="#right"><hi rendition="#italic">Year second of the law and seven of

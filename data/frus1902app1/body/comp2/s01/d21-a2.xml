@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Commonwealth of Massachusetts</hi>
-                        <placeName type="venue"><hi rendition="#italic">Bristol,
-                        ss</hi></placeName>:</placeName>
+                    <placeName>Commonwealth of Massachusetts <placeName type="venue">Bristol,
+                        ss</placeName></placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1892-12-14T23:59:59-05:00" notBefore="1892-12-14T00:00:00-05:00"
@@ -58,7 +56,7 @@
                         <hi rendition="#small-caps">United States of America</hi>, <placeName>
                             <hi rendition="#small-caps">Commonwealth of Massachusetts</hi>
                             <placeName type="venue"><hi rendition="#italic">Bristol,
-                                ss</hi></placeName>:</placeName>
+                                ss</hi></placeName></placeName>:
                     </dateline>
                 </opener>
                 <p>I, Leander F. Brightman, merchant, of New Bedford, county of Bristol and

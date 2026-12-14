@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Copenhagen,</hi></placeName>
-                    <date calendar="gregorian" when="1870-08-03"><hi rendition="#italic">August</hi>
-                        3, 1870.</date>
+                    <placeName>Copenhagen</placeName>
+                    <date calendar="gregorian" when="1870-08-03">August 3, 1870.</date>
                     <date notAfter="1870-08-03T23:59:59-05:00" notBefore="1870-08-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Baron Rosenörn-Lehn to Mr. Yeaman.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Copenhagen,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Copenhagen</hi></placeName>,
                         <date calendar="gregorian" when="1870-08-03"><hi rendition="#italic"
                                 >August</hi> 3, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Monsieur</hi>: I have the honor to make known to you

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Honolulu,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-02"><hi rendition="#italic">July</hi>
-                        2, 1866</date>
+                    <placeName>Legation of the United States, Honolulu</placeName>
+                    <date calendar="gregorian" when="1866-07-02">July 2, 1866</date>
                     <date notAfter="1866-07-02T23:59:59-05:00" notBefore="1866-07-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 67.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Honolulu,</hi></placeName>
+                            <hi rendition="#italic">Honolulu</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-02"><hi rendition="#italic"
                                 >July</hi> 2, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> It becomes my painful duty to announce to

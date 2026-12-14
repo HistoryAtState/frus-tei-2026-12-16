@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Copenhagen,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-31"><hi rendition="#italic"
-                            >December</hi> 31, 1864.</date>
+                    <placeName>Copenhagen</placeName>
+                    <date calendar="gregorian" when="1864-12-31">December 31, 1864.</date>
                     <date notAfter="1864-12-31T23:59:59-05:00" notBefore="1864-12-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[Enclosure.—Translation.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Copenhagen,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Copenhagen</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-31"><hi rendition="#italic"
                                 >December</hi> 31, 1864.</date></dateline></opener>
                 <p>On the petition of the commercial firm of Puggaard &amp; Co., residing at this

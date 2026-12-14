@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">San Antonio</hi></placeName>
-                    <date calendar="gregorian" when="1916-09-07T21:00:00-06:00">
-                        <hi rendition="#italic">September 7, 1916, 9 p.m.</hi>
-                    </date>
+                    <placeName>San Antonio</placeName>
+                    <date calendar="gregorian" when="1916-09-07T21:00:00-06:00">September 7, 1916, 9
+                        p.m.</date>
                     <date notAfter="1916-09-07T22:00:00-05:00" notBefore="1916-09-07T22:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

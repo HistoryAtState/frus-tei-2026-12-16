@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">St. Petersburg,</hi></placeName>
-                    <date calendar="gregorian" when="1864-11-16"><hi rendition="#italic"
-                            >November</hi> 16-28, 1864.</date>
+                    <placeName>St. Petersburg</placeName>
+                    <date calendar="gregorian" when="1864-11-16">November 16-28, 1864.</date>
                     <date notAfter="1864-11-16T23:59:59-05:00" notBefore="1864-11-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Collins to Mr. Clay</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">St. Petersburg,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">St. Petersburg</hi></placeName>,
                         <date calendar="gregorian" when="1864-11-16"><hi rendition="#italic"
                                 >November</hi> 16-28, 1864.</date></dateline></opener>
                 <p>EXCELLENCY: The progress of telegraphs within the last fifteen years has been so

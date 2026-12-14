@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Interior</hi>, <hi
-                            rendition="#italic">Honolulu,</hi></placeName>
-                    <date calendar="gregorian" when="1870-12-27"><hi rendition="#italic"
-                            >December</hi> 27, 1870.</date>
+                    <placeName>Department of Interior, Honolulu</placeName>
+                    <date calendar="gregorian" when="1870-12-27">December 27, 1870.</date>
                     <date notAfter="1870-12-27T23:59:59-05:00" notBefore="1870-12-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Interior</hi>, <hi
-                                rendition="#italic">Honolulu,</hi></placeName>
+                                rendition="#italic">Honolulu</hi></placeName>,
                         <date calendar="gregorian" when="1870-12-27"><hi rendition="#italic"
                                 >December</hi> 27, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I am directed by the minister of the

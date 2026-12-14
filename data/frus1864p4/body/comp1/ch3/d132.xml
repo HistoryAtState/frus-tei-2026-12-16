@@ -29,13 +29,11 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Relations of
-                            Chili</hi>, <hi rendition="#italic">Santiago</hi></placeName>
+                    <placeName>Ministry of Foreign Relations of Chili, Santiago</placeName>
                     <date><date calendar="gregorian" when="1864-05-07">May 7,
-                        1864</date>.—Translation.] <placeName><hi rendition="#small-caps">Ministry
-                                of Foreign Relations of Chili</hi>, <hi rendition="#italic"
-                                >Santiago</hi></placeName>, <date calendar="gregorian"
-                            when="1864-05-04"><hi rendition="#italic">May</hi> 4, 1864</date></date>
+                        1864</date>.—Translation.] <placeName>Ministry of Foreign Relations of
+                        Chili, Santiago</placeName>, <date calendar="gregorian"
+                        when="1864-05-04">May 4, 1864</date></date>
                     <date notAfter="1864-05-07T23:59:59-05:00" notBefore="1864-05-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

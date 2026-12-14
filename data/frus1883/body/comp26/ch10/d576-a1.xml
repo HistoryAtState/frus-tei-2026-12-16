@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Sublime Porte</hi>,<lb/><hi
-                            rendition="#italic">Ministry of Foreign Affairs</hi>.</placeName>
+                    <placeName>Sublime Porte, Ministry of Foreign Affairs.</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
                         when="1882-11-01">November 1, 1882</date>
                     <date notAfter="1882-11-01T23:59:59-05:00" notBefore="1882-11-01T00:00:00-05:00"

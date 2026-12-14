@@ -30,14 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">United Mexican States</hi>, <lb/>
-                        <hi rendition="#small-caps">Gunboat “Morelos,”</hi>
-                        <lb/>
-                        <hi rendition="#small-caps">Commandery of the fleet</hi>, <lb/>
-                        <hi rendition="#italic">Vera Cruz</hi></placeName>
-                    <date calendar="gregorian" when="1912-10-19">
-                        <hi rendition="#italic">October 19, 1912</hi></date>
+                    <placeName>United Mexican States, Gunboat “Morelos,” Commandery of the fleet,
+                        Vera Cruz</placeName>
+                    <date calendar="gregorian" when="1912-10-19">October 19, 1912</date>
                     <date notAfter="1912-10-19T23:59:59-05:00" notBefore="1912-10-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

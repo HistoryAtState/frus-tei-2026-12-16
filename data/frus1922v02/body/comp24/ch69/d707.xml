@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">The Hague</hi></placeName>
-                    <date calendar="gregorian" when="1922-07-19T23:00:00+01:19"><hi
-                            rendition="#italic">July 19, 1922—11 p.m.</hi></date>
+                    <placeName>The Hague</placeName>
+                    <date calendar="gregorian" when="1922-07-19T23:00:00+01:19">July 19, 1922—11
+                        p.m.</date>
                     <date notAfter="1922-07-19T16:41:00-05:00" notBefore="1922-07-19T16:41:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

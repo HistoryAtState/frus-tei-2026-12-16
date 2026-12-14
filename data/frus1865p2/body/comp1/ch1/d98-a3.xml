@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Rattlesnake, St. Helena,</hi></placeName>
-                    <date calendar="gregorian" when="1864-10-29"><hi rendition="#italic"
-                            >October</hi> 29, 1864.</date>
+                    <placeName>Rattlesnake, St. Helena</placeName>
+                    <date calendar="gregorian" when="1864-10-29">October 29, 1864.</date>
                     <date notAfter="1864-10-29T23:59:59-05:00" notBefore="1864-10-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Rattlesnake, St.
-                            Helena,</hi></placeName>
+                            Helena</hi></placeName>,
                         <date calendar="gregorian" when="1864-10-29"><hi rendition="#italic"
                                 >October</hi> 29, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have directed that the masters and crews

@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><placeName type="venue"><hi rendition="#italic"
-                            >Palace</hi></placeName>
-                        <placeName type="city"><hi rendition="#italic"
-                        >Madrid</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1888-10-30"><hi rendition="#italic">October 30,
-                            1888</hi></date>
+                    <placeName><placeName type="venue">Palace</placeName> <placeName
+                        type="city">Madrid</placeName></placeName>
+                    <date calendar="gregorian" when="1888-10-30">October 30, 1888</date>
                     <date notAfter="1888-10-30T23:59:59-05:00" notBefore="1888-10-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

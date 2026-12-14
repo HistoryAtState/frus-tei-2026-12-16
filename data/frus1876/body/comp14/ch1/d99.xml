@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Harvey Buildings</hi>, 24 <hi
-                            rendition="#small-caps">James Street, Liverpool</hi></placeName>
-                    <date calendar="gregorian" when="1875-02-26"><hi rendition="#italic"
-                            >February</hi> 26, 1875</date>
+                    <placeName>Harvey Buildings, 24 James Street, Liverpool</placeName>
+                    <date calendar="gregorian" when="1875-02-26">February 26, 1875</date>
                     <date notAfter="1875-02-26T23:59:59-05:00" notBefore="1875-02-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

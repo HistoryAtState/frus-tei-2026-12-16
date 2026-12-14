@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tokyo</hi></placeName>
+                    <placeName>Tokyo</placeName>
                     <date calendar="gregorian" when="1951-12-30T16:37:00+09:00">30 December
                         1951—4:37 p. m.</date>
                     <date notAfter="1951-12-30T02:37:00-05:00" notBefore="1951-12-30T02:37:00-05:00"

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Praha</hi></placeName>
+                    <placeName>Praha</placeName>
                     <date calendar="gregorian" when="1949-05-16T00:00:00+02:00">May 16,
                         1949—midnight.</date>
                     <date notAfter="1949-05-15T17:00:00-05:00" notBefore="1949-05-15T17:00:00-05:00"

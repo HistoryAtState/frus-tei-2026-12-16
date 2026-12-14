@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tehran</hi></placeName>
+                    <placeName>Tehran</placeName>
                     <date calendar="gregorian" when="1948-11-01T17:00:00+03:30">November 1, 1948—5
                         p. m.</date>
                     <date notAfter="1948-11-01T08:30:00-05:00" notBefore="1948-11-01T08:30:00-05:00"

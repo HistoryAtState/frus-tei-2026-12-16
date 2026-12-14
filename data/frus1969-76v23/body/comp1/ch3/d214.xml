@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Washington,</placeName>
+                    <placeName>Washington</placeName>
                     <date calendar="gregorian" when="1971-03-02">March 2, 1971</date>
                     <date notAfter="1971-03-02T23:59:59-05:00" notBefore="1971-03-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -70,7 +70,7 @@
 
                 <head>214. Paper Prepared by the National Security Council Staff<anchor n="1"
                         xml:id="d214-f1"/></head>
-                <opener><dateline rendition="#float-right"><placeName>Washington,</placeName>
+                <opener><dateline rendition="#float-right"><placeName>Washington</placeName>,
                         <date calendar="gregorian" when="1971-03-02">March 2,
                         1971</date>.</dateline></opener>
                 <p rendition="#center">OPTIONS IN BREAKING THE IMPASSE</p>

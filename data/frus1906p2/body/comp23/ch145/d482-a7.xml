@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Consulate</hi>,<lb/><hi
-                            rendition="#italic">Trebizond</hi></placeName>
-                    <date calendar="gregorian" when="1906-09-08"><hi rendition="#italic">September
-                            8, 1906</hi>.</date>
+                    <placeName>American Consulate, Trebizond</placeName>
+                    <date calendar="gregorian" when="1906-09-08">September 8, 1906.</date>
                     <date notAfter="1906-09-08T23:59:59-05:00" notBefore="1906-09-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

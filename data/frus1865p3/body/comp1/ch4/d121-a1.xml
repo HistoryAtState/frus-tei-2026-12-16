@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>House of Peers,</placeName>
-                    <date calendar="gregorian" when="1865-05-03"><hi rendition="#italic">Session of
-                            May</hi> 3, 1865.</date>
+                    <placeName>House of Peers</placeName>
+                    <date calendar="gregorian" when="1865-05-03">Session of May 3, 1865.</date>
                     <date notAfter="1865-05-03T23:59:59-05:00" notBefore="1865-05-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#center">
-                        <placeName>House of Peers,</placeName>
+                        <placeName>House of Peers</placeName>,
                         <date calendar="gregorian" when="1865-05-03"><hi rendition="#italic">Session
                                 of May</hi> 3, 1865.</date></dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Rebello da Silva.</hi> Mr. Speaker, I desire to

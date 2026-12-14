@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Kanagawa,</hi></placeName>
-                    <date calendar="gregorian" when="1866-08-07"><hi rendition="#italic">August</hi>
-                        7, 1866</date>
+                    <placeName>Kanagawa</placeName>
+                    <date calendar="gregorian" when="1866-08-07">August 7, 1866</date>
                     <date notAfter="1866-08-07T23:59:59-05:00" notBefore="1866-08-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Notification.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Kanagawa,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Kanagawa</hi></placeName>,
                         <date calendar="gregorian" when="1866-08-07"><hi rendition="#italic"
                                 >August</hi> 7, 1866</date>.</dateline></opener>
                 <p>The war operations of his Majesty the Tycoon against Mori Daizen, Prince of Suwo

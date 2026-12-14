@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Secretariate General, Section for Foreign
-                            Affairs,</hi>
-                        <hi rendition="#italic">Cochabamba,</hi></placeName>
-                    <date calendar="gregorian" when="1871-05-09"><hi rendition="#italic">May</hi> 9,
-                        1871.</date>
+                    <placeName>Secretariate General, Section for Foreign Affairs,
+                        Cochabamba</placeName>
+                    <date calendar="gregorian" when="1871-05-09">May 9, 1871.</date>
                     <date notAfter="1871-05-09T23:59:59-05:00" notBefore="1871-05-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Secretariate General, Section for
                                 Foreign Affairs,</hi>
-                            <hi rendition="#italic">Cochabamba,</hi></placeName>
+                            <hi rendition="#italic">Cochabamba</hi></placeName>,
                         <date calendar="gregorian" when="1871-05-09"><hi rendition="#italic"
                                 >May</hi> 9, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The secretary general of state, in charge

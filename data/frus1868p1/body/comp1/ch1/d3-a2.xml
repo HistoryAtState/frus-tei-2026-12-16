@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-11-16"><hi rendition="#italic"
-                            >November</hi> 16, 1867.</date>
+                    <placeName>Foreign Office</placeName>
+                    <date calendar="gregorian" when="1867-11-16">November 16, 1867.</date>
                     <date notAfter="1867-11-16T23:59:59-05:00" notBefore="1867-11-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,8 +52,8 @@
                 <head>Lord Stanley to Mr. Ford</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi>
-                        </placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-11-16"><hi rendition="#italic"
                                 >November</hi> 16, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In my dispatch to Sir F. Bruce of the 10th

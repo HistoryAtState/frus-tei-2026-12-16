@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">London,</hi></placeName>
-                    <date calendar="gregorian" when="1871-01-26"><hi rendition="#italic"
-                            >January</hi> 26, 1871</date>
+                    <placeName>Legation of the United States, London</placeName>
+                    <date calendar="gregorian" when="1871-01-26">January 26, 1871</date>
                     <date notAfter="1871-01-26T23:59:59-05:00" notBefore="1871-01-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 203.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">London,</hi></placeName>
+                                <hi rendition="#italic">London</hi></placeName>,
                         <date calendar="gregorian" when="1871-01-26"><hi rendition="#italic"
                                 >January</hi> 26, 1871</date>. (Received February
                     9.)</dateline></opener>

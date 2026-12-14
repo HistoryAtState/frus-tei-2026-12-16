@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Laja,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-09"><hi rendition="#italic">July</hi>
-                        9, 1866</date>
+                    <placeName>Laja</placeName>
+                    <date calendar="gregorian" when="1866-07-09">July 9, 1866</date>
                     <date notAfter="1866-07-09T23:59:59-05:00" notBefore="1866-07-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <head>Mr. Taborga to Mr. Hall.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Laja,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Laja</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-09"><hi rendition="#italic"
                                 >July</hi> 9, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the pleasure of replying to your

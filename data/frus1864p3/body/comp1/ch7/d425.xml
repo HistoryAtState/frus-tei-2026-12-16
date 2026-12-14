@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Peking,</hi></placeName>
-                    <date calendar="gregorian" when="1864-06-06"><hi rendition="#italic">June</hi>
-                        6, 1864,</date>
+                    <placeName>Legation of the United States, Peking</placeName>
+                    <date calendar="gregorian" when="1864-06-06">June 6, 1864</date>
                     <date notAfter="1864-06-06T23:59:59-05:00" notBefore="1864-06-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +51,9 @@
                     <seg rendition="#float-left">No. 82.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Peking,</hi></placeName>
+                            <hi rendition="#italic">Peking</hi></placeName>,
                         <date calendar="gregorian" when="1864-06-06"><hi rendition="#italic"
-                                >June</hi> 6, 1864,</date></dateline></opener>
+                                >June</hi> 6, 1864</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the pleasure to inform you that the
                     Chinese government has agreed to the principal of the joint tribunal or mixed
                     commission for the settlement of confiscation cases. The details will be left to

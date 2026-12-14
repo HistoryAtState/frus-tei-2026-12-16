@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Superior Civil Government of the Ever
-                            Faithful Island of Cuba, Secretary’s Office, Political Bureau</hi>, <hi
-                            rendition="#italic">Havana</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-07-01"><hi rendition="#italic">July</hi>
-                        1, 1865.</date>
+                    <placeName>Superior Civil Government of the Ever Faithful Island of Cuba,
+                        Secretary’s Office, Political Bureau, Havana</placeName>
+                    <date calendar="gregorian" when="1865-07-01">July 1, 1865.</date>
                     <date notAfter="1865-07-01T23:59:59-05:00" notBefore="1865-07-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Superior Civil Government of the Ever
                                 Faithful Island of Cuba, Secretary’s Office, Political Bureau</hi>,
-                                <hi rendition="#italic">Havana</hi>,</placeName>
+                                <hi rendition="#italic">Havana</hi></placeName>,
                         <date calendar="gregorian" when="1865-07-01"><hi rendition="#italic"
                                 >July</hi> 1, 1865.</date></dateline></opener>
                 <p>His excellency the governor captain general is informed of the contents of your

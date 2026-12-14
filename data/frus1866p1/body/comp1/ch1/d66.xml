@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">State Department</hi>, <hi
-                            rendition="#italic">Washington,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1866-03-22"><hi rendition="#italic">March</hi>
-                        22, 1866.</date>
+                    <placeName>State Department, Washington</placeName>
+                    <date calendar="gregorian" when="1866-03-22">March 22, 1866.</date>
                     <date notAfter="1866-03-22T23:59:59-05:00" notBefore="1866-03-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,8 +51,8 @@
                     <seg rendition="#float-left">No. 1717.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">State Department</hi>, <hi
-                                rendition="#italic">Washington,</hi>
-                        </placeName>
+                                rendition="#italic">Washington</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1866-03-22"><hi rendition="#italic"
                                 >March</hi> 22, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> A despatch, No. 145, has been received from

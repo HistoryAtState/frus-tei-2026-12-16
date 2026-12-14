@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Leon de Nicaragua,</hi></placeName>
-                    <date calendar="gregorian" when="1862-09-10"><hi rendition="#italic"
-                            >September</hi> 10, 1862.</date>
+                    <placeName>Legation of the United States, Leon de Nicaragua</placeName>
+                    <date calendar="gregorian" when="1862-09-10">September 10, 1862.</date>
                     <date notAfter="1862-09-10T23:59:59-05:00" notBefore="1862-09-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Leon de Nicaragua,</hi></placeName>
+                            <hi rendition="#italic">Leon de Nicaragua</hi></placeName>,
                         <date calendar="gregorian" when="1862-09-10"><hi rendition="#italic"
                                 >September</hi> 10, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> Your letter of April 28, 1862,

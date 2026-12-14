@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office United States
-                            Commission</hi>,<lb/><hi rendition="#italic">Honolulu</hi></placeName>
-                    <date calendar="gregorian" when="1849-08-31"><hi rendition="#italic">August 31,
-                            1849</hi></date>
+                    <placeName>Office United States Commission, Honolulu</placeName>
+                    <date calendar="gregorian" when="1849-08-31">August 31, 1849</date>
                     <date notAfter="1849-08-31T23:59:59-05:00" notBefore="1849-08-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

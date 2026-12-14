@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Presidency of the Council of
-                            Ministers,</hi>
-                        <hi rendition="#italic">Palace of Adjuda,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-02"><hi rendition="#italic">July</hi>
-                        2, 1866</date>
+                    <placeName>Presidency of the Council of Ministers, Palace of Adjuda</placeName>
+                    <date calendar="gregorian" when="1866-07-02">July 2, 1866</date>
                     <date notAfter="1866-07-02T23:59:59-05:00" notBefore="1866-07-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Presidency of the Council of
                                 Ministers,</hi>
-                            <hi rendition="#italic">Palace of Adjuda,</hi></placeName>
+                            <hi rendition="#italic">Palace of Adjuda</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-02"><hi rendition="#italic"
                                 >July</hi> 2, 1866</date>.</dateline></opener>
                 <p>The kingdom of Italy being at war with the empire of Austria, as proved by the

@@ -30,11 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris</hi></placeName>
-                    <date calendar="gregorian" when="1950-01-20">20 January 1950.<note n="1"
-                            xml:id="d699fn1">McCloy was in Paris to discuss French policy toward the
-                            Saar.</note>
-                    </date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1950-01-20">20 January 1950.</date>
                     <date notAfter="1950-01-20T23:59:59-05:00" notBefore="1950-01-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Stockholm</hi></placeName>
+                    <placeName>Stockholm</placeName>
                     <date calendar="gregorian" when="1950-02-21T15:00:00+01:00">February 21, 1950—3
                         p. m.</date>
                     <date notAfter="1950-02-21T09:00:00-05:00" notBefore="1950-02-21T09:00:00-05:00"

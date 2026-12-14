@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State and Foreign
-                            Relations</hi>, <hi rendition="#italic">Asuncion</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-02-28"><hi rendition="#italic"
-                            >February</hi> 28, 1868.</date>
+                    <placeName>Department of State and Foreign Relations, Asuncion</placeName>
+                    <date calendar="gregorian" when="1868-02-28">February 28, 1868.</date>
                     <date notAfter="1868-02-28T23:59:59-05:00" notBefore="1868-02-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State and Foreign
-                                Relations</hi>, <hi rendition="#italic">Asuncion</hi>,</placeName>
+                                Relations</hi>, <hi rendition="#italic">Asuncion</hi></placeName>,
                         <date calendar="gregorian" when="1868-02-28"><hi rendition="#italic"
                                 >February</hi> 28, 1868.</date></dateline></opener>
                 <p>The undersigned, sergeant-major at the department of war and marine, in the

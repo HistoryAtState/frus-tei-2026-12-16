@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Caracas</hi></placeName>
+                    <placeName>Caracas</placeName>
                     <date calendar="gregorian" when="1939-05-05T17:00:00-04:30">May 5, 1939—5
                         p.m.</date>
                     <date notAfter="1939-05-05T16:30:00-05:00" notBefore="1939-05-05T16:30:00-05:00"

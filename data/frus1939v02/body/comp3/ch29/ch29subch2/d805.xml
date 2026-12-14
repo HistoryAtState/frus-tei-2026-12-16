@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">San Sebastian</hi> via <hi
-                            rendition="#small-caps">St. Jean de Luz</hi></placeName>
+                    <placeName>San Sebastian via St. Jean de Luz</placeName>
                     <date calendar="gregorian" when="1939-05-11T10:00:00+01:00">May 11, 1939—10
                         a.m.</date>
                     <date notAfter="1939-05-11T04:00:00-05:00" notBefore="1939-05-11T04:00:00-05:00"

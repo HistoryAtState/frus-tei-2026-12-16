@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">Athens</hi></placeName>
-                    <date calendar="gregorian" when="1871-11-11"><hi rendition="#italic"
-                            >November</hi> 11, 1871</date>
+                    <placeName>Legation of the United States, Athens</placeName>
+                    <date calendar="gregorian" when="1871-11-11">November 11, 1871</date>
                     <date notAfter="1871-11-11T23:59:59-05:00" notBefore="1871-11-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

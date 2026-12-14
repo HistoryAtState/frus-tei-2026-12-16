@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Sciberscross farmhouse, Rogart,
-                            Scotland</hi></placeName>
+                    <placeName>Sciberscross farmhouse, Rogart, Scotland</placeName>
                     <date calendar="gregorian" when="1931-08-20">August 20, 1931</date>
                     <date notAfter="1931-08-20T23:59:59-05:00" notBefore="1931-08-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

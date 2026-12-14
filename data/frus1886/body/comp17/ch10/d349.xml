@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Legation</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1886-06-16"><hi rendition="#italic">June</hi>
-                        16, 1886</date>
+                    <placeName>Mexican Legation, Washington</placeName>
+                    <date calendar="gregorian" when="1886-06-16">June 16, 1886</date>
                     <date notAfter="1886-06-16T23:59:59-05:00" notBefore="1886-06-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

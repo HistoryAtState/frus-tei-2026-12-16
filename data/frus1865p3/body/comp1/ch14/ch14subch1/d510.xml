@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Legation to the United States,
-                            Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-12"><hi rendition="#italic"
-                            >December</hi> 12, 1865.</date>
+                    <placeName>Mexican Legation to the United States, Washington</placeName>
+                    <date calendar="gregorian" when="1865-12-12">December 12, 1865.</date>
                     <date notAfter="1865-12-12T23:59:59-05:00" notBefore="1865-12-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Mexican Legation to the United
-                                States, Washington,</hi></placeName>
+                                States, Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-12"><hi rendition="#italic"
                                 >December</hi> 12, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In confirmation of what I communicated to

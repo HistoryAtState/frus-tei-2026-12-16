@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Legation in the United States of
-                            America</hi>, <hi rendition="#italic">New York</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-10-01"><hi rendition="#italic"
-                            >October</hi> 1, 1867</date>
+                    <placeName>Mexican Legation in the United States of America, New
+                        York</placeName>
+                    <date calendar="gregorian" when="1867-10-01">October 1, 1867</date>
                     <date notAfter="1867-10-01T23:59:59-05:00" notBefore="1867-10-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Mexican Legation in the United States
-                                of America</hi>, <hi rendition="#italic">New York</hi>,</placeName>
+                                of America</hi>, <hi rendition="#italic">New York</hi></placeName>,
                         <date calendar="gregorian" when="1867-10-01"><hi rendition="#italic"
                                 >October</hi> 1, 1867</date>.</dateline>
                 </opener>

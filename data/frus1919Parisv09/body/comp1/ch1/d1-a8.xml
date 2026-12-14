@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>G. H. Q.,</placeName>
+                    <placeName>G. H. Q.</placeName>
                     <date calendar="gregorian" when="1919-11-03">November 3, 1919</date>
                     <date notAfter="1919-11-03T23:59:59-05:00" notBefore="1919-11-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -54,7 +54,7 @@
                     <seg rendition="#float-left"><hi rendition="#small-caps"
                             >commander-in-chief<lb/>the allied armies<lb/>general staff</hi>
                         <lb/> No. 5249</seg>
-                    <dateline rendition="#float-right"><placeName>G. H. Q.,</placeName>
+                    <dateline rendition="#float-right"><placeName>G. H. Q.</placeName>,
                         <date calendar="gregorian" when="1919-11-03">November 3,
                         1919</date>.</dateline>
                 </opener>

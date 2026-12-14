@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">Nogales</hi></placeName>
-                    <date calendar="gregorian" when="1915-09-15T15:00:00-07:23">
-                        <hi rendition="#italic">September 15, 1915—3 p.m.</hi>
-                    </date>
+                    <placeName>American Consulate, Nogales</placeName>
+                    <date calendar="gregorian" when="1915-09-15T15:00:00-07:23">September 15, 1915—3
+                        p.m.</date>
                     <date notAfter="1915-09-15T17:23:00-05:00" notBefore="1915-09-15T17:23:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><placeName type="venue"><hi rendition="#small-caps">President’s
-                                Palace</hi></placeName>, <placeName type="city"><hi
-                                rendition="#italic">Habana</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1903-11-02"><hi rendition="#italic">November 2,
-                            1903</hi>.</date>
+                    <placeName><placeName type="venue">President’s Palace</placeName>, <placeName
+                        type="city">Habana</placeName></placeName>
+                    <date calendar="gregorian" when="1903-11-02">November 2, 1903.</date>
                     <date notAfter="1903-11-02T23:59:59-05:00" notBefore="1903-11-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

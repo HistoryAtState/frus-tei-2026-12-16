@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Washington,</placeName>
+                    <placeName>Washington</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" when="1977-05-31">undated</date>
                     <date notAfter="1977-05-31T23:59:59-05:00" notBefore="1977-05-31T00:00:00-05:00"
@@ -71,7 +71,7 @@
                         Proliferation</hi><anchor n="6" xml:id="d344-f1"/>
                 </head>
                 <opener><dateline rendition="#float-right">
-                        <placeName>Washington,</placeName>
+                        <placeName>Washington</placeName>,
                         <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                             calendar="gregorian" when="1977-05-31"
                     >undated</date></dateline></opener>

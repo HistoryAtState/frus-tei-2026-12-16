@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Florence</hi></placeName>
-                    <date calendar="gregorian" when="1867-02-11"><hi rendition="#italic"
-                            >February</hi> 11, 1867,</date>
+                    <placeName>Legation of the United States, Florence</placeName>
+                    <date calendar="gregorian" when="1867-02-11">February 11, 1867</date>
                     <date notAfter="1867-02-11T23:59:59-05:00" notBefore="1867-02-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
                                 <hi rendition="#italic">Florence</hi></placeName>, <date
                             calendar="gregorian" when="1867-02-11"><hi rendition="#italic"
-                                >February</hi> 11, 1867,</date></dateline>
+                                >February</hi> 11, 1867</date>,</dateline>
                 </opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have sent you several journals containing
                     information respecting the important measures proposed by the present Italian

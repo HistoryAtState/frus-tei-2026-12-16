@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States at
-                            Honolulu,</hi>
-                        <hi rendition="#italic">Hawaiian Islands,</hi></placeName>
-                    <date calendar="gregorian" when="1868-07-03"><hi rendition="#italic">July</hi>
-                        3, 1868.</date>
+                    <placeName>Legation of the United States at Honolulu, Hawaiian
+                        Islands</placeName>
+                    <date calendar="gregorian" when="1868-07-03">July 3, 1868.</date>
                     <date notAfter="1868-07-03T23:59:59-05:00" notBefore="1868-07-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States at
                                 Honolulu,</hi>
-                            <hi rendition="#italic">Hawaiian Islands,</hi></placeName>
+                            <hi rendition="#italic">Hawaiian Islands</hi></placeName>,
                         <date calendar="gregorian" when="1868-07-03"><hi rendition="#italic"
                                 >July</hi> 3, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to herewith present,

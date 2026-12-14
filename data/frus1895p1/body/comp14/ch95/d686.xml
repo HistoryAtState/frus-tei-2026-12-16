@@ -30,11 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States
-                            Consulate-General</hi>,<lb/><hi rendition="#italic">Kanagawa,
-                        Japan</hi></placeName>
-                    <date calendar="gregorian" when="1893-07-03"><hi rendition="#italic">July 3,
-                            1893</hi></date>
+                    <placeName>United States Consulate-General, Kanagawa, Japan</placeName>
+                    <date calendar="gregorian" when="1893-07-03">July 3, 1893</date>
                     <date notAfter="1893-07-03T23:59:59-05:00" notBefore="1893-07-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

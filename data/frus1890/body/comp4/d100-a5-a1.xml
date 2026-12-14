@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Comandancia y Capitania del Puerto de San
-                            José de Guatemala, Central America</hi></placeName>
-                    <date calendar="gregorian" when="1890-08-15"><hi rendition="#italic">August</hi>
-                        15, 1890</date>
+                    <placeName>Comandancia y Capitania del Puerto de San José de Guatemala, Central
+                        America</placeName>
+                    <date calendar="gregorian" when="1890-08-15">August 15, 1890</date>
                     <date notAfter="1890-08-15T23:59:59-05:00" notBefore="1890-08-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

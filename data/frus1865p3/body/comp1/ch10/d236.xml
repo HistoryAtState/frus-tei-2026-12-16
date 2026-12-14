@@ -29,12 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan,</hi>
-                        <hi rendition="#italic">Kanagawa,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1864-12-06"><hi rendition="#italic"
-                            >December</hi> 6, 1864.</date>
+                    <placeName>Legation of the United States in Japan, Kanagawa</placeName>
+                    <date calendar="gregorian" when="1864-12-06">December 6, 1864.</date>
                     <date notAfter="1864-12-06T23:59:59-05:00" notBefore="1864-12-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +52,8 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
                                 Japan,</hi>
-                            <hi rendition="#italic">Kanagawa,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Kanagawa</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1864-12-06"><hi rendition="#italic"
                                 >December</hi> 6, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> As you have been already advised by

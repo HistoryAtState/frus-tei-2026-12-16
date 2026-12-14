@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Flag-ship Wasp,</hi>
-                        <hi rendition="#italic">Off Angostura, Paraguay,</hi></placeName>
-                    <date calendar="gregorian" when="1868-12-11"><hi rendition="#italic"
-                            >December</hi> 11, 1868.</date>
+                    <placeName>United States Flag-ship Wasp, Off Angostura, Paraguay</placeName>
+                    <date calendar="gregorian" when="1868-12-11">December 11, 1868.</date>
                     <date notAfter="1868-12-11T23:59:59-05:00" notBefore="1868-12-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 12.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Flag-ship Wasp,</hi>
-                            <hi rendition="#italic">Off Angostura, Paraguay,</hi></placeName>
+                            <hi rendition="#italic">Off Angostura, Paraguay</hi></placeName>,
                         <date calendar="gregorian" when="1868-12-11"><hi rendition="#italic"
                                 >December</hi> 11, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to state that this

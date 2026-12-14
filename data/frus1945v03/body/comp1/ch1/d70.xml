@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Caserta</hi></placeName>
+                    <placeName>Caserta</placeName>
                     <date calendar="gregorian" when="1945-04-27T13:00:00+02:00">April 27, 1945—1
                         p.m.</date>
                     <date notAfter="1945-04-27T06:00:00-05:00" notBefore="1945-04-27T06:00:00-05:00"

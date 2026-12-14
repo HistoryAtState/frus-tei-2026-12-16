@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Court of the United States Consulate
-                            General,</hi>
-                        <hi rendition="#italic">Shanghai,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-25"><hi rendition="#italic"
-                            >January</hi> 25, 1864.</date>
+                    <placeName>Court of the United States Consulate General, Shanghai</placeName>
+                    <date calendar="gregorian" when="1864-01-25">January 25, 1864.</date>
                     <date notAfter="1864-01-25T23:59:59-05:00" notBefore="1864-01-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Court of the United States Consulate
                                 General,</hi>
-                            <hi rendition="#italic">Shanghai,</hi></placeName>
+                            <hi rendition="#italic">Shanghai</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-25"><hi rendition="#italic"
                                 >January</hi> 25, 1864.</date></dateline></opener>
                 <p>John D. Buckley stands committed for trial on the first day of February next, for

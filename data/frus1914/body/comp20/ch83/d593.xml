@@ -29,9 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">Cape Haitien</hi></placeName>
+                    <placeName>American Consulate, Cape Haitien</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
                         type="received-date" when="1914-02-16"><hi rendition="#italic">February 16,
                             1914</hi></date>

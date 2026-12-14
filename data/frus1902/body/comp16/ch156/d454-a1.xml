@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">House of Representatives</hi>,<lb/><hi
-                            rendition="#italic">Brooklyn, N. Y.</hi></placeName>
-                    <date calendar="gregorian" when="1900-10-15"><hi rendition="#italic">October 15,
-                            1900</hi></date>
+                    <placeName>House of Representatives, Brooklyn, N. Y.</placeName>
+                    <date calendar="gregorian" when="1900-10-15">October 15, 1900</date>
                     <date notAfter="1900-10-15T23:59:59-05:00" notBefore="1900-10-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

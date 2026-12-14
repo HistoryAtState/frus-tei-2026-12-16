@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Navy Department</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-12-26"><hi rendition="#italic"
-                            >December</hi> 26, 1863.</date>
+                    <placeName>Navy Department</placeName>
+                    <date calendar="gregorian" when="1863-12-26">December 26, 1863.</date>
                     <date notAfter="1863-12-26T23:59:59-05:00" notBefore="1863-12-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Welles to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Navy Department</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Navy Department</hi></placeName>,
                         <date calendar="gregorian" when="1863-12-26"><hi rendition="#italic"
                                 >December</hi> 26, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Referring to my letter of the 10th of

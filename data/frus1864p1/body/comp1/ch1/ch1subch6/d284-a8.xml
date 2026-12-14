@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-01-30"><hi rendition="#italic"
-                            >January</hi> 30, 1864.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1864-01-30">January 30, 1864.</date>
                     <date notAfter="1864-01-30T23:59:59-05:00" notBefore="1864-01-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Lord Lyons to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-30"><hi rendition="#italic"
                                 >January</hi> 30, 1864.</date></dateline></opener>
                 <p>[Printed elsewhere in this correspondence.]</p>

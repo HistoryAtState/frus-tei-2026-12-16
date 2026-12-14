@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Honolulu, Hawaiian
-                        Islands</hi></placeName>
-                    <date calendar="gregorian" when="1893-04-26"><hi rendition="#italic">April 26,
-                            1893</hi></date>
+                    <placeName>Honolulu, Hawaiian Islands</placeName>
+                    <date calendar="gregorian" when="1893-04-26">April 26, 1893</date>
                     <date notAfter="1893-04-26T23:59:59-05:00" notBefore="1893-04-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

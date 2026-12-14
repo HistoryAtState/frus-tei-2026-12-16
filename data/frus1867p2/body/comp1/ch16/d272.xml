@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">New Orleans,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-04-24"><hi rendition="#italic">April</hi>
-                        24, 1867</date>
+                    <placeName>New Orleans</placeName>
+                    <date calendar="gregorian" when="1867-04-24">April 24, 1867</date>
                     <date notAfter="1867-04-24T23:59:59-05:00" notBefore="1867-04-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,8 +51,8 @@
                     <seg rendition="#float-left">No. 27.]</seg>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">New Orleans,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">New Orleans</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-04-24"><hi rendition="#italic"
                                 >April</hi> 24, 1867</date>.</dateline>
                 </opener>

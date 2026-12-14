@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mayor’s Office</hi>, <hi
-                            rendition="#italic">City of Cincinnati,</hi></placeName>
-                    <date calendar="gregorian" when="1866-03-17"><hi rendition="#italic">March</hi>
-                        17, 1866.</date>
+                    <placeName>Mayor’s Office, City of Cincinnati</placeName>
+                    <date calendar="gregorian" when="1866-03-17">March 17, 1866.</date>
                     <date notAfter="1866-03-17T23:59:59-05:00" notBefore="1866-03-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Mayor’s Office</hi>, <hi
-                                rendition="#italic">City of Cincinnati,</hi></placeName>
+                                rendition="#italic">City of Cincinnati</hi></placeName>,
                         <date calendar="gregorian" when="1866-03-17"><hi rendition="#italic"
                                 >March</hi> 17, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> Mr. Bartholomew Smith, who will

@@ -32,12 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan,</hi>
-                        <hi rendition="#italic">Kanagawa,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1864-11-22"><hi rendition="#italic"
-                            >November</hi> 22, 1864.</date>
+                    <placeName>Legation of the United States in Japan, Kanagawa</placeName>
+                    <date calendar="gregorian" when="1864-11-22">November 22, 1864.</date>
                     <date notAfter="1864-11-22T23:59:59-05:00" notBefore="1864-11-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,8 +54,8 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
                                 Japan,</hi>
-                            <hi rendition="#italic">Kanagawa,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Kanagawa</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1864-11-22"><hi rendition="#italic"
                                 >November</hi> 22, 1864.</date></dateline></opener>
                 <p>The atrocious murder of two British officers has created so much feeling in this

@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. S. Columbia</hi> (<hi
-                            rendition="#small-caps">First Rate</hi>),<lb/><hi rendition="#italic"
-                            >Kingston, Jamaica, West Indies</hi></placeName>
-                    <date calendar="gregorian" when="1894-12-11"><hi rendition="#italic">December
-                            11, 1894</hi></date>
+                    <placeName>U. S. S. Columbia (First Rate), Kingston, Jamaica, West
+                        Indies</placeName>
+                    <date calendar="gregorian" when="1894-12-11">December 11, 1894</date>
                     <date notAfter="1894-12-11T23:59:59-05:00" notBefore="1894-12-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

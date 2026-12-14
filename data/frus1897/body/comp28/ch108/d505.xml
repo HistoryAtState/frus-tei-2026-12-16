@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">San Sebastian</hi></placeName>
-                    <date calendar="gregorian" when="1897-07-15"><hi rendition="#italic">July 15,
-                            1897</hi></date>
+                    <placeName>Legation of the United States, San Sebastian</placeName>
+                    <date calendar="gregorian" when="1897-07-15">July 15, 1897</date>
                     <date notAfter="1897-07-15T23:59:59-05:00" notBefore="1897-07-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

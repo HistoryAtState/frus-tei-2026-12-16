@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Yokei,</hi></placeName>
-                    <date calendar="gregorian" when="1870-09-07"><hi rendition="#italic">the</hi>
-                            7<hi rendition="#italic">th of the</hi> 9<hi rendition="#italic">th
-                            month.</hi></date>
+                    <placeName>Yokei</placeName>
+                    <date calendar="gregorian" when="1870-09-07">the 7th of the 9th month.</date>
                     <date notAfter="1870-09-07T23:59:59-05:00" notBefore="1870-09-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <head>[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Yokei,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Yokei</hi></placeName>,
                         <date calendar="gregorian" when="1870-09-07"><hi rendition="#italic"
                                 >the</hi> 7<hi rendition="#italic">th of the</hi> 9<hi
                                 rendition="#italic">th month.</hi></date></dateline></opener>

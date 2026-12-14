@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Headquarters United States Troops, Panama Canal
-                            Zone</hi>, <lb/>
-                        <hi rendition="#italic">Ancon, C. Z.</hi></placeName>
-                    <date calendar="gregorian" when="1916-04-21">
-                        <hi rendition="#italic">April 21, 1916</hi></date>
+                    <placeName>Headquarters United States Troops, Panama Canal Zone, Ancon, C.
+                        Z.</placeName>
+                    <date calendar="gregorian" when="1916-04-21">April 21, 1916</date>
                     <date notAfter="1916-04-21T23:59:59-05:00" notBefore="1916-04-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

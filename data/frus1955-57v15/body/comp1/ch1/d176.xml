@@ -30,9 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Karachi</hi></placeName>
-                    <date calendar="gregorian" when="1956-03-08T14:00:00+05:00"><hi
-                            rendition="#italic">March 8, 1956—2 p.m.</hi></date>
+                    <placeName>Karachi</placeName>
+                    <date calendar="gregorian" when="1956-03-08T14:00:00+05:00">March 8, 1956—2
+                        p.m.</date>
                     <date notAfter="1956-03-08T04:00:00-05:00" notBefore="1956-03-08T04:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

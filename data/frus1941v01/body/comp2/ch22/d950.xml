@@ -29,12 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Kuibyshev</hi><note n="18" xml:id="d950fn18">The
-                            necessity for the removal of the American Embassy from Moscow to
-                            Kuibyshev in October 1941 is explained on <ref target="#pg_907">pp.
-                                907</ref>–<ref target="#pg_911">911</ref>.</note> (<hi
-                            rendition="#small-caps">Moscow</hi>)</placeName>
+                    <placeName>Kuibyshev (Moscow)</placeName>
                     <date calendar="gregorian" when="1941-12-11T00:00:00+03:00">December 11, 1941—12
                         a.m.</date>
                     <date notAfter="1941-12-10T16:00:00-05:00" notBefore="1941-12-10T16:00:00-05:00"

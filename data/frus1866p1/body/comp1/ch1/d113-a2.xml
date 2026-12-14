@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>No. 6 <hi rendition="#small-caps">Cook Street</hi>, <hi
-                            rendition="#italic">Liverpool,</hi></placeName>
-                    <date calendar="gregorian" when="1866-01-30"><hi rendition="#italic"
-                            >January</hi> 30, 1866.</date>
+                    <placeName>No. 6 Cook Street, Liverpool</placeName>
+                    <date calendar="gregorian" when="1866-01-30">January 30, 1866.</date>
                     <date notAfter="1866-01-30T23:59:59-05:00" notBefore="1866-01-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>No. 6 <hi rendition="#small-caps">Cook Street</hi>, <hi
-                                rendition="#italic">Liverpool,</hi></placeName>
+                                rendition="#italic">Liverpool</hi></placeName>,
                         <date calendar="gregorian" when="1866-01-30"><hi rendition="#italic"
                                 >January</hi> 30, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> Messrs. Fraser, Trenholm &amp; Co

@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs,<lb/>United
-                            States of Venezuela</hi>,<lb/><hi rendition="#italic"
-                        >Caracas</hi></placeName>
-                    <date calendar="gregorian" when="1898-07-13"><hi rendition="#italic">July 13,
-                            1898</hi></date>
+                    <placeName>Ministry of Foreign Affairs, United States of Venezuela,
+                        Caracas</placeName>
+                    <date calendar="gregorian" when="1898-07-13">July 13, 1898</date>
                     <date notAfter="1898-07-13T23:59:59-05:00" notBefore="1898-07-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

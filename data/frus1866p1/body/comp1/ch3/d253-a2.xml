@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Armies of the United
-                            States</hi>, <hi rendition="#italic">Charleson, S. C.,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-01"><hi rendition="#italic"
-                            >December</hi> 1, 1865.</date>
+                    <placeName>Headquarters Armies of the United States, Charleson, S.
+                        C.</placeName>
+                    <date calendar="gregorian" when="1865-12-01">December 1, 1865.</date>
                     <date notAfter="1865-12-01T23:59:59-05:00" notBefore="1865-12-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Armies of the United
                                 States</hi>, <hi rendition="#italic">Charleson, S.
-                            C.,</hi></placeName>
+                            C.</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-01"><hi rendition="#italic"
                                 >December</hi> 1, 1865.</date></dateline></opener>
                 <p>Major General <hi rendition="#small-caps">P. H. Sheridan</hi>, <hi

@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Japan</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
+                    <placeName>Legation of Japan, Washington</placeName>
                     <date ana="#date_undated-inferred-from-document-head" calendar="gregorian"
                         when="1905-03-21">March 21, 1905</date>
                     <date notAfter="1905-03-21T23:59:59-05:00" notBefore="1905-03-21T00:00:00-05:00"

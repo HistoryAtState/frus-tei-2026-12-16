@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Haiti</hi>,<lb/><hi
-                            rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1895-01-12"><hi rendition="#italic">January 12,
-                            1895</hi></date>
+                    <placeName>Legation of Haiti, New York</placeName>
+                    <date calendar="gregorian" when="1895-01-12">January 12, 1895</date>
                     <date notAfter="1895-01-12T23:59:59-05:00" notBefore="1895-01-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

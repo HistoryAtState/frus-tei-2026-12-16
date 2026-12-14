@@ -31,8 +31,7 @@
             <settingDesc>
                 <setting>
                     <placeName/>
-                    <date calendar="gregorian" when="1872-05-17"><hi rendition="#italic">the</hi>
-                            17<hi rendition="#italic">th day of May</hi>, 1872</date>
+                    <date calendar="gregorian" when="1872-05-17">the 17th day of May, 1872</date>
                     <date notAfter="1872-05-17T23:59:59-05:00" notBefore="1872-05-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

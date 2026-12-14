@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of United States
-                            Surveyor-General,<lb/>District of Arizona</hi>,<lb/><hi
-                            rendition="#italic">Tucson</hi></placeName>
-                    <date calendar="gregorian" when="1887-04-22"><hi rendition="#italic">April</hi>
-                        22, 1887</date>
+                    <placeName>Office of United States Surveyor-General, District of Arizona,
+                        Tucson</placeName>
+                    <date calendar="gregorian" when="1887-04-22">April 22, 1887</date>
                     <date notAfter="1887-04-22T23:59:59-05:00" notBefore="1887-04-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Ankara</hi></placeName>
+                    <placeName>Ankara</placeName>
                     <date calendar="gregorian" when="1950-12-01T12:00:00+02:00">December 1,
-                            1950—noon.<note n="2" xml:id="d745fn2">The source text is the corrected
-                            copy sent December 2, 7:48 a. m.</note>
-                    </date>
+                        1950—noon.</date>
                     <date notAfter="1950-12-01T05:00:00-05:00" notBefore="1950-12-01T05:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

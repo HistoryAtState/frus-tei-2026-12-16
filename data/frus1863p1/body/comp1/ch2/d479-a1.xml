@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">The State of Tennessee</hi>, <hi
-                            rendition="#italic">United States of America:</hi></placeName>
-                    <date calendar="gregorian" when="1863-03-28"><hi rendition="#italic">March</hi>
-                        28, 1863.</date>
+                    <placeName>The State of Tennessee, United States of America</placeName>
+                    <date calendar="gregorian" when="1863-03-28">March 28, 1863.</date>
                     <date notAfter="1863-03-28T23:59:59-05:00" notBefore="1863-03-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">The State of Tennessee</hi>, <hi
-                                rendition="#italic">United States of America:</hi></placeName>
+                                rendition="#italic">United States of America</hi></placeName>:
                         <date calendar="gregorian" when="1863-03-28"><hi rendition="#italic"
                                 >March</hi> 28, 1863.</date></dateline></opener>
                 <p>I, Henry Green, temporarily residing in the city of Memphis and State of

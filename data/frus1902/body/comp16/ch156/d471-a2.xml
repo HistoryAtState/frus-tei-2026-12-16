@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ragama Camp, Ceylon</hi></placeName>
-                    <date calendar="gregorian" when="1901-08-10"><hi rendition="#italic">August 10,
-                            1901</hi></date>
+                    <placeName>Ragama Camp, Ceylon</placeName>
+                    <date calendar="gregorian" when="1901-08-10">August 10, 1901</date>
                     <date notAfter="1901-08-10T23:59:59-05:00" notBefore="1901-08-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

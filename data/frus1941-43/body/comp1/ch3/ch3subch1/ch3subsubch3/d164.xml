@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Wellington</hi></placeName>
+                    <placeName>Wellington</placeName>
                     <date calendar="gregorian" when="1941-12-31T12:00:00+12:00">December 31,
                         1941—noon</date>
                     <date notAfter="1941-12-30T19:00:00-05:00" notBefore="1941-12-30T19:00:00-05:00"

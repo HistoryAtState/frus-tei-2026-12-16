@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Yokohama,</hi></placeName>
-                    <date calendar="gregorian" when="1868-08-25"><hi rendition="#italic">August</hi>
-                        25, 1868.</date>
+                    <placeName>Legation of the United States in Japan, Yokohama</placeName>
+                    <date calendar="gregorian" when="1868-08-25">August 25, 1868.</date>
                     <date notAfter="1868-08-25T23:59:59-05:00" notBefore="1868-08-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <seg rendition="#float-left">No. 144.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Yokohama,</hi></placeName>
+                                Japan</hi>, <hi rendition="#italic">Yokohama</hi></placeName>,
                         <date calendar="gregorian" when="1868-08-25"><hi rendition="#italic"
                                 >August</hi> 25, 1868.</date></dateline></opener>
                 <p>The United States consul at Hiogo and Osaka has informed me that the Japanese

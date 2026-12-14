@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Honduras and of
-                            Nicaragua</hi>, <hi rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-04-16"><hi rendition="#italic">April</hi>
-                        16, 1868.</date>
+                    <placeName>Legation of Honduras and of Nicaragua, Washington</placeName>
+                    <date calendar="gregorian" when="1868-04-16">April 16, 1868.</date>
                     <date notAfter="1868-04-16T23:59:59-05:00" notBefore="1868-04-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of Honduras and of
-                                Nicaragua</hi>, <hi rendition="#italic">Washington</hi>,</placeName>
+                                Nicaragua</hi>, <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1868-04-16"><hi rendition="#italic"
                                 >April</hi> 16, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: The manifest and legitimate interest with

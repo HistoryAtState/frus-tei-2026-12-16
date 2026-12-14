@@ -30,13 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tokyo</hi></placeName>
-                    <date calendar="gregorian" when="1950-06-20">June 20, 1950.<note n="1"
-                            xml:id="d724fn1">This memorandum was handed to Mr. Allison at some time
-                            during the second visit of the Dulles mission to Japan: June 21–27.
-                            (Memorandum by Mr. Sebald to Mr. Allison, June 28, 890.10/6–2850)</note>
-                    </date>
+                    <placeName>Tokyo</placeName>
+                    <date calendar="gregorian" when="1950-06-20">June 20, 1950.</date>
                     <date notAfter="1950-06-20T23:59:59-05:00" notBefore="1950-06-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

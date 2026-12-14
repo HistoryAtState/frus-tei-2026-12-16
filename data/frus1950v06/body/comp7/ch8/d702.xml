@@ -30,11 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New York</hi></placeName>
-                    <date calendar="gregorian" when="1950-04-07">April 7, 1950.<note n="1"
-                            xml:id="d702fn1">Date of conversation; the memorandum was prepared April
-                            11 in Washington.</note>
-                    </date>
+                    <placeName>New York</placeName>
+                    <date calendar="gregorian" when="1950-04-07">April 7, 1950.</date>
                     <date notAfter="1950-04-07T23:59:59-05:00" notBefore="1950-04-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

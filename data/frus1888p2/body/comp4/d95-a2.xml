@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Republic,<lb/>Government of the
-                            Free and Sovereign State of Sonora</hi>,<lb/><hi rendition="#italic"
-                            >Hermosillo</hi></placeName>
-                    <date calendar="gregorian" when="1888-08-14"><hi rendition="#italic">August</hi>
-                        14, 1888</date>
+                    <placeName>Mexican Republic, Government of the Free and Sovereign State of
+                        Sonora, Hermosillo</placeName>
+                    <date calendar="gregorian" when="1888-08-14">August 14, 1888</date>
                     <date notAfter="1888-08-14T23:59:59-05:00" notBefore="1888-08-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Buenos Aires</hi></placeName>
+                    <placeName>Buenos Aires</placeName>
                     <date calendar="gregorian" when="1944-02-26T11:00:00-03:00">February 26, 1944—11
                         a.m.</date>
                     <date notAfter="1944-02-26T09:00:00-05:00" notBefore="1944-02-26T09:00:00-05:00"

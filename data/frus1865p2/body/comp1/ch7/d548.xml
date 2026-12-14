@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-10-30"><hi rendition="#italic"
-                            >October</hi> 30, 1865.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1865-10-30">October 30, 1865.</date>
                     <date notAfter="1865-10-30T23:59:59-05:00" notBefore="1865-10-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. van Limburg to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-30"><hi rendition="#italic"
                                 >October</hi> 30, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor of asking your permission

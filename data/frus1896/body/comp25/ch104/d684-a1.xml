@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Fort Cabaña, Calaboza</hi> 41,<lb/><hi
-                            rendition="#italic">Habana</hi></placeName>
-                    <date calendar="gregorian" when="1896-10-18"><hi rendition="#italic">October 18,
-                            1896</hi></date>
+                    <placeName>Fort Cabaña, Calaboza 41, Habana</placeName>
+                    <date calendar="gregorian" when="1896-10-18">October 18, 1896</date>
                     <date notAfter="1896-10-18T23:59:59-05:00" notBefore="1896-10-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

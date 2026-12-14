@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamer State of
-                            Georgia</hi>, <hi rendition="#italic">Off New Inlet, Cape Fear
-                            River</hi></placeName>
-                    <date calendar="gregorian" when="1862-09-28"><hi rendition="#italic"
-                            >September</hi> 28, 1862.</date>
+                    <placeName>United States Steamer State of Georgia, Off New Inlet, Cape Fear
+                        River</placeName>
+                    <date calendar="gregorian" when="1862-09-28">September 28, 1862.</date>
                     <date notAfter="1862-09-28T23:59:59-05:00" notBefore="1862-09-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

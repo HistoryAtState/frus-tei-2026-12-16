@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imprisoned in Casa de Beneficencia,</hi>
-                        <hi rendition="#italic">San Luis Potosi,</hi></placeName>
-                    <date calendar="gregorian" when="1868-01-15"><hi rendition="#italic"
-                            >January</hi> 15, 1868.</date>
+                    <placeName>Imprisoned in Casa de Beneficencia, San Luis Potosi</placeName>
+                    <date calendar="gregorian" when="1868-01-15">January 15, 1868.</date>
                     <date notAfter="1868-01-15T23:59:59-05:00" notBefore="1868-01-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Imprisoned in Casa de
                                 Beneficencia,</hi>
-                            <hi rendition="#italic">San Luis Potosi,</hi></placeName>
+                            <hi rendition="#italic">San Luis Potosi</hi></placeName>,
                         <date calendar="gregorian" when="1868-01-15"><hi rendition="#italic"
                                 >January</hi> 15, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I had this pleasure, on the 3d instant,

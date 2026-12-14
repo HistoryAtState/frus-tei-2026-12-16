@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Managua,</hi></placeName>
-                    <date calendar="gregorian" when="1862-09-12"><hi rendition="#italic"
-                            >September</hi> 12, 1862.</date>
+                    <placeName>Managua</placeName>
+                    <date calendar="gregorian" when="1862-09-12">September 12, 1862.</date>
                     <date notAfter="1862-09-12T23:59:59-05:00" notBefore="1862-09-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Zeledon to Mr. Dickinson.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Managua,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Managua</hi></placeName>,
                         <date calendar="gregorian" when="1862-09-12"><hi rendition="#italic"
                                 >September</hi> 12, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Dear Sir</hi>: I have had the pleasure to receive

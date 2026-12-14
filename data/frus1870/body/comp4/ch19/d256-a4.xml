@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Admiralty,</hi></placeName>
-                    <date calendar="gregorian" when="1870-05-05"><hi rendition="#italic">May</hi> 5,
-                        1870.</date>
+                    <placeName>Admiralty</placeName>
+                    <date calendar="gregorian" when="1870-05-05">May 5, 1870.</date>
                     <date notAfter="1870-05-05T23:59:59-05:00" notBefore="1870-05-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>Mr. Wolley to Vice-Admiral Wellesley.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Admiralty,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Admiralty</hi></placeName>,
                         <date calendar="gregorian" when="1870-05-05"><hi rendition="#italic"
                                 >May</hi> 5, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> With reference to my letter of the 9th

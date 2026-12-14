@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Leon,</hi></placeName>
-                    <date calendar="gregorian" when="1866-11-22"><hi rendition="#italic"
-                            >November</hi> 22, 1866</date>
+                    <placeName>Legation of the United States, Leon</placeName>
+                    <date calendar="gregorian" when="1866-11-22">November 22, 1866</date>
                     <date notAfter="1866-11-22T23:59:59-05:00" notBefore="1866-11-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Leon,</hi></placeName>
+                            <hi rendition="#italic">Leon</hi></placeName>,
                         <date calendar="gregorian" when="1866-11-22"><hi rendition="#italic"
                                 >November</hi> 22, 1866</date>.</dateline></opener>
                 <p>Senor <hi rendition="#small-caps">Minister:</hi> Referring to my despatch to your

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1864-11-29"><hi rendition="#italic"
-                            >November</hi> 29, 1864.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1864-11-29">November 29, 1864.</date>
                     <date notAfter="1864-11-29T23:59:59-05:00" notBefore="1864-11-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 162.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-11-29"><hi rendition="#italic"
                                 >November</hi> 29, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The military situation in Shenandoah valley

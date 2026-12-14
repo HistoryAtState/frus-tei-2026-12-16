@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Birkenhead Iron Works,</hi>
-                        <hi rendition="#italic">Birkenhead,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-12"><hi rendition="#italic"
-                            >January</hi> 12, 1864.</date>
+                    <placeName>Birkenhead Iron Works, Birkenhead</placeName>
+                    <date calendar="gregorian" when="1864-01-12">January 12, 1864.</date>
                     <date notAfter="1864-01-12T23:59:59-05:00" notBefore="1864-01-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Birkenhead Iron Works,</hi>
-                            <hi rendition="#italic">Birkenhead,</hi></placeName>
+                            <hi rendition="#italic">Birkenhead</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-12"><hi rendition="#italic"
                                 >January</hi> 12, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> From communications which have passed

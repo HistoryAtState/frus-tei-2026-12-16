@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">10 Downing Street, London</hi></placeName>
+                    <placeName>10 Downing Street, London</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date"
                         when="1956-08-01T12:45:00+01:00"><hi rendition="#italic">August 1, 1956,
                             12:45 p.m.</hi></date>

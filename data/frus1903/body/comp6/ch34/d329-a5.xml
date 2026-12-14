@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Panama,<lb/>Office of the
-                            President of the Municipal Council of the District</hi></placeName>
-                    <date calendar="gregorian" when="1903-12-02"><hi rendition="#italic">December 2,
-                            1903</hi>.</date>
+                    <placeName>Republic of Panama, Office of the President of the Municipal Council
+                        of the District</placeName>
+                    <date calendar="gregorian" when="1903-12-02">December 2, 1903.</date>
                     <date notAfter="1903-12-02T23:59:59-05:00" notBefore="1903-12-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

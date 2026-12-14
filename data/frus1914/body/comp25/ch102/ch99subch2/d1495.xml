@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">Ciudad Juarez</hi></placeName>
-                    <date calendar="gregorian" when="1914-02-24">
-                        <hi rendition="#italic">February 24, 1914</hi></date>
+                    <placeName>American Consulate, Ciudad Juarez</placeName>
+                    <date calendar="gregorian" when="1914-02-24">February 24, 1914</date>
                     <date notAfter="1914-02-24T23:59:59-05:00" notBefore="1914-02-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

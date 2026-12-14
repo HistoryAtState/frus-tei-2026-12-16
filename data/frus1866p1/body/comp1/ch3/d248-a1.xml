@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Bank of Credit and of Deposits of the Low
-                            Countries</hi>, <hi rendition="#italic">Rue Dronot, No.</hi> 8, <hi
-                            rendition="#italic">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-26"><hi rendition="#italic"
-                            >December</hi> 26, 1865.</date>
+                    <placeName>Bank of Credit and of Deposits of the Low Countries, Rue Dronot, No.
+                        8, Paris</placeName>
+                    <date calendar="gregorian" when="1865-12-26">December 26, 1865.</date>
                     <date notAfter="1865-12-26T23:59:59-05:00" notBefore="1865-12-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Bank of Credit and of Deposits of the
                                 Low Countries</hi>, <hi rendition="#italic">Rue Dronot, No.</hi> 8,
-                                <hi rendition="#italic">Paris,</hi></placeName>
+                                <hi rendition="#italic">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-26"><hi rendition="#italic"
                                 >December</hi> 26, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Referring to the conversation which I had

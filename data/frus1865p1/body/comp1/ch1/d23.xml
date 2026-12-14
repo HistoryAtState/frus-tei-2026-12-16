@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-21"><hi rendition="#italic">
-                            December</hi> 21, 1864,</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1864-12-21">December 21, 1864</date>
                     <date notAfter="1864-12-21T23:59:59-05:00" notBefore="1864-12-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +51,9 @@
                     <seg rendition="#float-left">No. 1196.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-21"><hi rendition="#italic">
-                                December</hi> 21, 1864,</date></dateline></opener>
+                                December</hi> 21, 1864</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: In your despatch, No. 819, you gave an
                     account of the trial and conviction of Jones and Hyatt for violations of the
                     anti-enlistment law. It is to be <pb facs="0095" n="55" xml:id="pg55"/> feared

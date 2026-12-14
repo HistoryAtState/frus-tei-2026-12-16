@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                            rendition="#italic">Berlin,</hi></placeName>
-                    <date calendar="gregorian" when="1864-07-30"><hi rendition="#italic">July</hi>
-                        30, 1864</date>
+                    <placeName>United States Legation, Berlin</placeName>
+                    <date calendar="gregorian" when="1864-07-30">July 30, 1864</date>
                     <date notAfter="1864-07-30T23:59:59-05:00" notBefore="1864-07-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 23.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                                rendition="#italic">Berlin,</hi></placeName>
+                                rendition="#italic">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1864-07-30"><hi rendition="#italic"
                                 >July</hi> 30, 1864</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi>The suspension of hostilities between the

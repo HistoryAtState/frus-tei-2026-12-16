@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Port au Prince, Hayti,</hi></placeName>
-                    <date calendar="gregorian" when="1866-04-20"><hi rendition="#italic">April</hi>
-                        20, 1866</date>
+                    <placeName>Legation of the United States of America, Port au Prince,
+                        Hayti</placeName>
+                    <date calendar="gregorian" when="1866-04-20">April 20, 1866</date>
                     <date notAfter="1866-04-20T23:59:59-05:00" notBefore="1866-04-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States of
                                 America,</hi>
-                            <hi rendition="#italic">Port au Prince, Hayti,</hi></placeName>
+                            <hi rendition="#italic">Port au Prince, Hayti</hi></placeName>,
                         <date calendar="gregorian" when="1866-04-20"><hi rendition="#italic"
                                 >April</hi> 20, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> My last despatch to the department, No. 27,

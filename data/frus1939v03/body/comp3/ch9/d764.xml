@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Hankow</hi></placeName>
+                    <placeName>Hankow</placeName>
                     <date calendar="gregorian" when="1939-03-20T15:00:00+08:00">March 20, 1939—3
                         p.m.</date>
                     <date notAfter="1939-03-20T02:00:00-05:00" notBefore="1939-03-20T02:00:00-05:00"

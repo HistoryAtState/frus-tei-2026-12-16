@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">London</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-09-03"><hi rendition="#italic"
-                            >September</hi> 3, 1861</date>
+                    <placeName>London</placeName>
+                    <date calendar="gregorian" when="1861-09-03">September 3, 1861</date>
                     <date notAfter="1861-09-03T23:59:59-05:00" notBefore="1861-09-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head><hi rendition="#italic">Mr. Adams to Earl Russell</hi>.</head>
                 <opener><dateline rendition="#float-right"><hi rendition="#small-caps">Legation of
                             the United States</hi>,<lb/><placeName><hi rendition="#italic"
-                                >London</hi>,</placeName>
+                                >London</hi></placeName>,
                         <date calendar="gregorian" when="1861-09-03"><hi rendition="#italic"
                                 >September</hi> 3, 1861</date>.</dateline></opener>
                 <p>The undersigned, envoy extraordinary and minister plenipotentiary of the United

@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Commission of the United States of
-                            America to the International Opium Commission</hi>,<lb/><hi
-                            rendition="#italic">Shanghai</hi></placeName>
-                    <date calendar="gregorian" when="1909-06-03"><hi rendition="#italic">June 3,
-                            1909</hi></date>
+                    <placeName>Commission of the United States of America to the International Opium
+                        Commission, Shanghai</placeName>
+                    <date calendar="gregorian" when="1909-06-03">June 3, 1909</date>
                     <date notAfter="1909-06-03T23:59:59-05:00" notBefore="1909-06-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

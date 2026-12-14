@@ -32,8 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Twenty-third Rebi’el Cooel</hi>
-                        1290</placeName>
+                    <placeName>Twenty-third Rebi’el Cooel 1290</placeName>
                     <date calendar="gregorian" when="1874-05-05">May 5, 1874</date>
                     <date notAfter="1874-05-05T23:59:59-05:00" notBefore="1874-05-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

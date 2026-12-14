@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>No. 528 <hi rendition="#small-caps">California Street</hi>,<lb/><hi
-                            rendition="#italic">San Francisco</hi></placeName>
-                    <date calendar="gregorian" when="1888-07-10"><hi rendition="#italic">July</hi>
-                        10, 1888</date>
+                    <placeName>No. 528 California Street, San Francisco</placeName>
+                    <date calendar="gregorian" when="1888-07-10">July 10, 1888</date>
                     <date notAfter="1888-07-10T23:59:59-05:00" notBefore="1888-07-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

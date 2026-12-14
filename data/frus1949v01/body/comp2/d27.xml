@@ -30,12 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">New York</hi></placeName>
-                    <date calendar="gregorian" when="1949-05-11">11 May 1949.<note n="1"
-                            xml:id="d27fn1">Transmitted to the United States Delegation on May
-                            12.</note>
-                    </date>
+                    <placeName>New York</placeName>
+                    <date calendar="gregorian" when="1949-05-11">11 May 1949.</date>
                     <date notAfter="1949-05-11T23:59:59-05:00" notBefore="1949-05-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

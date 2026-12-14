@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Commissioner of Indian
-                            Affairs,<lb/>Northwest Territories</hi>,<lb/><hi rendition="#italic"
-                            >Ottawa</hi></placeName>
-                    <date calendar="gregorian" when="1882-03-27"><hi rendition="#italic">March</hi>
-                        27, 1882</date>
+                    <placeName>Office of the Commissioner of Indian Affairs, Northwest Territories,
+                        Ottawa</placeName>
+                    <date calendar="gregorian" when="1882-03-27">March 27, 1882</date>
                     <date notAfter="1882-03-27T23:59:59-05:00" notBefore="1882-03-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

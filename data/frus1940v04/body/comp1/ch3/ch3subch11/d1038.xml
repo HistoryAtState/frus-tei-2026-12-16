@@ -30,9 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tientsin</hi></placeName>
+                    <placeName>Tientsin</placeName>
                     <date calendar="gregorian" when="1940-10-22T13:00:00+08:00">October 22, 1940—1
-                            [<hi rendition="#italic">6</hi>] p.m.</date>
+                        [6] p.m.</date>
                     <date notAfter="1940-10-22T00:00:00-05:00" notBefore="1940-10-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Douglas, Ariz.</hi></placeName>
-                    <date calendar="gregorian" when="1912-09-12T18:00:00-07:00">
-                        <hi rendition="#italic">September 12, 1912—6 p.m.</hi>
-                    </date>
+                    <placeName>Douglas, Ariz.</placeName>
+                    <date calendar="gregorian" when="1912-09-12T18:00:00-07:00">September 12, 1912—6
+                        p.m.</date>
                     <date notAfter="1912-09-12T20:00:00-05:00" notBefore="1912-09-12T20:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

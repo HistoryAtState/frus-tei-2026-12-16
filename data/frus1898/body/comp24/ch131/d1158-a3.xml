@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States op Venezuela,<lb/>Office of
-                            General Secretary</hi>,<lb/><hi rendition="#italic">Ciudad
-                        Bolivar</hi></placeName>
-                    <date calendar="gregorian" when="1898-05-10"><hi rendition="#italic">May
-                        10</hi></date>
+                    <placeName>United States op Venezuela, Office of General Secretary, Ciudad
+                        Bolivar</placeName>
+                    <date calendar="gregorian" when="1898-05-10">May 10</date>
                     <date notAfter="1898-05-10T23:59:59-05:00" notBefore="1898-05-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

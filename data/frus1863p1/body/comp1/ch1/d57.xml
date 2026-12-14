@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Confederate States of America,</hi>
-                        <hi rendition="#italic">War Department, Nitre and Mining Bureau,
-                            Richmond,</hi></placeName>
-                    <date calendar="gregorian" when="1862-10-28"><hi rendition="#italic"
-                            >October</hi> 28, 1862.</date>
+                    <placeName>Confederate States of America, War Department, Nitre and Mining
+                        Bureau, Richmond</placeName>
+                    <date calendar="gregorian" when="1862-10-28">October 28, 1862.</date>
                     <date notAfter="1862-10-28T23:59:59-05:00" notBefore="1862-10-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Confederate States of America,</hi>
                             <hi rendition="#italic">War Department, Nitre and Mining Bureau,
-                                Richmond,</hi></placeName>
+                                Richmond</hi></placeName>,
                         <date calendar="gregorian" when="1862-10-28"><hi rendition="#italic"
                                 >October</hi> 28, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The undersigned, for and on behalf of the

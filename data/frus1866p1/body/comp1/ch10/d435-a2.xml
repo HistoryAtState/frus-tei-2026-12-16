@@ -33,7 +33,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                    <placeName>Washington</placeName>
                     <date calendar="gregorian" when="1866-01-05">January 5, 1866.</date>
                     <date notAfter="1866-01-05T23:59:59-05:00" notBefore="1866-01-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -60,7 +60,7 @@
                 <note rend="inline" type="source">[Special despatch to the World.]</note>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1866-01-05">January 5,
                         1866.</date></dateline></opener>
                 <p>Facts of the most startling character bearing upon the war between Spain and

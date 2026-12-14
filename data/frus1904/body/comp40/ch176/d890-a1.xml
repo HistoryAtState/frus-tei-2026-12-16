@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Sublime Porte, Ministry of Foreign
-                            Affairs</hi>,<lb/><hi rendition="#italic"
-                        >Constantinople</hi></placeName>
-                    <date calendar="gregorian" when="1904-04-30"><hi rendition="#italic">April 30,
-                            1904</hi></date>
+                    <placeName>Sublime Porte, Ministry of Foreign Affairs,
+                        Constantinople</placeName>
+                    <date calendar="gregorian" when="1904-04-30">April 30, 1904</date>
                     <date notAfter="1904-04-30T23:59:59-05:00" notBefore="1904-04-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

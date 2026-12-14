@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Commander-in-Chief United
-                            States Naval Force,<lb/>Flag-ship Brooklyn</hi>,<lb/><hi
-                            rendition="#italic">Nagasaki, Japan</hi></placeName>
-                    <date calendar="gregorian" when="1887-09-18"><hi rendition="#italic"
-                            >September</hi> 18, 1887</date>
+                    <placeName>Office of the Commander-in-Chief United States Naval Force, Flag-ship
+                        Brooklyn, Nagasaki, Japan</placeName>
+                    <date calendar="gregorian" when="1887-09-18">September 18, 1887</date>
                     <date notAfter="1887-09-18T23:59:59-05:00" notBefore="1887-09-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

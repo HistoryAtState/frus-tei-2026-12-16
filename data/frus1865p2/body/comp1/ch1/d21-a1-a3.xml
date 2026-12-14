@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Portland Island,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-02"><hi rendition="#italic"
-                            >December</hi> 2,1864.</date>
+                    <placeName>Portland Island</placeName>
+                    <date calendar="gregorian" when="1864-12-02">December 2,1864.</date>
                     <date notAfter="1864-12-02T23:59:59-05:00" notBefore="1864-12-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Colonel Dawson to Colonel Ludlow</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Portland Island,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Portland Island</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-02"><hi rendition="#italic"
                                 >December</hi> 2,1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Colonel:</hi> I have the honor to transmit the report

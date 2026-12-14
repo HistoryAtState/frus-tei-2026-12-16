@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                            rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1868-11-07"><hi rendition="#italic"
-                            >November</hi> 7, 1868.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1868-11-07">November 7, 1868.</date>
                     <date notAfter="1868-11-07T23:59:59-05:00" notBefore="1868-11-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 36.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                                rendition="#italic">Washington,</hi></placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1868-11-07"><hi rendition="#italic"
                                 >November</hi> 7, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Your dispatch of the 17th of October, No.

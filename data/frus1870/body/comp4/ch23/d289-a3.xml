@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
-                    <date calendar="gregorian" when="1870-05-27"><hi rendition="#italic">May</hi>
-                        27, 1870.</date>
+                    <placeName>Foreign Office</placeName>
+                    <date calendar="gregorian" when="1870-05-27">May 27, 1870.</date>
                     <date notAfter="1870-05-27T23:59:59-05:00" notBefore="1870-05-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>Earl of Clarendon to Mr. Motley.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi></placeName>,
                         <date calendar="gregorian" when="1870-05-27"><hi rendition="#italic"
                                 >May</hi> 27, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to acknowledge the receipt

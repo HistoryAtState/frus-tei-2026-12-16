@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Bogota</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-10-11"><hi rendition="#italic"
-                            >October</hi> 11, 1865.</date>
+                    <placeName>Bogota</placeName>
+                    <date calendar="gregorian" when="1865-10-11">October 11, 1865.</date>
                     <date notAfter="1865-10-11T23:59:59-05:00" notBefore="1865-10-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Burton to Señor Perez</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Bogota</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Bogota</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-11"><hi rendition="#italic"
                                 >October</hi> 11, 1865.</date></dateline></opener>
                 <p>The minister of the United States of America has the honor to present his most

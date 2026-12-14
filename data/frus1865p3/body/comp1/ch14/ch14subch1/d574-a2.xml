@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">St. Thomas</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-11-30"><hi rendition="#italic"
-                            >November</hi> 30, 1861.</date>
+                    <placeName>St. Thomas</placeName>
+                    <date calendar="gregorian" when="1861-11-30">November 30, 1861.</date>
                     <date notAfter="1861-11-30T23:59:59-05:00" notBefore="1861-11-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[Enclosure No. 2.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">St. Thomas</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">St. Thomas</hi></placeName>,
                         <date calendar="gregorian" when="1861-11-30"><hi rendition="#italic"
                                 >November</hi> 30, 1861.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Very Dear Friend:</hi> The news you have been kind

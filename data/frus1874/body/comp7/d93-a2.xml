@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps"><placeName type="venue">National
-                                Palace</placeName>, Office of Foreign Relations</hi>,<lb/><placeName
-                            type="city"><hi rendition="#italic">Managua</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1873-12-20"><hi rendition="#italic"
-                            >December</hi> 20, 1873</date>
+                    <placeName><placeName type="venue">National Palace</placeName>, Office of
+                        Foreign Relations, <placeName type="city">Managua</placeName></placeName>
+                    <date calendar="gregorian" when="1873-12-20">December 20, 1873</date>
                     <date notAfter="1873-12-20T23:59:59-05:00" notBefore="1873-12-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

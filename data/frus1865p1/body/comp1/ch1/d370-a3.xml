@@ -32,12 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                    <placeName>Foreign Office</placeName>
                     <date><date calendar="gregorian" when="1865-11-08">November 8, 1865</date>.]
-                                <placeName><hi rendition="#small-caps">Foreign
-                            Office,</hi></placeName>
-                        <date calendar="gregorian" when="1865-11-07"><hi rendition="#italic"
-                                >November</hi> 7, 1865</date></date>
+                        <placeName>Foreign Office,</placeName> <date calendar="gregorian"
+                        when="1865-11-07">November 7, 1865</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1865-11-10T23:59:59-05:00" notBefore="1865-11-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -60,7 +58,7 @@
                 <head>Earl Clarendon to Mr. Adams</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-07"><hi rendition="#italic"
                                 >November</hi> 7, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to acknowledge the receipt

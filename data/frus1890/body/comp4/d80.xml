@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate General of the United
-                            States</hi>,<lb/><hi rendition="#italic">Guatemala</hi></placeName>
-                    <date calendar="gregorian" when="1890-08-29"><hi rendition="#italic">August</hi>
-                        29, 1890</date>
+                    <placeName>Consulate General of the United States, Guatemala</placeName>
+                    <date calendar="gregorian" when="1890-08-29">August 29, 1890</date>
                     <date notAfter="1890-08-29T23:59:59-05:00" notBefore="1890-08-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

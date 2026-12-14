@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamship Kearsarge</hi>,
-                            <hi rendition="#italic">Brest, France</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-09-28"><hi rendition="#italic"
-                            >September</hi> 28, 1863.</date>
+                    <placeName>United States Steamship Kearsarge, Brest, France</placeName>
+                    <date calendar="gregorian" when="1863-09-28">September 28, 1863.</date>
                     <date notAfter="1863-09-28T23:59:59-05:00" notBefore="1863-09-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Steamship
                                 Kearsarge</hi>, <hi rendition="#italic">Brest,
-                            France</hi>,</placeName>
+                            France</hi></placeName>,
                         <date calendar="gregorian" when="1863-09-28"><hi rendition="#italic"
                                 >September</hi> 28, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

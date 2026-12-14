@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Saigon</hi></placeName>
+                    <placeName>Saigon</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
                         type="conversation-or-meeting-date" when="1963-09-27">undated</date>
                     <date notAfter="1963-09-27T23:59:59-05:00" notBefore="1963-09-27T00:00:00-05:00"

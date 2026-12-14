@@ -29,11 +29,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Batavia</hi></placeName>
+                    <placeName>Batavia</placeName>
                     <date><date calendar="gregorian" when="1948-10-05T08:00:00+08:00">October 5,
-                            1948—8 a. m.</date>–<date calendar="gregorian"
-                            when="1948-10-05T13:00:00+08:00">1 p. m.</date></date>
+                        1948—8 a. m.</date>–<date calendar="gregorian"
+                        when="1948-10-05T13:00:00+08:00">1 p. m.</date></date>
                     <date notAfter="1948-10-04T19:00:00-05:00" notBefore="1948-10-04T19:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

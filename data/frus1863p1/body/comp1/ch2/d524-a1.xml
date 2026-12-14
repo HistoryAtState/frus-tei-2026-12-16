@@ -33,9 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British Columbia</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-05"><hi rendition="#italic">May</hi>,
-                        1863.</date>
+                    <placeName>British Columbia</placeName>
+                    <date calendar="gregorian" when="1863-05">May, 1863.</date>
                     <date notAfter="1863-05-31T23:59:59-05:00" notBefore="1863-05-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                         Victoria, 14th instant.</hi></head>
                 <opener>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >British Columbia</hi>,</placeName>
+                                >British Columbia</hi></placeName>,
                         <date calendar="gregorian" when="1863-05"><hi rendition="#italic">May</hi>,
                             1863.</date></dateline></opener>
                 <p>Your communication of 2d of April, with enclosures, has just arrived, and I beg

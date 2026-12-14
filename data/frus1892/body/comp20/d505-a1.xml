@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States of Venezuela—Ministry of
-                            the Interior.<lb/>Political Department</hi>,<lb/><hi rendition="#italic"
-                            >Caracas</hi></placeName>
-                    <date calendar="gregorian" when="1892-09-17"><hi rendition="#italic">September
-                            17, 1892</hi></date>
+                    <placeName>United States of Venezuela—Ministry of the Interior. Political
+                        Department, Caracas</placeName>
+                    <date calendar="gregorian" when="1892-09-17">September 17, 1892</date>
                     <date notAfter="1892-09-17T23:59:59-05:00" notBefore="1892-09-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

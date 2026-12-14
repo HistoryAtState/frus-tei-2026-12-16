@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">Saltillo</hi></placeName>
-                    <date calendar="gregorian" when="1914-07-17T19:00:00-06:41">
-                        <hi rendition="#italic">July 17, 1914, 7 p.m.</hi>
-                    </date>
+                    <placeName>American Consulate, Saltillo</placeName>
+                    <date calendar="gregorian" when="1914-07-17T19:00:00-06:41">July 17, 1914, 7
+                        p.m.</date>
                     <date notAfter="1914-07-17T20:41:00-05:00" notBefore="1914-07-17T20:41:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

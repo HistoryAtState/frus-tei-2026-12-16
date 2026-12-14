@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Metropolitan Board of
-                            Health</hi>, <hi rendition="#italic">No.</hi> 301 <hi
-                            rendition="#italic">Mott street, New York,</hi></placeName>
-                    <date calendar="gregorian" when="1867-09-25"><hi rendition="#italic"
-                            >September</hi> 25, 1867</date>
+                    <placeName>Office of the Metropolitan Board of Health, No. 301 Mott street, New
+                        York</placeName>
+                    <date calendar="gregorian" when="1867-09-25">September 25, 1867</date>
                     <date notAfter="1867-09-25T23:59:59-05:00" notBefore="1867-09-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Office of the Metropolitan Board of
                                 Health</hi>, <hi rendition="#italic">No.</hi> 301 <hi
-                                rendition="#italic">Mott street, New York,</hi></placeName>
+                                rendition="#italic">Mott street, New York</hi></placeName>,
                         <date calendar="gregorian" when="1867-09-25"><hi rendition="#italic"
                                 >September</hi> 25, 1867</date>.</dateline>
                 </opener>

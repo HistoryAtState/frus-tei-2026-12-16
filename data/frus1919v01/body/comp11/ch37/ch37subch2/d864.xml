@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">San José</hi> [<hi
-                            rendition="#small-caps">Port Limon</hi>]</placeName>
-                    <date calendar="gregorian" when="1919-08-12T17:00:00-05:36"><hi
-                            rendition="#italic">August 12, 1919, 5 p.m.</hi></date>
+                    <placeName>San José [Port Limon]</placeName>
+                    <date calendar="gregorian" when="1919-08-12T17:00:00-05:36">August 12, 1919, 5
+                        p.m.</date>
                     <date notAfter="1919-08-12T17:36:00-05:00" notBefore="1919-08-12T17:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

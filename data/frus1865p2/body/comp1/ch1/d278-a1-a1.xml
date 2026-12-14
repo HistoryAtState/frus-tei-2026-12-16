@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Treasury Department,</hi></placeName>
-                    <date calendar="gregorian" when="1805-05-06"><hi rendition="#italic">May</hi>6,
-                        1805</date>
+                    <placeName>Treasury Department</placeName>
+                    <date calendar="gregorian" when="1805-05-06">May6, 1805</date>
                     <date notAfter="1805-05-06T23:59:59-05:00" notBefore="1805-05-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Harrington to Mr. Goodrich</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Treasury Department,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Treasury Department</hi></placeName>,
                         <date calendar="gregorian" when="1805-05-06"><hi rendition="#italic"
                                 >May</hi>6, 1805</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have received your letter of the 4th

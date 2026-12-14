@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Adrianople,</hi></placeName>
-                    <date calendar="gregorian" when="1864-04-09"><hi rendition="#italic">April</hi>
-                        9, 1864</date>
+                    <placeName>Adrianople</placeName>
+                    <date calendar="gregorian" when="1864-04-09">April 9, 1864</date>
                     <date notAfter="1864-04-09T23:59:59-05:00" notBefore="1864-04-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Adrianople,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Adrianople</hi></placeName>,
                         <date calendar="gregorian" when="1864-04-09"><hi rendition="#italic"
                                 >April</hi> 9, 1864</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My Dear Sir:</hi> I returned here on the 5th, and on

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Vladivostok</hi>, 798/133 8 11 35
-                        N</placeName>
+                    <placeName>Vladivostok, 798/133 8 11 35 N</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="julian gregorian" when="1892-09-20">September 8/20, 1892</date>
                     <date notAfter="1892-09-20T23:59:59-05:00" notBefore="1892-09-20T00:00:00-05:00"

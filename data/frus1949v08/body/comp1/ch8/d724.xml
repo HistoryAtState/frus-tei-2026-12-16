@@ -30,10 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Shanghai</hi></placeName>
+                    <placeName>Shanghai</placeName>
                     <date calendar="gregorian" when="1949-12-13T11:00:00+08:00">December 13, 1949—11
-                        a. m.[<hi rendition="#italic">p. m.?</hi>]</date>
+                        a. m.[p. m.?]</date>
                     <date notAfter="1949-12-12T22:00:00-05:00" notBefore="1949-12-12T22:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

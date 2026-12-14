@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Department of the Gulf,</hi>
-                        <hi rendition="#italic">New Orleans,</hi></placeName>
-                    <date calendar="gregorian" when="1864-09-15"><hi rendition="#italic"
-                            >September</hi> 15, 1864,</date>
+                    <placeName>Headquarters Department of the Gulf, New Orleans</placeName>
+                    <date calendar="gregorian" when="1864-09-15">September 15, 1864</date>
                     <date notAfter="1864-09-15T23:59:59-05:00" notBefore="1864-09-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,9 +54,9 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Department of the
                                 Gulf,</hi>
-                            <hi rendition="#italic">New Orleans,</hi></placeName>
+                            <hi rendition="#italic">New Orleans</hi></placeName>,
                         <date calendar="gregorian" when="1864-09-15"><hi rendition="#italic"
-                                >September</hi> 15, 1864,</date></dateline></opener>
+                                >September</hi> 15, 1864</date>,</dateline></opener>
                 <p>Respectfully forwarded to Adjutant General of the army, through headquarters
                     military division of west Mississippi, for information.</p>
                 <closer>

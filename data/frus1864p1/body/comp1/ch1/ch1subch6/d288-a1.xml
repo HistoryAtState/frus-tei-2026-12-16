@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">St. John, New Brunswick</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-01-31"><hi rendition="#italic">Saturday,
-                            January</hi> 31, 1864.</date>
+                    <placeName>St. John, New Brunswick</placeName>
+                    <date calendar="gregorian" when="1864-01-31">Saturday, January 31, 1864.</date>
                     <date notAfter="1864-01-31T23:59:59-05:00" notBefore="1864-01-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">St. John, New
-                            Brunswick</hi>,</placeName>
+                            Brunswick</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-31"><hi rendition="#italic"
                                 >Saturday, January</hi> 31, 1864.</date></dateline></opener>
                 <p>Owing to the presence at the police court of several gentlemen belonging to the

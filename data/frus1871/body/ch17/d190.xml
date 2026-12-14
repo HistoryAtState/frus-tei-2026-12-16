@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation</hi>, <hi
-                            rendition="#italic">Berlin,</hi></placeName>
-                    <date calendar="gregorian" when="1871-05-29"><hi rendition="#italic">May</hi>
-                        29, 1871</date>
+                    <placeName>American Legation, Berlin</placeName>
+                    <date calendar="gregorian" when="1871-05-29">May 29, 1871</date>
                     <date notAfter="1871-05-29T23:59:59-05:00" notBefore="1871-05-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 226.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">American Legation</hi>, <hi
-                                rendition="#italic">Berlin,</hi></placeName>
+                                rendition="#italic">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1871-05-29"><hi rendition="#italic"
                                 >May</hi> 29, 1871</date>. (Received June 14)</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> To the inquiry when diplomatic relations

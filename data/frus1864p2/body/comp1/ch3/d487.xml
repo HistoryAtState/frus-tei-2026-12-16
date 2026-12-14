@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British Legation,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1864-09-10"><hi rendition="#italic"
-                            >September</hi> 10, 1864.</date>
+                    <placeName>British Legation, Washington</placeName>
+                    <date calendar="gregorian" when="1864-09-10">September 10, 1864.</date>
                     <date notAfter="1864-09-10T23:59:59-05:00" notBefore="1864-09-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">British Legation,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-09-10"><hi rendition="#italic"
                                 >September</hi> 10, 1864.</date></dateline></opener>
                 <p>The undersigned, her Britannic Majesty’s charge d’affaires in the United States,

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Vienna,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-03"><hi rendition="#italic">July</hi>
-                        3, 1866.</date>
+                    <placeName>Legation of the United States, Vienna</placeName>
+                    <date calendar="gregorian" when="1866-07-03">July 3, 1866.</date>
                     <date notAfter="1866-07-03T23:59:59-05:00" notBefore="1866-07-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 193.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Vienna,</hi></placeName>
+                                <hi rendition="#italic">Vienna</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-03"><hi rendition="#italic"
                                 >July</hi> 3, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have thus far not attempted to write to

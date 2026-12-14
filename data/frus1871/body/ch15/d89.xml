@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Quito, Ecuador,</hi></placeName>
-                    <date calendar="gregorian" when="1871-01-25"><hi rendition="#italic"
-                            >January</hi> 25, 1871</date>
+                    <placeName>Legation of the United States, Quito, Ecuador</placeName>
+                    <date calendar="gregorian" when="1871-01-25">January 25, 1871</date>
                     <date notAfter="1871-01-25T23:59:59-05:00" notBefore="1871-01-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 61.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Quito, Ecuador,</hi></placeName>
+                                <hi rendition="#italic">Quito, Ecuador</hi></placeName>,
                         <date calendar="gregorian" when="1871-01-25"><hi rendition="#italic"
                                 >January</hi> 25, 1871</date>. (Received March
                     16.)</dateline></opener>

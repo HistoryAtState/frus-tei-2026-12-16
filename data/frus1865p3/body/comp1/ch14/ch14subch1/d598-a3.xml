@@ -35,9 +35,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">San Francisco</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-10-13"><hi rendition="#italic"
-                            >October</hi> 13, 1865.</date>
+                    <placeName>San Francisco</placeName>
+                    <date calendar="gregorian" when="1865-10-13">October 13, 1865.</date>
                     <date notAfter="1865-10-13T23:59:59-05:00" notBefore="1865-10-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +57,7 @@
                 <opener><seg rendition="#center">[Our San Francisco correspondence.]</seg></opener>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">San Francisco</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">San Francisco</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-13"><hi rendition="#italic"
                                 >October</hi> 13, 1865.</date></dateline></opener>
                 <p>I have already informed you of some of the measures taken by the liberalists of

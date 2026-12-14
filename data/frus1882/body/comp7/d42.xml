@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Special Mission of the United States in
-                            South America</hi>,<lb/><hi rendition="#italic">Viña del
-                        Mar</hi></placeName>
-                    <date calendar="gregorian" when="1882-01-27"><hi rendition="#italic"
-                            >January</hi> 27, 1882</date>
+                    <placeName>Special Mission of the United States in South America, Viña del
+                        Mar</placeName>
+                    <date calendar="gregorian" when="1882-01-27">January 27, 1882</date>
                     <date notAfter="1882-01-27T23:59:59-05:00" notBefore="1882-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

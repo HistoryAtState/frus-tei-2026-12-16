@@ -32,12 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Commercial Agency of the Mexican Republic,</hi>
-                        <hi rendition="#italic">Havana,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-04-05"><hi rendition="#italic">April</hi>
-                        5, 1867</date>
+                    <placeName>Commercial Agency of the Mexican Republic, Havana</placeName>
+                    <date calendar="gregorian" when="1867-04-05">April 5, 1867</date>
                     <date notAfter="1867-04-05T23:59:59-05:00" notBefore="1867-04-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -60,8 +56,8 @@
                         <placeName>
                             <hi rendition="#small-caps">Commercial Agency of the Mexican
                                 Republic,</hi>
-                            <hi rendition="#italic">Havana,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Havana</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-04-05"><hi rendition="#italic"
                                 >April</hi> 5, 1867</date>.</dateline>
                 </opener>

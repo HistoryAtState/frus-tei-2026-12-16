@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Canberra</hi></placeName>
+                    <placeName>Canberra</placeName>
                     <date calendar="gregorian" when="1948-07-14T14:00:00+10:00">July 14, 1948—2 p.
                         m.</date>
                     <date notAfter="1948-07-13T23:00:00-05:00" notBefore="1948-07-13T23:00:00-05:00"

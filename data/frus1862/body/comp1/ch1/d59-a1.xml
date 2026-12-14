@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
-                    <date calendar="gregorian" when="1862-05-06"><hi rendition="#italic">May</hi> 6,
-                        1862.</date>
+                    <placeName>Foreign Office</placeName>
+                    <date calendar="gregorian" when="1862-05-06">May 6, 1862.</date>
                     <date notAfter="1862-05-06T23:59:59-05:00" notBefore="1862-05-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>Lord John Russell to Mr. Adams.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi></placeName>,
                         <date calendar="gregorian" when="1862-05-06"><hi rendition="#italic"
                                 >May</hi> 6, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have had the honor to receive your letter

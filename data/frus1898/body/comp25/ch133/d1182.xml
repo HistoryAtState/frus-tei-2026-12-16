@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Legation</hi>,<lb/><hi
-                            rendition="#italic">Atlantic City, N. J.</hi></placeName>
-                    <date calendar="gregorian" when="1898-07-18"><hi rendition="#italic">July 18,
-                            1898</hi></date>
+                    <placeName>Mexican Legation, Atlantic City, N. J.</placeName>
+                    <date calendar="gregorian" when="1898-07-18">July 18, 1898</date>
                     <date notAfter="1898-07-18T23:59:59-05:00" notBefore="1898-07-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

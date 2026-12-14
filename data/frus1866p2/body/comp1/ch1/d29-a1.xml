@@ -63,7 +63,7 @@
                     <signed>WILHELM.</signed>
                     <lb/>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1866-05-19"><hi rendition="#italic"
                                 >May</hi> 19, 1866</date>.</dateline></closer>
             </div>

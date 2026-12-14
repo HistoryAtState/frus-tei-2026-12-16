@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign Affairs,</hi>
-                        <hi rendition="#italic">Port au Prince, Hayti,</hi></placeName>
-                    <date calendar="gregorian" when="1865-11-23"><hi rendition="#italic"
-                            >November</hi> 23, 1865</date>
+                    <placeName>Department of Foreign Affairs, Port au Prince, Hayti</placeName>
+                    <date calendar="gregorian" when="1865-11-23">November 23, 1865</date>
                     <date notAfter="1865-11-23T23:59:59-05:00" notBefore="1865-11-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Foreign Affairs,</hi>
-                            <hi rendition="#italic">Port au Prince, Hayti,</hi></placeName>
+                            <hi rendition="#italic">Port au Prince, Hayti</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-23"><hi rendition="#italic"
                                 >November</hi> 23, 1865</date>.</dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Commissioner:</hi> I have the honor of informing

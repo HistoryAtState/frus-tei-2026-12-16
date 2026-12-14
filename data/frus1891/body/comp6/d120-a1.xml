@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Central and South American Telegraph
-                            Co.</hi>,<lb/>37 <hi rendition="#small-caps">and</hi> 39 <hi
-                            rendition="#small-caps">Wall Street</hi>,<hi rendition="#italic">New
-                            York</hi></placeName>
-                    <date calendar="gregorian" when="1891-05-01"><hi rendition="#italic">May 1,
-                            1891</hi>.</date>
+                    <placeName>Central and South American Telegraph Co., 37 and 39 Wall Street,New
+                        York</placeName>
+                    <date calendar="gregorian" when="1891-05-01">May 1, 1891.</date>
                     <date notAfter="1891-05-01T23:59:59-05:00" notBefore="1891-05-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -30,9 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Nanking</hi>
-                    </placeName>
+                    <placeName>Nanking</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1912-01-17T23:59:59-05:00"
                         notBefore="1912-01-16T00:00:00+08:00">undated</date>

@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">State of Oaxaca, Santa Lucia, Monte
-                            Verde, <hi rendition="#italic">District of
-                        Tlaxiaco,</hi></hi></placeName>
-                    <date calendar="gregorian" when="1866-01-14"><hi rendition="#italic"
-                            >January</hi> 14, 1866.</date>
+                    <placeName>State of Oaxaca, Santa Lucia, Monte Verde, District of
+                        Tlaxiaco</placeName>
+                    <date calendar="gregorian" when="1866-01-14">January 14, 1866.</date>
                     <date notAfter="1866-01-14T23:59:59-05:00" notBefore="1866-01-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">State of Oaxaca, Santa Lucia, Monte
                                 Verde, <hi rendition="#italic">District of
-                            Tlaxiaco,</hi></hi></placeName>
+                            Tlaxiaco</hi></hi></placeName>,
                         <date calendar="gregorian" when="1866-01-14"><hi rendition="#italic"
                                 >January</hi> 14, 1866.</date></dateline></opener>
                 <p rendition="#center">* * * * * * *</p>

@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British Consulate-General</hi>,<lb/><hi
-                            rendition="#italic">Tabreez</hi></placeName>
-                    <date calendar="gregorian" when="1890-06-11"><hi rendition="#italic">June</hi>
-                        11, 1890</date>
+                    <placeName>British Consulate-General, Tabreez</placeName>
+                    <date calendar="gregorian" when="1890-06-11">June 11, 1890</date>
                     <date notAfter="1890-06-11T23:59:59-05:00" notBefore="1890-06-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

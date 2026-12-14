@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Custom House, Collector’s Office</hi>,
-                            <hi rendition="#italic">Boston,</hi></placeName>
-                    <date calendar="gregorian" when="1865-05-30"><hi rendition="#italic">May</hi>.
-                            30<hi rendition="#subscript">,</hi> 1865.</date>
+                    <placeName>Custom House, Collector’s Office, Boston</placeName>
+                    <date calendar="gregorian" when="1865-05-30">May. 30, 1865.</date>
                     <date notAfter="1865-05-30T23:59:59-05:00" notBefore="1865-05-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Custom House, Collector’s
-                            Office</hi>, <hi rendition="#italic">Boston,</hi></placeName>
+                            Office</hi>, <hi rendition="#italic">Boston</hi></placeName>,
                         <date calendar="gregorian" when="1865-05-30"><hi rendition="#italic"
                                 >May</hi>. 30<hi rendition="#subscript">,</hi>
                         1865.</date></dateline></opener>

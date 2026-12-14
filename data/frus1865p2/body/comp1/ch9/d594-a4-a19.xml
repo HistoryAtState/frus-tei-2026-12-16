@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consular Agency of the United States of
-                            America</hi>, <hi rendition="#italic">Corunna</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-02-02"><hi rendition="#italic"
-                            >February</hi> 2 1865.</date>
+                    <placeName>Consular Agency of the United States of America, Corunna</placeName>
+                    <date calendar="gregorian" when="1865-02-02">February 2 1865.</date>
                     <date notAfter="1865-02-02T23:59:59-05:00" notBefore="1865-02-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consular Agency of the United States
-                                of America</hi>, <hi rendition="#italic">Corunna</hi>,</placeName>
+                                of America</hi>, <hi rendition="#italic">Corunna</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-02"><hi rendition="#italic"
                                 >February</hi> 2 1865.</date></dateline></opener>
                 <p>I have the honor to inform you that yesterday afternoon there entered this port,

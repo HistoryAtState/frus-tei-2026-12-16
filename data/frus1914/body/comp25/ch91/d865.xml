@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Brazilian Legation</hi>, <lb/>
-                        <hi rendition="#italic">Mexico</hi></placeName>
-                    <date calendar="gregorian" when="1914-08-08T00:00:00-06:36">
-                        <hi rendition="#italic">August 8, 1914, midnight</hi></date>
+                    <placeName>Brazilian Legation, Mexico</placeName>
+                    <date calendar="gregorian" when="1914-08-08T00:00:00-06:36">August 8, 1914,
+                        midnight</date>
                     <date notAfter="1914-08-08T01:36:00-05:00" notBefore="1914-08-08T01:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

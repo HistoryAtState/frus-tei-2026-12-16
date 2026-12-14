@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Buenos Aires</hi></placeName>
+                    <placeName>Buenos Aires</placeName>
                     <date calendar="gregorian" when="1935-10-18T10:00:00-04:00">October 18, 1935—10
-                        a.m. [<hi rendition="#italic">p.m.</hi>]</date>
+                        a.m. [p.m.]</date>
                     <date notAfter="1935-10-18T09:00:00-05:00" notBefore="1935-10-18T09:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

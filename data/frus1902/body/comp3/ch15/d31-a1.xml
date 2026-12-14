@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial and Royal Ministry of
-                            War,<lb/>Section</hi> 9, No. 2896,<lb/><hi rendition="#italic"
-                            >Vienna</hi></placeName>
-                    <date calendar="gregorian" when="1902-04-14"><hi rendition="#italic">April 14,
-                            1902</hi></date>
+                    <placeName>Imperial and Royal Ministry of War, Section 9, No. 2896,
+                        Vienna</placeName>
+                    <date calendar="gregorian" when="1902-04-14">April 14, 1902</date>
                     <date notAfter="1902-04-14T23:59:59-05:00" notBefore="1902-04-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

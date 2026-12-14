@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate,</hi>
-                        <hi rendition="#italic">Liverpool,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-11"><hi rendition="#italic"
-                            >February</hi> 11, 1865</date>
+                    <placeName>United States Consulate, Liverpool</placeName>
+                    <date calendar="gregorian" when="1865-02-11">February 11, 1865</date>
                     <date notAfter="1865-02-11T23:59:59-05:00" notBefore="1865-02-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <seg rendition="#float-left">No. 437.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate,</hi>
-                            <hi rendition="#italic">Liverpool,</hi></placeName>
+                            <hi rendition="#italic">Liverpool</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-11"><hi rendition="#italic"
                                 >February</hi> 11, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I sent you, on Thursday last, a telegram by

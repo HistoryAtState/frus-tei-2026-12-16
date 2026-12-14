@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Board of Commissioners for
-                            Foreign Missions</hi>,<lb/><hi rendition="#italic">Congregational House,
-                            1 Somerset Street, Boston</hi></placeName>
-                    <date calendar="gregorian" when="1888-02-03"><hi rendition="#italic">February 3,
-                            1888</hi></date>
+                    <placeName>American Board of Commissioners for Foreign Missions, Congregational
+                        House, 1 Somerset Street, Boston</placeName>
+                    <date calendar="gregorian" when="1888-02-03">February 3, 1888</date>
                     <date notAfter="1888-02-03T23:59:59-05:00" notBefore="1888-02-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

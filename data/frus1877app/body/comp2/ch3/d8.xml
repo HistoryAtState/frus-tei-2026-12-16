@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate</hi>,<lb/><hi
-                            rendition="#italic">Rio Grande do Sul</hi></placeName>
-                    <date calendar="gregorian" when="1877-09-23"><hi rendition="#italic"
-                            >September</hi> 23, 1877</date>
+                    <placeName>United States Consulate, Rio Grande do Sul</placeName>
+                    <date calendar="gregorian" when="1877-09-23">September 23, 1877</date>
                     <date notAfter="1877-09-23T23:59:59-05:00" notBefore="1877-09-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

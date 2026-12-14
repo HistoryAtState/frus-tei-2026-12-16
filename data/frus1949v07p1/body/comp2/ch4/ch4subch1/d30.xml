@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Paris</hi></placeName>
+                    <placeName>Paris</placeName>
                     <date ana="#date_editorial-correction" calendar="gregorian"
-                        when="1949-05-24T20:00:00+01:00">May 23 [<hi rendition="#italic">24</hi>],
-                        1949—8 p. m.</date>
+                        when="1949-05-24T20:00:00+01:00">May 23 [24], 1949—8 p. m.</date>
                     <date notAfter="1949-05-24T14:00:00-05:00" notBefore="1949-05-24T14:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -30,10 +30,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris</hi></placeName>
+                    <placeName>Paris</placeName>
                     <date><date calendar="gregorian" when="1954-10-21T15:00:00+01:00">October 21,
-                            1954—3 p.m.</date><lb/>[Received <date calendar="gregorian"
-                            when="1954-10-20T09:57:00+01:00">October 20—9:57 p.m.</date></date>
+                        1954—3 p.m.</date> [Received <date calendar="gregorian"
+                        when="1954-10-20T09:57:00+01:00">October 20—9:57 p.m.</date></date>
                     <date notAfter="1954-10-21T09:00:00-05:00" notBefore="1954-10-21T09:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

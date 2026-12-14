@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Bogota</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-04-05"><hi rendition="#italic">April</hi>
-                        5, 1866.</date>
+                    <placeName>Bogota</placeName>
+                    <date calendar="gregorian" when="1866-04-05">April 5, 1866.</date>
                     <date notAfter="1866-04-05T23:59:59-05:00" notBefore="1866-04-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <opener><seg rendition="#center">UNITED STATES OF COLOMBIA—DEPARTMENT OF THE
                         INTERIOR AND FOREIGN RELATIONS.</seg></opener>
                 <opener><dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Bogota</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Bogota</hi></placeName>,
                         <date calendar="gregorian" when="1866-04-05"><hi rendition="#italic"
                                 >April</hi> 5, 1866.</date></dateline></opener>
                 <p>The undersigned, secretary of the interior and foreign relations of Colombia, has

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Puerto Plata</hi></placeName>
-                    <date calendar="gregorian" when="1914-06-19T21:00:00-04:40">
-                        <hi rendition="#italic">June 19, 1914, 9 p.m.</hi>
-                    </date>
+                    <placeName>Puerto Plata</placeName>
+                    <date calendar="gregorian" when="1914-06-19T21:00:00-04:40">June 19, 1914, 9
+                        p.m.</date>
                     <date notAfter="1914-06-19T20:40:00-05:00" notBefore="1914-06-19T20:40:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">City of Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1867-12-13"><hi rendition="#italic"
-                            >December</hi> 13, 1867.</date>
+                    <placeName>Legation of the United States, City of Mexico</placeName>
+                    <date calendar="gregorian" when="1867-12-13">December 13, 1867.</date>
                     <date notAfter="1867-12-13T23:59:59-05:00" notBefore="1867-12-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 47.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">City of Mexico,</hi></placeName>
+                            <hi rendition="#italic">City of Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1867-12-13"><hi rendition="#italic"
                                 >December</hi> 13, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: The importance to commerce with this

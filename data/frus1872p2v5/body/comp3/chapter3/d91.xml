@@ -29,9 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States of America</hi>, <hi
-                            rendition="#italic">Territory of Washington</hi>, <hi
-                            rendition="#italic">ss:</hi></placeName>
+                    <placeName>United States of America, Territory of Washington, ss</placeName>
                     <date/>
                     <date notAfter="1872-03-16T23:59:59-05:00" notBefore="1872-03-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -53,7 +51,7 @@
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps">United
                                 States of America</hi>, <hi rendition="#italic">Territory of
                                 Washington</hi>, <hi rendition="#italic"
-                        >ss:</hi></placeName></dateline>
+                        >ss</hi></placeName>:</dateline>
                 </opener>
                 <p>I, William J. Waitt, of the City of Olympia, County of Thurston, and Territory
                     aforesaid, do solemnly declare upon oath that I am *a master mariner, of the age

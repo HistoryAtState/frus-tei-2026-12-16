@@ -31,9 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Saigon</hi></placeName>
-                    <date calendar="gregorian" when="1963-11-04T18:17:00+08:00"><hi
-                            rendition="#italic">November 4, 1963—6:17 p.m.</hi></date>
+                    <placeName>Saigon</placeName>
+                    <date calendar="gregorian" when="1963-11-04T18:17:00+08:00">November 4,
+                        1963—6:17 p.m.</date>
                     <date notAfter="1963-11-04T05:17:00-05:00" notBefore="1963-11-04T05:17:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

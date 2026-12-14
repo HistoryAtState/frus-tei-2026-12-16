@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Mr. Desmartis to Minister
-                            Russell.</hi><lb/><hi rendition="#small-caps">French
-                            Legation</hi>,<lb/><hi rendition="#italic">Caracas</hi></placeName>
-                    <date calendar="gregorian" when="1906-01-24"><hi rendition="#italic">January 24,
-                            1906</hi></date>
+                    <placeName>Mr. Desmartis to Minister Russell. French Legation,
+                        Caracas</placeName>
+                    <date calendar="gregorian" when="1906-01-24">January 24, 1906</date>
                     <date notAfter="1906-01-24T23:59:59-05:00" notBefore="1906-01-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

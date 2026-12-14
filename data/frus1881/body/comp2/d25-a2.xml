@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Principality of Servia,<lb/>Legation in
-                            Austria-Hungary</hi>,<lb/><hi rendition="#italic"
-                        >Vienna</hi></placeName>
-                    <date calendar="gregorian" when="1881-02-13"><hi rendition="#italic"
-                            >February</hi> 13, 1881</date>
+                    <placeName>Principality of Servia, Legation in Austria-Hungary,
+                        Vienna</placeName>
+                    <date calendar="gregorian" when="1881-02-13">February 13, 1881</date>
                     <date notAfter="1881-02-13T23:59:59-05:00" notBefore="1881-02-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

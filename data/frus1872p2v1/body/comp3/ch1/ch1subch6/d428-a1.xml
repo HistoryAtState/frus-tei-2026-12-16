@@ -52,7 +52,7 @@
                     <seg rendition="#center">[Inclosed memorandum.]</seg>
                 </opener>
                 <dateline><placeName><hi rendition="#small-caps">Legation of Spain in
-                            Washington,</hi></placeName><lb/><date calendar="gregorian"
+                            Washington</hi></placeName>,<lb/><date calendar="gregorian"
                         when="1869-08-21"><hi rendition="#italic">August</hi> 21,
                     1869</date>.</dateline>
                 <p><seg type="margin">[108]</seg> According to information received from the

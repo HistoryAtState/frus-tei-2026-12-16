@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Agency and Consulate General U. S. of
-                            America</hi>, <hi rendition="#italic">Alexandria,
-                        Egypt,</hi></placeName>
-                    <date calendar="gregorian" when="1866-12-27"><hi rendition="#italic"
-                            >December</hi> 27, 1866</date>
+                    <placeName>Agency and Consulate General U. S. of America, Alexandria,
+                        Egypt</placeName>
+                    <date calendar="gregorian" when="1866-12-27">December 27, 1866</date>
                     <date notAfter="1866-12-27T23:59:59-05:00" notBefore="1866-12-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Agency and Consulate General U. S. of
                                 America</hi>, <hi rendition="#italic">Alexandria,
-                            Egypt,</hi></placeName>
+                            Egypt</hi></placeName>,
                         <date calendar="gregorian" when="1866-12-27"><hi rendition="#italic"
                                 >December</hi> 27, 1866</date>.</dateline>
                 </opener>

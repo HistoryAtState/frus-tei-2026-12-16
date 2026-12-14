@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial and Royal Ministry for Foreign
-                            Affairs</hi>,<lb/><hi rendition="#italic">Vienna</hi></placeName>
-                    <date calendar="gregorian" when="1910-06-30"><hi rendition="#italic">June, 30,
-                            1910</hi></date>
+                    <placeName>Imperial and Royal Ministry for Foreign Affairs, Vienna</placeName>
+                    <date calendar="gregorian" when="1910-06-30">June, 30, 1910</date>
                     <date notAfter="1910-06-30T23:59:59-05:00" notBefore="1910-06-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

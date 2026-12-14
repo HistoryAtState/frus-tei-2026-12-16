@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs</hi>,<lb/><hi
-                            rendition="#italic">Buenos Ayres</hi></placeName>
-                    <date calendar="gregorian" when="1880-12-30"><hi rendition="#italic"
-                            >December</hi> 30, 1880</date>
+                    <placeName>Ministry of Foreign Affairs, Buenos Ayres</placeName>
+                    <date calendar="gregorian" when="1880-12-30">December 30, 1880</date>
                     <date notAfter="1880-12-30T23:59:59-05:00" notBefore="1880-12-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

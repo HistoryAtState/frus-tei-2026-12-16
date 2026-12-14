@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Nantes,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-15"><hi rendition="#italic"
-                            >January</hi> 15, 1864</date>
+                    <placeName>Nantes</placeName>
+                    <date calendar="gregorian" when="1864-01-15">January 15, 1864</date>
                     <date notAfter="1864-01-15T23:59:59-05:00" notBefore="1864-01-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head><hi rendition="#italic">A. Norur &amp; Company to Captain Morris.</hi></head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Nantes,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Nantes</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-15"><hi rendition="#italic"
                                 >January</hi> 15, 1864</date>.</dateline></opener>
                 <p>I will do all my efforts for making the greatest possible number of the fuzes you

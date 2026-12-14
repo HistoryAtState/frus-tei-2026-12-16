@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Ankara</hi></placeName>
+                    <placeName>Ankara</placeName>
                     <date calendar="gregorian" when="1943-03-02T13:00:00+02:00">March 2, 1943—1
                         p.m.</date>
                     <date notAfter="1943-03-02T06:00:00-05:00" notBefore="1943-03-02T06:00:00-05:00"

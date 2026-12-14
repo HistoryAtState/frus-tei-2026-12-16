@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate General for
-                            China</hi>, <hi rendition="#italic">Shanghai,</hi></placeName>
-                    <date calendar="gregorian" when="1866-04-26"><hi rendition="#italic">April</hi>
-                        26, 1866.</date>
+                    <placeName>United States Consulate General for China, Shanghai</placeName>
+                    <date calendar="gregorian" when="1866-04-26">April 26, 1866.</date>
                     <date notAfter="1866-04-26T23:59:59-05:00" notBefore="1866-04-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate General for
-                                China</hi>, <hi rendition="#italic">Shanghai,</hi></placeName>
+                                China</hi>, <hi rendition="#italic">Shanghai</hi></placeName>,
                         <date calendar="gregorian" when="1866-04-26"><hi rendition="#italic"
                                 >April</hi> 26, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I transmit herewith a copy of a letter,

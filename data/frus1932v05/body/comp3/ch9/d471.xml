@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Rio de Janeiro</hi></placeName>
+                    <placeName>Rio de Janeiro</placeName>
                     <date calendar="gregorian" when="1932-11-04">November 4, 1932</date>
                     <date notAfter="1932-11-04T23:59:59-05:00" notBefore="1932-11-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

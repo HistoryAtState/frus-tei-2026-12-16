@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Korea</hi></placeName>
+                    <placeName>Korea</placeName>
                     <date calendar="gregorian" when="1951-07-10T22:22:00+09:30">10 July 1951—10:22
                         p. m.</date>
                     <date notAfter="1951-07-10T07:52:00-05:00" notBefore="1951-07-10T07:52:00-05:00"

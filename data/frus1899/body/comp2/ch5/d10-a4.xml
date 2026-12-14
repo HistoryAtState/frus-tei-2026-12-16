@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Wein Tan</hi></placeName>
+                    <placeName>Wein Tan</placeName>
                     <date ana="#date_imprecise-inferred-from-date-rules" calendar="gregorian"
                         notAfter="1898-05-31T23:59:59+01:00" notBefore="1898-05-01T00:00:00+01:00"
                         when="1898-05">5/98</date>

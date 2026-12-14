@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">House of Representatives</hi>,<lb/><hi
-                            rendition="#italic">Washington, D. C.</hi></placeName>
-                    <date calendar="gregorian" when="1882-02-06"><hi rendition="#italic"
-                            >February</hi> 6, 1882</date>
+                    <placeName>House of Representatives, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1882-02-06">February 6, 1882</date>
                     <date notAfter="1882-02-06T23:59:59-05:00" notBefore="1882-02-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

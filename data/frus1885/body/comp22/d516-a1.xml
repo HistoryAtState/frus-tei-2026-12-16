@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Commercial Agency of the United
-                            States</hi>,<lb/><hi rendition="#italic">Mayaguez, Porto
-                        Rico</hi></placeName>
-                    <date calendar="gregorian" when="1884-08-23"><hi rendition="#italic">August</hi>
-                        23, 1884</date>
+                    <placeName>Commercial Agency of the United States, Mayaguez, Porto
+                        Rico</placeName>
+                    <date calendar="gregorian" when="1884-08-23">August 23, 1884</date>
                     <date notAfter="1884-08-23T23:59:59-05:00" notBefore="1884-08-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

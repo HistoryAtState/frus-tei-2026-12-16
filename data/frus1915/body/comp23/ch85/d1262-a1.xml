@@ -32,10 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Division of Mines and Petroleum</hi>, <lb/>
-                        <hi rendition="#small-caps">Department of Petroleum.</hi>
-                    </placeName>
+                    <placeName>Division of Mines and Petroleum, Department of Petroleum.</placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1915-11-23T23:59:59-05:00" notBefore="1915-11-23T00:00:00-05:00"

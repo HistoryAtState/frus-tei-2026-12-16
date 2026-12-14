@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Department of
-                            Arizona,<lb/>In the Field</hi>,<lb/><hi rendition="#italic">Fort Bowie,
-                            Ariz.</hi></placeName>
-                    <date calendar="gregorian" when="1886-05-13"><hi rendition="#italic">May</hi>
-                        13, 1886</date>
+                    <placeName>Headquarters Department of Arizona, In the Field, Fort Bowie,
+                        Ariz.</placeName>
+                    <date calendar="gregorian" when="1886-05-13">May 13, 1886</date>
                     <date notAfter="1886-05-13T23:59:59-05:00" notBefore="1886-05-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

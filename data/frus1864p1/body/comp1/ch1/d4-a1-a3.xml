@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">St. Vincent Crescent,
-                        Glasgow,</hi></placeName>
-                    <date calendar="gregorian" when="1863-11-30"><hi rendition="#italic"
-                            >November</hi> 30</date>
+                    <placeName>St. Vincent Crescent, Glasgow</placeName>
+                    <date calendar="gregorian" when="1863-11-30">November 30</date>
                     <date notAfter="1863-11-30T23:59:59-05:00" notBefore="1863-11-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
 
                 <head>The Foreign Enlistment Act.</head>
                 <opener><dateline rendition="#float-right">60 <placeName><hi rendition="#small-caps"
-                                >St. Vincent Crescent, Glasgow,</hi></placeName>
+                                >St. Vincent Crescent, Glasgow</hi></placeName>,
                         <date calendar="gregorian" when="1863-11-30"><hi rendition="#italic"
                                 >November</hi> 30</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir: As</hi> bearing upon the known wholesale

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Brownsville, Texas,</hi></placeName>
-                    <date calendar="gregorian" when="1865-10-30"><hi rendition="#italic"
-                            >October</hi> 30, 1865.</date>
+                    <placeName>Brownsville, Texas</placeName>
+                    <date calendar="gregorian" when="1865-10-30">October 30, 1865.</date>
                     <date notAfter="1865-10-30T23:59:59-05:00" notBefore="1865-10-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>[Translation.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Brownsville, Texas,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Brownsville, Texas</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-30"><hi rendition="#italic"
                                 >October</hi> 30, 1865.</date></dateline></opener>
                 <p>At an early hour yesterday morning, in company with several officers of the

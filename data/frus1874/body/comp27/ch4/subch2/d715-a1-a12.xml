@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamer Shawmut</hi>, (4th
-                            rate,)<lb/><hi rendition="#italic">Off Puerto Cabello, Venezuela, South
-                            America</hi></placeName>
-                    <date calendar="gregorian" when="1872-06-26"><hi rendition="#italic">June</hi>
-                        26, 1872</date>
+                    <placeName>United States Steamer Shawmut, (4th rate,) Off Puerto Cabello,
+                        Venezuela, South America</placeName>
+                    <date calendar="gregorian" when="1872-06-26">June 26, 1872</date>
                     <date notAfter="1872-06-26T23:59:59-05:00" notBefore="1872-06-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

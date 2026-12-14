@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Legation in The United States Of
-                            America, Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-05-10"><hi rendition="#italic">May</hi>
-                        10, 1865.</date>
+                    <placeName>Mexican Legation in The United States Of America,
+                        Washington</placeName>
+                    <date calendar="gregorian" when="1865-05-10">May 10, 1865.</date>
                     <date notAfter="1865-05-10T23:59:59-05:00" notBefore="1865-05-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Mexican Legation in The United States
-                                Of America, Washington,</hi></placeName>
+                                Of America, Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-05-10"><hi rendition="#italic"
                                 >May</hi> 10, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Mr. Acting Secretary</hi>: I have the honor to

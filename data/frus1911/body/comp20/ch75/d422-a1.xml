@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Consulate General</hi>,<lb/><hi
-                            rendition="#italic">Seoul, Chosen, Korea</hi></placeName>
-                    <date calendar="gregorian" when="1910-12-09"><hi rendition="#italic">December 9,
-                            1910</hi></date>
+                    <placeName>American Consulate General, Seoul, Chosen, Korea</placeName>
+                    <date calendar="gregorian" when="1910-12-09">December 9, 1910</date>
                     <date notAfter="1910-12-09T23:59:59-05:00" notBefore="1910-12-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

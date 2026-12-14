@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry for Foreign Affairs,<lb/>First
-                            Department</hi>,<lb/><hi rendition="#italic">St.
-                        Petersburg</hi></placeName>
-                    <date calendar="gregorian" when="1902-03-02"><hi rendition="#italic">March
-                            2</hi> (<hi rendition="#italic">15</hi>), <hi rendition="#italic"
-                            >1902</hi></date>
+                    <placeName>Ministry for Foreign Affairs, First Department, St.
+                        Petersburg</placeName>
+                    <date calendar="gregorian" when="1902-03-02">March 2 (15), 1902</date>
                     <date notAfter="1902-03-02T23:59:59-05:00" notBefore="1902-03-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

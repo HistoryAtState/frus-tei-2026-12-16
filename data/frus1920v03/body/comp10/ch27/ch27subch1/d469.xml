@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Danzig</hi></placeName>
-                    <date calendar="gregorian" when="1920-08-31T19:00:00+02:00"><hi
-                            rendition="#italic">August 31, 1920—7 p.m.</hi></date>
+                    <placeName>Danzig</placeName>
+                    <date calendar="gregorian" when="1920-08-31T19:00:00+02:00">August 31, 1920—7
+                        p.m.</date>
                     <date notAfter="1920-08-31T12:00:00-05:00" notBefore="1920-08-31T12:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

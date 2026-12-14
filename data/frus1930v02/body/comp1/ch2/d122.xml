@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tsinan</hi></placeName>
+                    <placeName>Tsinan</placeName>
                     <date calendar="gregorian" when="1930-06-16">June 16, 1930</date>
                     <date notAfter="1930-06-16T23:59:59-05:00" notBefore="1930-06-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

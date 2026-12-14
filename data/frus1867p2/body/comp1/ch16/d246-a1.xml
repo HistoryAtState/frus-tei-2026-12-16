@@ -70,7 +70,7 @@
                     <signed>MARSHAL BAZAINE.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Headquarters, Mexico,</hi></placeName>
+                                >Headquarters, Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1867-02-03"><hi rendition="#italic"
                                 >February</hi> 3, 1867</date>.</dateline>
                 </closer>

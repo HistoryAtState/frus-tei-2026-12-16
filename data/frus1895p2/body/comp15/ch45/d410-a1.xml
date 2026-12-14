@@ -32,9 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Ministry of State</hi>
-                    </placeName>
+                    <placeName>Ministry of State</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
                         type="received-date" when="1895-02-06">undated</date>
                     <date ana="#date_undated-inferred-from-parent-document"

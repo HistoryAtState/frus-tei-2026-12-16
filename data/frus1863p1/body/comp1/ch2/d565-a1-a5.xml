@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. Steamer Rhode Island,</hi>
-                        <hi rendition="#italic">Nassau N. P.,</hi></placeName>
-                    <date calendar="gregorian" when="1863-05-12"><hi rendition="#italic">May</hi>
-                        12, 1863.</date>
+                    <placeName>U. S. Steamer Rhode Island, Nassau N. P.</placeName>
+                    <date calendar="gregorian" when="1863-05-12">May 12, 1863.</date>
                     <date notAfter="1863-05-12T23:59:59-05:00" notBefore="1863-05-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">U. S. Steamer Rhode Island,</hi>
-                            <hi rendition="#italic">Nassau N. P.,</hi></placeName>
+                            <hi rendition="#italic">Nassau N. P.</hi></placeName>,
                         <date calendar="gregorian" when="1863-05-12"><hi rendition="#italic"
                                 >May</hi> 12, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to submit herewith the

@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Pacific Mail Steamship Company’s
-                            Executive Offices,<lb/>Mills Building</hi>, 35 <hi
-                            rendition="#small-caps">Wall Street</hi>,<lb/><hi rendition="#italic"
-                            >New York</hi></placeName>
-                    <date calendar="gregorian" when="1891-08-10"><hi rendition="#italic">August 10,
-                            1891</hi></date>
+                    <placeName>Pacific Mail Steamship Company’s Executive Offices, Mills Building,
+                        35 Wall Street, New York</placeName>
+                    <date calendar="gregorian" when="1891-08-10">August 10, 1891</date>
                     <date notAfter="1891-08-10T23:59:59-05:00" notBefore="1891-08-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters, Estero
-                        Bellaco,</hi></placeName>
-                    <date calendar="gregorian" when="1868-05-19"><hi rendition="#italic">May</hi>
-                        19, 1868</date>
+                    <placeName>Headquarters, Estero Bellaco</placeName>
+                    <date calendar="gregorian" when="1868-05-19">May 19, 1868</date>
                     <date notAfter="1868-05-19T23:59:59-05:00" notBefore="1868-05-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters, Estero
-                            Bellaco,</hi></placeName>
+                            Bellaco</hi></placeName>,
                         <date calendar="gregorian" when="1868-05-19"><hi rendition="#italic"
                                 >May</hi> 19, 1868</date>.</dateline></opener>
                 <p>I have just received the courteous communication of your excellency, bearing date

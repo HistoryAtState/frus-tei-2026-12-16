@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Royal Geographical Society</hi>,<lb/>1
-                            <hi rendition="#italic">Saville Row, Burlington Gardens,
-                        W.</hi></placeName>
-                    <date calendar="gregorian" when="1873-04-04"><hi rendition="#italic">April</hi>
-                        4, 1873</date>
+                    <placeName>Royal Geographical Society, 1 Saville Row, Burlington Gardens,
+                        W.</placeName>
+                    <date calendar="gregorian" when="1873-04-04">April 4, 1873</date>
                     <date notAfter="1873-04-04T23:59:59-05:00" notBefore="1873-04-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

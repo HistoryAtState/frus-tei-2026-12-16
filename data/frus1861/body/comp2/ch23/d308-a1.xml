@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Santiago de Chili</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-08-21"><hi rendition="#italic">August</hi>
-                        21, 1861</date>
+                    <placeName>Santiago de Chili</placeName>
+                    <date calendar="gregorian" when="1861-08-21">August 21, 1861</date>
                     <date notAfter="1861-08-21T23:59:59-05:00" notBefore="1861-08-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head><hi rendition="#italic">Mr. Bigler to Mr. Varas</hi>.</head>
                 <opener><dateline rendition="#float-right"><hi rendition="#small-caps">Legation of
                             the United States</hi>,<lb/><placeName><hi rendition="#italic">Santiago
-                                de Chili</hi>,</placeName>
+                                de Chili</hi></placeName>,
                         <date calendar="gregorian" when="1861-08-21"><hi rendition="#italic"
                                 >August</hi> 21, 1861</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: The undersigned, envoy extraordinary and

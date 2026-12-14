@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>186 <hi rendition="#small-caps">Court Street, Cincinnati,
-                        Ohio,</hi></placeName>
-                    <date calendar="gregorian" when="1868-06-26"><hi rendition="#italic">June</hi>
-                        26, 1868.</date>
+                    <placeName>186 Court Street, Cincinnati, Ohio</placeName>
+                    <date calendar="gregorian" when="1868-06-26">June 26, 1868.</date>
                     <date notAfter="1868-06-26T23:59:59-05:00" notBefore="1868-06-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>186 <hi rendition="#small-caps">Court Street, Cincinnati,
-                                Ohio,</hi></placeName>
+                                Ohio</hi></placeName>,
                         <date calendar="gregorian" when="1868-06-26"><hi rendition="#italic"
                                 >June</hi> 26, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I would respectfully beg to call your

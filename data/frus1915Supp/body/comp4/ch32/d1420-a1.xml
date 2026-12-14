@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Petrograd</hi></placeName>
-                    <date><date calendar="gregorian" when="1915-02-26">
-                            <hi rendition="#italic">February 26</hi>
-                        </date>/<date calendar="gregorian" when="1915-03-11">
-                            <hi rendition="#italic">March 11, 1915</hi>.</date></date>
+                    <placeName>Petrograd</placeName>
+                    <date><date calendar="gregorian" when="1915-02-26">February 26</date>/<date
+                        calendar="gregorian" when="1915-03-11">March 11, 1915.</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1915-03-12T23:59:59-05:00" notBefore="1915-03-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

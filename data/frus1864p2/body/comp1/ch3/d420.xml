@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1864-07-08"><hi rendition="#italic">July</hi>
-                        8, 1864,</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1864-07-08">July 8, 1864</date>
                     <date notAfter="1864-07-08T23:59:59-05:00" notBefore="1864-07-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,9 +50,9 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-07-08"><hi rendition="#italic"
-                                >July</hi> 8, 1864,</date></dateline></opener>
+                                >July</hi> 8, 1864</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">My Lord</hi>: I have the honor to acknowledge the
                     receipt of your note of the 27th ultimo, relative to the losses entailed upon
                     manufacturers in Canada by the prohibition of the exportation of anthracite coal

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Bern</hi></placeName>
+                    <placeName>Bern</placeName>
                     <date calendar="gregorian" when="1945-06-19T09:00:00+01:00">June 19, 1945—9
                         a.m.</date>
                     <date notAfter="1945-06-19T03:00:00-05:00" notBefore="1945-06-19T03:00:00-05:00"

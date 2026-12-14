@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Law Office</hi>, 155 <hi
-                            rendition="#small-caps">Broadway</hi>,<lb/><hi rendition="#italic">New
-                            York</hi></placeName>
-                    <date calendar="gregorian" when="1884-04-12"><hi rendition="#italic">April</hi>
-                        12, 1884</date>
+                    <placeName>Law Office, 155 Broadway, New York</placeName>
+                    <date calendar="gregorian" when="1884-04-12">April 12, 1884</date>
                     <date notAfter="1884-04-12T23:59:59-05:00" notBefore="1884-04-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

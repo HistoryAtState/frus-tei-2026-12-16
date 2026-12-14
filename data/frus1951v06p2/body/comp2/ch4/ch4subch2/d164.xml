@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Karachi</hi></placeName>
+                    <placeName>Karachi</placeName>
                     <date calendar="gregorian" when="1951-07-17T22:00:00+05:30">July 17, 1951—10 p.
                         m.</date>
                     <date notAfter="1951-07-17T11:30:00-05:00" notBefore="1951-07-17T11:30:00-05:00"

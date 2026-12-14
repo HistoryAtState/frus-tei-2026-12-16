@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial German Consulate for the South
-                            Sea Islands</hi>,<lb/><hi rendition="#italic">Apia</hi></placeName>
-                    <date calendar="gregorian" when="1887-08-14"><hi rendition="#italic">August</hi>
-                        14, 1887</date>
+                    <placeName>Imperial German Consulate for the South Sea Islands, Apia</placeName>
+                    <date calendar="gregorian" when="1887-08-14">August 14, 1887</date>
                     <date notAfter="1887-08-14T23:59:59-05:00" notBefore="1887-08-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

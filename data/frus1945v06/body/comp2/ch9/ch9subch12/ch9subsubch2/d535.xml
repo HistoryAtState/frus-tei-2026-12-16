@@ -30,10 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Moscow</hi></placeName>
+                    <placeName>Moscow</placeName>
                     <date calendar="gregorian" when="1945-10-13T00:00:00+03:00">October 13,
-                        1945—midnight [<hi rendition="#italic">noon?</hi>]</date>
+                        1945—midnight [noon?]</date>
                     <date notAfter="1945-10-12T16:00:00-05:00" notBefore="1945-10-12T16:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Tangier,</hi></placeName>
-                    <date calendar="gregorian" when="1862-02-26T08:00:00-00:30"><hi
-                            rendition="#italic">February</hi> 26, 1862, 8 <hi rendition="#italic"
-                            >a.m.</hi></date>
+                    <placeName>Consulate of the United States of America, Tangier</placeName>
+                    <date calendar="gregorian" when="1862-02-26T08:00:00-00:30">February 26, 1862, 8
+                        a.m.</date>
                     <date notAfter="1862-02-26T03:30:00-05:00" notBefore="1862-02-26T03:30:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
                                 America,</hi>
-                            <hi rendition="#italic">Tangier,</hi></placeName>
+                            <hi rendition="#italic">Tangier</hi></placeName>,
                         <date calendar="gregorian" when="1862-02-26T08:00:00-00:30"><hi
                                 rendition="#italic">February</hi> 26, 1862, 8 <hi
                                 rendition="#italic">a.m.</hi></date></dateline></opener>

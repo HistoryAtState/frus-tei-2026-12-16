@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Rome</hi></placeName>
+                    <placeName>Rome</placeName>
                     <date calendar="gregorian" when="1951-09-10T19:00:00+01:00">September 10, 1951—7
                         p. m</date>
                     <date notAfter="1951-09-10T13:00:00-05:00" notBefore="1951-09-10T13:00:00-05:00"

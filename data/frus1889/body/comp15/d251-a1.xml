@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Eagle Pass, Maverick County,
-                        Texas</hi>,</placeName>
-                    <date calendar="gregorian" when="1889-06-20"><hi rendition="#italic">June</hi>
-                        20, 1889</date>
+                    <placeName>Eagle Pass, Maverick County, Texas</placeName>
+                    <date calendar="gregorian" when="1889-06-20">June 20, 1889</date>
                     <date notAfter="1889-06-20T23:59:59-05:00" notBefore="1889-06-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#center">[Inclosure 1 in No. 27.]</seg></opener>
                 <head><hi rendition="#italic">Mr. Ware to Mr. Blaine.</hi></head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Eagle Pass, Maverick County, Texas</hi>,</placeName><lb/><date
+                                >Eagle Pass, Maverick County, Texas</hi></placeName>,<lb/><date
                             calendar="gregorian" when="1889-06-20"><hi rendition="#italic">June</hi>
                             20, 1889</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: In behalf of Shadrack White, a citizen of

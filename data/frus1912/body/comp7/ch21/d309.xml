@@ -30,12 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Treasury Department, Office of the
-                            Secretary</hi>, <lb/>
-                        <hi rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1912-12-02">
-                        <hi rendition="#italic">December 2, 1912</hi></date>
+                    <placeName>Treasury Department, Office of the Secretary, Washington</placeName>
+                    <date calendar="gregorian" when="1912-12-02">December 2, 1912</date>
                     <date notAfter="1912-12-02T23:59:59-05:00" notBefore="1912-12-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

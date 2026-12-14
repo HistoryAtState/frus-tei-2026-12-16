@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Medical Officer in
-                            Command,<lb/>Marine-Hospital Service</hi>,<lb/><hi rendition="#italic"
-                            >San Francisco Cal.</hi></placeName>
-                    <date calendar="gregorian" when="1900-05-24"><hi rendition="#italic">May 24,
-                            1900</hi></date>
+                    <placeName>Office of the Medical Officer in Command, Marine-Hospital Service,
+                        San Francisco Cal.</placeName>
+                    <date calendar="gregorian" when="1900-05-24">May 24, 1900</date>
                     <date notAfter="1900-05-24T23:59:59-05:00" notBefore="1900-05-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Habana</hi></placeName>
+                    <placeName>Habana</placeName>
                     <date calendar="gregorian" when="1948-02-03">February 3, 1948</date>
                     <date notAfter="1948-02-03T23:59:59-05:00" notBefore="1948-02-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

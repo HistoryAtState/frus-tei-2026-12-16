@@ -62,7 +62,7 @@
                     <signed>PIUS P. P. IX.</signed>
                     <lb/>
                     <dateline rendition="#float-left">
-                        <placeName><hi rendition="#small-caps">At the Vatican,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">At the Vatican</hi></placeName>,
                         <date calendar="gregorian" when="1870-07-22"><hi rendition="#italic"
                                 >July</hi> 22, 1870.</date></dateline></closer>
                 <postscript>

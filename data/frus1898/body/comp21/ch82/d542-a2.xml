@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. S. Montgomery</hi>, <hi
-                            rendition="#italic">Port Antonio, Jamaica</hi></placeName>
-                    <date calendar="gregorian" when="1898-02-12"><hi rendition="#italic">February
-                            12, 1898</hi></date>
+                    <placeName>U. S. S. Montgomery, Port Antonio, Jamaica</placeName>
+                    <date calendar="gregorian" when="1898-02-12">February 12, 1898</date>
                     <date notAfter="1898-02-12T23:59:59-05:00" notBefore="1898-02-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

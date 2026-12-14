@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>S. S. “<hi rendition="#small-caps">President
-                        Roosevelt</hi>,”</placeName>
+                    <placeName>S. S. “President Roosevelt,”</placeName>
                     <date calendar="gregorian" when="1933-06-07T16:00:00">June 7, 1933—4 p.m.</date>
                     <date notAfter="1933-06-07T16:00:00-05:00" notBefore="1933-06-07T16:00:00-05:00"
                         type="frus-doc-dateTime"/>

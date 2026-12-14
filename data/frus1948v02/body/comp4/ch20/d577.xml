@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Berlin</hi></placeName>
+                    <placeName>Berlin</placeName>
                     <date calendar="gregorian" when="1948-07-10T17:00:00+02:00">July 10, 1948—5 p.
                         m.</date>
                     <date notAfter="1948-07-10T10:00:00-05:00" notBefore="1948-07-10T10:00:00-05:00"

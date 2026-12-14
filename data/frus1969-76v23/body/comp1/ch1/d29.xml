@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Washington,</placeName>
+                    <placeName>Washington</placeName>
                     <date calendar="gregorian" when="1969-05-10T00:18:00+00:00">May 10, 1969,
                         0018Z</date>
                     <date notAfter="1969-05-09T19:18:00-05:00" notBefore="1969-05-09T19:18:00-05:00"
@@ -74,7 +74,7 @@
 
                 <head>29. Telegram From the Department of State to the Embassy in Israel<anchor
                         n="1" xml:id="d29-f1"/></head>
-                <opener><dateline rendition="#float-right"><placeName>Washington,</placeName>
+                <opener><dateline rendition="#float-right"><placeName>Washington</placeName>,
                         <date calendar="gregorian" when="1969-05-10T00:18:00+00:00">May 10, 1969,
                             0018Z</date>.</dateline></opener>
                 <p>73819. Ref: Tel Aviv 1735.<anchor n="2" xml:id="d29-f2"/> For Ambassador from the

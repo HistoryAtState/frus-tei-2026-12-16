@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate</hi>,<lb/><hi
-                            rendition="#italic">Chemnitz, Saxony</hi></placeName>
-                    <date calendar="gregorian" when="1877-10-29"><hi rendition="#italic"
-                            >October</hi> 29, 1877</date>
+                    <placeName>United States Consulate, Chemnitz, Saxony</placeName>
+                    <date calendar="gregorian" when="1877-10-29">October 29, 1877</date>
                     <date notAfter="1877-10-29T23:59:59-05:00" notBefore="1877-10-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,7 +32,7 @@
                     <placeName/>
                     <date ana="#date_imprecise-inferred-from-date-rules" calendar="gregorian"
                         notAfter="1846-03-31T23:59:59-00:01" notBefore="1846-03-01T00:00:00-00:01"
-                        when="1846-03"><hi rendition="#italic">March,</hi> 1846</date>
+                        when="1846-03">March, 1846</date>
                     <date notAfter="1846-03-31T19:00:59-05:00" notBefore="1846-02-28T19:01:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

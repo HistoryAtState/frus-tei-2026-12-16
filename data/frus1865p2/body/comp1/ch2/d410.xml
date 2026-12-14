@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Liverpool,</hi></placeName>
-                    <date calendar="gregorian" when="1865-05-19"><hi rendition="#italic">May</hi>
-                        19, 1865.</date>
+                    <placeName>Liverpool</placeName>
+                    <date calendar="gregorian" when="1865-05-19">May 19, 1865.</date>
                     <date notAfter="1865-05-19T23:59:59-05:00" notBefore="1865-05-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 96.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Liverpool,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Liverpool</hi></placeName>,
                         <date calendar="gregorian" when="1865-05-19"><hi rendition="#italic"
                                 >May</hi> 19, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Just as I was leaving Paris last evening,

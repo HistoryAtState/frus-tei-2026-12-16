@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                            rendition="#italic">The Hague</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-06-10"><hi rendition="#italic">June</hi>
-                        10, 1863.</date>
+                    <placeName>United States Legation, The Hague</placeName>
+                    <date calendar="gregorian" when="1863-06-10">June 10, 1863.</date>
                     <date notAfter="1863-06-10T23:59:59-05:00" notBefore="1863-06-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 88.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                                rendition="#italic">The Hague</hi>,</placeName>
+                                rendition="#italic">The Hague</hi></placeName>,
                         <date calendar="gregorian" when="1863-06-10"><hi rendition="#italic"
                                 >June</hi> 10, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

@@ -28,7 +28,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Geneva, </placeName>
+                    <placeName>Geneva</placeName>
                     <date calendar="gregorian" when="1958-07-25T16:00:00+01:00">July 25, 1958, 4
                         p.m.</date>
                     <date notAfter="1958-07-25T10:00:00-05:00" notBefore="1958-07-25T10:00:00-05:00"
@@ -61,7 +61,7 @@
 
                 <head>342. Telegram Denuc 103 From Geneva<anchor n="1" xml:id="d342-f1"/></head>
                 <opener>
-                    <dateline rendition="#float-right"><placeName>Geneva, </placeName>, <date
+                    <dateline rendition="#float-right"><placeName>Geneva </placeName>,, <date
                             calendar="gregorian" when="1958-07-25T16:00:00+01:00">July 25, 1958, 4
                             p.m.</date></dateline>
                 </opener>

@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-08-20"><hi rendition="#italic">August</hi>
-                        20, 1861</date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1861-08-20">August 20, 1861</date>
                     <date notAfter="1861-08-20T23:59:59-05:00" notBefore="1861-08-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
 
                 <head>[Translation.]</head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Paris</hi>,</placeName>
+                                >Paris</hi></placeName>,
                         <date calendar="gregorian" when="1861-08-20"><hi rendition="#italic"
                                 >August</hi> 20, 1861</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to communicate to you the

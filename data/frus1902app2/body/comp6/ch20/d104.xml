@@ -32,8 +32,8 @@
                 <setting>
                     <placeName/>
                     <date calendar="gregorian" from="1902-10-01T14:30:00+00:19"
-                        to="1902-10-01T16:00:00+00:19" when="1902-10-01"><hi rendition="#italic">1
-                            octobre 1902</hi> (<hi rendition="#italic">après-midi</hi>)</date>
+                        to="1902-10-01T16:00:00+00:19" when="1902-10-01">1 octobre 1902
+                        (après-midi)</date>
                     <date notAfter="1902-10-01T10:41:00-05:00" notBefore="1902-10-01T09:11:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

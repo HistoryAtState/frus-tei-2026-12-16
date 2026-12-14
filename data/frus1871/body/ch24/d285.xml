@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                            rendition="#italic">Yokohama, Japan,</hi></placeName>
-                    <date calendar="gregorian" when="1871-06-17"><hi rendition="#italic">June</hi>
-                        17, 1871</date>
+                    <placeName>United States Legation, Yokohama, Japan</placeName>
+                    <date calendar="gregorian" when="1871-06-17">June 17, 1871</date>
                     <date notAfter="1871-06-17T23:59:59-05:00" notBefore="1871-06-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 203.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                                rendition="#italic">Yokohama, Japan,</hi></placeName>
+                                rendition="#italic">Yokohama, Japan</hi></placeName>,
                         <date calendar="gregorian" when="1871-06-17"><hi rendition="#italic"
                                 >June</hi> 17, 1871</date>. (Received July 24.)</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> At the risk of being disagreeable in so

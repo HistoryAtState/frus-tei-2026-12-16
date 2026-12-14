@@ -33,9 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Basle,</hi></placeName>
-                    <date calendar="gregorian" when="1868-04-20"><hi rendition="#italic">April</hi>
-                        20, 1868.</date>
+                    <placeName>Basle</placeName>
+                    <date calendar="gregorian" when="1868-04-20">April 20, 1868.</date>
                     <date notAfter="1868-04-20T23:59:59-05:00" notBefore="1868-04-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                     of Basleville.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Basle,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Basle</hi></placeName>,
                         <date calendar="gregorian" when="1868-04-20"><hi rendition="#italic"
                                 >April</hi> 20, 1868.</date></dateline></opener>
                 <p>The humble undersigned feels himself under the sad necessity to apply to your

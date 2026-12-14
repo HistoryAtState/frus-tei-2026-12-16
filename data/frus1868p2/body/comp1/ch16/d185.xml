@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Corrientes,</hi></placeName>
-                    <date calendar="gregorian" when="1868-02-20"><hi rendition="#italic"
-                            >February</hi> 20</date>
+                    <placeName>Corrientes</placeName>
+                    <date calendar="gregorian" when="1868-02-20">February 20</date>
                     <date notAfter="1868-02-20T23:59:59-05:00" notBefore="1868-02-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Further particulars.</head>
                 <opener>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Corrientes,</hi></placeName>
+                                >Corrientes</hi></placeName>,
                         <date calendar="gregorian" when="1868-02-20"><hi rendition="#italic"
                                 >February</hi> 20</date>.</dateline></opener>
                 <p>As I announced in my last, the attack on Humaita was inevitable. Time, the great

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Berlin, Prussia</hi>, </placeName>
-                    <date calendar="gregorian" when="1865-08-26"><hi rendition="#italic">August</hi>
-                        26, 1865.</date>
+                    <placeName>Berlin, Prussia</placeName>
+                    <date calendar="gregorian" when="1865-08-26">August 26, 1865.</date>
                     <date notAfter="1865-08-26T23:59:59-05:00" notBefore="1865-08-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Wright to Mr. Von Rhein</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Berlin, Prussia</hi>, </placeName>
+                        <placeName><hi rendition="#small-caps">Berlin, Prussia</hi> </placeName>,
                         <date calendar="gregorian" when="1865-08-26"><hi rendition="#italic"
                                 >August</hi> 26, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Yours of the 18th of July, dated San

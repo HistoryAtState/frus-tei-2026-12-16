@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Calcutta</hi></placeName>
+                    <placeName>Calcutta</placeName>
                     <date calendar="gregorian" when="1951-06-25T09:00:00+05:30">June 25, 1951—9 a.
                         m.</date>
                     <date notAfter="1951-06-24T22:30:00-05:00" notBefore="1951-06-24T22:30:00-05:00"

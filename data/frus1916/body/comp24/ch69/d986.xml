@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">Manzanillo</hi></placeName>
-                    <date calendar="gregorian" when="1916-05-16T15:00:00-06:36">
-                        <hi rendition="#italic">May 16, 1916, 3 p.m.</hi>
-                    </date>
+                    <placeName>American Consulate, Manzanillo</placeName>
+                    <date calendar="gregorian" when="1916-05-16T15:00:00-06:36">May 16, 1916, 3
+                        p.m.</date>
                     <date notAfter="1916-05-16T16:36:00-05:00" notBefore="1916-05-16T16:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

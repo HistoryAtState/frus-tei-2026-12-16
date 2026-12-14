@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Cairo</hi></placeName>
+                    <placeName>Cairo</placeName>
                     <date calendar="gregorian" when="1951-12-11T00:00:00+02:00">December 11,
                         1951—midnight.</date>
                     <date notAfter="1951-12-10T17:00:00-05:00" notBefore="1951-12-10T17:00:00-05:00"

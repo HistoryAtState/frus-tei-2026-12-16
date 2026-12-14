@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Athens,</hi></placeName>
-                    <date calendar="gregorian" when="1868-07-10"><hi rendition="#italic">July</hi>
-                        10, 1868.</date>
+                    <placeName>Legation of the United States, Athens</placeName>
+                    <date calendar="gregorian" when="1868-07-10">July 10, 1868.</date>
                     <date notAfter="1868-07-10T23:59:59-05:00" notBefore="1868-07-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#float-left">No. 7.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Athens,</hi></placeName>
+                            <hi rendition="#italic">Athens</hi></placeName>,
                         <date calendar="gregorian" when="1868-07-10"><hi rendition="#italic"
                                 >July</hi> 10, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have had occasion to bring to your notice

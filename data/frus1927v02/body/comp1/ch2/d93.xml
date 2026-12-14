@@ -29,12 +29,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><placeName type="venue"><hi rendition="#small-caps">U.S.S.
-                                “Cincinnati”</hi></placeName><hi rendition="#small-caps"> at
-                                </hi><placeName><hi rendition="#small-caps"
-                        >Hankow</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1927-04-26T12:00:00+08:00"><hi
-                            rendition="#italic">April 26, 1927—noon</hi></date>
+                    <placeName><placeName type="venue">U.S.S. “Cincinnati”</placeName> at
+                        <placeName>Hankow</placeName></placeName>
+                    <date calendar="gregorian" when="1927-04-26T12:00:00+08:00">April 26,
+                        1927—noon</date>
                     <date notAfter="1927-04-25T23:00:00-05:00" notBefore="1927-04-25T23:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

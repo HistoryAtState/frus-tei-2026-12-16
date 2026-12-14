@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
-                    <date calendar="gregorian" when="1862-07">
-                        <hi rendition="#italic">July</hi> —, 1862</date>
+                    <placeName>Foreign Office</placeName>
+                    <date calendar="gregorian" when="1862-07">July —, 1862</date>
                     <date notAfter="1862-07-31T23:59:59-05:00" notBefore="1862-07-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>Earl Russell to Mr. Adams.</head>
                 <opener>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Foreign Office,</hi></placeName>
+                                >Foreign Office</hi></placeName>,
                         <date calendar="gregorian" when="1862-07">
                             <hi rendition="#italic">July</hi> —, 1862</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I beg leave to request that you will submit

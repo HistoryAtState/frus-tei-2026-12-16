@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Customs Service,<lb/>Office
-                            of the Collector, Chinese Bureau</hi>,<lb/><hi rendition="#italic">El
-                            Paso Tex.</hi></placeName>
-                    <date calendar="gregorian" when="1903-08-27"><hi rendition="#italic">August 27,
-                            1903</hi></date>
+                    <placeName>United States Customs Service, Office of the Collector, Chinese
+                        Bureau, El Paso Tex.</placeName>
+                    <date calendar="gregorian" when="1903-08-27">August 27, 1903</date>
                     <date notAfter="1903-08-27T23:59:59-05:00" notBefore="1903-08-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

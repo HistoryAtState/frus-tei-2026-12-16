@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New Orleans</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-03-13"><hi rendition="#italic">March</hi>
-                        13, 1867</date>
+                    <placeName>New Orleans</placeName>
+                    <date calendar="gregorian" when="1867-03-13">March 13, 1867</date>
                     <date notAfter="1867-03-13T23:59:59-05:00" notBefore="1867-03-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Mr. Plumb to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New Orleans</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">New Orleans</hi></placeName>,
                         <date calendar="gregorian" when="1867-03-13"><hi rendition="#italic"
                                 >March</hi> 13, 1867</date>.</dateline>
                 </opener>

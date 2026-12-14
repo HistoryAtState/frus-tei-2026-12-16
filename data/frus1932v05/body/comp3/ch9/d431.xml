@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">São Paulo</hi></placeName>
+                    <placeName>São Paulo</placeName>
                     <date calendar="gregorian" when="1932-07-22T12:00:00-03:00">July 22,
                         1932—noon</date>
                     <date notAfter="1932-07-22T10:00:00-05:00" notBefore="1932-07-22T10:00:00-05:00"

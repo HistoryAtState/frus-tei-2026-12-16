@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Bogotá</hi></placeName>
+                    <placeName>Bogotá</placeName>
                     <date calendar="gregorian" when="1949-11-02T12:00:00-05:00">November 2,
                         1949—noon</date>
                     <date notAfter="1949-11-02T12:00:00-05:00" notBefore="1949-11-02T12:00:00-05:00"

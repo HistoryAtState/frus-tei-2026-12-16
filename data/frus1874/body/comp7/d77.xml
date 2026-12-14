@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United Spates Legation in Central
-                            America</hi>,<lb/><hi rendition="#italic">Amapala,
-                        Honduras</hi></placeName>
-                    <date calendar="gregorian" when="1873-11-05"><hi rendition="#italic">Nov</hi>.
-                        5, 1873</date>
+                    <placeName>United Spates Legation in Central America, Amapala,
+                        Honduras</placeName>
+                    <date calendar="gregorian" when="1873-11-05">Nov. 5, 1873</date>
                     <date notAfter="1873-11-05T23:59:59-05:00" notBefore="1873-11-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

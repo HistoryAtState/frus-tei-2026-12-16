@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Interior, Buenos
-                        Ayres</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-01-19"><hi rendition="#italic"
-                            >January</hi> 19, 1867</date>
+                    <placeName>Ministry of Interior, Buenos Ayres</placeName>
+                    <date calendar="gregorian" when="1867-01-19">January 19, 1867</date>
                     <date notAfter="1867-01-19T23:59:59-05:00" notBefore="1867-01-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Ministry of Interior, Buenos
-                                Ayres</hi>,</placeName>
+                                Ayres</hi></placeName>,
                         <date calendar="gregorian" when="1867-01-19"><hi rendition="#italic"
                                 >January</hi> 19, 1867</date>.</dateline>
                 </opener>

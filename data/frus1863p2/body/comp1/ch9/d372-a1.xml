@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation in Japan</hi>, <hi
-                            rendition="#italic">Yedo</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-01-31"><hi rendition="#italic"
-                            >January</hi> 31, 1863.</date>
+                    <placeName>United States Legation in Japan, Yedo</placeName>
+                    <date calendar="gregorian" when="1863-01-31">January 31, 1863.</date>
                     <date notAfter="1863-01-31T23:59:59-05:00" notBefore="1863-01-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation in Japan</hi>,
-                                <hi rendition="#italic">Yedo</hi>,</placeName>
+                                <hi rendition="#italic">Yedo</hi></placeName>,
                         <date calendar="gregorian" when="1863-01-31"><hi rendition="#italic"
                                 >January</hi> 31, 1863.</date></dateline></opener>
                 <p>I desire to call your attention to the improvement of the grounds selected for

@@ -32,8 +32,7 @@
                     <placeName/>
                     <date ana="#date_imprecise-inferred-from-document-content" calendar="gregorian"
                         from="1902-09-27T14:30:00+00:19" to="1902-09-27T16:30:00+00:19"
-                        when="1902-09-27"><hi rendition="#italic">27 septembre 1902</hi> (<hi
-                            rendition="#italic">après-midi</hi>)</date>
+                        when="1902-09-27">27 septembre 1902 (après-midi)</date>
                     <date notAfter="1902-09-27T11:11:00-05:00" notBefore="1902-09-27T09:11:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

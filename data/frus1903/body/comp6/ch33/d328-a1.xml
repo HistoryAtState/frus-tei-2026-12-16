@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Panama,<lb/>Department of
-                            Foreign Relations</hi>,<lb/><hi rendition="#italic"
-                        >Panama</hi></placeName>
-                    <date calendar="gregorian" when="1903-12-18"><hi rendition="#italic">December
-                            18, 1903</hi>.</date>
+                    <placeName>Republic of Panama, Department of Foreign Relations,
+                        Panama</placeName>
+                    <date calendar="gregorian" when="1903-12-18">December 18, 1903.</date>
                     <date notAfter="1903-12-18T23:59:59-05:00" notBefore="1903-12-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

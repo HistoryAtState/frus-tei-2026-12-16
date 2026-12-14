@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Embassy of the French Republic in the
-                            United States</hi>,<lb/><hi rendition="#italic">Manchester by the
-                            Sea</hi></placeName>
-                    <date calendar="gregorian" when="1901-08-03"><hi rendition="#italic">August 3,
-                            1901</hi></date>
+                    <placeName>Embassy of the French Republic in the United States, Manchester by
+                        the Sea</placeName>
+                    <date calendar="gregorian" when="1901-08-03">August 3, 1901</date>
                     <date notAfter="1901-08-03T23:59:59-05:00" notBefore="1901-08-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

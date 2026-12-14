@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Prison of the Conception Convent in
-                            Puebla,</hi></placeName>
-                    <date calendar="gregorian" when="1866-01-13"><hi rendition="#italic"
-                            >January</hi> 13, 1866.</date>
+                    <placeName>Prison of the Conception Convent in Puebla</placeName>
+                    <date calendar="gregorian" when="1866-01-13">January 13, 1866.</date>
                     <date notAfter="1866-01-13T23:59:59-05:00" notBefore="1866-01-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Prison of the Conception Convent in
-                                Puebla,</hi></placeName>
+                                Puebla</hi></placeName>,
                         <date calendar="gregorian" when="1866-01-13"><hi rendition="#italic"
                                 >January</hi> 13, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Much Esteemed Friend:</hi> I will proceed to

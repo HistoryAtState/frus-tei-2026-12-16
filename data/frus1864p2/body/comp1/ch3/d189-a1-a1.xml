@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Collector’s Office, Custom House,</hi>
-                        <hi rendition="#italic">New York,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1863-08-11"><hi rendition="#italic">August</hi>
-                        11, 1863.</date>
+                    <placeName>Collector’s Office, Custom House, New York</placeName>
+                    <date calendar="gregorian" when="1863-08-11">August 11, 1863.</date>
                     <date notAfter="1863-08-11T23:59:59-05:00" notBefore="1863-08-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,8 +54,8 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Collector’s Office, Custom
                                 House,</hi>
-                            <hi rendition="#italic">New York,</hi>
-                        </placeName>
+                            <hi rendition="#italic">New York</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1863-08-11"><hi rendition="#italic"
                                 >August</hi> 11, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I am in receipt of your letter of the 8th

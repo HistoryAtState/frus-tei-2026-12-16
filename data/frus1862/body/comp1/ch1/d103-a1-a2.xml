@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">London,</hi></placeName>
-                    <date calendar="gregorian" when="1862-07-15"><hi rendition="#italic">July</hi>
-                        15, 1862.</date>
+                    <placeName>Legation of the United States, London</placeName>
+                    <date calendar="gregorian" when="1862-07-15">July 15, 1862.</date>
                     <date notAfter="1862-07-15T23:59:59-05:00" notBefore="1862-07-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">London,</hi></placeName>
+                            <hi rendition="#italic">London</hi></placeName>,
                         <date calendar="gregorian" when="1862-07-15"><hi rendition="#italic"
                                 >July</hi> 15, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord</hi>: I pray your lordship’s pardon if, by

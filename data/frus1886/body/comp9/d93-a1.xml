@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Ecuador,<lb/>Government of
-                            the Province of Guayas</hi>,<lb/><hi rendition="#italic"
-                        >Guayaquil</hi></placeName>
-                    <date calendar="gregorian" when="1885-01-20"><hi rendition="#italic"
-                            >January</hi> 20, 1885</date>
+                    <placeName>Republic of Ecuador, Government of the Province of Guayas,
+                        Guayaquil</placeName>
+                    <date calendar="gregorian" when="1885-01-20">January 20, 1885</date>
                     <date notAfter="1885-01-20T23:59:59-05:00" notBefore="1885-01-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName type="venue">U. S. S. “<hi rendition="#small-caps"
-                        >Potomac</hi>,”</placeName>
-                    <date calendar="gregorian" when="1937-12-02T00:00:00">December 2 [<hi
-                            rendition="#italic">1?</hi>], 1937—midnight</date>
+                    <placeName type="venue">U. S. S. “Potomac,”</placeName>
+                    <date calendar="gregorian" when="1937-12-02T00:00:00">December 2 [1?],
+                        1937—midnight</date>
                     <date notAfter="1937-12-02T00:00:00-05:00" notBefore="1937-12-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

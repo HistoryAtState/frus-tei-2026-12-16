@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">State of Connecticut,<lb/>Office of the
-                            Insurance Commissioner</hi>,<lb/><hi rendition="#italic"
-                        >Hartford</hi></placeName>
-                    <date calendar="gregorian" when="1895-12-23"><hi rendition="#italic">December
-                            23, 1895</hi></date>
+                    <placeName>State of Connecticut, Office of the Insurance Commissioner,
+                        Hartford</placeName>
+                    <date calendar="gregorian" when="1895-12-23">December 23, 1895</date>
                     <date notAfter="1895-12-23T23:59:59-05:00" notBefore="1895-12-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Acting Assistant; Provost
-                            Marshal General,</hi>
-                        <hi rendition="#italic">Boston,</hi></placeName>
-                    <date calendar="gregorian" when="1864-10-15"><hi rendition="#italic"
-                            >October</hi> 15, 1864.</date>
+                    <placeName>Office of the Acting Assistant; Provost Marshal General,
+                        Boston</placeName>
+                    <date calendar="gregorian" when="1864-10-15">October 15, 1864.</date>
                     <date notAfter="1864-10-15T23:59:59-05:00" notBefore="1864-10-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Office of the Acting Assistant;
                                 Provost Marshal General,</hi>
-                            <hi rendition="#italic">Boston,</hi></placeName>
+                            <hi rendition="#italic">Boston</hi></placeName>,
                         <date calendar="gregorian" when="1864-10-15"><hi rendition="#italic"
                                 >October</hi> 15, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">General</hi>: I have the honor to enclose a copy of

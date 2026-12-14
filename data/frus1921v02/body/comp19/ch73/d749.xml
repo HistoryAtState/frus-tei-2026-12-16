@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi></placeName>
+                    <placeName>Washington</placeName>
                     <date ana="#date_apparent-typo-based-on-document-content" calendar="gregorian"
-                        when="1921-04-05T17:00:00-05:00"><hi rendition="#italic">April 5, 1291—5
-                            p.m.</hi></date>
+                        when="1921-04-05T17:00:00-05:00">April 5, 1291—5 p.m.</date>
                     <date notAfter="1921-04-05T17:00:00-05:00" notBefore="1921-04-05T17:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

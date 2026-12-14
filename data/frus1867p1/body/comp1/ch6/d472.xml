@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1867-11-04"><hi rendition="#italic"
-                            >November</hi> 4, 1867,</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1867-11-04">November 4, 1867</date>
                     <date notAfter="1867-11-04T23:59:59-05:00" notBefore="1867-11-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                         <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
                                 rendition="#italic">Washington</hi></placeName>, <date
                             calendar="gregorian" when="1867-11-04"><hi rendition="#italic"
-                                >November</hi> 4, 1867,</date></dateline>
+                                >November</hi> 4, 1867</date>,</dateline>
                 </opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I transmit a copy of a letter of the 31st
                     ultimo, addressed to the department by Messrs. Thompson and Hunter, and of the

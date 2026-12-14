@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Canadian Government S. S.
-                            Lansdowne</hi>,<lb/><hi rendition="#italic">Digby, Nova
-                        Scotia</hi></placeName>
-                    <date calendar="gregorian" when="1886-05-11"><hi rendition="#italic">May</hi>
-                        11, 1886</date>
+                    <placeName>Canadian Government S. S. Lansdowne, Digby, Nova Scotia</placeName>
+                    <date calendar="gregorian" when="1886-05-11">May 11, 1886</date>
                     <date notAfter="1886-05-11T23:59:59-05:00" notBefore="1886-05-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

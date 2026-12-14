@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">Bangkok</hi></placeName>
-                    <date calendar="gregorian" when="1893-08-23"><hi rendition="#italic">August 23,
-                            1893</hi></date>
+                    <placeName>Legation of the United States, Bangkok</placeName>
+                    <date calendar="gregorian" when="1893-08-23">August 23, 1893</date>
                     <date notAfter="1893-08-23T23:59:59-05:00" notBefore="1893-08-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

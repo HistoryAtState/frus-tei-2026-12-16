@@ -33,10 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Belgian Legation</hi>,<lb/><hi
-                            rendition="#italic">Guatemala</hi></placeName>
-                    <date calendar="gregorian" when="1901-12-17"><hi rendition="#italic">December
-                            17, 1901</hi></date>
+                    <placeName>Belgian Legation, Guatemala</placeName>
+                    <date calendar="gregorian" when="1901-12-17">December 17, 1901</date>
                     <date notAfter="1901-12-17T23:59:59-05:00" notBefore="1901-12-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

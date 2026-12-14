@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Attorney–General’s Office</hi>,<lb/><hi
-                            rendition="#italic">Attorney–General’s Office</hi></placeName>
-                    <date calendar="gregorian" when="1894-03-13"><hi rendition="#italic">March 13,
-                            1894</hi></date>
+                    <placeName>Attorney–General’s Office, Attorney–General’s Office</placeName>
+                    <date calendar="gregorian" when="1894-03-13">March 13, 1894</date>
                     <date notAfter="1894-03-13T23:59:59-05:00" notBefore="1894-03-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

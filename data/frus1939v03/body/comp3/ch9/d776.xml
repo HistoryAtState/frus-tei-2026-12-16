@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Amoy</hi></placeName>
+                    <placeName>Amoy</placeName>
                     <date calendar="gregorian" when="1939-06-28T18:00:00+08:00">June 28, 1939—6
                         p.m.</date>
                     <date notAfter="1939-06-28T05:00:00-05:00" notBefore="1939-06-28T05:00:00-05:00"

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Peking,</hi></placeName>
-                    <date calendar="gregorian" when="1870-12-15"><hi rendition="#italic"
-                            >December</hi> 15, 1870.</date>
+                    <placeName>Legation of the United States, Peking</placeName>
+                    <date calendar="gregorian" when="1870-12-15">December 15, 1870.</date>
                     <date notAfter="1870-12-15T23:59:59-05:00" notBefore="1870-12-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 43.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Peking,</hi></placeName>
+                                <hi rendition="#italic">Peking</hi></placeName>,
                         <date calendar="gregorian" when="1870-12-15"><hi rendition="#italic"
                                 >December</hi> 15, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to inform you that a

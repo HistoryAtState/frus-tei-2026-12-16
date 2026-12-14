@@ -31,12 +31,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Washington</hi></placeName>
+                    <placeName>Washington</placeName>
                     <date calendar="gregorian" from="1957-10-04T10:30:00-04:00"
-                        to="1957-10-04T16:15:00-04:00"><hi rendition="#italic">October 4, 1957</hi>,
-                            <hi rendition="#italic">10:30 a.m.–12:45 p.m.</hi>
-                        <hi rendition="#italic">and</hi>
-                        <hi rendition="#italic">2:15–4:15 p.m</hi>.</date>
+                        to="1957-10-04T16:15:00-04:00">October 4, 1957, 10:30 a.m.–12:45 p.m. and
+                        2:15–4:15 p.m.</date>
                     <date notAfter="1957-10-04T15:15:00-05:00" notBefore="1957-10-04T09:30:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

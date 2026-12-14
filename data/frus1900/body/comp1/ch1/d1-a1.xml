@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Argentine Republic, Minister of Foreign
-                            Relations and Worship</hi>,<lb/><hi rendition="#italic">Buenos
-                            Ayres</hi></placeName>
-                    <date calendar="gregorian" when="1900-01-27"><hi rendition="#italic">January 27,
-                            1900</hi></date>
+                    <placeName>Argentine Republic, Minister of Foreign Relations and Worship, Buenos
+                        Ayres</placeName>
+                    <date calendar="gregorian" when="1900-01-27">January 27, 1900</date>
                     <date notAfter="1900-01-27T23:59:59-05:00" notBefore="1900-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

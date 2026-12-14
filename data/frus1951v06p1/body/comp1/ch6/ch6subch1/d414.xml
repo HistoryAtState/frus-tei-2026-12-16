@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Djakarta</hi></placeName>
+                    <placeName>Djakarta</placeName>
                     <date ana="#date_apparent-typo-based-on-sibling-dates" calendar="gregorian"
                         when="1951-09-25">September 25, 1950</date>
                     <date notAfter="1951-09-25T23:59:59-05:00" notBefore="1951-09-25T00:00:00-05:00"

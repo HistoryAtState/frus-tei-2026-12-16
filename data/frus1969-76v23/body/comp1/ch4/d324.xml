@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Cairo,</placeName>
+                    <placeName>Cairo</placeName>
                     <date calendar="gregorian" when="1972-12-22T13:05:00+00:00">December 22, 1972,
                         1305Z</date>
                     <date notAfter="1972-12-22T08:05:00-05:00" notBefore="1972-12-22T08:05:00-05:00"
@@ -69,7 +69,7 @@
 
                 <head>324. Telegram From the Interests Section in Egypt to the Department of
                         State<anchor n="1" xml:id="d324-f1"/></head>
-                <opener><dateline rendition="#float-right"><placeName>Cairo,</placeName>
+                <opener><dateline rendition="#float-right"><placeName>Cairo</placeName>,
                         <date calendar="gregorian" when="1972-12-22T13:05:00+00:00">December 22,
                             1972, 1305Z</date>.</dateline></opener>
                 <p>3435. Subject: Egyptian View of Peace Issue.</p>

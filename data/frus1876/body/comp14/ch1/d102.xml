@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British and North American Royal Mail
-                            Steam-Packet Company</hi>,<lb/><hi rendition="#italic">Office</hi> 8 <hi
-                            rendition="#italic">Water Street, Liverpool</hi></placeName>
-                    <date calendar="gregorian" when="1875-02-24"><hi rendition="#italic"
-                            >February</hi> 24, 1875</date>
+                    <placeName>British and North American Royal Mail Steam-Packet Company, Office 8
+                        Water Street, Liverpool</placeName>
+                    <date calendar="gregorian" when="1875-02-24">February 24, 1875</date>
                     <date notAfter="1875-02-24T23:59:59-05:00" notBefore="1875-02-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

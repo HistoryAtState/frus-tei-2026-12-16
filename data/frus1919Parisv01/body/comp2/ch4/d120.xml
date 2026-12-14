@@ -30,9 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">U. S. S. “George Washington,”</hi>
-                    </placeName>
+                    <placeName>U. S. S. “George Washington,”</placeName>
                     <date calendar="gregorian" when="1918-12-10">10 December, 1918</date>
                     <date notAfter="1918-12-10T23:59:59-05:00" notBefore="1918-12-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

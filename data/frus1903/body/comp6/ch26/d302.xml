@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Colon</hi></placeName>
-                    <date calendar="gregorian" when="1903-11-06T09:15:00-05:19"><hi
-                            rendition="#italic">November 6, 1903, 9.15 a.m.</hi></date>
+                    <placeName>Colon</placeName>
+                    <date calendar="gregorian" when="1903-11-06T09:15:00-05:19">November 6, 1903,
+                        9.15 a.m.</date>
                     <date notAfter="1903-11-06T09:34:00-05:00" notBefore="1903-11-06T09:34:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

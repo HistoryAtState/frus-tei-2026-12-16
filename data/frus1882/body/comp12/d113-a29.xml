@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Limerick County Jail</hi>,<lb/><hi
-                            rendition="#italic">Friday</hi></placeName>
-                    <date calendar="gregorian" when="1881-10-28"><hi rendition="#italic"
-                            >October</hi> 28, 1881</date>
+                    <placeName>Limerick County Jail, Friday</placeName>
+                    <date calendar="gregorian" when="1881-10-28">October 28, 1881</date>
                     <date notAfter="1881-10-28T23:59:59-05:00" notBefore="1881-10-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

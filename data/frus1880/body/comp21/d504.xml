@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the U. S. of
-                            America</hi>,<lb/><hi rendition="#italic">Tangier</hi></placeName>
-                    <date calendar="gregorian" when="1879-12-07"><hi rendition="#italic"
-                            >December</hi> 7, 1879</date>
+                    <placeName>Consulate of the U. S. of America, Tangier</placeName>
+                    <date calendar="gregorian" when="1879-12-07">December 7, 1879</date>
                     <date notAfter="1879-12-07T23:59:59-05:00" notBefore="1879-12-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                            rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1871-06-26"><hi rendition="#italic">June</hi>
-                        26, 1871.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1871-06-26">June 26, 1871.</date>
                     <date notAfter="1871-06-26T23:59:59-05:00" notBefore="1871-06-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                                rendition="#italic">Washington,</hi></placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1871-06-26"><hi rendition="#italic"
                                 >June</hi> 26, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

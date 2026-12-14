@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs,<lb/>Consular
-                            and Commercial Bureau</hi>,<lb/><hi rendition="#italic">The
-                        Hague</hi></placeName>
-                    <date calendar="gregorian" when="1904-01-27"><hi rendition="#italic">January 27,
-                            1904</hi></date>
+                    <placeName>Ministry of Foreign Affairs, Consular and Commercial Bureau, The
+                        Hague</placeName>
+                    <date calendar="gregorian" when="1904-01-27">January 27, 1904</date>
                     <date notAfter="1904-01-27T23:59:59-05:00" notBefore="1904-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

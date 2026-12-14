@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Lisbon</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-11-04"><hi rendition="#italic"
-                            >November</hi> 4, 1862.</date>
+                    <placeName>Legation of the United States, Lisbon</placeName>
+                    <date calendar="gregorian" when="1862-11-04">November 4, 1862.</date>
                     <date notAfter="1862-11-04T23:59:59-05:00" notBefore="1862-11-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Lisbon</hi>,</placeName>
+                                <hi rendition="#italic">Lisbon</hi></placeName>,
                         <date calendar="gregorian" when="1862-11-04"><hi rendition="#italic"
                                 >November</hi> 4, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> It is known, from various sources of

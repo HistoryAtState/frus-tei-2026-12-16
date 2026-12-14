@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Admiralty,</hi></placeName>
-                    <date calendar="gregorian" when="1863-09-26"><hi rendition="#italic"
-                            >September</hi> 26, 1863.</date>
+                    <placeName>Admiralty</placeName>
+                    <date calendar="gregorian" when="1863-09-26">September 26, 1863.</date>
                     <date notAfter="1863-09-26T23:59:59-05:00" notBefore="1863-09-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>The Secretary to the Admiralty to Mr. Hammond.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Admiralty,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Admiralty</hi></placeName>,
                         <date calendar="gregorian" when="1863-09-26"><hi rendition="#italic"
                                 >September</hi> 26, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I am commanded by my lords commissioners of

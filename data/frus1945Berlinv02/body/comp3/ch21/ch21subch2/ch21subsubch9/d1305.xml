@@ -33,8 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1945-07-18">18 July 1945;</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1945-07-18">18 July 1945</date>
                     <date notAfter="1945-07-18T23:59:59-05:00" notBefore="1945-07-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -101,7 +101,7 @@
                     <seg rendition="#float-left"><hi rendition="#small-caps">top secret</hi></seg>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >Washington</hi></placeName>, <date calendar="gregorian"
-                            when="1945-07-18">18 July 1945;</date></dateline>
+                            when="1945-07-18">18 July 1945</date>;</dateline>
                 </opener>
                 <p rendition="#center"><hi rendition="#small-caps">Memorandum for the Secretary of
                         War</hi></p>

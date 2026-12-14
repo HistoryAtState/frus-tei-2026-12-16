@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Fort Brown,
-                        Texas,</hi></placeName>
-                    <date calendar="gregorian" when="1871-08-02"><hi rendition="#italic">August</hi>
-                        2, 1871.</date>
+                    <placeName>Headquarters Fort Brown, Texas</placeName>
+                    <date calendar="gregorian" when="1871-08-02">August 2, 1871.</date>
                     <date notAfter="1871-08-02T23:59:59-05:00" notBefore="1871-08-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Fort Brown,
-                            Texas,</hi></placeName>
+                            Texas</hi></placeName>,
                         <date calendar="gregorian" when="1871-08-02"><hi rendition="#italic"
                                 >August</hi> 2, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I feel it my duty to communicate to you

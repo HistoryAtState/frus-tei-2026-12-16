@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States of Colombia, Department of
-                            Foreign Relations</hi>,<lb/><hi rendition="#italic"
-                        >Carthagena</hi></placeName>
-                    <date calendar="gregorian" when="1880-10-11"><hi rendition="#italic"
-                            >October</hi> 11, 1880</date>
+                    <placeName>United States of Colombia, Department of Foreign Relations,
+                        Carthagena</placeName>
+                    <date calendar="gregorian" when="1880-10-11">October 11, 1880</date>
                     <date notAfter="1880-10-11T23:59:59-05:00" notBefore="1880-10-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

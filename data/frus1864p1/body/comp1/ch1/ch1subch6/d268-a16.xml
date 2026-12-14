@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">“Dacotah,” Halifax,</hi></placeName>
-                    <date calendar="gregorian" when="1863-12-18"><hi rendition="#italic"
-                            >December</hi> 18, 1863.</date>
+                    <placeName>“Dacotah,” Halifax</placeName>
+                    <date calendar="gregorian" when="1863-12-18">December 18, 1863.</date>
                     <date notAfter="1863-12-18T23:59:59-05:00" notBefore="1863-12-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Commander Clarey, U. S. N., to the provincial secretary.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">“Dacotah,” Halifax,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">“Dacotah,” Halifax</hi></placeName>,
                         <date calendar="gregorian" when="1863-12-18"><hi rendition="#italic"
                                 >December</hi> 18, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Upon closing my reply to your first

@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Athens</hi></placeName>
+                    <placeName>Athens</placeName>
                     <date calendar="gregorian" when="1947-02-22T22:00:00+02:00">February 22, 1947—10
                         p. m.</date>
                     <date notAfter="1947-02-22T15:00:00-05:00" notBefore="1947-02-22T15:00:00-05:00"

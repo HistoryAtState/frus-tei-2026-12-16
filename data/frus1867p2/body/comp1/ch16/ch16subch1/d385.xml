@@ -29,13 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Mexican Legation to the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Washington,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-05-29"><hi rendition="#italic">May</hi>
-                        29, 1867</date>
+                    <placeName>Mexican Legation to the United States of America,
+                        Washington</placeName>
+                    <date calendar="gregorian" when="1867-05-29">May 29, 1867</date>
                     <date notAfter="1867-05-29T23:59:59-05:00" notBefore="1867-05-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -60,8 +56,8 @@
                         <placeName>
                             <hi rendition="#small-caps">Mexican Legation to the United States of
                                 America,</hi>
-                            <hi rendition="#italic">Washington,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Washington</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-05-29"><hi rendition="#italic"
                                 >May</hi> 29, 1867</date>.</dateline>
                 </opener>

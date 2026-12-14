@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Department of State,
-                        Washington</hi></placeName>
+                    <placeName>Department of State, Washington</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date" when="1958-06-24"
                             ><hi rendition="#italic">June 24, 1958</hi></date>
                     <date notAfter="1958-06-24T23:59:59-05:00" notBefore="1958-06-24T00:00:00-05:00"

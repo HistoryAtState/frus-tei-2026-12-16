@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">National Palace,</hi></placeName>
-                    <date calendar="gregorian" when="1866-05-22"><hi rendition="#italic">May</hi>
-                        22, 1866</date>
+                    <placeName>National Palace</placeName>
+                    <date calendar="gregorian" when="1866-05-22">May 22, 1866</date>
                     <date notAfter="1866-05-22T23:59:59-05:00" notBefore="1866-05-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Volio to Mr. Riotte.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">National Palace,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">National Palace</hi></placeName>,
                         <date calendar="gregorian" when="1866-05-22"><hi rendition="#italic"
                                 >May</hi> 22, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The Central American Transit Company of

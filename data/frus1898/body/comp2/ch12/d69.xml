@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Commonwealth of
-                            Pennsylvania</hi>,<lb/><hi rendition="#italic"
-                        >Harrisburg</hi></placeName>
-                    <date calendar="gregorian" when="1898-01-27"><hi rendition="#italic">January 27,
-                            1898</hi></date>
+                    <placeName>Commonwealth of Pennsylvania, Harrisburg</placeName>
+                    <date calendar="gregorian" when="1898-01-27">January 27, 1898</date>
                     <date notAfter="1898-01-27T23:59:59-05:00" notBefore="1898-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

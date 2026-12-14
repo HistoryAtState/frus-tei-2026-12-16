@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Rome,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-14"><hi rendition="#italic">July</hi>
-                        14, 1866</date>
+                    <placeName>Legation of the United States, Rome</placeName>
+                    <date calendar="gregorian" when="1866-07-14">July 14, 1866</date>
                     <date notAfter="1866-07-14T23:59:59-05:00" notBefore="1866-07-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#float-left">No. 59.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Rome,</hi></placeName>
+                            <hi rendition="#italic">Rome</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-14"><hi rendition="#italic"
                                 >July</hi> 14, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> * * * * * In compliance with instructions

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Downing Street,</hi></placeName>
-                    <date calendar="gregorian" when="1799-10-21"><hi rendition="#italic"
-                            >October</hi> 21, 1799.</date>
+                    <placeName>Downing Street</placeName>
+                    <date calendar="gregorian" when="1799-10-21">October 21, 1799.</date>
                     <date notAfter="1799-10-21T23:59:59-05:00" notBefore="1799-10-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 14.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Downing Street,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Downing Street</hi></placeName>,
                         <date calendar="gregorian" when="1799-10-21"><hi rendition="#italic"
                                 >October</hi> 21, 1799.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I send you enclosed the copy of a letter

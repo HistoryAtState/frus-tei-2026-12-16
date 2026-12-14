@@ -89,7 +89,7 @@
                     <signed>MARIANO ESCOBEDO.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Headquarters at Purisima,</hi></placeName>
+                                >Headquarters at Purisima</hi></placeName>,
                         <date calendar="gregorian" when="1867-05-15"><hi rendition="#italic"
                                 >May</hi> 15, 1867</date>.</dateline>
                 </closer>

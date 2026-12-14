@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1862-06-07"><hi rendition="#italic">June</hi>
-                        7, 1862.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1862-06-07">June 7, 1862.</date>
                     <date notAfter="1862-06-07T23:59:59-05:00" notBefore="1862-06-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 49.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1862-06-07"><hi rendition="#italic"
                                 >June</hi> 7, 1862.</date></dateline></opener>
                 <p>Your despatch of May <hi rendition="#italic">5</hi> (No. 23) has been received.

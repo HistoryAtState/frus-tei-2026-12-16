@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign
-                            Affairs</hi>,<lb/><hi rendition="#italic">Tokyo</hi></placeName>
-                    <date calendar="japanese-nengō gregorian" when="1899-12-26"><hi
-                            rendition="#italic">the 26th day, the 12th month of the 32d year of
-                            Meiji</hi>,<lb/>(<hi rendition="#italic">December 26, 1899</hi>)</date>
+                    <placeName>Department of Foreign Affairs, Tokyo</placeName>
+                    <date calendar="japanese-nengō gregorian" when="1899-12-26">the 26th day, the
+                        12th month of the 32d year of Meiji, (December 26, 1899)</date>
                     <date notAfter="1899-12-26T23:59:59-05:00" notBefore="1899-12-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

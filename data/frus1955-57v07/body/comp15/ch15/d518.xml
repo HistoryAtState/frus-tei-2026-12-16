@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Washington</hi></placeName>
+                    <placeName>Washington</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date" when="1955-06-13"
                             ><hi rendition="#italic">June 13, 1955</hi></date>
                     <date notAfter="1955-06-13T23:59:59-05:00" notBefore="1955-06-13T00:00:00-05:00"

@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">Port au Prince
-                        Hayti</hi></placeName>
-                    <date calendar="gregorian" when="1887-11-12"><hi rendition="#italic"
-                            >November</hi> 12, 1887</date>
+                    <placeName>Legation of the United States, Port au Prince Hayti</placeName>
+                    <date calendar="gregorian" when="1887-11-12">November 12, 1887</date>
                     <date notAfter="1887-11-12T23:59:59-05:00" notBefore="1887-11-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -30,9 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>11 <hi rendition="#small-caps">St. Helen’s Place,</hi></placeName>
-                    <date calendar="gregorian" when="1864-02-08"><hi rendition="#italic">London,
-                            February</hi> 8, 1864.</date>
+                    <placeName>11 St. Helen’s Place</placeName>
+                    <date calendar="gregorian" when="1864-02-08">London, February 8, 1864.</date>
                     <date notAfter="1864-02-08T23:59:59-05:00" notBefore="1864-02-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>11 <hi rendition="#small-caps">St. Helen’s
-                            Place,</hi></placeName>
+                            Place</hi></placeName>,
                         <date calendar="gregorian" when="1864-02-08"><hi rendition="#italic">London,
                                 February</hi> 8, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord:</hi> Referring to our letter of 29th

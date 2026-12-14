@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Fort Sullivan</hi>, <hi
-                            rendition="#italic">Eastport, Maine</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-11-28"><hi rendition="#italic"
-                            >November</hi> 28, 1864,</date>
+                    <placeName>Fort Sullivan, Eastport, Maine</placeName>
+                    <date calendar="gregorian" when="1864-11-28">November 28, 1864</date>
                     <date notAfter="1864-11-28T23:59:59-05:00" notBefore="1864-11-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,9 +53,9 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Fort Sullivan</hi>, <hi
-                                rendition="#italic">Eastport, Maine</hi>,</placeName>
+                                rendition="#italic">Eastport, Maine</hi></placeName>,
                         <date calendar="gregorian" when="1864-11-28"><hi rendition="#italic"
-                                >November</hi> 28, 1864,</date></dateline></opener>
+                                >November</hi> 28, 1864</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to make the following
                     report: On the 11th day of August, 1864, while practicing the battery on Treat’s
                     island, so called, near Eastport, Maine, one gun was brought to bear upon a

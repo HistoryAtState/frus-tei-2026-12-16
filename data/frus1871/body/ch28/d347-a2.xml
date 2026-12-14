@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of State</hi>, <hi
-                            rendition="#italic">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1870-09-15"><hi rendition="#italic"
-                            >September</hi> 15, 1870.</date>
+                    <placeName>Ministry of State, Madrid</placeName>
+                    <date calendar="gregorian" when="1870-09-15">September 15, 1870.</date>
                     <date notAfter="1870-09-15T23:59:59-05:00" notBefore="1870-09-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Ministry of State</hi>, <hi
-                                rendition="#italic">Madrid,</hi></placeName>
+                                rendition="#italic">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1870-09-15"><hi rendition="#italic"
                                 >September</hi> 15, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to make known to you that,

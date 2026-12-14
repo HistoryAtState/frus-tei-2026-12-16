@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate General</hi>, <hi
-                            rendition="#italic">Shanghai</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-07-13"><hi rendition="#italic">July</hi>
-                        13, 1868.</date>
+                    <placeName>United States Consulate General, Shanghai</placeName>
+                    <date calendar="gregorian" when="1868-07-13">July 13, 1868.</date>
                     <date notAfter="1868-07-13T23:59:59-05:00" notBefore="1868-07-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate General</hi>,
-                                <hi rendition="#italic">Shanghai</hi>,</placeName>
+                                <hi rendition="#italic">Shanghai</hi></placeName>,
                         <date calendar="gregorian" when="1868-07-13"><hi rendition="#italic"
                                 >July</hi> 13, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I inclose the supreme court and consular

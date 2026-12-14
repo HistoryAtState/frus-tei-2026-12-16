@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">On board of Flag-ship Colorado</hi>, <hi
-                            rendition="#italic">Harbor of Nagasaki</hi></placeName>
-                    <date calendar="gregorian" when="1871-05-13"><hi rendition="#italic">May</hi>
-                        13, 1871</date>
+                    <placeName>On board of Flag-ship Colorado, Harbor of Nagasaki</placeName>
+                    <date calendar="gregorian" when="1871-05-13">May 13, 1871</date>
                     <date notAfter="1871-05-13T23:59:59-05:00" notBefore="1871-05-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

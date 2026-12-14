@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Apia, Samoa</hi></placeName>
-                    <date calendar="gregorian" when="1899-07-13"><hi rendition="#italic">July 13,
-                            1899</hi></date>
+                    <placeName>Apia, Samoa</placeName>
+                    <date calendar="gregorian" when="1899-07-13">July 13, 1899</date>
                     <date notAfter="1899-07-13T23:59:59-05:00" notBefore="1899-07-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

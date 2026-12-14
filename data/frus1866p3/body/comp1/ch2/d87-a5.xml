@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>“<hi rendition="#small-caps">Corps of Mexico, Cabinet of the
-                            Marshal-in-Chief,</hi>” <hi rendition="#italic">Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1866-04-22"><hi rendition="#italic">April</hi>
-                        22, 1866.</date>
+                    <placeName>“Corps of Mexico, Cabinet of the Marshal-in-Chief,”
+                        Mexico</placeName>
+                    <date calendar="gregorian" when="1866-04-22">April 22, 1866.</date>
                     <date notAfter="1866-04-22T23:59:59-05:00" notBefore="1866-04-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName>“<hi rendition="#small-caps">Corps of Mexico, Cabinet of the
                                 Marshal-in-Chief,</hi>” <hi rendition="#italic"
-                            >Mexico,</hi></placeName>
+                            >Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1866-04-22"><hi rendition="#italic"
                                 >April</hi> 22, 1866.</date></dateline></opener>
                 <p>“To Commander <hi rendition="#small-caps">Seigland,</hi></p>

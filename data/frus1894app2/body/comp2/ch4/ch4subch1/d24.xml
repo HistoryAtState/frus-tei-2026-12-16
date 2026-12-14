@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">London</hi></placeName>
-                    <date calendar="gregorian" when="1842-07-01"><hi rendition="#italic">July 1,
-                            1842</hi></date>
+                    <placeName>Legation of the United States, London</placeName>
+                    <date calendar="gregorian" when="1842-07-01">July 1, 1842</date>
                     <date notAfter="1842-07-01T23:59:59-05:00" notBefore="1842-07-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

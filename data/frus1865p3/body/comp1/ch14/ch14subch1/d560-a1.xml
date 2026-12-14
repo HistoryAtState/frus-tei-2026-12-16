@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign Relations And of
-                            Government, National Palace at Chihuahua,</hi></placeName>
-                    <date calendar="gregorian" when="1865-03-23"><hi rendition="#italic">March</hi>
-                        23, 1865.</date>
+                    <placeName>Department of Foreign Relations And of Government, National Palace at
+                        Chihuahua</placeName>
+                    <date calendar="gregorian" when="1865-03-23">March 23, 1865.</date>
                     <date notAfter="1865-03-23T23:59:59-05:00" notBefore="1865-03-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Foreign Relations And
-                                of Government, National Palace at Chihuahua,</hi></placeName>
+                                of Government, National Palace at Chihuahua</hi></placeName>,
                         <date calendar="gregorian" when="1865-03-23"><hi rendition="#italic"
                                 >March</hi> 23, 1865.</date></dateline></opener>
                 <p>In the copy annexed to your note No. 31, of February 6 of this year, the citizen

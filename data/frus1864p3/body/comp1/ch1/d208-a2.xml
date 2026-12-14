@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of the Marine and
-                            Colonies,</hi>
-                        <hi rendition="#italic">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1864-09-17"><hi rendition="#italic"
-                            >September</hi> 17, 1864.</date>
+                    <placeName>Department of the Marine and Colonies, Paris</placeName>
+                    <date calendar="gregorian" when="1864-09-17">September 17, 1864.</date>
                     <date notAfter="1864-09-17T23:59:59-05:00" notBefore="1864-09-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of the Marine and
                                 Colonies,</hi>
-                            <hi rendition="#italic">Paris,</hi></placeName>
+                            <hi rendition="#italic">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1864-09-17"><hi rendition="#italic"
                                 >September</hi> 17, 1864.</date></dateline></opener>
                 <p>M. <hi rendition="#small-caps">Le Ministre and dear Colleague</hi>: You did me

@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America</hi>, <hi rendition="#italic">Minatitlan,</hi></placeName>
-                    <date calendar="gregorian" when="1871-01-11"><hi rendition="#italic"
-                            >January</hi> 11, 1871.</date>
+                    <placeName>Consulate of the United States of America, Minatitlan</placeName>
+                    <date calendar="gregorian" when="1871-01-11">January 11, 1871.</date>
                     <date notAfter="1871-01-11T23:59:59-05:00" notBefore="1871-01-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
-                                America</hi>, <hi rendition="#italic">Minatitlan,</hi></placeName>
+                                America</hi>, <hi rendition="#italic">Minatitlan</hi></placeName>,
                         <date calendar="gregorian" when="1871-01-11"><hi rendition="#italic"
                                 >January</hi> 11, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to inform you that Colonel

@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Military Division of the
-                            Gulf</hi>, <hi rendition="#italic">New Orleans, La.,</hi></placeName>
-                    <date calendar="gregorian" when="1866-01-15"><hi rendition="#italic"
-                            >January</hi> 15, 1866.</date>
+                    <placeName>Headquarters Military Division of the Gulf, New Orleans,
+                        La.</placeName>
+                    <date calendar="gregorian" when="1866-01-15">January 15, 1866.</date>
                     <date notAfter="1866-01-15T23:59:59-05:00" notBefore="1866-01-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Military Division of the
                                 Gulf</hi>, <hi rendition="#italic">New Orleans,
-                            La.,</hi></placeName>
+                            La.</hi></placeName>,
                         <date calendar="gregorian" when="1866-01-15"><hi rendition="#italic"
                                 >January</hi> 15, 1866.</date></dateline></opener>
                 <p>Respectfully returned to the Secretary of War with accompanying report of a

@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New Dehli</hi></placeName>
+                    <placeName>New Dehli</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date"
                         when="1953-05-21T11:30:00+05:30">May 21, 1953—11:30 a.m.</date>
                     <date notAfter="1953-05-21T01:00:00-05:00" notBefore="1953-05-21T01:00:00-05:00"

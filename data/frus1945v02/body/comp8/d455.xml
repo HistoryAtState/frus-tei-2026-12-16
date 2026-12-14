@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Mexico City</hi></placeName>
+                    <placeName>Mexico City</placeName>
                     <date calendar="gregorian" when="1945-03-08T10:00:00-06:00">March 8, 1945—10
                         a.m.</date>
                     <date notAfter="1945-03-08T11:00:00-05:00" notBefore="1945-03-08T11:00:00-05:00"

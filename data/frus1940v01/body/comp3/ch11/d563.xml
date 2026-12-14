@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Bucharest</hi></placeName>
+                    <placeName>Bucharest</placeName>
                     <date calendar="gregorian" when="1940-11-27T18:00:00+02:00">November 27, 1940—6
                         p.m.</date>
                     <date notAfter="1940-11-27T11:00:00-05:00" notBefore="1940-11-27T11:00:00-05:00"

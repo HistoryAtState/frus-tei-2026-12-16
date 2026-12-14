@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Yedo</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-05-01"><hi rendition="#italic">May</hi> 1,
-                        1863.</date>
+                    <placeName>Legation of the United States in Japan, Yedo</placeName>
+                    <date calendar="gregorian" when="1863-05-01">May 1, 1863.</date>
                     <date notAfter="1863-05-01T23:59:59-05:00" notBefore="1863-05-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 17.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Yedo</hi>,</placeName>
+                                Japan</hi>, <hi rendition="#italic">Yedo</hi></placeName>,
                         <date calendar="gregorian" when="1863-05-01"><hi rendition="#italic"
                                 >May</hi> 1, 1863.</date></dateline></opener>
                 <p> I have the honor<hi rendition="#small-caps">Sir:</hi> to acknowledge the receipt

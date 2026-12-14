@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation United States of America,</hi>
-                        <hi rendition="#italic">Port-au-Prince,</hi></placeName>
-                    <date calendar="gregorian" when="1868-05-18"><hi rendition="#italic">May</hi>
-                        18, 1868.</date>
+                    <placeName>Legation United States of America, Port-au-Prince</placeName>
+                    <date calendar="gregorian" when="1868-05-18">May 18, 1868.</date>
                     <date notAfter="1868-05-18T23:59:59-05:00" notBefore="1868-05-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation United States of
                                 America,</hi>
-                            <hi rendition="#italic">Port-au-Prince,</hi></placeName>
+                            <hi rendition="#italic">Port-au-Prince</hi></placeName>,
                         <date calendar="gregorian" when="1868-05-18"><hi rendition="#italic"
                                 >May</hi> 18, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> From information which I have received

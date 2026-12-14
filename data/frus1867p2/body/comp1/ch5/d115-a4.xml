@@ -63,7 +63,7 @@
                     <signed>BARTOLOME MITRE.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Headquarters at Curuzu,</hi></placeName>
+                                >Headquarters at Curuzu</hi></placeName>,
                         <date calendar="gregorian" when="1867-09-14"><hi rendition="#italic"
                                 >September</hi> 14, 1867</date>.</dateline>
                 </closer>

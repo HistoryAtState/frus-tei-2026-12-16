@@ -32,8 +32,8 @@
                 <setting>
                     <placeName/>
                     <date ana="#date_undated-inferred-from-document-head" calendar="gregorian"
-                        when="1962-10-31">[<hi rendition="#italic">less than 1 line not
-                            declassified</hi>] October 31, 1962</date>
+                        when="1962-10-31">[less than 1 line not declassified] October 31,
+                        1962</date>
                     <date notAfter="1962-10-31T23:59:59-05:00" notBefore="1962-10-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

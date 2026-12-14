@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            Stages</hi>,<lb/><hi rendition="#italic">Lima</hi></placeName>
-                    <date calendar="gregorian" when="1883-12-23"><hi rendition="#italic"
-                            >December</hi> 23, 1883</date>
+                    <placeName>Legation of the United Stages, Lima</placeName>
+                    <date calendar="gregorian" when="1883-12-23">December 23, 1883</date>
                     <date notAfter="1883-12-23T23:59:59-05:00" notBefore="1883-12-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

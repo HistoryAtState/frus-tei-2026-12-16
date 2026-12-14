@@ -32,8 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Warsaw</hi></placeName>
+                    <placeName>Warsaw</placeName>
                     <date ana="#date_undated-inferred-from-outside-research" calendar="gregorian"
                         notAfter="1919-08-18T17:00:00+01:00" notBefore="1919-08-15T00:00:00+03:00"
                         >undated</date>

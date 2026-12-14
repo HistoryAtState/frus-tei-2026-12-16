@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName type="venue">
-                        <hi rendition="#small-caps">Buckingham Palace</hi></placeName>
+                    <placeName type="venue">Buckingham Palace</placeName>
                     <date calendar="gregorian" when="1940-06-22">22 June, 1940</date>
                     <date notAfter="1940-06-22T23:59:59-05:00" notBefore="1940-06-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

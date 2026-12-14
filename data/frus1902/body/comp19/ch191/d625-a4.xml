@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. S. Machias</hi>,<lb/><hi
-                            rendition="#italic">Cape Haitian</hi></placeName>
-                    <date calendar="gregorian" when="1902-08-06"><hi rendition="#italic">August 6,
-                            1902</hi></date>
+                    <placeName>U. S. S. Machias, Cape Haitian</placeName>
+                    <date calendar="gregorian" when="1902-08-06">August 6, 1902</date>
                     <date notAfter="1902-08-06T23:59:59-05:00" notBefore="1902-08-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

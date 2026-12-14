@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">City of Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1862-08-14"><hi rendition="#italic">August</hi>
-                        14, 1862.</date>
+                    <placeName>City of Mexico</placeName>
+                    <date calendar="gregorian" when="1862-08-14">August 14, 1862.</date>
                     <date notAfter="1862-08-14T23:59:59-05:00" notBefore="1862-08-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>A 1, Despatch No. 32.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">City of Mexico,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">City of Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1862-08-14"><hi rendition="#italic"
                                 >August</hi> 14, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The representatives of the United States of

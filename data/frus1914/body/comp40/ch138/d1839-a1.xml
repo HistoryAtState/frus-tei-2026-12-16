@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Sublime Porte, Ministry for Foreign
-                        Affairs</hi>, <lb/>
-                        <hi rendition="#italic">Constantinople</hi></placeName>
-                    <date calendar="gregorian" when="1914-09-09">
-                        <hi rendition="#italic">September 9, 1914</hi></date>
+                    <placeName>Sublime Porte, Ministry for Foreign Affairs,
+                        Constantinople</placeName>
+                    <date calendar="gregorian" when="1914-09-09">September 9, 1914</date>
                     <date notAfter="1914-09-09T23:59:59-05:00" notBefore="1914-09-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

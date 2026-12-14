@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Asunción</hi></placeName>
+                    <placeName>Asunción</placeName>
                     <date calendar="gregorian" when="1944-04-15T08:45:00-04:00">April 15, 1944—8:45
                         a.m.</date>
                     <date notAfter="1944-04-15T07:45:00-05:00" notBefore="1944-04-15T07:45:00-05:00"

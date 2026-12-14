@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">Ensenada</hi></placeName>
-                    <date calendar="gregorian" when="1915-03-31">
-                        <hi rendition="#italic">March 31, 1915</hi></date>
+                    <placeName>American Consulate, Ensenada</placeName>
+                    <date calendar="gregorian" when="1915-03-31">March 31, 1915</date>
                     <date notAfter="1915-03-31T23:59:59-05:00" notBefore="1915-03-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

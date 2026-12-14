@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Peace
-                            Commission</hi>,<lb/><hi rendition="#italic">Paris</hi></placeName>
+                    <placeName>United States Peace Commission, Paris</placeName>
                     <date ana="#date_imprecise-inferred-from-document-content" calendar="gregorian"
-                        when="1898-10-27T03:00:00+00:09"><hi rendition="#italic">October 27,
-                            1898</hi></date>
+                        when="1898-10-27T03:00:00+00:09">October 27, 1898</date>
                     <date notAfter="1898-10-26T21:51:00-05:00" notBefore="1898-10-26T21:51:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

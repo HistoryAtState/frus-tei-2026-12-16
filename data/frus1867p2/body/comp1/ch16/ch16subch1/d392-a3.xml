@@ -32,12 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Mexican Legation,</hi>
-                        <hi rendition="#italic">Washington,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-06-17"><hi rendition="#italic">June</hi>
-                        17, 1867</date>
+                    <placeName>Mexican Legation, Washington</placeName>
+                    <date calendar="gregorian" when="1867-06-17">June 17, 1867</date>
                     <date notAfter="1867-06-17T23:59:59-05:00" notBefore="1867-06-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,8 +54,8 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">Mexican Legation,</hi>
-                            <hi rendition="#italic">Washington,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Washington</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-06-17"><hi rendition="#italic"
                                 >June</hi> 17, 1867</date>.</dateline>
                 </opener>

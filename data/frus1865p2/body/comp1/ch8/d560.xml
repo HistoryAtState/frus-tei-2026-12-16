@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Shanghai,</hi></placeName>
-                    <date calendar="gregorian" when="1865-04-25"><hi rendition="#italic">April</hi>
-                        25, 1865.</date>
+                    <placeName>Shanghai</placeName>
+                    <date calendar="gregorian" when="1865-04-25">April 25, 1865.</date>
                     <date notAfter="1865-04-25T23:59:59-05:00" notBefore="1865-04-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 107.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Shanghai,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Shanghai</hi></placeName>,
                         <date calendar="gregorian" when="1865-04-25"><hi rendition="#italic"
                                 >April</hi> 25, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to forward to you by the

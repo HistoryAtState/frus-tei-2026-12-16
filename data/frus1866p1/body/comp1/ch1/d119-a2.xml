@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Hartford, Connecticut,</hi></placeName>
-                    <date calendar="gregorian" when="1866-06-11"><hi rendition="#italic">June</hi>
-                        11, 1866.</date>
+                    <placeName>Hartford, Connecticut</placeName>
+                    <date calendar="gregorian" when="1866-06-11">June 11, 1866.</date>
                     <date notAfter="1866-06-11T23:59:59-05:00" notBefore="1866-06-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Hartford,
-                            Connecticut,</hi></placeName>
+                            Connecticut</hi></placeName>,
                         <date calendar="gregorian" when="1866-06-11"><hi rendition="#italic"
                                 >June</hi> 11, 1866.</date></dateline></opener>
                 <p>The undersigned, citizens of the city of Hartford, in the State of Connecticut,

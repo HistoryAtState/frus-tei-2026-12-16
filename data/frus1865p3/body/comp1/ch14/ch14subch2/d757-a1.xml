@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of the Imperial House and of
-                            Foreign Affairs</hi>, <hi rendition="#italic">Vienna</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-05-20"><hi rendition="#italic">May</hi>
-                        20, 1866.</date>
+                    <placeName>Ministry of the Imperial House and of Foreign Affairs,
+                        Vienna</placeName>
+                    <date calendar="gregorian" when="1866-05-20">May 20, 1866.</date>
                     <date notAfter="1866-05-20T23:59:59-05:00" notBefore="1866-05-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Ministry of the Imperial House and of
                                 Foreign Affairs</hi>, <hi rendition="#italic"
-                            >Vienna</hi>,</placeName>
+                            >Vienna</hi></placeName>,
                         <date calendar="gregorian" when="1866-05-20"><hi rendition="#italic"
                                 >May</hi> 20, 1866.</date></dateline></opener>
                 <p>The undersigned, minister of the imperial house and of foreign affairs, has had

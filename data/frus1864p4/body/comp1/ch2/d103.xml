@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the U. S. of America at
-                            Vienna</hi></placeName>
-                    <date calendar="gregorian" when="1863-11-24"><hi rendition="#italic"
-                            >November</hi> 24, 1863</date>
+                    <placeName>Legation of the U. S. of America at Vienna</placeName>
+                    <date calendar="gregorian" when="1863-11-24">November 24, 1863</date>
                     <date notAfter="1863-11-24T23:59:59-05:00" notBefore="1863-11-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

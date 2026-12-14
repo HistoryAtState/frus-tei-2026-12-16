@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Peking,</hi></placeName>
-                    <date calendar="gregorian" when="1863-06-30"><hi rendition="#italic">June</hi>
-                        30, 1863.</date>
+                    <placeName>Legation of the United States, Peking</placeName>
+                    <date calendar="gregorian" when="1863-06-30">June 30, 1863.</date>
                     <date notAfter="1863-06-30T23:59:59-05:00" notBefore="1863-06-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Peking,</hi></placeName>
+                            <hi rendition="#italic">Peking</hi></placeName>,
                         <date calendar="gregorian" when="1863-06-30"><hi rendition="#italic"
                                 >June</hi> 30, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I did not receive your favor of December

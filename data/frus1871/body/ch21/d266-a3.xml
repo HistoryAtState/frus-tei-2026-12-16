@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Honolulu,</hi></placeName>
-                    <date calendar="gregorian" when="1870-12-25"><hi rendition="#italic"
-                            >December</hi> 25, 1870.</date>
+                    <placeName>Legation of the United States, Honolulu</placeName>
+                    <date calendar="gregorian" when="1870-12-25">December 25, 1870.</date>
                     <date notAfter="1870-12-25T23:59:59-05:00" notBefore="1870-12-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Honolulu,</hi></placeName>
+                                <hi rendition="#italic">Honolulu</hi></placeName>,
                         <date calendar="gregorian" when="1870-12-25"><hi rendition="#italic"
                                 >December</hi> 25, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In consequence of the wreck of the United

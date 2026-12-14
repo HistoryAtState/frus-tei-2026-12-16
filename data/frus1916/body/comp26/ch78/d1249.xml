@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Legation of Costa Rica</hi>, <lb/>
-                        <hi rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1916-05-23">
-                        <hi rendition="#italic">May 23, 1916</hi></date>
+                    <placeName>Legation of Costa Rica, Washington</placeName>
+                    <date calendar="gregorian" when="1916-05-23">May 23, 1916</date>
                     <date notAfter="1916-05-23T23:59:59-05:00" notBefore="1916-05-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

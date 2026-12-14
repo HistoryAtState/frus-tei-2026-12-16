@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tel Aviv</hi></placeName>
+                    <placeName>Tel Aviv</placeName>
                     <date calendar="gregorian" when="1950-09-14">September 14, 1950</date>
                     <date notAfter="1950-09-14T23:59:59-05:00" notBefore="1950-09-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

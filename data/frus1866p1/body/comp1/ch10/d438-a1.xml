@@ -33,12 +33,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>New York<hi rendition="#small-caps">New York,</hi></placeName>
+                    <placeName>New YorkNew York</placeName>
                     <date><date calendar="gregorian" when="1866-01-27">27th of
-                                January</date>.]<placeName><hi rendition="#small-caps">New
-                                York,</hi></placeName>
-                        <date calendar="gregorian" when="1865-12-30"><hi rendition="#italic"
-                                >December</hi> 30</date></date>
+                        January</date>.]<placeName>New York,</placeName> <date calendar="gregorian"
+                        when="1865-12-30">December 30</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1866-01-28T23:59:59-05:00" notBefore="1866-01-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -64,7 +62,7 @@
 
                 <opener>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps">New
-                                York,</hi></placeName>
+                                York</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-30"><hi rendition="#italic"
                                 >December</hi> 30</date>.</dateline></opener>
                 <p>An expedition has already sailed from this port, the object of which is to make a

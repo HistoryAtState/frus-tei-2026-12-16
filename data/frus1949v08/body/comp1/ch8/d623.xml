@@ -29,9 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Hong Kong</hi> [<hi rendition="#italic"
-                            >Canton?</hi>]</placeName>
+                    <placeName>Hong Kong [Canton?]</placeName>
                     <date calendar="gregorian" when="1949-10-09T10:00:00+09:00">October 9, 1949—10
                         a. m.</date>
                     <date notAfter="1949-10-08T20:00:00-05:00" notBefore="1949-10-08T20:00:00-05:00"

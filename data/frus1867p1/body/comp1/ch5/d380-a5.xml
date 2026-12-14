@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">In Senate of the United
-                        States</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-01-16"><hi rendition="#italic"
-                            >January</hi> 16, 1867</date>
+                    <placeName>In Senate of the United States</placeName>
+                    <date calendar="gregorian" when="1867-01-16">January 16, 1867</date>
                     <date notAfter="1867-01-16T23:59:59-05:00" notBefore="1867-01-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">In Senate of the United
-                            States</hi>,</placeName>
+                            States</hi></placeName>,
                         <date calendar="gregorian" when="1867-01-16"><hi rendition="#italic"
                                 >January</hi> 16, 1867</date>.</dateline>
                 </opener>

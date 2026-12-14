@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Police, City of
-                            Buffalo</hi>,<lb/><hi rendition="#italic">Superintendent’s
-                        Office</hi></placeName>
-                    <date calendar="gregorian" when="1888-03-21"><hi rendition="#italic">March</hi>
-                        21, 1888</date>
+                    <placeName>Department of Police, City of Buffalo, Superintendent’s
+                        Office</placeName>
+                    <date calendar="gregorian" when="1888-03-21">March 21, 1888</date>
                     <date notAfter="1888-03-21T23:59:59-05:00" notBefore="1888-03-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

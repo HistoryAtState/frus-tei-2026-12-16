@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>D<hi rendition="#small-caps">epartment of</hi> S<hi
-                            rendition="#small-caps">tate, Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1866-08-09"><hi rendition="#italic">August</hi>
-                        9, 1866.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1866-08-09">August 9, 1866.</date>
                     <date notAfter="1866-08-09T23:59:59-05:00" notBefore="1866-08-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>D<hi rendition="#small-caps">epartment of</hi> S<hi
-                                rendition="#small-caps">tate, Washington,</hi></placeName>
+                                rendition="#small-caps">tate, Washington</hi></placeName>,
                         <date calendar="gregorian" when="1866-08-09"><hi rendition="#italic"
                                 >August</hi> 9, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to enclose for your

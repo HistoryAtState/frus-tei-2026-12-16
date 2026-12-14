@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Commonwealth of Virginia</hi>,<lb/><hi
-                            rendition="#small-caps">Governor’s Office</hi>,<lb/><hi
-                            rendition="#italic">Richmond</hi></placeName>
-                    <date calendar="gregorian" when="1910-04-11"><hi rendition="#italic">April 11,
-                            1910</hi></date>
+                    <placeName>Commonwealth of Virginia, Governor’s Office, Richmond</placeName>
+                    <date calendar="gregorian" when="1910-04-11">April 11, 1910</date>
                     <date notAfter="1910-04-11T23:59:59-05:00" notBefore="1910-04-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

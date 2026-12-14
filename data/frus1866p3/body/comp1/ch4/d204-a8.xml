@@ -190,7 +190,7 @@
                 <closer>
                     <signed>JOSÉ ANTONIO CESPEDES.</signed>
                     <dateline rendition="#float-left">
-                        <placeName><hi rendition="#small-caps">Bogota</hi>, </placeName>
+                        <placeName><hi rendition="#small-caps">Bogota</hi> </placeName>,
                         <date calendar="gregorian" when="1866-09-11"><hi rendition="#italic"
                                 >September</hi> 11, 1866.</date></dateline></closer>
             </div>

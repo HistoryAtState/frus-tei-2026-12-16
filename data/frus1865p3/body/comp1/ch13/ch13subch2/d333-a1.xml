@@ -33,9 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tangier,</hi></placeName>
-                    <date calendar="gregorian" when="1865-04-03"><hi rendition="#italic">April</hi>
-                        3, 1865.</date>
+                    <placeName>Tangier</placeName>
+                    <date calendar="gregorian" when="1865-04-03">April 3, 1865.</date>
                     <date notAfter="1865-04-03T23:59:59-05:00" notBefore="1865-04-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                         previous despatch.</hi></head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Tangier,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Tangier</hi></placeName>,
                         <date calendar="gregorian" when="1865-04-03"><hi rendition="#italic"
                                 >April</hi> 3, 1865.</date></dateline></opener>
                 <p>The collective opinion of the representatives of foreign powers in Morocco upon

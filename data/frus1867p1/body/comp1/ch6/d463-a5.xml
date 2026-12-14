@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Ship Sabino, of Bath</hi>, <hi
-                            rendition="#italic">Port Mahon</hi></placeName>
-                    <date calendar="gregorian" when="1867-09-16"><hi rendition="#italic"
-                            >September</hi> 16, 1867.</date>
+                    <placeName>American Ship Sabino, of Bath, Port Mahon</placeName>
+                    <date calendar="gregorian" when="1867-09-16">September 16, 1867.</date>
                     <date notAfter="1867-09-16T23:59:59-05:00" notBefore="1867-09-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

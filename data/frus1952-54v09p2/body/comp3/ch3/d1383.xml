@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Baghdad</hi></placeName>
+                    <placeName>Baghdad</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1952-09-08T23:59:59+03:00"
                         notBefore="1952-09-06T00:00:00-05:00" type="conversation-or-meeting-date"

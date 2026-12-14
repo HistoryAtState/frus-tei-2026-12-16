@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States at
-                            Sivas</hi>,<lb/>Written at <hi rendition="#italic"
-                        >Marsovan</hi></placeName>
-                    <date calendar="gregorian" when="1893-02-21"><hi rendition="#italic">February
-                            21, 1893</hi></date>
+                    <placeName>Consulate of the United States at Sivas, Written at
+                        Marsovan</placeName>
+                    <date calendar="gregorian" when="1893-02-21">February 21, 1893</date>
                     <date notAfter="1893-02-21T23:59:59-05:00" notBefore="1893-02-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

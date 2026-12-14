@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Chihuahua</hi></placeName>
-                    <date calendar="gregorian" when="1919-09-03T10:00:00-07:04"><hi
-                            rendition="#italic">September 3, 1919, 10 a.m.</hi></date>
+                    <placeName>Chihuahua</placeName>
+                    <date calendar="gregorian" when="1919-09-03T10:00:00-07:04">September 3, 1919,
+                        10 a.m.</date>
                     <date notAfter="1919-09-03T12:04:00-05:00" notBefore="1919-09-03T12:04:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

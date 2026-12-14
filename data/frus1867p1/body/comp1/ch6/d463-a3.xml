@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Port Mahon,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-09-17"><hi rendition="#italic"
-                            >September</hi> 17, 1867</date>
+                    <placeName>Port Mahon</placeName>
+                    <date calendar="gregorian" when="1867-09-17">September 17, 1867</date>
                     <date notAfter="1867-09-17T23:59:59-05:00" notBefore="1867-09-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +53,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">Port Mahon,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">Port Mahon</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-09-17"><hi rendition="#italic"
                                 >September</hi> 17, 1867</date>.</dateline>
                 </opener>

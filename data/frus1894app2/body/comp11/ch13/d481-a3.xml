@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Pacific Station,<lb/>Office Commander in
-                            Chief U. S. Naval Force,<lb/>U. S. Flagship Philadelphia</hi>,<lb/><hi
-                            rendition="#italic">Honolulu, Hawaiian Islands</hi></placeName>
-                    <date calendar="gregorian" when="1894-01-03"><hi rendition="#italic">January 3,
-                            1894</hi></date>
+                    <placeName>Pacific Station, Office Commander in Chief U. S. Naval Force, U. S.
+                        Flagship Philadelphia, Honolulu, Hawaiian Islands</placeName>
+                    <date calendar="gregorian" when="1894-01-03">January 3, 1894</date>
                     <date notAfter="1894-01-03T23:59:59-05:00" notBefore="1894-01-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

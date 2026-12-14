@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Kanagawa</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-05-26"><hi rendition="#italic">May</hi>
-                        26, 1864,</date>
+                    <placeName>Legation of the United States in Japan, Kanagawa</placeName>
+                    <date calendar="gregorian" when="1864-05-26">May 26, 1864</date>
                     <date notAfter="1864-05-26T23:59:59-05:00" notBefore="1864-05-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +51,9 @@
                     <seg rendition="#float-left">No. 38.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Kanagawa</hi>,</placeName>
+                                Japan</hi>, <hi rendition="#italic">Kanagawa</hi></placeName>,
                         <date calendar="gregorian" when="1864-05-26"><hi rendition="#italic"
-                                >May</hi> 26, 1864,</date></dateline></opener>
+                                >May</hi> 26, 1864</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to enclose for your
                     information, No. 1, copy of a letter addressed to me by Sir Rutherford Alcock,
                     and, No. 2, copy of my reply, which will fully explain our opinion in reference

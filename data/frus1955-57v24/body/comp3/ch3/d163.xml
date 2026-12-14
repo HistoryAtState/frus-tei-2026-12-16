@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">London</hi></placeName>
+                    <placeName>London</placeName>
                     <date/>
                     <date notAfter="1956-03-01T18:59:59-05:00" notBefore="1956-02-27T19:00:00-05:00"
                         type="frus-doc-dateTime"/>

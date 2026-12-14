@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Rio de Janeiro</hi></placeName>
+                    <placeName>Rio de Janeiro</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1943-10-18T23:59:59-03:00"
                         notBefore="1943-10-13T00:00:00-03:00">undated</date>

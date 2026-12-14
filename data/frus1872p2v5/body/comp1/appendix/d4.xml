@@ -30,9 +30,8 @@
             <settingDesc>
                 <setting>
                     <placeName/>
-                    <date calendar="gregorian" when="1620-11-03"><hi rendition="#italic"
-                            >November</hi> 3, <hi rendition="#italic">in the eighteenth year of his
-                            reign</hi></date>
+                    <date calendar="gregorian" when="1620-11-03">November 3, in the eighteenth year
+                        of his reign</date>
                     <date notAfter="1620-11-03T23:59:59-05:00" notBefore="1620-11-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamer Ossipee</hi>, (3d
-                            rate,)<lb/><hi rendition="#small-caps">Off the Battery, New
-                        York</hi></placeName>
-                    <date calendar="gregorian" when="1875-12-30"><hi rendition="#italic"
-                            >December</hi> 30, 1873</date>
+                    <placeName>United States Steamer Ossipee, (3d rate,) Off the Battery, New
+                        York</placeName>
+                    <date calendar="gregorian" when="1875-12-30">December 30, 1873</date>
                     <date notAfter="1875-12-30T23:59:59-05:00" notBefore="1875-12-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

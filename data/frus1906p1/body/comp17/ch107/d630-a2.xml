@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Justice,<lb/>United States
-                            Attorney’s Office</hi>,<lb/><hi rendition="#small-caps">Eastern District
-                            of Missouri</hi>,<lb/><hi rendition="#italic">St. Louis</hi></placeName>
-                    <date calendar="gregorian" when="1906-06-11"><hi rendition="#italic">June 11,
-                            1906</hi></date>
+                    <placeName>Department of Justice, United States Attorney’s Office, Eastern
+                        District of Missouri, St. Louis</placeName>
+                    <date calendar="gregorian" when="1906-06-11">June 11, 1906</date>
                     <date notAfter="1906-06-11T23:59:59-05:00" notBefore="1906-06-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

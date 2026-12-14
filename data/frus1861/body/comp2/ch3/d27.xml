@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-06-22"><hi rendition="#italic">June</hi>
-                        22, 1861</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1861-06-22">June 22, 1861</date>
                     <date notAfter="1861-06-22T23:59:59-05:00" notBefore="1861-06-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                     <seg rendition="#float-left">No. 11.]</seg>
                     <dateline rendition="#float-right"><hi rendition="#small-caps">Department of
                             State</hi>,<lb/><placeName><hi rendition="#italic"
-                            >Washington</hi>,</placeName>
+                            >Washington</hi></placeName>,
                         <date calendar="gregorian" when="1861-06-22"><hi rendition="#italic"
                                 >June</hi> 22, 1861</date>.</dateline>
                 </opener>

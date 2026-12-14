@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Centeal Railway Company</hi> (<hi
-                            rendition="#small-caps">Limited</hi>),<lb/><hi rendition="#small-caps"
-                            >Legal Department</hi>,<lb/><hi rendition="#italic">Mexico, D.
-                        F.</hi></placeName>
-                    <date calendar="gregorian" when="1904-02-10"><hi rendition="#italic">February
-                            10, 1904</hi></date>
+                    <placeName>Mexican Centeal Railway Company (Limited), Legal Department, Mexico,
+                        D. F.</placeName>
+                    <date calendar="gregorian" when="1904-02-10">February 10, 1904</date>
                     <date notAfter="1904-02-10T23:59:59-05:00" notBefore="1904-02-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Consular Service</hi>,<lb/><hi
-                            rendition="#italic">Moscow</hi></placeName>
-                    <date calendar="gregorian" when="1906-01-02"><hi rendition="#italic">January 2,
-                            1906</hi>.</date>
+                    <placeName>American Consular Service, Moscow</placeName>
+                    <date calendar="gregorian" when="1906-01-02">January 2, 1906.</date>
                     <date notAfter="1906-01-02T23:59:59-05:00" notBefore="1906-01-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

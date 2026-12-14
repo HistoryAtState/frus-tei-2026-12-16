@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Government House, Frederickton</hi>, <hi
-                            rendition="#italic">New Brunswick</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-01-21"><hi rendition="#italic"
-                            >January</hi> 21, 1864.</date>
+                    <placeName>Government House, Frederickton, New Brunswick</placeName>
+                    <date calendar="gregorian" when="1864-01-21">January 21, 1864.</date>
                     <date notAfter="1864-01-21T23:59:59-05:00" notBefore="1864-01-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Government House, Frederickton</hi>,
-                                <hi rendition="#italic">New Brunswick</hi>,</placeName>
+                                <hi rendition="#italic">New Brunswick</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-21"><hi rendition="#italic"
                                 >January</hi> 21, 1864.</date></dateline></opener>
                 <p>I have the honor to acknowledge the receipt of your lordship’s despatch of the

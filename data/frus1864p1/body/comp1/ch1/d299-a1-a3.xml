@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America</hi>, <hi rendition="#italic">Mauritius</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-02-04"><hi rendition="#italic"
-                            >February</hi> 4, 1864.</date>
+                    <placeName>Consulate of the United States of America, Mauritius</placeName>
+                    <date calendar="gregorian" when="1864-02-04">February 4, 1864.</date>
                     <date notAfter="1864-02-04T23:59:59-05:00" notBefore="1864-02-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
-                                America</hi>, <hi rendition="#italic">Mauritius</hi>,</placeName>
+                                America</hi>, <hi rendition="#italic">Mauritius</hi></placeName>,
                         <date calendar="gregorian" when="1864-02-04"><hi rendition="#italic"
                                 >February</hi> 4, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Your reply of the 3d instant to my letter

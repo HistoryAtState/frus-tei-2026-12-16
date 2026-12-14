@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">conventionist government</hi>, <lb/>
-                        <hi rendition="#small-caps">Department of Finance and Public Works[, <date
-                                ana="#date_undated-inferred-from-document-content-and-sibling-dates"
-                                calendar="gregorian" when="1915-06-26">undated</date>].</hi>
-                    </placeName>
+                    <placeName>conventionist government, Department of Finance and Public Works[,
+                        <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
+                        calendar="gregorian" when="1915-06-26">undated</date>].</placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1915-06-26T23:59:59-05:00" notBefore="1915-06-26T00:00:00-05:00"

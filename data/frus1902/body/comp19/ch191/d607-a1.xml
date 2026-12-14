@@ -31,11 +31,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Haiti,<lb/>The Central
-                            Committee of Public Safety, sitting at the Capital</hi>,<lb/><hi
-                            rendition="#italic">Port au Prince</hi></placeName>
-                    <date calendar="gregorian" when="1902-05-26"><hi rendition="#italic">May 26,
-                            1902—Ninety-ninth year of independence</hi></date>
+                    <placeName>Republic of Haiti, The Central Committee of Public Safety, sitting at
+                        the Capital, Port au Prince</placeName>
+                    <date calendar="gregorian" when="1902-05-26">May 26, 1902—Ninety-ninth year of
+                        independence</date>
                     <date notAfter="1902-05-26T23:59:59-05:00" notBefore="1902-05-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

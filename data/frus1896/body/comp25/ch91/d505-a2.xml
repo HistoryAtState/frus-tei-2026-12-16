@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate-General</hi>, <hi
-                            rendition="#italic">Habana, Cuba</hi></placeName>
+                    <placeName>United States Consulate-General, Habana, Cuba</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
                         when="1896-04-21">undated</date>
                     <date notAfter="1896-04-21T23:59:59-05:00" notBefore="1896-04-21T00:00:00-05:00"

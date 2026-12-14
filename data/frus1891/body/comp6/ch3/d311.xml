@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the Constitutional Government
-                            of Chile</hi>,<lb/>1325 <hi rendition="#small-caps">G Street
-                            NW</hi>.,<lb/><hi rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1891-08-28"><hi rendition="#italic">August 28,
-                            1891</hi>.</date>
+                    <placeName>Legation of the Constitutional Government of Chile, 1325 G Street
+                        NW., Washington</placeName>
+                    <date calendar="gregorian" when="1891-08-28">August 28, 1891.</date>
                     <date notAfter="1891-08-28T23:59:59-05:00" notBefore="1891-08-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

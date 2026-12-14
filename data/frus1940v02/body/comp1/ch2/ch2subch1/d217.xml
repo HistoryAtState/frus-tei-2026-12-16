@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Vichy</hi></placeName>
+                    <placeName>Vichy</placeName>
                     <date calendar="gregorian" when="1940-08-31T11:00:00+02:00">August 31, 1940—11
                         a.m.</date>
                     <date notAfter="1940-08-31T04:00:00-05:00" notBefore="1940-08-31T04:00:00-05:00"

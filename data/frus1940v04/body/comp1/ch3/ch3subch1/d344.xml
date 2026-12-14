@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris</hi></placeName>
+                    <placeName>Paris</placeName>
                     <date calendar="gregorian" when="1940-03-27T21:00:00+01:00">March 27, 1940—9
                         p.m.</date>
                     <date notAfter="1940-03-27T15:00:00-05:00" notBefore="1940-03-27T15:00:00-05:00"

@@ -32,11 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office</hi></placeName>
+                    <placeName>Foreign Office</placeName>
                     <date ana="#date_imprecise-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1871-08-24T23:59:59-04:56"
-                        notBefore="1871-08-01T00:00:00+00:00" when="1871-08"><hi rendition="#italic"
-                            >August</hi>, 1871.</date>
+                        notBefore="1871-08-01T00:00:00+00:00" when="1871-08">August, 1871.</date>
                     <date notAfter="1871-08-24T23:55:59-05:00" notBefore="1871-07-31T19:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

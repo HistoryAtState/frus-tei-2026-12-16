@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">House of Commons</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-04-18"><hi rendition="#italic">Monday,
-                            April</hi> 18, 1864.</date>
+                    <placeName>House of Commons</placeName>
+                    <date calendar="gregorian" when="1864-04-18">Monday, April 18, 1864.</date>
                     <date notAfter="1864-04-18T23:59:59-05:00" notBefore="1864-04-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
 
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">House of Commons</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">House of Commons</hi></placeName>,
                         <date calendar="gregorian" when="1864-04-18"><hi rendition="#italic">Monday,
                                 April</hi> 18, 1864.</date></dateline></opener>
                 <head>Privilege.</head>

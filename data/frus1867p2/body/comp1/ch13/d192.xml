@@ -29,12 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Honolulu,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-04-26"><hi rendition="#italic">April</hi>
-                        26, 1867</date>
+                    <placeName>Legation of the United States, Honolulu</placeName>
+                    <date calendar="gregorian" when="1867-04-26">April 26, 1867</date>
                     <date notAfter="1867-04-26T23:59:59-05:00" notBefore="1867-04-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +52,8 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Honolulu,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Honolulu</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-04-26"><hi rendition="#italic"
                                 >April</hi> 26, 1867</date>.</dateline>
                 </opener>

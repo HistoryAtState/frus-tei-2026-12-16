@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Kingdom of Greece</hi>,<lb/><hi
-                            rendition="#italic">Athens</hi></placeName>
-                    <date calendar="julian gregorian" when="1872-05-31"><hi rendition="#italic"
-                            >May</hi> 19–31, 1872</date>
+                    <placeName>Kingdom of Greece, Athens</placeName>
+                    <date calendar="julian gregorian" when="1872-05-31">May 19–31, 1872</date>
                     <date notAfter="1872-05-31T23:59:59-05:00" notBefore="1872-05-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

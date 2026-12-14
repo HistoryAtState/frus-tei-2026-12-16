@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign Affairs,</hi>
-                        <hi rendition="#italic">Rio de Janeiro,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-17"><hi rendition="#italic">July</hi>
-                        17, 1866</date>
+                    <placeName>Department of Foreign Affairs, Rio de Janeiro</placeName>
+                    <date calendar="gregorian" when="1866-07-17">July 17, 1866</date>
                     <date notAfter="1866-07-17T23:59:59-05:00" notBefore="1866-07-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Foreign Affairs,</hi>
-                            <hi rendition="#italic">Rio de Janeiro,</hi></placeName>
+                            <hi rendition="#italic">Rio de Janeiro</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-17"><hi rendition="#italic"
                                 >July</hi> 17, 1866</date>.</dateline></opener>
                 <p>The undersigned, councillor to his Majesty the Emperor, and his minister and

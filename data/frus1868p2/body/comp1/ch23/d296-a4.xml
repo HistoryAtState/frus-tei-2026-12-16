@@ -32,12 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tetela de Ocampo,</hi></placeName>
+                    <placeName>Tetela de Ocampo</placeName>
                     <date><date calendar="gregorian" when="1868-05-19">May 19,
-                        1868</date>.—Translation.] <placeName><hi rendition="#small-caps">Tetela de
-                                Ocampo,</hi></placeName>
-                        <date calendar="gregorian" when="1868-05-16"><hi rendition="#italic"
-                                >May</hi> 16, 1868.</date></date>
+                        1868</date>.—Translation.] <placeName>Tetela de Ocampo,</placeName> <date
+                        calendar="gregorian" when="1868-05-16">May 16, 1868.</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1868-05-23T23:59:59-05:00" notBefore="1868-05-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -60,7 +58,7 @@
                         1868</date>.—Translation.]</dateline></opener>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Tetela de Ocampo,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Tetela de Ocampo</hi></placeName>,
                         <date calendar="gregorian" when="1868-05-16"><hi rendition="#italic"
                                 >May</hi> 16, 1868.</date></dateline></opener>
                 <p><hi rendition="#italic">Mr. Editor of the Diario Oficial, Mexico:</hi></p>

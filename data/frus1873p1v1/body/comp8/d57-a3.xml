@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of Connecticut Board of
-                            Education</hi>,<lb/><hi rendition="#italic">State-House, New Haven,
-                            Connecticut</hi></placeName>
-                    <date calendar="gregorian" when="1872-10-09"><hi rendition="#italic"
-                            >October</hi> 9, 1872</date>
+                    <placeName>Office of Connecticut Board of Education, State-House, New Haven,
+                        Connecticut</placeName>
+                    <date calendar="gregorian" when="1872-10-09">October 9, 1872</date>
                     <date notAfter="1872-10-09T23:59:59-05:00" notBefore="1872-10-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

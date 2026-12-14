@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>No. 8 <hi rendition="#small-caps">West Twenty-eighth Street</hi>, <hi
-                            rendition="#italic">New York</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-09-05"><hi rendition="#italic"
-                            >September</hi> 5, 1866,</date>
+                    <placeName>No. 8 West Twenty-eighth Street, New York</placeName>
+                    <date calendar="gregorian" when="1866-09-05">September 5, 1866</date>
                     <date notAfter="1866-09-05T23:59:59-05:00" notBefore="1866-09-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,9 +54,9 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>No. 8 <hi rendition="#small-caps">West Twenty-eighth Street</hi>,
-                                <hi rendition="#italic">New York</hi>,</placeName>
+                                <hi rendition="#italic">New York</hi></placeName>,
                         <date calendar="gregorian" when="1866-09-05"><hi rendition="#italic"
-                                >September</hi> 5, 1866,</date></dateline></opener>
+                                >September</hi> 5, 1866</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I acknowledge receipt of your note of the
                     5th ultimo, enclosing a copy of that of Don Sebastian Lerdo de Tejada, secretary
                     for foreign affairs, dated at Chihuahua, July 6, 1866.</p>

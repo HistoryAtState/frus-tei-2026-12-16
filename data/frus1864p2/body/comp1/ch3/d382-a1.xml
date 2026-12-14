@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>61 <hi rendition="#small-caps">Broad Street, New
-                        York</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-05-26"><hi rendition="#italic">May</hi>
-                        26, 1864.</date>
+                    <placeName>61 Broad Street, New York</placeName>
+                    <date calendar="gregorian" when="1864-05-26">May 26, 1864.</date>
                     <date notAfter="1864-05-26T23:59:59-05:00" notBefore="1864-05-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>61 <hi rendition="#small-caps">Broad Street, New
-                            York</hi>,</placeName>
+                            York</hi></placeName>,
                         <date calendar="gregorian" when="1864-05-26"><hi rendition="#italic"
                                 >May</hi> 26, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> On the 16th instant, through Messrs. Brett,

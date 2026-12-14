@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Trieste</hi></placeName>
+                    <placeName>Trieste</placeName>
                     <date calendar="gregorian" when="1947-10-30T11:00:00+01:00">October 30, 1947—11
                         a. m.</date>
                     <date notAfter="1947-10-30T05:00:00-05:00" notBefore="1947-10-30T05:00:00-05:00"

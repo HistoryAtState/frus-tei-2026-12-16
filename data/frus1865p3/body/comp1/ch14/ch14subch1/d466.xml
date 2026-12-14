@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States of America,
-                            Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1865-09-10"><hi rendition="#italic"
-                            >September</hi> 10, 1865.</date>
+                    <placeName>Legation of the United States of America, Mexico</placeName>
+                    <date calendar="gregorian" when="1865-09-10">September 10, 1865.</date>
                     <date notAfter="1865-09-10T23:59:59-05:00" notBefore="1865-09-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#float-left">No. 13.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States of
-                                America, Mexico,</hi></placeName>
+                                America, Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1865-09-10"><hi rendition="#italic"
                                 >September</hi> 10, 1865.</date></dateline></opener>
                 <p>SIR: * * * * * *</p>

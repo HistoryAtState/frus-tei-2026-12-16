@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-07-26"><hi rendition="#italic">July</hi>
-                        26, 1865.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1865-07-26">July 26, 1865.</date>
                     <date notAfter="1865-07-26T23:59:59-05:00" notBefore="1865-07-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Sir F. Bruce to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-07-26"><hi rendition="#italic"
                                 >July</hi> 26, 1865.</date></dateline></opener>
                 <p>Sir Frederick Bruce presents his compliments to Mr. Seward, and begs to enclose a

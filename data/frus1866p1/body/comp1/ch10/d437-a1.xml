@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1866-01-27"><hi rendition="#italic"
-                            >January</hi> 27, 1866.</date>
+                    <placeName>Madrid</placeName>
+                    <date calendar="gregorian" when="1866-01-27">January 27, 1866.</date>
                     <date notAfter="1866-01-27T23:59:59-05:00" notBefore="1866-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. De Castro to Mr. Tassara.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1866-01-27"><hi rendition="#italic"
                                 >January</hi> 27, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Your Excellency:</hi> The circular of the 7th of

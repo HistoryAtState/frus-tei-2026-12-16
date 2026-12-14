@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Washington,</placeName>
+                    <placeName>Washington</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1977-04-13T23:59:59-05:00"
                         notBefore="1977-04-12T00:00:00-05:00">undated</date>
@@ -68,7 +68,7 @@
                 <head>Areas of Consensus<anchor n="16" xml:id="d268-f1"/>
                 </head>
                 <opener><dateline rendition="#float-right">
-                        <placeName>Washington,</placeName>
+                        <placeName>Washington</placeName>,
                         <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                             calendar="gregorian" notAfter="1977-04-13T23:59:59-05:00"
                             notBefore="1977-04-12T00:00:00-05:00">undated</date></dateline></opener>

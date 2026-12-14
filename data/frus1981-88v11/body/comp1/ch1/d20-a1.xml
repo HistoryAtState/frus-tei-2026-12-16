@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Washington,</placeName>
+                    <placeName>Washington</placeName>
                     <date ana="#date_undated-inferred-from-sibling-dates" calendar="gregorian"
                         notAfter="1982-05-20T23:59:59-05:00" notBefore="1982-05-21T00:00:00-05:00"
                         >undated</date>
@@ -70,7 +70,7 @@
                         Council</hi><anchor n="3" xml:id="d20-f1"/></head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName>Washington,</placeName>
+                        <placeName>Washington</placeName>,
                         <date ana="#date_undated-inferred-from-sibling-dates" calendar="gregorian"
                             notAfter="1982-05-20T23:59:59-05:00"
                             notBefore="1982-05-21T00:00:00-05:00">undated</date></dateline>

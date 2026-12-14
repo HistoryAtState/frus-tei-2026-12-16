@@ -69,7 +69,7 @@
                     <signed>IGNO. MARISCAL, <hi rendition="#italic">Secretary.</hi></signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Washington,</hi></placeName>
+                                >Washington</hi></placeName>,
                         <date calendar="gregorian" when="1867-07-04"><hi rendition="#italic"
                                 >July</hi> 4, 1867</date>.</dateline>
                 </closer>

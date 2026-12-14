@@ -30,9 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Augusta, Georgia</hi></placeName>
-                    <date calendar="gregorian" when="1957-04-28"><hi rendition="#italic">April 28,
-                            1957</hi></date>
+                    <placeName>Augusta, Georgia</placeName>
+                    <date calendar="gregorian" when="1957-04-28">April 28, 1957</date>
                     <date notAfter="1957-04-28T23:59:59-05:00" notBefore="1957-04-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate-General,
-                            Ecuador</hi>,<lb/><hi rendition="#italic">Quito</hi></placeName>
-                    <date calendar="gregorian" when="1885-04-22"><hi rendition="#italic">April</hi>
-                        22, 1885</date>
+                    <placeName>United States Consulate-General, Ecuador, Quito</placeName>
+                    <date calendar="gregorian" when="1885-04-22">April 22, 1885</date>
                     <date notAfter="1885-04-22T23:59:59-05:00" notBefore="1885-04-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

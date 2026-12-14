@@ -32,7 +32,7 @@
                 <setting>
                     <placeName>Tehran</placeName>
                     <date calendar="gregorian" when="1973-09-13T01:50:00+00:00">September 13, 1973,
-                        150Z [<hi rendition="#italic">sic</hi>]</date>
+                        150Z [sic]</date>
                     <date notAfter="1973-09-12T20:50:00-05:00" notBefore="1973-09-12T20:50:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

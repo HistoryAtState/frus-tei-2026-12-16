@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Buenos Ayres</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-09-26"><hi rendition="#italic"
-                            >September</hi> 26, 1868.</date>
+                    <placeName>Buenos Ayres</placeName>
+                    <date calendar="gregorian" when="1868-09-26">September 26, 1868.</date>
                     <date notAfter="1868-09-26T23:59:59-05:00" notBefore="1868-09-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 100.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Buenos Ayres</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Buenos Ayres</hi></placeName>,
                         <date calendar="gregorian" when="1868-09-26"><hi rendition="#italic"
                                 >September</hi> 26, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: At length I have escaped alive from

@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign Relations of
-                            Salvador,</hi>
-                        <hi rendition="#italic">San Salvador,</hi></placeName>
-                    <date calendar="gregorian" when="1868-06-14"><hi rendition="#italic">June</hi>
-                        14, 1868.</date>
+                    <placeName>Department of Foreign Relations of Salvador, San Salvador</placeName>
+                    <date calendar="gregorian" when="1868-06-14">June 14, 1868.</date>
                     <date notAfter="1868-06-14T23:59:59-05:00" notBefore="1868-06-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Foreign Relations of
                                 Salvador,</hi>
-                            <hi rendition="#italic">San Salvador,</hi></placeName>
+                            <hi rendition="#italic">San Salvador</hi></placeName>,
                         <date calendar="gregorian" when="1868-06-14"><hi rendition="#italic"
                                 >June</hi> 14, 1868.</date></dateline></opener>
                 <p>The undersigned, minister of foreign relations of Salvador, has had the honor to

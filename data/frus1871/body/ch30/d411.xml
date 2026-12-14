@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Berne</hi></placeName>
-                    <date calendar="gregorian" when="1871-05-25"><hi rendition="#italic">May</hi>
-                        25, 1871</date>
+                    <placeName>Legation of the United States, Berne</placeName>
+                    <date calendar="gregorian" when="1871-05-25">May 25, 1871</date>
                     <date notAfter="1871-05-25T23:59:59-05:00" notBefore="1871-05-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

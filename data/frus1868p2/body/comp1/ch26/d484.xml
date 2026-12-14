@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign Affairs,</hi>
-                        <hi rendition="#italic">Lima,</hi></placeName>
-                    <date calendar="gregorian" when="1868-01-28"><hi rendition="#italic"
-                            >January</hi> 28, 1868.</date>
+                    <placeName>Department of Foreign Affairs, Lima</placeName>
+                    <date calendar="gregorian" when="1868-01-28">January 28, 1868.</date>
                     <date notAfter="1868-01-28T23:59:59-05:00" notBefore="1868-01-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#float-left">No. 1.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Foreign Affairs,</hi>
-                            <hi rendition="#italic">Lima,</hi></placeName>
+                            <hi rendition="#italic">Lima</hi></placeName>,
                         <date calendar="gregorian" when="1868-01-28"><hi rendition="#italic"
                                 >January</hi> 28, 1868.</date></dateline></opener>
                 <p>The power of the constitution of 1860 being re-established in the republic, and

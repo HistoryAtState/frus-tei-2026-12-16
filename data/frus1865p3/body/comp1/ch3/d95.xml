@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Spa,</hi></placeName>
-                    <date calendar="gregorian" when="1865-09-30">
-                        <hi rendition="#italic">September</hi> 30, 1865.</date>
+                    <placeName>Spa</placeName>
+                    <date calendar="gregorian" when="1865-09-30">September 30, 1865.</date>
                     <date notAfter="1865-09-30T23:59:59-05:00" notBefore="1865-09-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 311.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Spa,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Spa</hi></placeName>,
                         <date calendar="gregorian" when="1865-09-30">
                             <hi rendition="#italic">September</hi> 30,
                     1865.</date></dateline></opener>

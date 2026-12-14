@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Board of Foreign Missions of the
-                            Presbyterian Church</hi>,<lb/><hi rendition="#italic">New
-                        York</hi></placeName>
-                    <date calendar="gregorian" when="1893-12-07"><hi rendition="#italic">December 7,
-                            1893</hi></date>
+                    <placeName>Board of Foreign Missions of the Presbyterian Church, New
+                        York</placeName>
+                    <date calendar="gregorian" when="1893-12-07">December 7, 1893</date>
                     <date notAfter="1893-12-07T23:59:59-05:00" notBefore="1893-12-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

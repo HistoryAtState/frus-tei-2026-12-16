@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Prussian Legation</hi>, <hi
-                            rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-03-11"><hi rendition="#italic">March</hi>
-                        11, 1867</date>
+                    <placeName>Prussian Legation, Washington</placeName>
+                    <date calendar="gregorian" when="1867-03-11">March 11, 1867</date>
                     <date notAfter="1867-03-11T23:59:59-05:00" notBefore="1867-03-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Prussian Legation</hi>, <hi
-                                rendition="#italic">Washington</hi>,</placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1867-03-11"><hi rendition="#italic"
                                 >March</hi> 11, 1867</date>.</dateline>
                 </opener>

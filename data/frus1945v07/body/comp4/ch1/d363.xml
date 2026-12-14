@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Chungking</hi></placeName>
+                    <placeName>Chungking</placeName>
                     <date calendar="gregorian" when="1945-08-19T13:00:00+07:00">August 19, 1945—1
-                        p.m. [<hi rendition="#italic">a.m.</hi>]</date>
+                        p.m. [a.m.]</date>
                     <date notAfter="1945-08-19T01:00:00-05:00" notBefore="1945-08-19T01:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

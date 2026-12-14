@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Flag-ship Piscataqua,</hi>
-                        (1st rate,) <hi rendition="#small-caps">Asiatic Squadron</hi>, <hi
-                            rendition="#italic">Yokohama,</hi></placeName>
-                    <date calendar="gregorian" when="1868-07-13"><hi rendition="#italic">July</hi>
-                        13, 1868.</date>
+                    <placeName>United States Flag-ship Piscataqua, (1st rate,) Asiatic Squadron,
+                        Yokohama</placeName>
+                    <date calendar="gregorian" when="1868-07-13">July 13, 1868.</date>
                     <date notAfter="1868-07-13T23:59:59-05:00" notBefore="1868-07-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Flag-ship
                                 Piscataqua,</hi> (1st rate,) <hi rendition="#small-caps">Asiatic
-                                Squadron</hi>, <hi rendition="#italic">Yokohama,</hi></placeName>
+                                Squadron</hi>, <hi rendition="#italic">Yokohama</hi></placeName>,
                         <date calendar="gregorian" when="1868-07-13"><hi rendition="#italic"
                                 >July</hi> 13, 1868.</date></dateline></opener>
                 <p>The under-mentioned commanding officers having met this day to take into

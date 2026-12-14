@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">On board Flag ship Colorado</hi>, <hi
-                            rendition="#italic">Off Boisée Island, Corea</hi>,</placeName>
-                    <date calendar="gregorian" when="1871-06-15"><hi rendition="#italic">June</hi>
-                        15, 1871</date>
+                    <placeName>On board Flag ship Colorado, Off Boisée Island, Corea</placeName>
+                    <date calendar="gregorian" when="1871-06-15">June 15, 1871</date>
                     <date notAfter="1871-06-15T23:59:59-05:00" notBefore="1871-06-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 73.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">On board Flag ship Colorado</hi>, <hi
-                                rendition="#italic">Off Boisée Island, Corea</hi>,</placeName>
+                                rendition="#italic">Off Boisée Island, Corea</hi></placeName>,
                         <date calendar="gregorian" when="1871-06-15"><hi rendition="#italic"
                                 >June</hi> 15, 1871</date>. (Received August 21)</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> On the evening of the 10th instant a Corean

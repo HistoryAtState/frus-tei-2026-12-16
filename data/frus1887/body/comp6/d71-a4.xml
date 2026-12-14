@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign
-                            Relations</hi>,<lb/><hi rendition="#italic">San José, Costa
-                        Mica</hi></placeName>
-                    <date calendar="gregorian" when="1886-12-09"><hi rendition="#italic"
-                            >December</hi> 9, 1886</date>
+                    <placeName>Department of Foreign Relations, San José, Costa Mica</placeName>
+                    <date calendar="gregorian" when="1886-12-09">December 9, 1886</date>
                     <date notAfter="1886-12-09T23:59:59-05:00" notBefore="1886-12-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

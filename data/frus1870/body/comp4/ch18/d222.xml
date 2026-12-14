@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1870-04-22"><hi rendition="#italic">April</hi>
-                        22, 1870</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1870-04-22">April 22, 1870</date>
                     <date notAfter="1870-04-22T23:59:59-05:00" notBefore="1870-04-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. George F. Seward to Mr. Fish.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1870-04-22"><hi rendition="#italic"
                                 >April</hi> 22, 1870</date>. (Received April
                     30.)</dateline></opener>

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Bombay</hi></placeName>
+                    <placeName>Bombay</placeName>
                     <date calendar="gregorian" when="1943-03-11T10:00:00+06:30">March 11, 1943—10
                         a.m.</date>
                     <date notAfter="1943-03-10T22:30:00-05:00" notBefore="1943-03-10T22:30:00-05:00"

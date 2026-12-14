@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Lima</hi></placeName>
+                    <placeName>Lima</placeName>
                     <date calendar="gregorian" when="1944-08-24T12:00:00-05:00">August 24, 1944—12
                         noon</date>
                     <date notAfter="1944-08-24T12:00:00-05:00" notBefore="1944-08-24T12:00:00-05:00"

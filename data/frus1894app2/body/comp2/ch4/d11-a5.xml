@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate,<lb/>For the
-                            Hawaiian Islands</hi>,<lb/><hi rendition="#italic"
-                        >Honolulu</hi></placeName>
-                    <date calendar="gregorian" when="1849-08-27"><hi rendition="#italic">August 27,
-                            1849</hi></date>
+                    <placeName>United States Consulate, For the Hawaiian Islands,
+                        Honolulu</placeName>
+                    <date calendar="gregorian" when="1849-08-27">August 27, 1849</date>
                     <date notAfter="1849-08-27T23:59:59-05:00" notBefore="1849-08-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

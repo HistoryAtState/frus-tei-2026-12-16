@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Nairobi</hi></placeName>
+                    <placeName>Nairobi</placeName>
                     <date calendar="gregorian" when="1951-08-25T08:00:00+02:45">August 25, 1951—8 a.
                         m.</date>
                     <date notAfter="1951-08-25T00:15:00-05:00" notBefore="1951-08-25T00:15:00-05:00"

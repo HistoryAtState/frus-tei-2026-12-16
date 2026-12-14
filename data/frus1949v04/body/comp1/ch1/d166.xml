@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Luxembourg</hi></placeName>
+                    <placeName>Luxembourg</placeName>
                     <date calendar="gregorian" when="1949-06-21T18:00:00+01:00">June 21, 1949—6 p.
                         m.</date>
                     <date notAfter="1949-06-21T12:00:00-05:00" notBefore="1949-06-21T12:00:00-05:00"

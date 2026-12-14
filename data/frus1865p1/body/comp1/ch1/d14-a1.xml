@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">War Department</hi>
-                        <hi rendition="#italic">Adjutant Generals Office,
-                        Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-12"><hi rendition="#italic"
-                            >December</hi> 12, 1864</date>
+                    <placeName>War Department Adjutant Generals Office, Washington</placeName>
+                    <date calendar="gregorian" when="1864-12-12">December 12, 1864</date>
                     <date notAfter="1864-12-12T23:59:59-05:00" notBefore="1864-12-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">War Department</hi>
                             <hi rendition="#italic">Adjutant Generals Office,
-                            Washington,</hi></placeName>
+                            Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-12"><hi rendition="#italic"
                                 >December</hi> 12, 1864</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: By direction of the Secretary of War, I

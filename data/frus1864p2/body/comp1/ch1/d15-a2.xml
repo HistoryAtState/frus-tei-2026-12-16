@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate General,</hi>
-                        <hi rendition="#italic">Havana</hi></placeName>
-                    <date calendar="gregorian" when="1863-11-20"><hi rendition="#italic"
-                            >November</hi> 20, 1863,</date>
+                    <placeName>United States Consulate General, Havana</placeName>
+                    <date calendar="gregorian" when="1863-11-20">November 20, 1863</date>
                     <date notAfter="1863-11-20T23:59:59-05:00" notBefore="1863-11-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                         <placeName><hi rendition="#small-caps">United States Consulate General,</hi>
                             <hi rendition="#italic">Havana</hi></placeName>, <date
                             calendar="gregorian" when="1863-11-20"><hi rendition="#italic"
-                                >November</hi> 20, 1863,</date></dateline></opener>
+                                >November</hi> 20, 1863</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Over one thousand African negroes were
                     brought to this city a few days since. It is reported that they were landed from
                     a steamship (whose name and nationality are unknown) in the neighborhood of

@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs</hi>,<lb/><hi
-                            rendition="#italic">Teheran</hi></placeName>
-                    <date calendar="gregorian" when="1908-11-10"><hi rendition="#italic">November
-                            10, 1908</hi></date>
+                    <placeName>Ministry of Foreign Affairs, Teheran</placeName>
+                    <date calendar="gregorian" when="1908-11-10">November 10, 1908</date>
                     <date notAfter="1908-11-10T23:59:59-05:00" notBefore="1908-11-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

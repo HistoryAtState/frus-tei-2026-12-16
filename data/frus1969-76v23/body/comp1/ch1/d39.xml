@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Washington,</placeName>
+                    <placeName>Washington</placeName>
                     <date calendar="gregorian" when="1969-07-21">July 21, 1969</date>
                     <date notAfter="1969-07-21T23:59:59-05:00" notBefore="1969-07-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -74,7 +74,7 @@
                 <head>39. Memorandum From the Assistant Secretary of State for Near Eastern and
                     South Asian Affairs (Sisco) to President Nixon and Secretary of State
                         Rogers<anchor n="1" xml:id="d39-f1"/></head>
-                <opener><dateline rendition="#float-right"><placeName>Washington,</placeName>
+                <opener><dateline rendition="#float-right"><placeName>Washington</placeName>,
                         <date calendar="gregorian" when="1969-07-21">July 21,
                         1969</date>.</dateline></opener>
                 <list subtype="subject" type="description">

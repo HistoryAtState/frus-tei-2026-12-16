@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Downing Street,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-28"><hi rendition="#italic"
-                            >January</hi> 28, 1864.</date>
+                    <placeName>Downing Street</placeName>
+                    <date calendar="gregorian" when="1864-01-28">January 28, 1864.</date>
                     <date notAfter="1864-01-28T23:59:59-05:00" notBefore="1864-01-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. Elliot to Mr. Hammond.—(Received January 30.)</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Downing Street,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Downing Street</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-28"><hi rendition="#italic"
                                 >January</hi> 28, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have laid before the Duke of Newcastle

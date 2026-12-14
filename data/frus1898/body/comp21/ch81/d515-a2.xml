@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Collector of
-                            Customs</hi>,<lb/><hi rendition="#italic">Port of New
-                        York</hi></placeName>
-                    <date calendar="gregorian" when="1897-11-16"><hi rendition="#italic">November
-                            16, 1897</hi></date>
+                    <placeName>Office of the Collector of Customs, Port of New York</placeName>
+                    <date calendar="gregorian" when="1897-11-16">November 16, 1897</date>
                     <date notAfter="1897-11-16T23:59:59-05:00" notBefore="1897-11-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

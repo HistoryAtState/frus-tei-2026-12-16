@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Turin</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-08-26"><hi rendition="#italic">August</hi>
-                        26, 1861</date>
+                    <placeName>Turin</placeName>
+                    <date calendar="gregorian" when="1861-08-26">August 26, 1861</date>
                     <date notAfter="1861-08-26T23:59:59-05:00" notBefore="1861-08-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head><hi rendition="#italic">Mr. Marsh to Baron Ricasoli</hi>.</head>
                 <opener><dateline rendition="#float-right"><hi rendition="#small-caps">Legation of
                             the United States of America</hi>,<lb/><placeName><hi
-                                rendition="#italic">Turin</hi>,</placeName>
+                                rendition="#italic">Turin</hi></placeName>,
                         <date calendar="gregorian" when="1861-08-26"><hi rendition="#italic"
                                 >August</hi> 26, 1861</date>.</dateline></opener>
                 <p>The undersigned, envoy extraordinary and minister plenipotentiary of the United

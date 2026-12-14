@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Constantinople</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-06-12"><hi rendition="#italic">June</hi>
-                        12, 1861</date>
+                    <placeName>Constantinople</placeName>
+                    <date calendar="gregorian" when="1861-06-12">June 12, 1861</date>
                     <date notAfter="1861-06-12T23:59:59-05:00" notBefore="1861-06-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head><hi rendition="#italic">Mr. Heap to Mr. Brown</hi>.</head>
                 <opener><dateline rendition="#float-right"><hi rendition="#small-caps">United States
                             Consulate General</hi>,<lb/><placeName><hi rendition="#italic"
-                                >Constantinople</hi>,</placeName>
+                                >Constantinople</hi></placeName>,
                         <date calendar="gregorian" when="1861-06-12"><hi rendition="#italic"
                                 >June</hi> 12, 1861</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to acknowledge the receipt

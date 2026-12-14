@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America</hi>,<lb/><hi rendition="#italic">Tripoli,
-                        (Barbary,)</hi></placeName>
-                    <date calendar="gregorian" when="1871-04-07"><hi rendition="#italic">April</hi>
-                        7, 1871</date>
+                    <placeName>Consulate of the United States of America, Tripoli,
+                        (Barbary,)</placeName>
+                    <date calendar="gregorian" when="1871-04-07">April 7, 1871</date>
                     <date notAfter="1871-04-07T23:59:59-05:00" notBefore="1871-04-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

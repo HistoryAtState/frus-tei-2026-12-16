@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Her Britannic Majesty’s
-                            Vice-Consulate,</hi>
-                        <hi rendition="#italic">Key West,</hi></placeName>
-                    <date calendar="gregorian" when="1863-07-31"><hi rendition="#italic">July</hi>
-                        31, 1863</date>
+                    <placeName>Her Britannic Majesty’s Vice-Consulate, Key West</placeName>
+                    <date calendar="gregorian" when="1863-07-31">July 31, 1863</date>
                     <date notAfter="1863-07-31T23:59:59-05:00" notBefore="1863-07-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Her Britannic Majesty’s
                                 Vice-Consulate,</hi>
-                            <hi rendition="#italic">Key West,</hi></placeName>
+                            <hi rendition="#italic">Key West</hi></placeName>,
                         <date calendar="gregorian" when="1863-07-31"><hi rendition="#italic"
                                 >July</hi> 31, 1863</date></dateline></opener>
                 <p>I, J. B. Browne, acting vice-consul, do hereby certify the foregoing to be a true

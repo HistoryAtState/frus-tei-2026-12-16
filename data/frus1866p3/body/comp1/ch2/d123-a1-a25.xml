@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republican Army of Mexico, Office of
-                            Brigadier General, <hi rendition="#italic">San Antonio de
-                            Bexar</hi></hi></placeName>
-                    <date calendar="gregorian" when="1866-02-06"><hi rendition="#italic"
-                            >February</hi> 6, 1866.</date>
+                    <placeName>Republican Army of Mexico, Office of Brigadier General, San Antonio
+                        de Bexar</placeName>
+                    <date calendar="gregorian" when="1866-02-06">February 6, 1866.</date>
                     <date notAfter="1866-02-06T23:59:59-05:00" notBefore="1866-02-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

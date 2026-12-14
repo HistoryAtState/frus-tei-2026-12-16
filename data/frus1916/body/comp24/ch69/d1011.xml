@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Nogales, Arizona</hi></placeName>
-                    <date calendar="gregorian" when="1916-06-24T14:00:00-07:23">
-                        <hi rendition="#italic">June 24, 1916, 2 p.m.</hi>
-                    </date>
+                    <placeName>Nogales, Arizona</placeName>
+                    <date calendar="gregorian" when="1916-06-24T14:00:00-07:23">June 24, 1916, 2
+                        p.m.</date>
                     <date notAfter="1916-06-24T16:23:00-05:00" notBefore="1916-06-24T16:23:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

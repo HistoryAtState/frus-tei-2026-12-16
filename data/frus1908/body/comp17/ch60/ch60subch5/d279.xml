@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Spain</hi>,<lb/><hi
-                            rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1908-09-12"><hi rendition="#italic">September
-                            12, 1908</hi></date>
+                    <placeName>Legation of Spain, New York</placeName>
+                    <date calendar="gregorian" when="1908-09-12">September 12, 1908</date>
                     <date notAfter="1908-09-12T23:59:59-05:00" notBefore="1908-09-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

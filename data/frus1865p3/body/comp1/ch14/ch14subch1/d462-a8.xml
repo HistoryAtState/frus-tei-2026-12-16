@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial Army Mexico, Division Mejia,
-                            Headquarters Matamoras,</hi></placeName>
-                    <date calendar="gregorian" when="1866-01-02"><hi rendition="#italic"
-                            >January</hi> 2, 1866.</date>
+                    <placeName>Imperial Army Mexico, Division Mejia, Headquarters
+                        Matamoras</placeName>
+                    <date calendar="gregorian" when="1866-01-02">January 2, 1866.</date>
                     <date notAfter="1866-01-02T23:59:59-05:00" notBefore="1866-01-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Imperial Army Mexico, Division Mejia,
-                                Headquarters Matamoras,</hi></placeName>
+                                Headquarters Matamoras</hi></placeName>,
                         <date calendar="gregorian" when="1866-01-02"><hi rendition="#italic"
                                 >January</hi> 2, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">General:</hi> I acknowledge receipt of your

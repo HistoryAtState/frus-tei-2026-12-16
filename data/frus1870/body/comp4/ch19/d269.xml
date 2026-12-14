@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America,</hi><hi rendition="#italic"> Halifax</hi>, <hi
-                            rendition="#italic">N. S.</hi></placeName>
-                    <date calendar="gregorian" when="1870-10-03"><hi rendition="#italic"
-                            >October</hi> 3, 1870</date>
+                    <placeName>Consulate of the United States of America, Halifax, N. S.</placeName>
+                    <date calendar="gregorian" when="1870-10-03">October 3, 1870</date>
                     <date notAfter="1870-10-03T23:59:59-05:00" notBefore="1870-10-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#italic">Yedo,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-11-16">
-                        <hi rendition="#italic">November</hi> 16, 1867</date>
+                    <placeName>Yedo</placeName>
+                    <date calendar="gregorian" when="1867-11-16">November 16, 1867</date>
                     <date notAfter="1867-11-16T23:59:59-05:00" notBefore="1867-11-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,8 +52,8 @@
                     <dateline rendition="#float-right">
                         <hi rendition="#small-caps"> Legation of the United States in Japan,</hi>
                         <placeName>
-                            <hi rendition="#italic">Yedo,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Yedo</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-11-16">
                             <hi rendition="#italic">November</hi> 16, 1867</date>.</dateline>
                 </opener>

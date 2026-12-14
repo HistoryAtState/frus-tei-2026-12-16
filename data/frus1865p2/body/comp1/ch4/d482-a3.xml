@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">St. Petersburg, Russia,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-06"><hi rendition="#italic"
-                            >December</hi> 6-18, 1864,</date>
+                    <placeName>Legation of the United States, St. Petersburg, Russia</placeName>
+                    <date calendar="gregorian" when="1864-12-06">December 6-18, 1864</date>
                     <date notAfter="1864-12-06T23:59:59-05:00" notBefore="1864-12-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,9 +55,9 @@
                     <seg rendition="#float-left">No. 60.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">St. Petersburg, Russia,</hi></placeName>
+                            <hi rendition="#italic">St. Petersburg, Russia</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-06"><hi rendition="#italic"
-                                >December</hi> 6-18, 1864,</date></dateline></opener>
+                                >December</hi> 6-18, 1864</date>,</dateline></opener>
                 <p>The undersigned has the honor to call the attention of his excellency Prince
                     Gortcnaeow, vice-chancellor and minister of foreign affairs, to the extract from
                     the London Times of December 12, 1864. It would seem so important does England

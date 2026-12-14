@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Madrid</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-08-01"><hi rendition="#italic">August</hi>
-                        1, 1862.</date>
+                    <placeName>Legation of the United States, Madrid</placeName>
+                    <date calendar="gregorian" when="1862-08-01">August 1, 1862.</date>
                     <date notAfter="1862-08-01T23:59:59-05:00" notBefore="1862-08-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 70.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Madrid</hi>,</placeName>
+                                <hi rendition="#italic">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1862-08-01"><hi rendition="#italic"
                                 >August</hi> 1, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> You will have learned by the public press

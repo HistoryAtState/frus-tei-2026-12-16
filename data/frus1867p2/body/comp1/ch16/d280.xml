@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Department of State,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-05-20"><hi rendition="#italic">May</hi>
-                        20, 1867</date>
+                    <placeName>Department of State</placeName>
+                    <date calendar="gregorian" when="1867-05-20">May 20, 1867</date>
                     <date notAfter="1867-05-20T23:59:59-05:00" notBefore="1867-05-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,8 +51,8 @@
                     <seg rendition="#float-left">No. 28.]</seg>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">Department of State,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">Department of State</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-05-20"><hi rendition="#italic"
                                 >May</hi> 20, 1867</date>.</dateline>
                 </opener>

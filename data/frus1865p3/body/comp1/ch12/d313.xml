@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Agency and Consulate General of the U. S.
-                            of America</hi>, <hi rendition="#italic">Alexandria,
-                        Egypt,</hi></placeName>
-                    <date calendar="gregorian" when="1865-10-27"><hi rendition="#italic"
-                            >October</hi> 27, 1865.</date>
+                    <placeName>Agency and Consulate General of the U. S. of America, Alexandria,
+                        Egypt</placeName>
+                    <date calendar="gregorian" when="1865-10-27">October 27, 1865.</date>
                     <date notAfter="1865-10-27T23:59:59-05:00" notBefore="1865-10-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Agency and Consulate General of the
                                 U. S. of America</hi>, <hi rendition="#italic">Alexandria,
-                                Egypt,</hi></placeName>
+                                Egypt</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-27"><hi rendition="#italic"
                                 >October</hi> 27, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I received on the 19th instant your No. 13,

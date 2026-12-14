@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Kanagawa</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-10-04"><hi rendition="#italic"
-                            >October</hi> 4, 1864.</date>
+                    <placeName>Legation of the United States in Japan, Kanagawa</placeName>
+                    <date calendar="gregorian" when="1864-10-04">October 4, 1864.</date>
                     <date notAfter="1864-10-04T23:59:59-05:00" notBefore="1864-10-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <seg rendition="#float-left">No. 90.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Kanagawa</hi>,</placeName>
+                                Japan</hi>, <hi rendition="#italic">Kanagawa</hi></placeName>,
                         <date calendar="gregorian" when="1864-10-04"><hi rendition="#italic"
                                 >October</hi> 4, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sire</hi>: The President of the United States is

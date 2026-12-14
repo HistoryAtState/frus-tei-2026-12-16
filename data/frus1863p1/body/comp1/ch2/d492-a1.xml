@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>17 <hi rendition="#small-caps">and</hi> 18 <hi
-                            rendition="#small-caps">Clement’s Inn</hi>, <hi rendition="#italic">West
-                            Canada</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-04-21"><hi rendition="#italic">April</hi>
-                        21, 1863.</date>
+                    <placeName>17 and 18 Clement’s Inn, West Canada</placeName>
+                    <date calendar="gregorian" when="1863-04-21">April 21, 1863.</date>
                     <date notAfter="1863-04-21T23:59:59-05:00" notBefore="1863-04-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName>17 <hi rendition="#small-caps">and</hi> 18 <hi
                                 rendition="#small-caps">Clement’s Inn</hi>, <hi rendition="#italic"
-                                >West Canada</hi>,</placeName>
+                                >West Canada</hi></placeName>,
                         <date calendar="gregorian" when="1863-04-21"><hi rendition="#italic"
                                 >April</hi> 21, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord</hi>: Messrs. Galbraith, Redgate &amp; Co.,

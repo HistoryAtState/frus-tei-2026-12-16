@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Wellington</hi></placeName>
+                    <placeName>Wellington</placeName>
                     <date calendar="gregorian" when="1935-10-14">October 14, 1935</date>
                     <date notAfter="1935-10-14T23:59:59-05:00" notBefore="1935-10-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

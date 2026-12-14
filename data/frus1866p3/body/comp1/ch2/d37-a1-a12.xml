@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Prefectura Politico of the Department of
-                            the Isthmus of Tehuantepec,</hi></placeName>
-                    <date calendar="gregorian" when="1866-01-11"><hi rendition="#italic"
-                            >January</hi> 11, 1866.</date>
+                    <placeName>Prefectura Politico of the Department of the Isthmus of
+                        Tehuantepec</placeName>
+                    <date calendar="gregorian" when="1866-01-11">January 11, 1866.</date>
                     <date notAfter="1866-01-11T23:59:59-05:00" notBefore="1866-01-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Prefectura Politico of the Department
-                                of the Isthmus of Tehuantepec,</hi></placeName>
+                                of the Isthmus of Tehuantepec</hi></placeName>,
                         <date calendar="gregorian" when="1866-01-11"><hi rendition="#italic"
                                 >January</hi> 11, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Your Excellency:</hi> I have the honor of

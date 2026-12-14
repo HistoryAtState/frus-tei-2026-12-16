@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-04"><hi rendition="#italic"
-                            >December</hi> 4, 1864.</date>
+                    <placeName>Legation of the United States, Madrid</placeName>
+                    <date calendar="gregorian" when="1864-12-04">December 4, 1864.</date>
                     <date notAfter="1864-12-04T23:59:59-05:00" notBefore="1864-12-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 147.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Madrid,</hi></placeName>
+                            <hi rendition="#italic">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-04"><hi rendition="#italic"
                                 >December</hi> 4, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi>, At a conference between the Spanish

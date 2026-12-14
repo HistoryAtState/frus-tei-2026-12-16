@@ -31,9 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1959-01-21T19:00:00-05:00"><hi
-                            rendition="#italic">January 21, 1959—7 p.m.</hi></date>
+                    <placeName>New York</placeName>
+                    <date calendar="gregorian" when="1959-01-21T19:00:00-05:00">January 21, 1959—7
+                        p.m.</date>
                     <date notAfter="1959-01-21T19:00:00-05:00" notBefore="1959-01-21T19:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

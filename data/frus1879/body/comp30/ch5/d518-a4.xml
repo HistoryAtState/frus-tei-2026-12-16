@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">On Board the Princess
-                            Charlotte</hi>,<lb/><hi rendition="#italic">In the Bay of St. George,
-                            Beyrout</hi></placeName>
-                    <date calendar="gregorian" when="1840-12-02"><hi rendition="#italic"
-                            >December</hi> 2, 1840</date>
+                    <placeName>On Board the Princess Charlotte, In the Bay of St. George,
+                        Beyrout</placeName>
+                    <date calendar="gregorian" when="1840-12-02">December 2, 1840</date>
                     <date notAfter="1840-12-02T23:59:59-05:00" notBefore="1840-12-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

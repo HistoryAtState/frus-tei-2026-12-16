@@ -32,13 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">The Ministry for Foreign Affairs to Chargé
-                            Eddy.</hi><lb/><hi rendition="#small-caps">Ministry for Foreign
-                            Affairs</hi>,<lb/><hi rendition="#small-caps">Second
-                            Department</hi>,<lb/><hi rendition="#italic">St.
-                        Petersburg</hi></placeName>
-                    <date calendar="gregorian" when="1906-06-26"><hi rendition="#italic">June 26,
-                            1906</hi></date>
+                    <placeName>The Ministry for Foreign Affairs to Chargé Eddy. Ministry for Foreign
+                        Affairs, Second Department, St. Petersburg</placeName>
+                    <date calendar="gregorian" when="1906-06-26">June 26, 1906</date>
                     <date notAfter="1906-06-26T23:59:59-05:00" notBefore="1906-06-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

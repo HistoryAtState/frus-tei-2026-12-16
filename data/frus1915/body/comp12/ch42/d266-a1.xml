@@ -32,13 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Legation</hi>, <lb/>
-                        <hi rendition="#italic">Santo Domingo</hi></placeName>
+                    <placeName>American Legation, Santo Domingo</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1915-07-22T23:59:59-05:00"
-                        notBefore="1915-07-16T16:00:00-05:00"><hi rendition="#italic">not
-                        dated</hi></date>
+                        notBefore="1915-07-16T16:00:00-05:00">not dated</date>
                     <date notAfter="1915-07-22T23:59:59-05:00" notBefore="1915-07-16T16:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

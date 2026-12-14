@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Dublin Metropolitan
-                        Police,</hi></placeName>
-                    <date calendar="gregorian" when="1864-02-23"><hi rendition="#italic"
-                            >February</hi> 23, 1864.</date>
+                    <placeName>Dublin Metropolitan Police</placeName>
+                    <date calendar="gregorian" when="1864-02-23">February 23, 1864.</date>
                     <date notAfter="1864-02-23T23:59:59-05:00" notBefore="1864-02-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Dublin Metropolitan
-                            Police,</hi></placeName>
+                            Police</hi></placeName>,
                         <date calendar="gregorian" when="1864-02-23"><hi rendition="#italic"
                                 >February</hi> 23, 1864.</date></dateline></opener>
                 <p>I beg to state that I find that P. J. Finney procured an office in the back room

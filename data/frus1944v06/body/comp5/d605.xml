@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tihwa</hi></placeName>
+                    <placeName>Tihwa</placeName>
                     <date calendar="gregorian" when="1944-12-15">December 15, 1944</date>
                     <date notAfter="1944-12-15T23:59:59-05:00" notBefore="1944-12-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

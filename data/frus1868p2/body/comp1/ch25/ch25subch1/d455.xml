@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State and Foreign
-                            Relations,</hi>
-                        <hi rendition="#italic">Asuncion,</hi></placeName>
-                    <date calendar="gregorian" when="1868-09-06"><hi rendition="#italic"
-                            >September</hi> 6, 1868.</date>
+                    <placeName>Department of State and Foreign Relations, Asuncion</placeName>
+                    <date calendar="gregorian" when="1868-09-06">September 6, 1868.</date>
                     <date notAfter="1868-09-06T23:59:59-05:00" notBefore="1868-09-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State and Foreign
                                 Relations,</hi>
-                            <hi rendition="#italic">Asuncion,</hi></placeName>
+                            <hi rendition="#italic">Asuncion</hi></placeName>,
                         <date calendar="gregorian" when="1868-09-06"><hi rendition="#italic"
                                 >September</hi> 6, 1868.</date></dateline></opener>
                 <p>Your note of this morning, in answer to mine of yesterday, is in hand, and as I

@@ -29,12 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Legation of the United States, San
-                            Salvador,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-11-06"><hi rendition="#italic"
-                            >November</hi> 6, 1867</date>
+                    <placeName>Legation of the United States, San Salvador</placeName>
+                    <date calendar="gregorian" when="1867-11-06">November 6, 1867</date>
                     <date notAfter="1867-11-06T23:59:59-05:00" notBefore="1867-11-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +52,8 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">Legation of the United States, San
-                                Salvador,</hi>
-                        </placeName>
+                                Salvador</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-11-06"><hi rendition="#italic"
                                 >November</hi> 6, 1867</date>.</dateline>
                 </opener>

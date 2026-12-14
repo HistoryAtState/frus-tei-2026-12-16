@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Post-Office Department</hi>, <hi
-                            rendition="#italic">Washington, D. C.,</hi></placeName>
-                    <date calendar="gregorian" when="1871-11-18"><hi rendition="#italic"
-                            >November</hi> 18, 1871.</date>
+                    <placeName>Post-Office Department, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1871-11-18">November 18, 1871.</date>
                     <date notAfter="1871-11-18T23:59:59-05:00" notBefore="1871-11-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Post-Office Department</hi>, <hi
-                                rendition="#italic">Washington, D. C.,</hi></placeName>
+                                rendition="#italic">Washington, D. C.</hi></placeName>,
                         <date calendar="gregorian" when="1871-11-18"><hi rendition="#italic"
                                 >November</hi> 18, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The ordinary revenues of this Department

@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Mexico City</hi></placeName>
-                    <date calendar="gregorian" when="1916-08-19T16:00:00-06:36">
-                        <hi rendition="#italic">August 19, 1916, 4 p.m.</hi>
-                    </date>
+                    <placeName>Mexico City</placeName>
+                    <date calendar="gregorian" when="1916-08-19T16:00:00-06:36">August 19, 1916, 4
+                        p.m.</date>
                     <date notAfter="1916-08-19T17:36:00-05:00" notBefore="1916-08-19T17:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

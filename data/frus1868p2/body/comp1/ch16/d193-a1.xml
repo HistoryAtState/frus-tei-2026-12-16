@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs, Central
-                            Section,</hi> No. 4. <hi rendition="#italic">Rio de
-                        Janeiro,</hi></placeName>
-                    <date calendar="gregorian" when="1868-07-09"><hi rendition="#italic">July</hi>
-                        9, 1868.</date>
+                    <placeName>Ministry of Foreign Affairs, Central Section, No. 4. Rio de
+                        Janeiro</placeName>
+                    <date calendar="gregorian" when="1868-07-09">July 9, 1868.</date>
                     <date notAfter="1868-07-09T23:59:59-05:00" notBefore="1868-07-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs, Central
                                 Section,</hi> No. 4. <hi rendition="#italic">Rio de
-                            Janeiro,</hi></placeName>
+                            Janeiro</hi></placeName>,
                         <date calendar="gregorian" when="1868-07-09"><hi rendition="#italic"
                                 >July</hi> 9, 1868.</date></dateline></opener>
                 <p>The undersigned councilor to his Majesty the Emperor, minister and secretary of

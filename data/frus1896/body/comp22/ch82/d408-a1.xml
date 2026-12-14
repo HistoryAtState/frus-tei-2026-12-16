@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Province of Minsk, Pinsk
-                        District</hi></placeName>
-                    <date calendar="gregorian" when="1896-10-22"><hi rendition="#italic">October 22,
-                            1896</hi></date>
+                    <placeName>Province of Minsk, Pinsk District</placeName>
+                    <date calendar="gregorian" when="1896-10-22">October 22, 1896</date>
                     <date notAfter="1896-10-22T23:59:59-05:00" notBefore="1896-10-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

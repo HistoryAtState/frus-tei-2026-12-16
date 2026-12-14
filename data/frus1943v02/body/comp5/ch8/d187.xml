@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Fort-de-France</hi></placeName>
+                    <placeName>Fort-de-France</placeName>
                     <date calendar="gregorian" when="1943-01-10T09:00:00-04:00">January 10, 1943—9
                         a.m.</date>
                     <date notAfter="1943-01-10T08:00:00-05:00" notBefore="1943-01-10T08:00:00-05:00"

@@ -29,12 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Constantinople,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1865-05-25"><hi rendition="#italic">May
-                            25,</hi> 1865.</date>
+                    <placeName>Legation of the United States of America, Constantinople</placeName>
+                    <date calendar="gregorian" when="1865-05-25">May 25, 1865.</date>
                     <date notAfter="1865-05-25T23:59:59-05:00" notBefore="1865-05-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +52,8 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States of
                                 America,</hi>
-                            <hi rendition="#italic">Constantinople,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Constantinople</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1865-05-25"><hi rendition="#italic">May
                                 25,</hi> 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to transmit a letter of

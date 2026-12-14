@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial Ministry of
-                            Finances</hi>,<lb/><hi rendition="#italic">St.
-                        Petersburg</hi></placeName>
-                    <date calendar="gregorian" when="1877-09-28"><hi rendition="#italic"
-                            >September</hi> 28 (<hi rendition="#italic">October</hi> 10),
+                    <placeName>Imperial Ministry of Finances, St. Petersburg</placeName>
+                    <date calendar="gregorian" when="1877-09-28">September 28 (October 10),
                         1877</date>
                     <date notAfter="1877-09-28T23:59:59-05:00" notBefore="1877-09-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>83 <hi rendition="#small-caps">Collins Street West,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-04"><hi rendition="#italic"
-                            >February</hi> 4, 1865</date>
+                    <placeName>83 Collins Street West</placeName>
+                    <date calendar="gregorian" when="1865-02-04">February 4, 1865</date>
                     <date notAfter="1865-02-04T23:59:59-05:00" notBefore="1865-02-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>83 <hi rendition="#small-caps">Collins Street
-                            West,</hi></placeName>
+                            West</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-04"><hi rendition="#italic"
                                 >February</hi> 4, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> The attorney general has written me,

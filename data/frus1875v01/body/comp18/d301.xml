@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States of
-                            America</hi>,<lb/><hi rendition="#italic">Honolulu</hi></placeName>
-                    <date calendar="gregorian" when="1874-09-10"><hi rendition="#italic"
-                            >September</hi> 10, 1874</date>
+                    <placeName>Legation of the United States of America, Honolulu</placeName>
+                    <date calendar="gregorian" when="1874-09-10">September 10, 1874</date>
                     <date notAfter="1874-09-10T23:59:59-05:00" notBefore="1874-09-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">San Francisco</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-06-10"><hi rendition="#italic">June</hi>
-                        10, 1864.</date>
+                    <placeName>San Francisco</placeName>
+                    <date calendar="gregorian" when="1864-06-10">June 10, 1864.</date>
                     <date notAfter="1864-06-10T23:59:59-05:00" notBefore="1864-06-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Cazotte to Mr. Geofroy</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">San Francisco</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">San Francisco</hi></placeName>,
                         <date calendar="gregorian" when="1864-06-10"><hi rendition="#italic"
                                 >June</hi> 10, 1864.</date></dateline></opener>
                 <p>Since the departure of Mr. James, collector of the customs at San Francisco, the

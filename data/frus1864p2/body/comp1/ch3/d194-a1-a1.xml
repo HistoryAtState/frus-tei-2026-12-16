@@ -32,12 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States District Attorney’s
-                            Office,</hi>
-                        <hi rendition="#italic">Key West,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1863-08-06"><hi rendition="#italic">August</hi>
-                        6, 1863.</date>
+                    <placeName>United States District Attorney’s Office, Key West</placeName>
+                    <date calendar="gregorian" when="1863-08-06">August 6, 1863.</date>
                     <date notAfter="1863-08-06T23:59:59-05:00" notBefore="1863-08-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,8 +54,8 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States District Attorney’s
                                 Office,</hi>
-                            <hi rendition="#italic">Key West,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Key West</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1863-08-06"><hi rendition="#italic"
                                 >August</hi> 6, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

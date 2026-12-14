@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Paramaribo</hi></placeName>
+                    <placeName>Paramaribo</placeName>
                     <date calendar="gregorian" when="1941-11-25T18:00:00-03:40">November 25, 1941—6
                         p.m.</date>
                     <date notAfter="1941-11-25T16:40:00-05:00" notBefore="1941-11-25T16:40:00-05:00"

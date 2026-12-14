@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of Minister of Foreign
-                            Affairs</hi>,<lb/><hi rendition="#italic">Managua</hi></placeName>
-                    <date calendar="gregorian" when="1875-01-08"><hi rendition="#italic"
-                            >January</hi> 8, 1875</date>
+                    <placeName>Office of Minister of Foreign Affairs, Managua</placeName>
+                    <date calendar="gregorian" when="1875-01-08">January 8, 1875</date>
                     <date notAfter="1875-01-08T23:59:59-05:00" notBefore="1875-01-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

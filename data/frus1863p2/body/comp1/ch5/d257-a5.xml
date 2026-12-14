@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">French Consulate</hi>, <hi
-                            rendition="#italic">Ningpo</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-08-17"><hi rendition="#italic">August</hi>
-                        17, 1862.</date>
+                    <placeName>French Consulate, Ningpo</placeName>
+                    <date calendar="gregorian" when="1862-08-17">August 17, 1862.</date>
                     <date notAfter="1862-08-17T23:59:59-05:00" notBefore="1862-08-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">French Consulate</hi>, <hi
-                                rendition="#italic">Ningpo</hi>,</placeName>
+                                rendition="#italic">Ningpo</hi></placeName>,
                         <date calendar="gregorian" when="1862-08-17"><hi rendition="#italic"
                                 >August</hi> 17, 1862.</date></dateline></opener>
                 <p>B. Edan, French consul at Shanghai and Ningpo, addresses the present necessary

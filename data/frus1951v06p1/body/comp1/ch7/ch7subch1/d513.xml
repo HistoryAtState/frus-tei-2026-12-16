@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Wellington</hi></placeName>
+                    <placeName>Wellington</placeName>
                     <date calendar="gregorian" when="1951-02-23T11:00:00+12:00">February 23, 1951—11
                         a. m.</date>
                     <date notAfter="1951-02-22T18:00:00-05:00" notBefore="1951-02-22T18:00:00-05:00"

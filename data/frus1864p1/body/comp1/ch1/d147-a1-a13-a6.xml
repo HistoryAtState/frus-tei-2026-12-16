@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">“Narcissus,” Simon’s
-                        Bay,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-18"><hi rendition="#italic"
-                            >January</hi> 18, 1864.</date>
+                    <placeName>“Narcissus,” Simon’s Bay</placeName>
+                    <date calendar="gregorian" when="1864-01-18">January 18, 1864.</date>
                     <date notAfter="1864-01-18T23:59:59-05:00" notBefore="1864-01-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">“Narcissus,” Simon’s
-                            Bay,</hi></placeName>
+                            Bay</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-18"><hi rendition="#italic"
                                 >January</hi> 18, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Referring to your communication of the 9th

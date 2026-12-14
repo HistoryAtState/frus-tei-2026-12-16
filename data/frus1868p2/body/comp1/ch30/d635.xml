@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Carthagena,</hi></placeName>
-                    <date calendar="gregorian" when="1867-08-29"><hi rendition="#italic">August</hi>
-                        29, 1867.</date>
+                    <placeName>Consulate of the United States of America, Carthagena</placeName>
+                    <date calendar="gregorian" when="1867-08-29">August 29, 1867.</date>
                     <date notAfter="1867-08-29T23:59:59-05:00" notBefore="1867-08-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
                                 America,</hi>
-                            <hi rendition="#italic">Carthagena,</hi></placeName>
+                            <hi rendition="#italic">Carthagena</hi></placeName>,
                         <date calendar="gregorian" when="1867-08-29"><hi rendition="#italic"
                                 >August</hi> 29, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> My last official dispatch was under date of

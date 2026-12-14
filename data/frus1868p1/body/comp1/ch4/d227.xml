@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of France to the United
-                            States</hi>, <hi rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-09-25"><hi rendition="#italic"
-                            >September</hi> 25, 1868.</date>
+                    <placeName>Legation of France to the United States, Washington</placeName>
+                    <date calendar="gregorian" when="1868-09-25">September 25, 1868.</date>
                     <date notAfter="1868-09-25T23:59:59-05:00" notBefore="1868-09-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of France to the United
-                                States</hi>, <hi rendition="#italic">Washington</hi>,</placeName>
+                                States</hi>, <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1868-09-25"><hi rendition="#italic"
                                 >September</hi> 25, 1868.</date></dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Secretary:</hi> A disagreement on the question of

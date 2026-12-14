@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>U. S. <hi rendition="#small-caps">Flag-Ship Brooklyn,</hi>
-                        <hi rendition="#italic">Montevideo,</hi></placeName>
-                    <date calendar="gregorian" when="1867-02-21"><hi rendition="#italic"
-                            >February</hi> 21, 1867</date>
+                    <placeName>U. S. Flag-Ship Brooklyn, Montevideo</placeName>
+                    <date calendar="gregorian" when="1867-02-21">February 21, 1867</date>
                     <date notAfter="1867-02-21T23:59:59-05:00" notBefore="1867-02-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>U. S. <hi rendition="#small-caps">Flag-Ship Brooklyn,</hi>
-                            <hi rendition="#italic">Montevideo,</hi></placeName>
+                            <hi rendition="#italic">Montevideo</hi></placeName>,
                         <date calendar="gregorian" when="1867-02-21"><hi rendition="#italic"
                                 >February</hi> 21, 1867</date>.</dateline>
                 </opener>

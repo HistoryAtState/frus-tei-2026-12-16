@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States,</hi>
-                        <hi rendition="#italic">Lambayeque,</hi></placeName>
-                    <date calendar="gregorian" when="1868-01-18"><hi rendition="#italic"
-                            >January</hi> 18, 1868.</date>
+                    <placeName>Consulate of the United States, Lambayeque</placeName>
+                    <date calendar="gregorian" when="1868-01-18">January 18, 1868.</date>
                     <date notAfter="1868-01-18T23:59:59-05:00" notBefore="1868-01-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States,</hi>
-                            <hi rendition="#italic">Lambayeque,</hi></placeName>
+                            <hi rendition="#italic">Lambayeque</hi></placeName>,
                         <date calendar="gregorian" when="1868-01-18"><hi rendition="#italic"
                                 >January</hi> 18, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Honorable Sir:</hi> Since my last, the sacking and

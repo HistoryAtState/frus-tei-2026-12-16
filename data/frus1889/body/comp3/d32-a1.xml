@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">District Attorney’s Office,<lb/>City and
-                            County of New York</hi></placeName>
-                    <date calendar="gregorian" when="1889-02-02"><hi rendition="#italic"
-                            >February</hi> 2, 1889</date>
+                    <placeName>District Attorney’s Office, City and County of New York</placeName>
+                    <date calendar="gregorian" when="1889-02-02">February 2, 1889</date>
                     <date notAfter="1889-02-02T23:59:59-05:00" notBefore="1889-02-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

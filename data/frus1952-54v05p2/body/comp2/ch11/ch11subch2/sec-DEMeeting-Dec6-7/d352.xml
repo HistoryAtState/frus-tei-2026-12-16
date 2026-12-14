@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Bermuda</hi></placeName>
+                    <placeName>Bermuda</placeName>
                     <date calendar="gregorian" from="1953-12-06" to="1953-12-07"
                         type="conversation-or-meeting-date">December 6 and 7, 1953</date>
                     <date notAfter="1953-12-07T23:59:59-05:00" notBefore="1953-12-06T00:00:00-05:00"

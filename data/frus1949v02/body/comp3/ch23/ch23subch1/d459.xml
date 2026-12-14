@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Asunción</hi></placeName>
+                    <placeName>Asunción</placeName>
                     <date calendar="gregorian" when="1949-03-03T10:00:00-04:00">March 3, 1949—10 a.
                         m.</date>
                     <date notAfter="1949-03-03T09:00:00-05:00" notBefore="1949-03-03T09:00:00-05:00"

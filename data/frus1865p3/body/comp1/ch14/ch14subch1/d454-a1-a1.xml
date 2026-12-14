@@ -106,7 +106,7 @@
                 <p>A true copy.</p>
                 <closer>
                     <signed>IGNO. MARISCAL.</signed><lb/><dateline rendition="#float-left"
-                                ><placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                                ><placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-25"><hi rendition="#italic"
                                 >October</hi> 25, 1865</date>.</dateline></closer>
             </div>

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Halifax,</hi></placeName>
-                    <date calendar="gregorian" when="1863-12-31"><hi rendition="#italic"
-                            >December</hi> 31</date>
+                    <placeName>Halifax</placeName>
+                    <date calendar="gregorian" when="1863-12-31">December 31</date>
                     <date notAfter="1863-12-31T23:59:59-05:00" notBefore="1863-12-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <head>Letter from Halifax.</head>
                 <opener>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Halifax,</hi></placeName>
+                                >Halifax</hi></placeName>,
                         <date calendar="gregorian" when="1863-12-31"><hi rendition="#italic"
                                 >December</hi> 31</date>.</dateline></opener>
                 <p>The Bermuda packet, arrived to-day, brings absolutely nothing of interest from

@@ -31,12 +31,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Military Division of the
-                            Missouri</hi>,<lb/><hi rendition="#italic">Chicago,
-                        Ill.</hi></placeName>
-                    <date calendar="gregorian" when="1882-05-04T12:30:00-05:50"><hi
-                            rendition="#italic">May</hi> 4, 1882—12.30 <hi rendition="#italic"
-                            >p.m.</hi></date>
+                    <placeName>Headquarters Military Division of the Missouri, Chicago,
+                        Ill.</placeName>
+                    <date calendar="gregorian" when="1882-05-04T12:30:00-05:50">May 4, 1882—12.30
+                        p.m.</date>
                     <date notAfter="1882-05-04T13:20:00-05:00" notBefore="1882-05-04T13:20:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

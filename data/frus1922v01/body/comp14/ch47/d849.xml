@@ -30,9 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Habana</hi></placeName>
-                    <date calendar="gregorian" when="1922-06-12"><hi rendition="#italic">June 12,
-                            1922</hi></date>
+                    <placeName>Habana</placeName>
+                    <date calendar="gregorian" when="1922-06-12">June 12, 1922</date>
                     <date notAfter="1922-06-12T23:59:59-05:00" notBefore="1922-06-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

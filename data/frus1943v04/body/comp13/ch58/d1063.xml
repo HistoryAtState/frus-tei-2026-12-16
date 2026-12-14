@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Beirut</hi></placeName>
+                    <placeName>Beirut</placeName>
                     <date calendar="gregorian" when="1943-11-11T20:00:00+02:00">November 11, 1943—8
                         p.m.</date>
                     <date notAfter="1943-11-11T13:00:00-05:00" notBefore="1943-11-11T13:00:00-05:00"

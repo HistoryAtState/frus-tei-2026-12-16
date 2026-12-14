@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Executive Federal Council of the United
-                            States of Central America</hi>,<lb/><hi rendition="#italic"
-                        >Amapala</hi></placeName>
-                    <date calendar="gregorian" when="1898-11-29"><hi rendition="#italic">November
-                            29, 1898</hi></date>
+                    <placeName>Executive Federal Council of the United States of Central America,
+                        Amapala</placeName>
+                    <date calendar="gregorian" when="1898-11-29">November 29, 1898</date>
                     <date notAfter="1898-11-29T23:59:59-05:00" notBefore="1898-11-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Hanoi</hi></placeName>
+                    <placeName>Hanoi</placeName>
                     <date calendar="gregorian" when="1946-05-14T08:00:00+07:00">May 14, 1946—8
                         a.m.</date>
                     <date notAfter="1946-05-13T20:00:00-05:00" notBefore="1946-05-13T20:00:00-05:00"

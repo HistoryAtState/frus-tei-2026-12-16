@@ -31,12 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Kwanghsu</hi>, 29<hi
-                            rendition="#small-caps">th Year</hi>, 5<hi rendition="#small-caps">th
-                            Moon</hi>, 14<hi rendition="#small-caps">th Day</hi>,<lb/><hi
-                            rendition="#italic">Kiukiang</hi></placeName>
-                    <date calendar="gregorian" when="1903-07-08"><hi rendition="#italic">July 8,
-                            1903</hi>.</date>
+                    <placeName>Kwanghsu, 29th Year, 5th Moon, 14th Day, Kiukiang</placeName>
+                    <date calendar="gregorian" when="1903-07-08">July 8, 1903.</date>
                     <date notAfter="1903-07-08T23:59:59-05:00" notBefore="1903-07-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

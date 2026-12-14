@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Department of
-                            Texas</hi>,<lb/><hi rendition="#italic">San Antonio,
-                        Texas</hi></placeName>
-                    <date calendar="gregorian" when="1881-06-29"><hi rendition="#italic">June</hi>
-                        29, 1881</date>
+                    <placeName>Headquarters Department of Texas, San Antonio, Texas</placeName>
+                    <date calendar="gregorian" when="1881-06-29">June 29, 1881</date>
                     <date notAfter="1881-06-29T23:59:59-05:00" notBefore="1881-06-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

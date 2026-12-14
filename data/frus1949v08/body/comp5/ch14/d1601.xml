@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Shanghai</hi></placeName>
+                    <placeName>Shanghai</placeName>
                     <date calendar="gregorian" when="1949-07-30T00:00:00+08:00">July 30,
                         1949—midnight.</date>
                     <date notAfter="1949-07-29T11:00:00-05:00" notBefore="1949-07-29T11:00:00-05:00"

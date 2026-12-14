@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America,</hi><hi rendition="#italic"> Halifax</hi>, <hi
-                            rendition="#italic">Nova Scotia,</hi></placeName>
-                    <date calendar="gregorian" when="1870-08-30"><hi rendition="#italic">August</hi>
-                        30, <hi rendition="#italic">A. D.</hi> 1870.</date>
+                    <placeName>Consulate of the United States of America, Halifax, Nova
+                        Scotia</placeName>
+                    <date calendar="gregorian" when="1870-08-30">August 30, A. D. 1870.</date>
                     <date notAfter="1870-08-30T23:59:59-05:00" notBefore="1870-08-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
                                 America,</hi><hi rendition="#italic"> Halifax</hi>, <hi
-                                rendition="#italic">Nova Scotia,</hi></placeName>
+                                rendition="#italic">Nova Scotia</hi></placeName>,
                         <date calendar="gregorian" when="1870-08-30"><hi rendition="#italic"
                                 >August</hi> 30, <hi rendition="#italic">A. D.</hi>
                         1870.</date></dateline></opener>

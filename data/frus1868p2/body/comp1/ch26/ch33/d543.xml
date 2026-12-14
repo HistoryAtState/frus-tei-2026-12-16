@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New Orleans,</hi></placeName>
-                    <date calendar="gregorian" when="1868-12-03"><hi rendition="#italic"
-                            >December</hi> 3, 1868.</date>
+                    <placeName>New Orleans</placeName>
+                    <date calendar="gregorian" when="1868-12-03">December 3, 1868.</date>
                     <date notAfter="1868-12-03T23:59:59-05:00" notBefore="1868-12-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Señor Garcia to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New Orleans,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">New Orleans</hi></placeName>,
                         <date calendar="gregorian" when="1868-12-03"><hi rendition="#italic"
                                 >December</hi> 3, 1868.</date></dateline></opener>
                 <p>The assurance that I have given to you about iron-clads in my government’s name

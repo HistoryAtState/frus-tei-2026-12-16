@@ -30,9 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1862-05-22"><hi rendition="#italic">May
-                            22,</hi> 1862</date>
+                    <placeName>Madrid</placeName>
+                    <date calendar="gregorian" when="1862-05-22">May 22, 1862</date>
                     <date notAfter="1862-05-22T23:59:59-05:00" notBefore="1862-05-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                         of Spain in Mexico.</hi></head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1862-05-22"><hi rendition="#italic">May
                                 22,</hi> 1862</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Excellent Sir</hi>: Her Majesty the Queen has

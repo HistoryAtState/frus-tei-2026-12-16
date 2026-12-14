@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Legation of Mexico</hi>,<lb/><hi
-                            rendition="#italic">Washington, D. C.</hi></placeName>
-                    <date calendar="gregorian" when="1892-12-13"><hi rendition="#italic">December
-                            13, 1892</hi></date>
+                    <placeName>Mexican Legation of Mexico, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1892-12-13">December 13, 1892</date>
                     <date notAfter="1892-12-13T23:59:59-05:00" notBefore="1892-12-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States of Venezuela, Ministry of
-                            Finance,<lb/>Direction of the Treasury and Salt Deposits</hi>,<lb/><hi
-                            rendition="#italic">Caracas</hi></placeName>
-                    <date calendar="gregorian" when="1893-04-07"><hi rendition="#italic">April 7,
-                            1893</hi>.</date>
+                    <placeName>United States of Venezuela, Ministry of Finance, Direction of the
+                        Treasury and Salt Deposits, Caracas</placeName>
+                    <date calendar="gregorian" when="1893-04-07">April 7, 1893.</date>
                     <date notAfter="1893-04-07T23:59:59-05:00" notBefore="1893-04-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

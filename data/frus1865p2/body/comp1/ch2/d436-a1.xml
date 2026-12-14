@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>No. 28 <hi rendition="#small-caps">South William Street</hi>, <hi
-                            rendition="#italic">New York,</hi></placeName>
-                    <date calendar="gregorian" when="1865-07-25"><hi rendition="#italic">July</hi>
-                        25, 1865.</date>
+                    <placeName>No. 28 South William Street, New York</placeName>
+                    <date calendar="gregorian" when="1865-07-25">July 25, 1865.</date>
                     <date notAfter="1865-07-25T23:59:59-05:00" notBefore="1865-07-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>No. 28 <hi rendition="#small-caps">South William Street</hi>, <hi
-                                rendition="#italic">New York,</hi></placeName>
+                                rendition="#italic">New York</hi></placeName>,
                         <date calendar="gregorian" when="1865-07-25"><hi rendition="#italic"
                                 >July</hi> 25, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I beg leave to call the attention of the

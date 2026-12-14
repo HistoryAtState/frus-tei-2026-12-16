@@ -32,11 +32,7 @@
             <settingDesc>
                 <setting>
                     <placeName/>
-                    <date calendar="gregorian" when="1943-08-19">
-                        <del rendition="#strikethrough">19</del>
-                        <del rendition="#strikethrough">August</del>
-                        <del rendition="#strikethrough">1943.</del>
-                    </date>
+                    <date calendar="gregorian" when="1943-08-19">19 August 1943.</date>
                     <date notAfter="1943-08-19T23:59:59-05:00" notBefore="1943-08-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

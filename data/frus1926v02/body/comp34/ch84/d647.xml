@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Stamboul</hi> (<hi
-                            rendition="#small-caps">Constantinople</hi>)</placeName>
-                    <date calendar="gregorian" when="1926-05-15T14:00:00+02:00"><hi
-                            rendition="#italic">May 15, 1926—2 p.m.</hi></date>
+                    <placeName>Stamboul (Constantinople)</placeName>
+                    <date calendar="gregorian" when="1926-05-15T14:00:00+02:00">May 15, 1926—2
+                        p.m.</date>
                     <date notAfter="1926-05-15T07:00:00-05:00" notBefore="1926-05-15T07:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

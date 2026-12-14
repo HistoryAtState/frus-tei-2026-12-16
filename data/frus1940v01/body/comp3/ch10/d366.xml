@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Kaunas</hi></placeName>
+                    <placeName>Kaunas</placeName>
                     <date calendar="gregorian" when="1940-06-16T13:00:00+01:00">June 16, 1940—1
                         p.m.</date>
                     <date notAfter="1940-06-16T07:00:00-05:00" notBefore="1940-06-16T07:00:00-05:00"

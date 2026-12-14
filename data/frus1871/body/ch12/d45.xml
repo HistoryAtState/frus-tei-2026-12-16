@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">On board Flag-ship Colorado</hi>, <hi
-                            rendition="#italic">Off Isle Boisée, Corea</hi>,</placeName>
-                    <date calendar="gregorian" when="1871-05-31"><hi rendition="#italic">May</hi>
-                        31, 1871</date>
+                    <placeName>On board Flag-ship Colorado, Off Isle Boisée, Corea</placeName>
+                    <date calendar="gregorian" when="1871-05-31">May 31, 1871</date>
                     <date notAfter="1871-05-31T23:59:59-05:00" notBefore="1871-05-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 70.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">On board Flag-ship Colorado</hi>, <hi
-                                rendition="#italic">Off Isle Boisée, Corea</hi>,</placeName>
+                                rendition="#italic">Off Isle Boisée, Corea</hi></placeName>,
                         <date calendar="gregorian" when="1871-05-31"><hi rendition="#italic"
                                 >May</hi> 31, 1871</date>. (Received July 24.)</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Referring to my No. 65, of 25th ultimo, and

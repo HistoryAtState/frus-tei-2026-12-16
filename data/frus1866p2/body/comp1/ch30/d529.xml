@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign Affairs of
-                            Peru,</hi>
-                        <hi rendition="#italic">Lima,</hi></placeName>
-                    <date calendar="gregorian" when="1866-01-20"><hi rendition="#italic"
-                            >January</hi> 20, 1866</date>
+                    <placeName>Department of Foreign Affairs of Peru, Lima</placeName>
+                    <date calendar="gregorian" when="1866-01-20">January 20, 1866</date>
                     <date notAfter="1866-01-20T23:59:59-05:00" notBefore="1866-01-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Foreign Affairs of
                                 Peru,</hi>
-                            <hi rendition="#italic">Lima,</hi></placeName>
+                            <hi rendition="#italic">Lima</hi></placeName>,
                         <date calendar="gregorian" when="1866-01-20"><hi rendition="#italic"
                                 >January</hi> 20, 1866</date>.</dateline></opener>
                 <p>The idea of intimate union between the South American republics, although not

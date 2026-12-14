@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Petropolis,</hi></placeName>
+                    <placeName>Legation of the United States, Petropolis</placeName>
                     <date ana="#date_undated-inferred-from-sibling-dates" calendar="gregorian"
                         notAfter="1862-08-23T23:59:59-04:32" notBefore="1862-07-24T00:00:00-04:32"
                         >No date</date>
@@ -53,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >Legation of the United States,</hi>
-                            <hi rendition="#italic">Petropolis,</hi></placeName> [<date
+                            <hi rendition="#italic">Petropolis</hi></placeName>, [<date
                             ana="#date_undated-inferred-from-sibling-dates" calendar="gregorian"
                             notAfter="1862-08-23T23:59:59-04:32"
                             notBefore="1862-07-24T00:00:00-04:32">No

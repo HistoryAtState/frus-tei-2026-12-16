@@ -33,9 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Basle,</hi></placeName>
-                    <date calendar="gregorian" when="1868-08-12"><hi rendition="#italic">August</hi>
-                        12, 1868.</date>
+                    <placeName>Basle</placeName>
+                    <date calendar="gregorian" when="1868-08-12">August 12, 1868.</date>
                     <date notAfter="1868-08-12T23:59:59-05:00" notBefore="1868-08-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                 <opener><seg rendition="#center">[Translation.]</seg></opener>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Basle,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Basle</hi></placeName>,
                         <date calendar="gregorian" when="1868-08-12"><hi rendition="#italic"
                                 >August</hi> 12, 1868.</date></dateline></opener>
                 <p>In regard to the note of the American legation, dated July 27, and transmitted to

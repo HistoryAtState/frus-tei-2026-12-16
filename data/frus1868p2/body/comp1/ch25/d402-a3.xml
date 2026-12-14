@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters at
-                        Pikysyry</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-12-05"><hi rendition="#italic"
-                            >December</hi> 5, 1868.</date>
+                    <placeName>Headquarters at Pikysyry</placeName>
+                    <date calendar="gregorian" when="1868-12-05">December 5, 1868.</date>
                     <date notAfter="1868-12-05T23:59:59-05:00" notBefore="1868-12-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters at
-                            Pikysyry</hi>,</placeName>
+                            Pikysyry</hi></placeName>,
                         <date calendar="gregorian" when="1868-12-05"><hi rendition="#italic"
                                 >December</hi> 5, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Admiral</hi>: I have the honor to inform your

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-10-22"><hi rendition="#italic"
-                            >October</hi> 22, 1863.</date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1863-10-22">October 22, 1863.</date>
                     <date notAfter="1863-10-22T23:59:59-05:00" notBefore="1863-10-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Drouyn de l’Huys to Mr. Dayton.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paris</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1863-10-22"><hi rendition="#italic"
                                 >October</hi> 22, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to announce to you, as a

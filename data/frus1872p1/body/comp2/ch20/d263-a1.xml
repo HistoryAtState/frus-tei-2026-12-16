@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Commercial Agency, United
-                            States</hi>,<lb/><hi rendition="#italic">Guerrero,
-                        Mexico</hi></placeName>
-                    <date calendar="gregorian" when="1871-09-26"><hi rendition="#italic"
-                            >September</hi> 26, 1871</date>
+                    <placeName>Commercial Agency, United States, Guerrero, Mexico</placeName>
+                    <date calendar="gregorian" when="1871-09-26">September 26, 1871</date>
                     <date notAfter="1871-09-26T23:59:59-05:00" notBefore="1871-09-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Consulate General</hi>,<lb/><hi
-                            rendition="#italic">Panama</hi></placeName>
-                    <date calendar="gregorian" when="1906-09-24"><hi rendition="#italic">September
-                            24, 1906</hi></date>
+                    <placeName>American Consulate General, Panama</placeName>
+                    <date calendar="gregorian" when="1906-09-24">September 24, 1906</date>
                     <date notAfter="1906-09-24T23:59:59-05:00" notBefore="1906-09-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

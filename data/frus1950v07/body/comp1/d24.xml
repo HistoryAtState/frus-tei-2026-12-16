@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Seoul</hi></placeName>
+                    <placeName>Seoul</placeName>
                     <date calendar="gregorian" when="1950-04-20T16:00:00+10:00">April 20, 1950—4 p.
                         m.</date>
                     <date notAfter="1950-04-20T01:00:00-05:00" notBefore="1950-04-20T01:00:00-05:00"

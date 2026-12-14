@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><placeName type="venue"><hi rendition="#small-caps">Executive
-                                Palace</hi></placeName>, <placeName type="country"><hi
-                                rendition="#italic">Republic of
-                        Honduras</hi></placeName></placeName>
+                    <placeName><placeName type="venue">Executive Palace</placeName>, <placeName
+                        type="country">Republic of Honduras</placeName></placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1899-01-30T23:59:59-05:00" notBefore="1899-01-30T00:00:00-05:00"

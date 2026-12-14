@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Brazzaville</hi></placeName>
+                    <placeName>Brazzaville</placeName>
                     <date calendar="gregorian" when="1942-08-01T10:00:00+01:00">August 1, 1942—10
                         a.m.</date>
                     <date notAfter="1942-08-01T04:00:00-05:00" notBefore="1942-08-01T04:00:00-05:00"

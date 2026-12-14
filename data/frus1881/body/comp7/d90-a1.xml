@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Chili,<lb/>Department of
-                            Foreign Relations</hi>,<lb/><hi rendition="#italic"
-                        >Santiago</hi></placeName>
-                    <date calendar="gregorian" when="1880-12-23"><hi rendition="#italic"
-                            >December</hi> 23, 1880</date>
+                    <placeName>Republic of Chili, Department of Foreign Relations,
+                        Santiago</placeName>
+                    <date calendar="gregorian" when="1880-12-23">December 23, 1880</date>
                     <date notAfter="1880-12-23T23:59:59-05:00" notBefore="1880-12-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

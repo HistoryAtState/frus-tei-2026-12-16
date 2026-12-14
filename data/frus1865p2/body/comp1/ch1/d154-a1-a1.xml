@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Crown Law Department,</hi>
-                        <hi rendition="#italic">Quebec,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-28"><hi rendition="#italic"
-                            >February</hi> 28, 1865.</date>
+                    <placeName>Crown Law Department, Quebec</placeName>
+                    <date calendar="gregorian" when="1865-02-28">February 28, 1865.</date>
                     <date notAfter="1865-02-28T23:59:59-05:00" notBefore="1865-02-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Crown Law Department,</hi>
-                            <hi rendition="#italic">Quebec,</hi></placeName>
+                            <hi rendition="#italic">Quebec</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-28"><hi rendition="#italic"
                                 >February</hi> 28, 1865.</date></dateline></opener>
                 <p>The undersigned has the honor, in addition to his report of the 24th ultimo, to

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Kunming</hi></placeName>
+                    <placeName>Kunming</placeName>
                     <date calendar="gregorian" when="1945-10-19">October 19, 1945</date>
                     <date notAfter="1945-10-19T23:59:59-05:00" notBefore="1945-10-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

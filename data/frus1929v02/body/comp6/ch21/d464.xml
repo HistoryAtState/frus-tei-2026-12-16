@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>United.S.S. “<hi rendition="#small-caps">Pittsburgh</hi>”,
-                            Flagship.<lb/><hi rendition="#small-caps">Chefoo</hi></placeName>
+                    <placeName>United.S.S. “Pittsburgh”, Flagship. Chefoo</placeName>
                     <date calendar="gregorian" when="1929-09-30">30 September, 1929</date>
                     <date notAfter="1929-09-30T23:59:59-05:00" notBefore="1929-09-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

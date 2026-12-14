@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. Flagship San
-                            Francisco</hi>,<lb/><hi rendition="#italic">Rio de Janeiro
-                        Brazil</hi></placeName>
-                    <date calendar="gregorian" when="1894-02-02"><hi rendition="#italic">February 2,
-                            1894</hi></date>
+                    <placeName>U. S. Flagship San Francisco, Rio de Janeiro Brazil</placeName>
+                    <date calendar="gregorian" when="1894-02-02">February 2, 1894</date>
                     <date notAfter="1894-02-02T23:59:59-05:00" notBefore="1894-02-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

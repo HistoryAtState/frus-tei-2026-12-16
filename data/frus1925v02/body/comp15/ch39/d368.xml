@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Monrovia</hi></placeName>
-                    <date calendar="gregorian" when="1925-06-14T02:00:00-00:44"><hi
-                            rendition="#italic">June 14, 1925—2 a.m.</hi></date>
+                    <placeName>Monrovia</placeName>
+                    <date calendar="gregorian" when="1925-06-14T02:00:00-00:44">June 14, 1925—2
+                        a.m.</date>
                     <date notAfter="1925-06-13T21:44:00-05:00" notBefore="1925-06-13T21:44:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

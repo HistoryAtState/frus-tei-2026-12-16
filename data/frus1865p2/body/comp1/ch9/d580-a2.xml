@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the</hi> U. S. <hi
-                            rendition="#small-caps">of America, Teneriffe, Canary Islands,</hi>
-                        <hi rendition="#italic">Tenerife,</hi></placeName>
-                    <date calendar="gregorian" when="1864-10-29"><hi rendition="#italic"
-                            >October</hi> 29, 1864.</date>
+                    <placeName>Consulate of the U. S. of America, Teneriffe, Canary Islands,
+                        Tenerife</placeName>
+                    <date calendar="gregorian" when="1864-10-29">October 29, 1864.</date>
                     <date notAfter="1864-10-29T23:59:59-05:00" notBefore="1864-10-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the</hi> U. S. <hi
                                 rendition="#small-caps">of America, Teneriffe, Canary Islands,</hi>
-                            <hi rendition="#italic">Tenerife,</hi></placeName>
+                            <hi rendition="#italic">Tenerife</hi></placeName>,
                         <date calendar="gregorian" when="1864-10-29"><hi rendition="#italic"
                                 >October</hi> 29, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The English blockade-runner steamer Laurel,

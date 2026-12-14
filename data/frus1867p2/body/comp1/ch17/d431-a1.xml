@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">National Palace, Managua,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1866-11-30"><hi rendition="#italic"
-                            >November</hi> 30, 1866</date>
+                    <placeName>National Palace, Managua</placeName>
+                    <date calendar="gregorian" when="1866-11-30">November 30, 1866</date>
                     <date notAfter="1866-11-30T23:59:59-05:00" notBefore="1866-11-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -59,8 +56,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">National Palace, Managua,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">National Palace, Managua</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1866-11-30"><hi rendition="#italic"
                                 >November</hi> 30, 1866</date>.</dateline>
                 </opener>

@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America</hi>,<lb/><hi rendition="#italic">Victoria, British
-                            Columbia</hi></placeName>
-                    <date calendar="gregorian" when="1888-12-31"><hi rendition="#italic"
-                            >December</hi> 31, 1888</date>
+                    <placeName>Consulate of the United States of America, Victoria, British
+                        Columbia</placeName>
+                    <date calendar="gregorian" when="1888-12-31">December 31, 1888</date>
                     <date notAfter="1888-12-31T23:59:59-05:00" notBefore="1888-12-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

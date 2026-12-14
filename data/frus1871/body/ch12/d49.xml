@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">On board United States Flag-ship
-                            Colorado</hi>, <hi rendition="#italic">Harbor of Chefoo,
-                        China</hi>,</placeName>
-                    <date calendar="gregorian" when="1871-07-06"><hi rendition="#italic">July</hi>
-                        6, 1871</date>
+                    <placeName>On board United States Flag-ship Colorado, Harbor of Chefoo,
+                        China</placeName>
+                    <date calendar="gregorian" when="1871-07-06">July 6, 1871</date>
                     <date notAfter="1871-07-06T23:59:59-05:00" notBefore="1871-07-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">On board United States Flag-ship
                                 Colorado</hi>, <hi rendition="#italic">Harbor of Chefoo,
-                            China</hi>,</placeName>
+                            China</hi></placeName>,
                         <date calendar="gregorian" when="1871-07-06"><hi rendition="#italic"
                                 >July</hi> 6, 1871</date>. (Received August 21.)</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to report my arrival at

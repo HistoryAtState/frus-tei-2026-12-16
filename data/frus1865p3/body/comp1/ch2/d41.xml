@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation</hi>
-                        <hi rendition="#italic">Berlin,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1865-04-29"><hi rendition="#italic">April</hi>
-                        29,1865.</date>
+                    <placeName>United States Legation Berlin</placeName>
+                    <date calendar="gregorian" when="1865-04-29">April 29,1865.</date>
                     <date notAfter="1865-04-29T23:59:59-05:00" notBefore="1865-04-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,8 +51,8 @@
                     <seg rendition="#float-left">No. 95.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation</hi>
-                            <hi rendition="#italic">Berlin,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Berlin</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1865-04-29"><hi rendition="#italic"
                                 >April</hi> 29,1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Telegraphic advices from the United States

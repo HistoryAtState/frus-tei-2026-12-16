@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Department of the East,</hi>
-                        <hi rendition="#italic">New York City,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-14"><hi rendition="#italic"
-                            >December</hi> 14, 1864</date>
+                    <placeName>Headquarters Department of the East, New York City</placeName>
+                    <date calendar="gregorian" when="1864-12-14">December 14, 1864</date>
                     <date notAfter="1864-12-14T23:59:59-05:00" notBefore="1864-12-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Department of the
                                 East,</hi>
-                            <hi rendition="#italic">New York City,</hi></placeName>
+                            <hi rendition="#italic">New York City</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-14"><hi rendition="#italic"
                                 >December</hi> 14, 1864</date>.</dateline></opener>
                 <p>Information having been received at these headquarters that the rebel marauders

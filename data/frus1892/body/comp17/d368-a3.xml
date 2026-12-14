@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. S. Alliance</hi>, 3<hi
-                            rendition="#small-caps">d Rate</hi>,<lb/><hi rendition="#italic">Ponape
-                            Islands, Jamestown Harbor</hi></placeName>
-                    <date calendar="gregorian" when="1890-10-31"><hi rendition="#italic">October 31,
-                            1890</hi></date>
+                    <placeName>U. S. S. Alliance, 3d Rate, Ponape Islands, Jamestown
+                        Harbor</placeName>
+                    <date calendar="gregorian" when="1890-10-31">October 31, 1890</date>
                     <date notAfter="1890-10-31T23:59:59-05:00" notBefore="1890-10-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

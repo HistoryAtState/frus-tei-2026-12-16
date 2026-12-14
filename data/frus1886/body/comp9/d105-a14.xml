@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Monte-Cristi</hi></placeName>
-                    <date calendar="gregorian" when="1885-02-18"><hi rendition="#italic"
-                            >February</hi> 18, 1885</date>
+                    <placeName>Monte-Cristi</placeName>
+                    <date calendar="gregorian" when="1885-02-18">February 18, 1885</date>
                     <date notAfter="1885-02-18T23:59:59-05:00" notBefore="1885-02-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

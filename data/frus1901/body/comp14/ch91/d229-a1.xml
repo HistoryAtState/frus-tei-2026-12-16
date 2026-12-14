@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>1 <hi rendition="#small-caps">Temple Gardens, Temple</hi>, E.
-                        C.</placeName>
-                    <date calendar="gregorian" when="1901-12-19"><hi rendition="#italic">December
-                            19, 1901</hi></date>
+                    <placeName>1 Temple Gardens, Temple, E. C.</placeName>
+                    <date calendar="gregorian" when="1901-12-19">December 19, 1901</date>
                     <date notAfter="1901-12-19T23:59:59-05:00" notBefore="1901-12-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

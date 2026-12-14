@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamer Wachusett</hi>, <hi
-                            rendition="#italic">Yentai, (Chifu,)</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1866-07-20"><hi rendition="#italic">July</hi>
-                        20, 1866.</date>
+                    <placeName>United States Steamer Wachusett, Yentai, (Chifu,)</placeName>
+                    <date calendar="gregorian" when="1866-07-20">July 20, 1866.</date>
                     <date notAfter="1866-07-20T23:59:59-05:00" notBefore="1866-07-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

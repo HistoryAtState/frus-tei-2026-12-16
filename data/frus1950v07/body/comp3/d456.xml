@@ -29,15 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1950-08-21">August 21, 1950.<note n="1"
-                            xml:id="d456fn1">A covering note, dated August 22, from Philip Watts of
-                            the Policy Planning Staff to Assistant Secretary of State Hickerson,
-                            indicated that this document was the second draft of a memorandum which
-                            had been discussed at a meeting on August 21 involving Messrs. Rusk,
-                            Hickerson, Bonbright, and, presumably, Nitze and Davies of the Policy
-                            Planning Staff.</note>
-                    </date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1950-08-21">August 21, 1950.</date>
                     <date notAfter="1950-08-21T23:59:59-05:00" notBefore="1950-08-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

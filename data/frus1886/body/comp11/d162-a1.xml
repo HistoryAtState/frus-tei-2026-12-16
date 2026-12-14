@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office, Berlin</hi></placeName>
-                    <date calendar="gregorian" when="1886-03-26"><hi rendition="#italic">March</hi>
-                        26, 1886</date>
+                    <placeName>Foreign Office, Berlin</placeName>
+                    <date calendar="gregorian" when="1886-03-26">March 26, 1886</date>
                     <date notAfter="1886-03-26T23:59:59-05:00" notBefore="1886-03-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

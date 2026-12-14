@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial Ottoman Legation</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1884-08-30"><hi rendition="#italic">August</hi>
-                        30, 1884</date>
+                    <placeName>Imperial Ottoman Legation, Washington</placeName>
+                    <date calendar="gregorian" when="1884-08-30">August 30, 1884</date>
                     <date notAfter="1884-08-30T23:59:59-05:00" notBefore="1884-08-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Japan</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1905-06-26"><hi rendition="#italic">June 26,
-                            1905</hi></date>
+                    <placeName>Legation of Japan, Washington</placeName>
+                    <date calendar="gregorian" when="1905-06-26">June 26, 1905</date>
                     <date notAfter="1905-06-26T23:59:59-05:00" notBefore="1905-06-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

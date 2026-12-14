@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Villa Marguerite</hi>,<lb/><hi
-                            rendition="#italic">Valescure, St. Raphael, Var, France</hi></placeName>
-                    <date calendar="gregorian" when="1898-02-19"><hi rendition="#italic">February
-                            19, 1898</hi></date>
+                    <placeName>Villa Marguerite, Valescure, St. Raphael, Var, France</placeName>
+                    <date calendar="gregorian" when="1898-02-19">February 19, 1898</date>
                     <date notAfter="1898-02-19T23:59:59-05:00" notBefore="1898-02-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

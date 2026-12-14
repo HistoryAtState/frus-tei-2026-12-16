@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Consulate-General</hi>,<lb/><hi
-                            rendition="#italic">Marseilles</hi></placeName>
-                    <date calendar="gregorian" when="1907-04-04"><hi rendition="#italic">April 4,
-                            1907</hi></date>
+                    <placeName>American Consulate-General, Marseilles</placeName>
+                    <date calendar="gregorian" when="1907-04-04">April 4, 1907</date>
                     <date notAfter="1907-04-04T23:59:59-05:00" notBefore="1907-04-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

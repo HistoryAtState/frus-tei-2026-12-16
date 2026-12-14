@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">War Department,</hi>
-                        <hi rendition="#italic">Washington City,</hi></placeName>
-                    <date calendar="gregorian" when="1865-05-01"><hi rendition="#italic">May</hi> 1,
-                        1865;</date>
+                    <placeName>War Department, Washington City</placeName>
+                    <date calendar="gregorian" when="1865-05-01">May 1, 1865</date>
                     <date notAfter="1865-05-01T23:59:59-05:00" notBefore="1865-05-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,9 +53,9 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">War Department,</hi>
-                            <hi rendition="#italic">Washington City,</hi></placeName>
+                            <hi rendition="#italic">Washington City</hi></placeName>,
                         <date calendar="gregorian" when="1865-05-01"><hi rendition="#italic"
-                                >May</hi> 1, 1865;</date></dateline></opener>
+                                >May</hi> 1, 1865</date>;</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Referring to your letter of the 6th ultimo,
                     asking that the Department of State be furnished with an authenticated copy of
                     such statements as may be elicited from Ernest W. Pratt and Robert Green, two of

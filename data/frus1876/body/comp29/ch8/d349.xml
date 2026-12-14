@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate General of the United States of
-                            America for the British North American Provinces</hi>,<lb/><hi
-                            rendition="#italic">Montreal</hi></placeName>
-                    <date calendar="gregorian" when="1876-04-25"><hi rendition="#italic">April</hi>
-                        25, 1876</date>
+                    <placeName>Consulate General of the United States of America for the British
+                        North American Provinces, Montreal</placeName>
+                    <date calendar="gregorian" when="1876-04-25">April 25, 1876</date>
                     <date notAfter="1876-04-25T23:59:59-05:00" notBefore="1876-04-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

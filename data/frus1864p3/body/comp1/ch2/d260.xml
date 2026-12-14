@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of France to the United
-                            States,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1864-04-07"><hi rendition="#italic">April</hi>
-                        7, 1864.</date>
+                    <placeName>Legation of France to the United States, Washington</placeName>
+                    <date calendar="gregorian" when="1864-04-07">April 7, 1864.</date>
                     <date notAfter="1864-04-07T23:59:59-05:00" notBefore="1864-04-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of France to the United
                                 States,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-04-07"><hi rendition="#italic"
                                 >April</hi> 7, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Upon a request for explanations addressed

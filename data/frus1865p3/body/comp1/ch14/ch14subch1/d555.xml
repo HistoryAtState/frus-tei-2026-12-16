@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi>
-                        Washington</placeName>
-                    <date calendar="gregorian" when="1865-03-06"><hi rendition="#italic">March</hi>
-                        15, 1865.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1865-03-06">March 15, 1865.</date>
                     <date notAfter="1865-03-06T23:59:59-05:00" notBefore="1865-03-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

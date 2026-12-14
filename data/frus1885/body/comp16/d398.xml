@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">Tokio, Japan</hi></placeName>
-                    <date calendar="gregorian" when="1885-01-02"><hi rendition="#italic"
-                            >January</hi> 2, 1885</date>
+                    <placeName>Legation of the United States, Tokio, Japan</placeName>
+                    <date calendar="gregorian" when="1885-01-02">January 2, 1885</date>
                     <date notAfter="1885-01-02T23:59:59-05:00" notBefore="1885-01-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

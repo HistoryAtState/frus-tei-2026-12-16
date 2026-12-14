@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Colonization Office, No.</hi> 13 <hi
-                            rendition="#small-caps">Calle</hi><hi rendition="#small-caps">San Juan
-                            Letran, City of Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-10"><hi rendition="#italic"
-                            >December</hi> 10, 1865.</date>
+                    <placeName>Colonization Office, No. 13 CalleSan Juan Letran, City of
+                        Mexico</placeName>
+                    <date calendar="gregorian" when="1865-12-10">December 10, 1865.</date>
                     <date notAfter="1865-12-10T23:59:59-05:00" notBefore="1865-12-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Colonization Office, No.</hi> 13 <hi
                                 rendition="#small-caps">Calle</hi><hi rendition="#small-caps">San
-                                Juan Letran, City of Mexico,</hi></placeName>
+                                Juan Letran, City of Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-10"><hi rendition="#italic"
                                 >December</hi> 10, 1865.</date></dateline></opener>
                 <p rendition="#center"><hi rendition="#small-caps">sale of a farm by

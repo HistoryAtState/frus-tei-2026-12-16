@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">New York</hi></placeName>
+                    <placeName>New York</placeName>
                     <date calendar="gregorian" when="1949-09-06T23:19:00-04:00">September 6,
                         1949—11:19 p. m.</date>
                     <date notAfter="1949-09-06T22:19:00-05:00" notBefore="1949-09-06T22:19:00-05:00"

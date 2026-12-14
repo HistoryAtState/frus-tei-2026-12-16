@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Military Prison</hi>, <hi
-                            rendition="#italic">Toronto,</hi></placeName>
-                    <date calendar="gregorian" when="1866-12-06"><hi rendition="#italic">Canada,
-                            December</hi> 6, 1866</date>
+                    <placeName>Military Prison, Toronto</placeName>
+                    <date calendar="gregorian" when="1866-12-06">Canada, December 6, 1866</date>
                     <date notAfter="1866-12-06T23:59:59-05:00" notBefore="1866-12-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Military Prison</hi>, <hi
-                                rendition="#italic">Toronto,</hi></placeName>
+                                rendition="#italic">Toronto</hi></placeName>,
                         <date calendar="gregorian" when="1866-12-06"><hi rendition="#italic">Canada,
                                 December</hi> 6, 1866</date>.</dateline>
                 </opener>

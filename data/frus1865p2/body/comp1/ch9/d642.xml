@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States, La
-                            Granja,</hi></placeName>
-                    <date calendar="gregorian" when="1865-10-01"><hi rendition="#italic"
-                            >October</hi> 1, 1865.</date>
+                    <placeName>Legation of the United States, La Granja</placeName>
+                    <date calendar="gregorian" when="1865-10-01">October 1, 1865.</date>
                     <date notAfter="1865-10-01T23:59:59-05:00" notBefore="1865-10-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 4.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States, La
-                                Granja,</hi></placeName>
+                                Granja</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-01"><hi rendition="#italic"
                                 >October</hi> 1, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In my last despatch, No. 3, I had the honor

@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Agency and
-                            Consulate-General</hi>,<lb/><hi rendition="#italic">Cairo,
-                        Egypt</hi></placeName>
-                    <date calendar="gregorian" when="1906-12-16"><hi rendition="#italic">December
-                            16, 1906</hi></date>
+                    <placeName>American Agency and Consulate-General, Cairo, Egypt</placeName>
+                    <date calendar="gregorian" when="1906-12-16">December 16, 1906</date>
                     <date notAfter="1906-12-16T23:59:59-05:00" notBefore="1906-12-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

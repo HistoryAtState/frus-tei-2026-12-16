@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate-General of the United
-                            States</hi>,<lb/><hi rendition="#italic">Singapore</hi></placeName>
-                    <date calendar="gregorian" when="1898-04-25"><hi rendition="#italic">April 25,
-                            1898</hi></date>
+                    <placeName>Consulate-General of the United States, Singapore</placeName>
+                    <date calendar="gregorian" when="1898-04-25">April 25, 1898</date>
                     <date notAfter="1898-04-25T23:59:59-05:00" notBefore="1898-04-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Archives of the French Legation</hi>, <hi
-                            rendition="#italic">Mexico</hi></placeName>
-                    <date calendar="gregorian" when="1871-02-06"><hi rendition="#italic"
-                            >February</hi> 6, 1871.</date>
+                    <placeName>Archives of the French Legation, Mexico</placeName>
+                    <date calendar="gregorian" when="1871-02-06">February 6, 1871.</date>
                     <date notAfter="1871-02-06T23:59:59-05:00" notBefore="1871-02-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

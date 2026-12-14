@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British Legation</hi></placeName>
-                    <date calendar="gregorian" when="1893-11-09"><hi rendition="#italic">November 9,
-                            1893</hi></date>
+                    <placeName>British Legation</placeName>
+                    <date calendar="gregorian" when="1893-11-09">November 9, 1893</date>
                     <date notAfter="1893-11-09T23:59:59-05:00" notBefore="1893-11-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

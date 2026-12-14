@@ -29,9 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Belgrade</hi> via <hi rendition="#small-caps"
-                            >London</hi></placeName>
+                    <placeName>Belgrade via London</placeName>
                     <date calendar="gregorian" when="1947-09-16T03:45:00+01:00">September 16,
                         1947—3:45 a. m.</date>
                     <date notAfter="1947-09-15T21:45:00-05:00" notBefore="1947-09-15T21:45:00-05:00"

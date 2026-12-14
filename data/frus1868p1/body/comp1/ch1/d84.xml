@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                            rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1868-06-22"><hi rendition="#italic">June</hi>
-                        22, 1868,</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1868-06-22">June 22, 1868</date>
                     <date notAfter="1868-06-22T23:59:59-05:00" notBefore="1868-06-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +51,9 @@
                     <seg rendition="#float-left">No. 14.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                                rendition="#italic">Washington,</hi></placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1868-06-22"><hi rendition="#italic"
-                                >June</hi> 22, 1868,</date></dateline></opener>
+                                >June</hi> 22, 1868</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The correspondence recorded in your
                     legation is full of remonstrances and expostulations, which, by the President’s
                     direction, I have addressed to her Majesty’s government against the imprisonment

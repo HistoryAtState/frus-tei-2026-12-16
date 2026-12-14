@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Carthagena, United States of
-                        Colombia,</hi></placeName>
-                    <date calendar="gregorian" when="1867-09-14"><hi rendition="#italic"
-                            >September</hi> 14, 1867.</date>
+                    <placeName>Consulate of the United States of America, Carthagena, United States
+                        of Colombia</placeName>
+                    <date calendar="gregorian" when="1867-09-14">September 14, 1867.</date>
                     <date notAfter="1867-09-14T23:59:59-05:00" notBefore="1867-09-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -61,7 +58,7 @@
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
                                 America,</hi>
                             <hi rendition="#italic">Carthagena, United States of
-                            Colombia,</hi></placeName>
+                            Colombia</hi></placeName>,
                         <date calendar="gregorian" when="1867-09-14"><hi rendition="#italic"
                                 >September</hi> 14, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In my unofficial letter under date of the

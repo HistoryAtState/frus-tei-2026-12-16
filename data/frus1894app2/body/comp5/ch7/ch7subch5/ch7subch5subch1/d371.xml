@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Annexation
-                            Club</hi>,<lb/><hi rendition="#italic">Honolulu, H. I.</hi></placeName>
-                    <date calendar="gregorian" when="1893-05-15"><hi rendition="#italic">May 15,
-                            1893</hi></date>
+                    <placeName>Headquarters Annexation Club, Honolulu, H. I.</placeName>
+                    <date calendar="gregorian" when="1893-05-15">May 15, 1893</date>
                     <date notAfter="1893-05-15T23:59:59-05:00" notBefore="1893-05-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

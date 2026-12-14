@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation</hi>, <hi
-                            rendition="#italic">Berlin,</hi></placeName>
-                    <date calendar="gregorian" when="1871-01-21"><hi rendition="#italic"
-                            >January</hi> 21, 1871</date>
+                    <placeName>American Legation, Berlin</placeName>
+                    <date calendar="gregorian" when="1871-01-21">January 21, 1871</date>
                     <date notAfter="1871-01-21T23:59:59-05:00" notBefore="1871-01-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <seg rendition="#float-left">No. 183.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">American Legation</hi>, <hi
-                                rendition="#italic">Berlin,</hi></placeName>
+                                rendition="#italic">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1871-01-21"><hi rendition="#italic"
                                 >January</hi> 21, 1871</date>. (Received February
                     11.)</dateline></opener>

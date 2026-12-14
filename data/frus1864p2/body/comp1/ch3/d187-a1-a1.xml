@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Erie,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1863-07-24"><hi rendition="#italic">July</hi>
-                        24, 1863.</date>
+                    <placeName>Erie</placeName>
+                    <date calendar="gregorian" when="1863-07-24">July 24, 1863.</date>
                     <date notAfter="1863-07-24T23:59:59-05:00" notBefore="1863-07-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,8 +52,8 @@
                 <head>Commander Stevens to Mr. Welles.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Erie,</hi>
-                        </placeName>
+                        <placeName><hi rendition="#small-caps">Erie</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1863-07-24"><hi rendition="#italic"
                                 >July</hi> 24, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In reply to your communication of the 16th

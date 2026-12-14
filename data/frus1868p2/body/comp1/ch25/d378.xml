@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Asuncion</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-10-14"><hi rendition="#italic"
-                            >October</hi> 14, 1867.</date>
+                    <placeName>Legation of the United States, Asuncion</placeName>
+                    <date calendar="gregorian" when="1867-10-14">October 14, 1867.</date>
                     <date notAfter="1867-10-14T23:59:59-05:00" notBefore="1867-10-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 92.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Asuncion</hi>,</placeName>
+                                <hi rendition="#italic">Asuncion</hi></placeName>,
                         <date calendar="gregorian" when="1867-10-14"><hi rendition="#italic"
                                 >October</hi> 14, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Your dispatches, from No. 64 to No. 71,

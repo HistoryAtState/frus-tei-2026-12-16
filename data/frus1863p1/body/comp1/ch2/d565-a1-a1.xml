@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Government House,</hi></placeName>
-                    <date calendar="gregorian" when="1863-05-12"><hi rendition="#italic">May
-                        12</hi></date>
+                    <placeName>Government House</placeName>
+                    <date calendar="gregorian" when="1863-05-12">May 12</date>
                     <date notAfter="1863-05-12T23:59:59-05:00" notBefore="1863-05-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener>
                     <seg rendition="#float-left">Private.]</seg>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Government House,</hi></placeName>
+                                >Government House</hi></placeName>,
                         <date calendar="gregorian" when="1863-05-12"><hi rendition="#italic">May
                                 12</hi></date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My Dear Sir</hi>: In order to prevent any

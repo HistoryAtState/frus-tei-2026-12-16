@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Consulate General</hi>,<lb/><hi
-                            rendition="#italic">Guatemala City</hi></placeName>
-                    <date calendar="gregorian" when="1907-10-02"><hi rendition="#italic">October 2,
-                            1907</hi></date>
+                    <placeName>American Consulate General, Guatemala City</placeName>
+                    <date calendar="gregorian" when="1907-10-02">October 2, 1907</date>
                     <date notAfter="1907-10-02T23:59:59-05:00" notBefore="1907-10-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

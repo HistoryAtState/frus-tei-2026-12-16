@@ -29,11 +29,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">Madrid</hi></placeName>
+                    <placeName>Legation of the United States, Madrid</placeName>
                     <date ana="#date_imprecise-inferred-from-document-content" calendar="gregorian"
                         notAfter="1898-04-16T23:59:59+00:09" notBefore="1898-04-16T15:00:00+00:09"
-                        when="1898-04-16"><hi rendition="#italic">April 16, 1898</hi></date>
+                        when="1898-04-16">April 16, 1898</date>
                     <date notAfter="1898-04-16T18:50:59-05:00" notBefore="1898-04-16T09:51:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

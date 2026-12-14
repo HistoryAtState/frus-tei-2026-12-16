@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Agency and Consulate General of the
-                            United States of America in Egypt,</hi>
-                        <hi rendition="#italic">Hotel des Ambassadeurs, Cairo,</hi></placeName>
-                    <date calendar="gregorian" when="1865-11-16"><hi rendition="#italic"
-                            >November</hi> 16, 1865.</date>
+                    <placeName>Agency and Consulate General of the United States of America in
+                        Egypt, Hotel des Ambassadeurs, Cairo</placeName>
+                    <date calendar="gregorian" when="1865-11-16">November 16, 1865.</date>
                     <date notAfter="1865-11-16T23:59:59-05:00" notBefore="1865-11-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Agency and Consulate General of the
                                 United States of America in Egypt,</hi>
-                            <hi rendition="#italic">Hotel des Ambassadeurs, Cairo,</hi></placeName>
+                            <hi rendition="#italic">Hotel des Ambassadeurs, Cairo</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-16"><hi rendition="#italic"
                                 >November</hi> 16, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Your Excellency:</hi> In submitting to you the

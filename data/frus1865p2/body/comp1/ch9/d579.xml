@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1864-10-28"><hi rendition="#italic"
-                            >October</hi> 28, 1864.</date>
+                    <placeName>Legation of the United States, Madrid</placeName>
+                    <date calendar="gregorian" when="1864-10-28">October 28, 1864.</date>
                     <date notAfter="1864-10-28T23:59:59-05:00" notBefore="1864-10-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 135.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Madrid,</hi></placeName>
+                            <hi rendition="#italic">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1864-10-28"><hi rendition="#italic"
                                 >October</hi> 28, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> During a part of the interview I had with

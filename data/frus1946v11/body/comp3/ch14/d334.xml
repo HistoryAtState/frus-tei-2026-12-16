@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">La Paz</hi></placeName>
+                    <placeName>La Paz</placeName>
                     <date calendar="gregorian" when="1946-06-10">June 10, 1946</date>
                     <date notAfter="1946-06-10T23:59:59-05:00" notBefore="1946-06-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Vladivostok</hi></placeName>
+                    <placeName>Vladivostok</placeName>
                     <date calendar="gregorian" when="1945-12-30T15:00:00+10:00">December 30, 1945—3
                         p.m.</date>
                     <date notAfter="1945-12-30T00:00:00-05:00" notBefore="1945-12-30T00:00:00-05:00"

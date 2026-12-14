@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation to Ecuador,</hi>
-                        <hi rendition="#italic">Guayaquil,</hi></placeName>
-                    <date calendar="gregorian" when="1866-06-13"><hi rendition="#italic">June</hi>
-                        13, 1866</date>
+                    <placeName>United States Legation to Ecuador, Guayaquil</placeName>
+                    <date calendar="gregorian" when="1866-06-13">June 13, 1866</date>
                     <date notAfter="1866-06-13T23:59:59-05:00" notBefore="1866-06-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation to
                                 Ecuador,</hi>
-                            <hi rendition="#italic">Guayaquil,</hi></placeName>
+                            <hi rendition="#italic">Guayaquil</hi></placeName>,
                         <date calendar="gregorian" when="1866-06-13"><hi rendition="#italic"
                                 >June</hi> 13, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The United States steamer Mohongo arrived

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1864-10-10"><hi rendition="#italic"
-                            >October</hi> 10, 1864,</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1864-10-10">October 10, 1864</date>
                     <date notAfter="1864-10-10T23:59:59-05:00" notBefore="1864-10-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +51,9 @@
                     <seg rendition="#float-left">No. 1116.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-10-10"><hi rendition="#italic"
-                                >October</hi> 10, 1864,</date></dateline></opener>
+                                >October</hi> 10, 1864</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Referring to your despatch of the 7th of
                     July last, No. 739, which was accompanied by a copy of Earl Russell’s final
                     reply in regard to the course pursued by Mr. Butterfield in the case of Edward

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">St. Petersburg, Russia,</hi></placeName>
-                    <date calendar="gregorian" when="1866-02-22"><hi rendition="#italic"
-                            >February</hi> 22, 1866.</date>
+                    <placeName>Legation of the United States, St. Petersburg, Russia</placeName>
+                    <date calendar="gregorian" when="1866-02-22">February 22, 1866.</date>
                     <date notAfter="1866-02-22T23:59:59-05:00" notBefore="1866-02-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 102.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">St. Petersburg, Russia,</hi></placeName>
+                                <hi rendition="#italic">St. Petersburg, Russia</hi></placeName>,
                         <date calendar="gregorian" when="1866-02-22"><hi rendition="#italic"
                                 >February</hi> 22, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I take the liberty of sending you a report

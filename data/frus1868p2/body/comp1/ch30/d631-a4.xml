@@ -136,7 +136,7 @@
                     <signed>M. PLATA AZUERO.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Bogota,</hi></placeName>
+                                >Bogota</hi></placeName>,
                         <date calendar="gregorian" when="1867-04-27"><hi rendition="#italic"
                                 >April</hi> 27, 1867</date>.</dateline>
                 </closer>

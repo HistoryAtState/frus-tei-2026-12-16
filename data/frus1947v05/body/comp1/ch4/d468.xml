@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Rabat</hi></placeName>
+                    <placeName>Rabat</placeName>
                     <date calendar="gregorian" when="1947-05-07T14:00:00+00:00">May 7, 1947—2 p.
                         m.</date>
                     <date notAfter="1947-05-07T09:00:00-05:00" notBefore="1947-05-07T09:00:00-05:00"

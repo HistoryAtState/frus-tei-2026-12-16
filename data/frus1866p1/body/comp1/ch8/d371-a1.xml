@@ -148,7 +148,7 @@
                     </row>
                 </table>
                 <closer><dateline rendition="#float-left">
-                        <placeName><hi rendition="#small-caps">Peking</hi>, </placeName>
+                        <placeName><hi rendition="#small-caps">Peking</hi> </placeName>,
                         <date calendar="gregorian" when="1865-09-05"><hi rendition="#italic"
                                 >September</hi> 5, 1865.</date></dateline></closer>
 

@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Cuba Submarine Cable
-                            Company</hi>,<lb/><hi rendition="#italic">Saint Jago de
-                        Cuba</hi></placeName>
-                    <date calendar="gregorian" when="1873-11-02"><hi rendition="#italic"
-                            >November</hi> 2, 1873</date>
+                    <placeName>Cuba Submarine Cable Company, Saint Jago de Cuba</placeName>
+                    <date calendar="gregorian" when="1873-11-02">November 2, 1873</date>
                     <date notAfter="1873-11-02T23:59:59-05:00" notBefore="1873-11-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

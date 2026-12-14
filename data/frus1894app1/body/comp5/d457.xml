@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the Republic of
-                            Venezuela</hi>,<lb/><hi rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1892-01-11"><hi rendition="#italic">January 11,
-                            1892</hi></date>
+                    <placeName>Legation of the Republic of Venezuela, Washington</placeName>
+                    <date calendar="gregorian" when="1892-01-11">January 11, 1892</date>
                     <date notAfter="1892-01-11T23:59:59-05:00" notBefore="1892-01-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

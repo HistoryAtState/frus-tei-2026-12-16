@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Finance, United States of
-                            Venezuela,<lb/>Ministry of Finance and Public Credit, Custom-House
-                            Bureau</hi>,<lb/><hi rendition="#italic">Caracas</hi></placeName>
-                    <date calendar="gregorian" when="1899-11-22"><hi rendition="#italic">November
-                            22, 1899</hi></date>
+                    <placeName>Ministry of Finance, United States of Venezuela, Ministry of Finance
+                        and Public Credit, Custom-House Bureau, Caracas</placeName>
+                    <date calendar="gregorian" when="1899-11-22">November 22, 1899</date>
                     <date notAfter="1899-11-22T23:59:59-05:00" notBefore="1899-11-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

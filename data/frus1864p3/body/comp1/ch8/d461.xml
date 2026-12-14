@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Kanawaga, Yokohama</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-12-01"><hi rendition="#italic"
-                            >December</hi> 1, 1863.</date>
+                    <placeName>Legation of the United States in Japan, Kanawaga,
+                        Yokohama</placeName>
+                    <date calendar="gregorian" when="1863-12-01">December 1, 1863.</date>
                     <date notAfter="1863-12-01T23:59:59-05:00" notBefore="1863-12-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
                                 Japan</hi>, <hi rendition="#italic">Kanawaga,
-                            Yokohama</hi>,</placeName>
+                            Yokohama</hi></placeName>,
                         <date calendar="gregorian" when="1863-12-01"><hi rendition="#italic"
                                 >December</hi> 1, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Last evening Takemoto Kai-no-kami, senior

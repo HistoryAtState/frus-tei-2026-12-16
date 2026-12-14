@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Saturday Evening,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1863-12-12"><hi rendition="#italic"
-                            >December</hi> 12, 1863.</date>
+                    <placeName>Saturday Evening</placeName>
+                    <date calendar="gregorian" when="1863-12-12">December 12, 1863.</date>
                     <date notAfter="1863-12-12T23:59:59-05:00" notBefore="1863-12-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,8 +49,8 @@
                 <head>Mr. Seward to Lord Lyons.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Saturday Evening,</hi>
-                        </placeName>
+                        <placeName><hi rendition="#small-caps">Saturday Evening</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1863-12-12"><hi rendition="#italic"
                                 >December</hi> 12, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My dear Lord Lyons</hi>: Your impression in regard to

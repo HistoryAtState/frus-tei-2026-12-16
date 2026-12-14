@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Bad Godesberg</hi></placeName>
-                    <date calendar="gregorian" when="1955-04-25"><hi rendition="#italic">April 25,
-                            1955</hi></date>
+                    <placeName>Bad Godesberg</placeName>
+                    <date calendar="gregorian" when="1955-04-25">April 25, 1955</date>
                     <date notAfter="1955-04-25T23:59:59-05:00" notBefore="1955-04-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

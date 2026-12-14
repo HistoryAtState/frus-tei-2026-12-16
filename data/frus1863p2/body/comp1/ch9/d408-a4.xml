@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Yokohama</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-08-03"><hi rendition="#italic">August</hi>
-                        3, 1863.</date>
+                    <placeName>Legation of the United States in Japan, Yokohama</placeName>
+                    <date calendar="gregorian" when="1863-08-03">August 3, 1863.</date>
                     <date notAfter="1863-08-03T23:59:59-05:00" notBefore="1863-08-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Yokohama</hi>,</placeName>
+                                Japan</hi>, <hi rendition="#italic">Yokohama</hi></placeName>,
                         <date calendar="gregorian" when="1863-08-03"><hi rendition="#italic"
                                 >August</hi> 3, 1863.</date></dateline></opener>
                 <p>I congratulate your excellencies on your return to Yedo, and desire to be

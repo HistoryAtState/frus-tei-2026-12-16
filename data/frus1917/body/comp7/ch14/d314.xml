@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate General</hi>, <lb/>
-                        <hi rendition="#italic">Mukden</hi></placeName>
-                    <date calendar="gregorian" when="1917-04-19">
-                        <hi rendition="#italic">April 19, 1917</hi></date>
+                    <placeName>American Consulate General, Mukden</placeName>
+                    <date calendar="gregorian" when="1917-04-19">April 19, 1917</date>
                     <date notAfter="1917-04-19T23:59:59-05:00" notBefore="1917-04-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

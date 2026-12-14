@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Willards’ Hotel,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-06"><hi rendition="#italic"
-                            >February</hi> 6, 1865.</date>
+                    <placeName>Willards’ Hotel</placeName>
+                    <date calendar="gregorian" when="1865-02-06">February 6, 1865.</date>
                     <date notAfter="1865-02-06T23:59:59-05:00" notBefore="1865-02-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Scanlan to Mr. Burnley</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Willards’ Hotel,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Willards’ Hotel</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-06"><hi rendition="#italic"
                                 >February</hi> 6, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: There was passed in the United States

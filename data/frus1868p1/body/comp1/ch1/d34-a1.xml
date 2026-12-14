@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation</hi>, <hi
-                            rendition="#italic">Berlin,</hi></placeName>
-                    <date calendar="gregorian" when="1868-01-23"><hi rendition="#italic"
-                            >January</hi> 23, 1868.</date>
+                    <placeName>American Legation, Berlin</placeName>
+                    <date calendar="gregorian" when="1868-01-23">January 23, 1868.</date>
                     <date notAfter="1868-01-23T23:59:59-05:00" notBefore="1868-01-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <seg rendition="#float-left">No. 33.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">American Legation</hi>, <hi
-                                rendition="#italic">Berlin,</hi></placeName>
+                                rendition="#italic">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1868-01-23"><hi rendition="#italic"
                                 >January</hi> 23, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Your letter No. 33, of January 6th, has

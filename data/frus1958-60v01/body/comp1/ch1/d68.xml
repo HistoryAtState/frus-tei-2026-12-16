@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Saigon</hi></placeName>
+                    <placeName>Saigon</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date" when="1959-04-24"
                             ><hi rendition="#italic">April 24, 1959</hi></date>
                     <date notAfter="1959-04-24T23:59:59-05:00" notBefore="1959-04-24T00:00:00-05:00"

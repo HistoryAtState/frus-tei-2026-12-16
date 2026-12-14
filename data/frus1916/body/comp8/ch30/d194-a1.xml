@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Ministry for Foreign Affairs</hi>, <lb/>
-                        <hi rendition="#italic">Bogotá</hi></placeName>
-                    <date calendar="gregorian" when="1916-02-04">
-                        <hi rendition="#italic">February 4, 1916</hi></date>
+                    <placeName>Ministry for Foreign Affairs, Bogotá</placeName>
+                    <date calendar="gregorian" when="1916-02-04">February 4, 1916</date>
                     <date notAfter="1916-02-04T23:59:59-05:00" notBefore="1916-02-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

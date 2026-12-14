@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs, Asiatic
-                            Department</hi></placeName>
-                    <date calendar="gregorian" when="1882-06-01"><hi rendition="#italic">June</hi>
-                        1–13, 1882</date>
+                    <placeName>Ministry of Foreign Affairs, Asiatic Department</placeName>
+                    <date calendar="gregorian" when="1882-06-01">June 1–13, 1882</date>
                     <date notAfter="1882-06-01T23:59:59-05:00" notBefore="1882-06-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

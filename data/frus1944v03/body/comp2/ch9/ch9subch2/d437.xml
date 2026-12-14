@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Sofia</hi></placeName>
+                    <placeName>Sofia</placeName>
                     <date calendar="gregorian" when="1944-12-07T09:00:00+01:00">December 7, 1944—9
                         a.m.</date>
                     <date notAfter="1944-12-07T03:00:00-05:00" notBefore="1944-12-07T03:00:00-05:00"

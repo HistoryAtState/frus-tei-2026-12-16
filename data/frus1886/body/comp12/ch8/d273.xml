@@ -30,11 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Custom-house, gloucester,
-                            mass.,</hi><lb/><hi rendition="#italic">Collector’s
-                        Office</hi></placeName>
-                    <date calendar="gregorian" when="1886-08-14"><hi rendition="#italic">August</hi>
-                        14, 1886</date>
+                    <placeName>Custom-house, gloucester, mass., Collector’s Office</placeName>
+                    <date calendar="gregorian" when="1886-08-14">August 14, 1886</date>
                     <date notAfter="1886-08-14T23:59:59-05:00" notBefore="1886-08-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

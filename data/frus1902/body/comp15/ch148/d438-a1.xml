@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Senate</hi>,<lb/><hi
-                            rendition="#italic">Nahant, Mass.</hi></placeName>
-                    <date calendar="gregorian" when="1902-07-11"><hi rendition="#italic">July 11,
-                            1902</hi></date>
+                    <placeName>United States Senate, Nahant, Mass.</placeName>
+                    <date calendar="gregorian" when="1902-07-11">July 11, 1902</date>
                     <date notAfter="1902-07-11T23:59:59-05:00" notBefore="1902-07-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

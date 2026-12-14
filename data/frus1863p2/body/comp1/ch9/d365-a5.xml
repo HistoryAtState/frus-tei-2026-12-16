@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Yedo</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-12-02"><hi rendition="#italic"
-                            >December</hi> 2, 1862—10 <hi rendition="#italic">o’clock p.
-                        m.</hi></date>
+                    <placeName>Legation of the United States in Japan, Yedo</placeName>
+                    <date calendar="gregorian" when="1862-12-02">December 2, 1862—10 o’clock p.
+                        m.</date>
                     <date notAfter="1862-12-02T23:59:59-05:00" notBefore="1862-12-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <seg rendition="#float-left">No. 131.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Yedo</hi>,</placeName>
+                                Japan</hi>, <hi rendition="#italic">Yedo</hi></placeName>,
                         <date calendar="gregorian" when="1862-12-02"><hi rendition="#italic"
                                 >December</hi> 2, 1862—10 <hi rendition="#italic">o’clock p.
                             m.</hi></date></dateline></opener>

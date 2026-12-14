@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation to Costa
-                            Rica,<lb/>Nicaragua, and Salvador</hi>,<lb/><hi rendition="#italic">San
-                            Salvador</hi></placeName>
-                    <date calendar="gregorian" when="1906-07-28"><hi rendition="#italic">July 28,
-                            1906</hi></date>
+                    <placeName>American Legation to Costa Rica, Nicaragua, and Salvador, San
+                        Salvador</placeName>
+                    <date calendar="gregorian" when="1906-07-28">July 28, 1906</date>
                     <date notAfter="1906-07-28T23:59:59-05:00" notBefore="1906-07-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

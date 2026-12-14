@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Seoul</hi></placeName>
+                    <placeName>Seoul</placeName>
                     <date calendar="gregorian" when="1949-08-20">August 20, 1949</date>
                     <date notAfter="1949-08-20T23:59:59-05:00" notBefore="1949-08-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

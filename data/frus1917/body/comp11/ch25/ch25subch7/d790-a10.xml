@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Council of the Danish West Indian National
-                            Bank</hi>, <lb/>
-                        <hi rendition="#italic">Copenhagen</hi></placeName>
-                    <date calendar="gregorian" when="1910-08-13">
-                        <hi rendition="#italic">August 13, 1910</hi></date>
+                    <placeName>Council of the Danish West Indian National Bank,
+                        Copenhagen</placeName>
+                    <date calendar="gregorian" when="1910-08-13">August 13, 1910</date>
                     <date notAfter="1910-08-13T23:59:59-05:00" notBefore="1910-08-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

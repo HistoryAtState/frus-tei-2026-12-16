@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. S. Mohican,<lb/>Flagship of the
-                            Pacific Station</hi>,<lb/><hi rendition="#italic">Honolulu, Hawaiian
-                            Islands</hi></placeName>
-                    <date calendar="gregorian" when="1893-04-08"><hi rendition="#italic">April 8,
-                            1893.</hi></date>
+                    <placeName>U. S. S. Mohican, Flagship of the Pacific Station, Honolulu, Hawaiian
+                        Islands</placeName>
+                    <date calendar="gregorian" when="1893-04-08">April 8, 1893.</date>
                     <date notAfter="1893-04-08T23:59:59-05:00" notBefore="1893-04-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of Mexico</hi>, <hi
-                            rendition="#italic">San Francisco</hi></placeName>
-                    <date calendar="gregorian" when="1871-01-27"><hi rendition="#italic"
-                            >January</hi> 27, 1871.</date>
+                    <placeName>Consulate of Mexico, San Francisco</placeName>
+                    <date calendar="gregorian" when="1871-01-27">January 27, 1871.</date>
                     <date notAfter="1871-01-27T23:59:59-05:00" notBefore="1871-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

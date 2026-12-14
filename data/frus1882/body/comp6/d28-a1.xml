@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Legation in the Republics of
-                            Central America</hi>,<lb/><hi rendition="#italic"
-                        >Guatemala</hi></placeName>
-                    <date calendar="gregorian" when="1882-04-10"><hi rendition="#italic">April</hi>
-                        10, 1882</date>
+                    <placeName>Mexican Legation in the Republics of Central America,
+                        Guatemala</placeName>
+                    <date calendar="gregorian" when="1882-04-10">April 10, 1882</date>
                     <date notAfter="1882-04-10T23:59:59-05:00" notBefore="1882-04-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

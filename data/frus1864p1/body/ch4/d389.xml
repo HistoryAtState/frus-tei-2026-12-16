@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Charleston,</hi></placeName>
-                    <date calendar="gregorian" when="1863-10-09"><hi rendition="#italic"
-                            >October</hi> 9, 1863.</date>
+                    <placeName>Charleston</placeName>
+                    <date calendar="gregorian" when="1863-10-09">October 9, 1863.</date>
                     <date notAfter="1863-10-09T23:59:59-05:00" notBefore="1863-10-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Acting Consul Walker to Earl Russell.—(Received November 27.)</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Charleston,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Charleston</hi></placeName>,
                         <date calendar="gregorian" when="1863-10-09"><hi rendition="#italic"
                                 >October</hi> 9, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord:</hi> I have the honor to enclose to your

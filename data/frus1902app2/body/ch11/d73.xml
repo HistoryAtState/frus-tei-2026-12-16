@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Embassy of Mexico</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1902-08-12"><hi rendition="#italic">August 12,
-                            1902</hi></date>
+                    <placeName>Embassy of Mexico, Washington</placeName>
+                    <date calendar="gregorian" when="1902-08-12">August 12, 1902</date>
                     <date notAfter="1902-08-12T23:59:59-05:00" notBefore="1902-08-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                         >Mexican call for discovery</hi>.</head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >Embassy of Mexico</hi>,<lb/><hi rendition="#italic"
-                            >Washington</hi>,</placeName>
+                            >Washington</hi></placeName>,
                         <date calendar="gregorian" when="1902-08-12"><hi rendition="#italic">August
                                 12, 1902</hi></date>.</dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Acting Secretary</hi>: By direction of my

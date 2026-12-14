@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Leon</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-10-21"><hi rendition="#italic"
-                            >October</hi> 21, 1867</date>
+                    <placeName>Legation of the United States, Leon</placeName>
+                    <date calendar="gregorian" when="1867-10-21">October 21, 1867</date>
                     <date notAfter="1867-10-21T23:59:59-05:00" notBefore="1867-10-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Leon</hi>,</placeName>
+                                <hi rendition="#italic">Leon</hi></placeName>,
                         <date calendar="gregorian" when="1867-10-21"><hi rendition="#italic"
                                 >October</hi> 21, 1867</date>.</dateline>
                 </opener>

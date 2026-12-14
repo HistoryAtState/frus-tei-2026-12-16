@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">London,</hi></placeName>
-                    <date calendar="gregorian" when="1863-03-19"><hi rendition="#italic">March</hi>
-                        19, 1863.</date>
+                    <placeName>Legation of the United States, London</placeName>
+                    <date calendar="gregorian" when="1863-03-19">March 19, 1863.</date>
                     <date notAfter="1863-03-19T23:59:59-05:00" notBefore="1863-03-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 351.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">London,</hi></placeName>
+                                <hi rendition="#italic">London</hi></placeName>,
                         <date calendar="gregorian" when="1863-03-19"><hi rendition="#italic"
                                 >March</hi> 19, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have to acknowledge the reception of

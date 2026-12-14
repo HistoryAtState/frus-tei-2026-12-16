@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Jagdschloss Niederwald</hi></placeName>
+                    <placeName>Jagdschloss Niederwald</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1948-10-06T18:00:00+01:00"
                         notBefore="1948-10-01T00:00:00+01:00">undated</date>

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Juavi Pontifeci, Command of
-                            Battalion</hi>, <hi rendition="#italic">Velletri,</hi></placeName>
-                    <date calendar="gregorian" when="1866-11-09"><hi rendition="#italic"
-                            >November</hi> 9, 1866</date>
+                    <placeName>Juavi Pontifeci, Command of Battalion, Velletri</placeName>
+                    <date calendar="gregorian" when="1866-11-09">November 9, 1866</date>
                     <date notAfter="1866-11-09T23:59:59-05:00" notBefore="1866-11-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Juavi Pontifeci, Command of
-                                Battalion</hi>, <hi rendition="#italic">Velletri,</hi></placeName>
+                                Battalion</hi>, <hi rendition="#italic">Velletri</hi></placeName>,
                         <date calendar="gregorian" when="1866-11-09"><hi rendition="#italic"
                                 >November</hi> 9, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My General:</hi> Following out your excellency’s

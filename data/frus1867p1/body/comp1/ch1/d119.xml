@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Pearl Street</hi>, <hi
-                            rendition="#italic">New-York,</hi></placeName>
-                    <date calendar="gregorian" when="1867-08-10"><hi rendition="#italic">August</hi>
-                        10, 1867</date>
+                    <placeName>Pearl Street, New-York</placeName>
+                    <date calendar="gregorian" when="1867-08-10">August 10, 1867</date>
                     <date notAfter="1867-08-10T23:59:59-05:00" notBefore="1867-08-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 207</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Pearl Street</hi>, <hi
-                                rendition="#italic">New-York,</hi></placeName>
+                                rendition="#italic">New-York</hi></placeName>,
                         <date calendar="gregorian" when="1867-08-10"><hi rendition="#italic"
                                 >August</hi> 10, 1867</date>.</dateline>
                 </opener>

@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Legation</hi>, <lb/>
-                        <hi rendition="#italic">Peking</hi></placeName>
-                    <date calendar="gregorian" when="1916-10-21">
-                        <hi rendition="#italic">October 21, 1916</hi></date>
+                    <placeName>American Legation, Peking</placeName>
+                    <date calendar="gregorian" when="1916-10-21">October 21, 1916</date>
                     <date notAfter="1916-10-21T23:59:59-05:00" notBefore="1916-10-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

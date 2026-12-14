@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Agency and Consulate General of the
-                            United States of America,</hi>
-                        <hi rendition="#italic">Alexandria, Egypt,</hi></placeName>
-                    <date calendar="gregorian" when="1868-10-19"><hi rendition="#italic"
-                            >October</hi> 19, 1868.</date>
+                    <placeName>Agency and Consulate General of the United States of America,
+                        Alexandria, Egypt</placeName>
+                    <date calendar="gregorian" when="1868-10-19">October 19, 1868.</date>
                     <date notAfter="1868-10-19T23:59:59-05:00" notBefore="1868-10-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Agency and Consulate General of the
                                 United States of America,</hi>
-                            <hi rendition="#italic">Alexandria, Egypt,</hi></placeName>
+                            <hi rendition="#italic">Alexandria, Egypt</hi></placeName>,
                         <date calendar="gregorian" when="1868-10-19"><hi rendition="#italic"
                                 >October</hi> 19, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> It was not until after the date of my last

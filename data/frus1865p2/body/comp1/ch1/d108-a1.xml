@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Government House</hi>, <hi
-                            rendition="#italic">Halifax, N. S.</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-01-24"><hi rendition="#italic"
-                            >January</hi> 24, 1865.</date>
+                    <placeName>Government House, Halifax, N. S.</placeName>
+                    <date calendar="gregorian" when="1865-01-24">January 24, 1865.</date>
                     <date notAfter="1865-01-24T23:59:59-05:00" notBefore="1865-01-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Government House</hi>, <hi
-                                rendition="#italic">Halifax, N. S.</hi>,</placeName>
+                                rendition="#italic">Halifax, N. S.</hi></placeName>,
                         <date calendar="gregorian" when="1865-01-24"><hi rendition="#italic"
                                 >January</hi> 24, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have not hitherto acknowledged the

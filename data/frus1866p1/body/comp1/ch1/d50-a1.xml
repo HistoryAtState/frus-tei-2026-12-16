@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Navy Department</hi>, <hi
-                            rendition="#italic">Washington,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1866-02-15"><hi rendition="#italic"
-                            >February</hi> 15, 1866.</date>
+                    <placeName>Navy Department, Washington</placeName>
+                    <date calendar="gregorian" when="1866-02-15">February 15, 1866.</date>
                     <date notAfter="1866-02-15T23:59:59-05:00" notBefore="1866-02-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +53,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Navy Department</hi>, <hi
-                                rendition="#italic">Washington,</hi>
-                        </placeName>
+                                rendition="#italic">Washington</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1866-02-15"><hi rendition="#italic"
                                 >February</hi> 15, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to acknowledge the receipt

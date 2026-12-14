@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">Santiago,
-                        Chili</hi></placeName>
-                    <date calendar="gregorian" when="1879-03-15"><hi rendition="#italic">March</hi>
-                        15, 1879</date>
+                    <placeName>Legation of the United States, Santiago, Chili</placeName>
+                    <date calendar="gregorian" when="1879-03-15">March 15, 1879</date>
                     <date notAfter="1879-03-15T23:59:59-05:00" notBefore="1879-03-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

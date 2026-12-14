@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><placeName type="venue"><hi rendition="#small-caps">The National
-                                Palace</hi></placeName>, <lb/>
-                        <placeName type="city"><hi rendition="#italic"
-                        >Quito</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1911-12-25"><hi rendition="#italic">December
-                            25, 1911</hi></date>
+                    <placeName><placeName type="venue">The National Palace</placeName>, <placeName
+                        type="city">Quito</placeName></placeName>
+                    <date calendar="gregorian" when="1911-12-25">December 25, 1911</date>
                     <date notAfter="1911-12-25T23:59:59-05:00" notBefore="1911-12-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

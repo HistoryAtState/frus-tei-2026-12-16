@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Office of the American Arbitrator</hi>, <lb/>
-                        <hi rendition="#italic">Quito</hi></placeName>
-                    <date calendar="gregorian" when="1913-03-10">
-                        <hi rendition="#italic">March 10, 1913</hi></date>
+                    <placeName>Office of the American Arbitrator, Quito</placeName>
+                    <date calendar="gregorian" when="1913-03-10">March 10, 1913</date>
                     <date notAfter="1913-03-10T23:59:59-05:00" notBefore="1913-03-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

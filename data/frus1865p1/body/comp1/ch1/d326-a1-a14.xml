@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>83 <hi rendition="#small-caps">Collins Street West,
-                        Melbourne,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-03"><hi rendition="#italic"
-                            >February</hi> 3, 1865</date>
+                    <placeName>83 Collins Street West, Melbourne</placeName>
+                    <date calendar="gregorian" when="1865-02-03">February 3, 1865</date>
                     <date notAfter="1865-02-03T23:59:59-05:00" notBefore="1865-02-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>83 <hi rendition="#small-caps">Collins Street West,
-                                Melbourne,</hi></placeName>
+                                Melbourne</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-03"><hi rendition="#italic"
                                 >February</hi> 3, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> On Monday, the 2d instant, I attended at

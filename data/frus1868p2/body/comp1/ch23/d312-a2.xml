@@ -33,10 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the Mexican Republic.</hi>
-                        <hi rendition="#italic">New Orleans</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-06-20"><hi rendition="#italic">June</hi>
-                        20, 1868.</date>
+                    <placeName>Consulate of the Mexican Republic. New Orleans</placeName>
+                    <date calendar="gregorian" when="1868-06-20">June 20, 1868.</date>
                     <date notAfter="1868-06-20T23:59:59-05:00" notBefore="1868-06-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the Mexican
                                 Republic.</hi>
-                            <hi rendition="#italic">New Orleans</hi>,</placeName>
+                            <hi rendition="#italic">New Orleans</hi></placeName>,
                         <date calendar="gregorian" when="1868-06-20"><hi rendition="#italic"
                                 >June</hi> 20, 1868.</date></dateline></opener>
                 <p>Besides the information which you will see in the inclosed copies, with reference

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">San Salvador</hi></placeName>
+                    <placeName>San Salvador</placeName>
                     <date calendar="gregorian" when="1932-01-21T10:00:00-06:00">January 21, 1932—10
                         a.m.</date>
                     <date notAfter="1932-01-21T11:00:00-05:00" notBefore="1932-01-21T11:00:00-05:00"

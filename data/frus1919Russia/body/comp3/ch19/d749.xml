@@ -30,9 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Murmansk</hi></placeName>
-                    <date calendar="gregorian" when="1919-10-17T14:00:00+03:00"><hi
-                            rendition="#italic">October 17, 1919, 2 p.m.</hi></date>
+                    <placeName>Murmansk</placeName>
+                    <date calendar="gregorian" when="1919-10-17T14:00:00+03:00">October 17, 1919, 2
+                        p.m.</date>
                     <date notAfter="1919-10-17T06:00:00-05:00" notBefore="1919-10-17T06:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

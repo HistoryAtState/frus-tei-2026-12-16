@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New Orleans, La.,</hi></placeName>
-                    <date calendar="gregorian" when="1865-01-25"><hi rendition="#italic"
-                            >January</hi> 25, 1865.</date>
+                    <placeName>New Orleans, La.</placeName>
+                    <date calendar="gregorian" when="1865-01-25">January 25, 1865.</date>
                     <date notAfter="1865-01-25T23:59:59-05:00" notBefore="1865-01-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head><hi rendition="#italic">General Vile to Lieutenant Colonel Drake.</hi></head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New Orleans, La.,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">New Orleans, La.</hi></placeName>,
                         <date calendar="gregorian" when="1865-01-25"><hi rendition="#italic"
                                 >January</hi> 25, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Colonel:</hi> Since my communication of the 5th

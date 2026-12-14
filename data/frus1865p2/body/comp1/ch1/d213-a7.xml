@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">County Crown Attorney’s Office,</hi>
-                        <hi rendition="#italic">Ottawa,</hi></placeName>
-                    <date calendar="gregorian" when="1865-04-07"><hi rendition="#italic">April</hi>
-                        7, 1865.</date>
+                    <placeName>County Crown Attorney’s Office, Ottawa</placeName>
+                    <date calendar="gregorian" when="1865-04-07">April 7, 1865.</date>
                     <date notAfter="1865-04-07T23:59:59-05:00" notBefore="1865-04-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">County Crown Attorney’s Office,</hi>
-                            <hi rendition="#italic">Ottawa,</hi></placeName>
+                            <hi rendition="#italic">Ottawa</hi></placeName>,
                         <date calendar="gregorian" when="1865-04-07"><hi rendition="#italic"
                                 >April</hi> 7, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: In reference to your telegram of the 3d

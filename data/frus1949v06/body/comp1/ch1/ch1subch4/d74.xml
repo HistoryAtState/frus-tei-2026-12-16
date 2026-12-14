@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Istanbul</hi>
-                    </placeName>
+                    <placeName>Istanbul</placeName>
                     <date ana="#date_undated-inferred-from-sibling-dates" calendar="gregorian"
                         notAfter="1949-11-30T23:59:59+03:00" notBefore="1949-11-29T00:00:00+03:00"
                         >undated</date>

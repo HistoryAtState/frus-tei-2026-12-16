@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">State of New York,</hi>
-                        <hi rendition="#italic">City and County of <placeName type="city">New
-                                York</placeName>, ss:</hi>
-                    </placeName>
+                    <placeName>State of New York, City and County of <placeName type="city">New
+                        York</placeName>, ss</placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1867-03-15T23:59:59-05:00" notBefore="1867-03-15T00:00:00-05:00"
@@ -63,8 +60,8 @@
                         <placeName>
                             <hi rendition="#small-caps">State of New York,</hi>
                             <hi rendition="#italic">City and County of <placeName type="city">New
-                                    York</placeName>, ss:</hi>
-                        </placeName>
+                                    York</placeName>, ss</hi>
+                        </placeName>:
                     </dateline>
                 </opener>
                 <p>Patrick Bagan, being duly sworn, saith that he, this deponent, knows and is well

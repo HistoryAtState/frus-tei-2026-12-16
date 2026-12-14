@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of United States Attorney,</hi>
-                        <hi rendition="#italic">District of Massachusetts, Boston,</hi></placeName>
-                    <date calendar="gregorian" when="1863-12-28"><hi rendition="#italic"
-                            >December</hi> 28, 1863.</date>
+                    <placeName>Office of United States Attorney, District of Massachusetts,
+                        Boston</placeName>
+                    <date calendar="gregorian" when="1863-12-28">December 28, 1863.</date>
                     <date notAfter="1863-12-28T23:59:59-05:00" notBefore="1863-12-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +56,7 @@
                         <placeName><hi rendition="#small-caps">Office of United States
                                 Attorney,</hi>
                             <hi rendition="#italic">District of Massachusetts,
-                            Boston,</hi></placeName>
+                            Boston</hi></placeName>,
                         <date calendar="gregorian" when="1863-12-28"><hi rendition="#italic"
                                 >December</hi> 28, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to enclose herewith copies

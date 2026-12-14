@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Chile,<lb/>Ministry of
-                            Foreign Relations</hi>,<lb/><hi rendition="#italic"
-                        >Santiago</hi></placeName>
-                    <date calendar="gregorian" when="1901-07-22"><hi rendition="#italic">July 22,
-                            1901</hi></date>
+                    <placeName>Republic of Chile, Ministry of Foreign Relations,
+                        Santiago</placeName>
+                    <date calendar="gregorian" when="1901-07-22">July 22, 1901</date>
                     <date notAfter="1901-07-22T23:59:59-05:00" notBefore="1901-07-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,15 +32,11 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Treasury and Public
-                            Credit,</hi>
-                        <hi rendition="#italic">Mexico,</hi></placeName>
+                    <placeName>Department of Treasury and Public Credit, Mexico</placeName>
                     <date><date calendar="gregorian" when="1868-02-11">February
-                        11</date>.—Translation.] <placeName><hi rendition="#small-caps">Department
-                                of Treasury and Public Credit,</hi>
-                            <hi rendition="#italic">Mexico,</hi></placeName>
-                        <date calendar="gregorian" when="1868-02-10"><hi rendition="#italic"
-                                >February</hi> 10, 1868.</date></date>
+                        11</date>.—Translation.] <placeName>Department of Treasury and Public
+                        Credit, Mexico,</placeName> <date calendar="gregorian"
+                        when="1868-02-10">February 10, 1868.</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1868-02-14T23:59:59-05:00" notBefore="1868-02-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -65,7 +61,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Treasury and Public
                                 Credit,</hi>
-                            <hi rendition="#italic">Mexico,</hi></placeName>
+                            <hi rendition="#italic">Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1868-02-10"><hi rendition="#italic"
                                 >February</hi> 10, 1868.</date></dateline></opener>
                 <p><hi rendition="#italic">To the Collector of the Maritime Custom-house at Vera

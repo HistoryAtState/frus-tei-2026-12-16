@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tangier</hi></placeName>
-                    <date calendar="gregorian" when="1925-05-31T10:00:00+00:00"><hi
-                            rendition="#italic">May 31, 1925—10 a.m.</hi></date>
+                    <placeName>Tangier</placeName>
+                    <date calendar="gregorian" when="1925-05-31T10:00:00+00:00">May 31, 1925—10
+                        a.m.</date>
                     <date notAfter="1925-05-31T05:00:00-05:00" notBefore="1925-05-31T05:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America</hi>, <hi rendition="#italic">Hong Kong</hi></placeName>
-                    <date calendar="gregorian" when="1867-04-07"><hi rendition="#italic">April</hi>
-                        7, 1867.</date>
+                    <placeName>Consulate of the United States of America, Hong Kong</placeName>
+                    <date calendar="gregorian" when="1867-04-07">April 7, 1867.</date>
                     <date notAfter="1867-04-07T23:59:59-05:00" notBefore="1867-04-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

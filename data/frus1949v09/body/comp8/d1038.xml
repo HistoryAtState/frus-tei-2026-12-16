@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">New Delhi</hi></placeName>
+                    <placeName>New Delhi</placeName>
                     <date ana="#date_apparent-typo-based-on-sibling-dates" calendar="gregorian"
                         when="1949-11-21T15:00:00+05:30">November 21, 1949—3 p. m.</date>
                     <date notAfter="1949-11-21T04:30:00-05:00" notBefore="1949-11-21T04:30:00-05:00"

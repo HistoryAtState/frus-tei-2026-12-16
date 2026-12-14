@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">German Embassy</hi>, <lb/>
-                        <hi rendition="#italic">Newport R. I.</hi></placeName>
-                    <date calendar="gregorian" when="1912-08-23">
-                        <hi rendition="#italic">August 23, 1912</hi></date>
+                    <placeName>German Embassy, Newport R. I.</placeName>
+                    <date calendar="gregorian" when="1912-08-23">August 23, 1912</date>
                     <date notAfter="1912-08-23T23:59:59-05:00" notBefore="1912-08-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

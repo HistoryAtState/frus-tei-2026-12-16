@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Consulate at San Francisco</hi>,
-                            <hi rendition="#italic">San Francisco</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-10-16"><hi rendition="#italic"
-                            >October</hi> 16, 1865.</date>
+                    <placeName>Mexican Consulate at San Francisco, San Francisco</placeName>
+                    <date calendar="gregorian" when="1865-10-16">October 16, 1865.</date>
                     <date notAfter="1865-10-16T23:59:59-05:00" notBefore="1865-10-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Mexican Consulate at San
                                 Francisco</hi>, <hi rendition="#italic">San
-                            Francisco</hi>,</placeName>
+                            Francisco</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-16"><hi rendition="#italic"
                                 >October</hi> 16, 1865.</date></dateline></opener>
                 <p>The undersigned, consul of the republic of Mexico at this port, has the honor to

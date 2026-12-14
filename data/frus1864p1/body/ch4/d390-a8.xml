@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Georgia State Guard,</hi>
-                        <hi rendition="#italic">Atlanta,</hi></placeName>
-                    <date calendar="gregorian" when="1816-10-10"><hi rendition="#italic"
-                            >October</hi> 10, 1863.</date>
+                    <placeName>Headquarters Georgia State Guard, Atlanta</placeName>
+                    <date calendar="gregorian" when="1816-10-10">October 10, 1863.</date>
                     <date notAfter="1816-10-10T23:59:59-05:00" notBefore="1816-10-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Georgia State
                                 Guard,</hi>
-                            <hi rendition="#italic">Atlanta,</hi></placeName>
+                            <hi rendition="#italic">Atlanta</hi></placeName>,
                         <date calendar="gregorian" when="1816-10-10"><hi rendition="#italic"
                                 >October</hi> 10, 1863.</date></dateline></opener>
                 <p>1. The State troops under the command of Major General Howell Cobb will hereafter

@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign Relations of
-                            Peru,</hi>
-                        <hi rendition="#italic">Lima,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-05"><hi rendition="#italic"
-                            >December</hi> 5, 1865</date>
+                    <placeName>Department of Foreign Relations of Peru, Lima</placeName>
+                    <date calendar="gregorian" when="1865-12-05">December 5, 1865</date>
                     <date notAfter="1865-12-05T23:59:59-05:00" notBefore="1865-12-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Foreign Relations of
                                 Peru,</hi>
-                            <hi rendition="#italic">Lima,</hi></placeName>
+                            <hi rendition="#italic">Lima</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-05"><hi rendition="#italic"
                                 >December</hi> 5, 1865</date>.</dateline></opener>
                 <p>The undersigned, secretary of state for foreign affairs of Peru, has the honor to

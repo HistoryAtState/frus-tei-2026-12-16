@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Stockholm</hi></placeName>
+                    <placeName>Stockholm</placeName>
                     <date calendar="gregorian" when="1933-09-30T13:00:00+01:00">September 30, 1933—1
                         p.m.</date>
                     <date notAfter="1933-09-30T07:00:00-05:00" notBefore="1933-09-30T07:00:00-05:00"

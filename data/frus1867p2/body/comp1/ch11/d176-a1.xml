@@ -32,13 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Republic of Ecuador, Office of State in the
-                            Department of the Interior,</hi>
-                        <hi rendition="#italic">Quito,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-01-28"><hi rendition="#italic"
-                            >January</hi> 28, 1867</date>
+                    <placeName>Republic of Ecuador, Office of State in the Department of the
+                        Interior, Quito</placeName>
+                    <date calendar="gregorian" when="1867-01-28">January 28, 1867</date>
                     <date notAfter="1867-01-28T23:59:59-05:00" notBefore="1867-01-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -60,8 +56,8 @@
                         <placeName>
                             <hi rendition="#small-caps">Republic of Ecuador, Office of State in the
                                 Department of the Interior,</hi>
-                            <hi rendition="#italic">Quito,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Quito</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-01-28"><hi rendition="#italic"
                                 >January</hi> 28, 1867</date>.</dateline>
                 </opener>

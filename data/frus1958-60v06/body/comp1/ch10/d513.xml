@@ -30,11 +30,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Washington</hi></placeName>
+                    <placeName>Washington</placeName>
                     <date ana="#date_imprecise-inferred-from-date-rules" calendar="gregorian"
                         notAfter="1960-04-30T23:59:59-04:00" notBefore="1960-04-01T00:00:00-05:00"
-                        when="1960-04">
-                        <hi rendition="#italic">April 1960</hi>.</date>
+                        when="1960-04">April 1960.</date>
                     <date notAfter="1960-04-30T22:59:59-05:00" notBefore="1960-04-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

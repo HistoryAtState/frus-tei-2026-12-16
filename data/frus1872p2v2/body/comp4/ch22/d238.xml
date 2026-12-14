@@ -31,9 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">London</hi></placeName>
-                    <date calendar="gregorian" when="1872-06-12T15:45:00+00:00"><hi
-                            rendition="#italic">June</hi> 12, 1872—3.45 p.m.</date>
+                    <placeName>London</placeName>
+                    <date calendar="gregorian" when="1872-06-12T15:45:00+00:00">June 12, 1872—3.45
+                        p.m.</date>
                     <date notAfter="1872-06-12T10:45:00-05:00" notBefore="1872-06-12T10:45:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

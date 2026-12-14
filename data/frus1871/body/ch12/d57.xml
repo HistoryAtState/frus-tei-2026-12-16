@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate, Hong
-                        Kong,</hi></placeName>
-                    <date calendar="gregorian" when="1871-05-12"><hi rendition="#italic">May</hi>
-                        12, 1871</date>
+                    <placeName>United States Consulate, Hong Kong</placeName>
+                    <date calendar="gregorian" when="1871-05-12">May 12, 1871</date>
                     <date notAfter="1871-05-12T23:59:59-05:00" notBefore="1871-05-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 36.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate, Hong
-                                Kong,</hi></placeName>
+                                Kong</hi></placeName>,
                         <date calendar="gregorian" when="1871-05-12"><hi rendition="#italic"
                                 >May</hi> 12, 1871</date>. (Received June 20.)</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I transmit herewith a copy of

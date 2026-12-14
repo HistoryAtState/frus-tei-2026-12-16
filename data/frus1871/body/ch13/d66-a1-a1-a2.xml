@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate</hi>, <hi
-                            rendition="#italic">Panama,</hi></placeName>
-                    <date calendar="gregorian" when="1871-05-03"><hi rendition="#italic">May</hi> 3,
-                        1871.</date>
+                    <placeName>United States Consulate, Panama</placeName>
+                    <date calendar="gregorian" when="1871-05-03">May 3, 1871.</date>
                     <date notAfter="1871-05-03T23:59:59-05:00" notBefore="1871-05-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate</hi>, <hi
-                                rendition="#italic">Panama,</hi></placeName>
+                                rendition="#italic">Panama</hi></placeName>,
                         <date calendar="gregorian" when="1871-05-03"><hi rendition="#italic"
                                 >May</hi> 3, 1871.</date></dateline></opener>
                 <p><hi rendition="#italic">To Thomas Herrera and all others whom it may

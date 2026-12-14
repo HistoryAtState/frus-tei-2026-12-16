@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters 2d Illinois Cavalry,</hi>
-                        <hi rendition="#italic">Baton Rouge, La.,</hi></placeName>
-                    <date calendar="gregorian" when="1864-07-22"><hi rendition="#italic">July</hi>
-                        22, 1864.</date>
+                    <placeName>Headquarters 2d Illinois Cavalry, Baton Rouge, La.</placeName>
+                    <date calendar="gregorian" when="1864-07-22">July 22, 1864.</date>
                     <date notAfter="1864-07-22T23:59:59-05:00" notBefore="1864-07-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters 2d Illinois
                                 Cavalry,</hi>
-                            <hi rendition="#italic">Baton Rouge, La.,</hi></placeName>
+                            <hi rendition="#italic">Baton Rouge, La.</hi></placeName>,
                         <date calendar="gregorian" when="1864-07-22"><hi rendition="#italic"
                                 >July</hi> 22, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to report, in regard to
@@ -80,7 +78,7 @@
                         <hi rendition="#italic">Major and Assistant Adjutant General,</hi></p>
                 </postscript>
                 <closer><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Headquarters Military Dis’t West Mississippi,</hi></placeName>
+                                >Headquarters Military Dis’t West Mississippi</hi></placeName>,
                         <date calendar="gregorian" when="1864-07-29"><hi rendition="#italic"
                                 >July</hi> 29, 1864</date>.</dateline>
                     <lb/> A true copy: <lb/>

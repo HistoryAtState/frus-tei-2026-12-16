@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tangier</hi></placeName>
+                    <placeName>Tangier</placeName>
                     <date calendar="gregorian" when="1943-01-02T21:00:00+01:00">January 2, 1943—9
                         p.m.</date>
                     <date notAfter="1943-01-02T15:00:00-05:00" notBefore="1943-01-02T15:00:00-05:00"

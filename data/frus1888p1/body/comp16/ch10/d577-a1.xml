@@ -33,11 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Baltic Chambers</hi>, 75 <hi
-                            rendition="#small-caps">Quayside</hi>,<lb/><hi rendition="#italic"
-                            >Newcastle-on-Tyne</hi></placeName>
-                    <date calendar="gregorian" when="1888-03-27"><hi rendition="#italic">March</hi>
-                        27, 1888</date>
+                    <placeName>Baltic Chambers, 75 Quayside, Newcastle-on-Tyne</placeName>
+                    <date calendar="gregorian" when="1888-03-27">March 27, 1888</date>
                     <date notAfter="1888-03-27T23:59:59-05:00" notBefore="1888-03-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

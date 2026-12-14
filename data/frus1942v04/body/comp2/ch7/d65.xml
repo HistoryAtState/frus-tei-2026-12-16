@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Kabul</hi></placeName>
+                    <placeName>Kabul</placeName>
                     <date calendar="gregorian" when="1942-08-09T22:00:00+04:00">August 9, 1942—10
                         p.m.</date>
                     <date notAfter="1942-08-09T13:00:00-05:00" notBefore="1942-08-09T13:00:00-05:00"

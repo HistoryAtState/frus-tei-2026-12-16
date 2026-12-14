@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1868-09-07"><hi rendition="#italic"
-                            >September</hi> 7, 1868.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1868-09-07">September 7, 1868.</date>
                     <date notAfter="1868-09-07T23:59:59-05:00" notBefore="1868-09-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Señor Garcia to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1868-09-07"><hi rendition="#italic"
                                 >September</hi> 7, 1868.</date></dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Secretary:</hi> I am pleased to inform you that

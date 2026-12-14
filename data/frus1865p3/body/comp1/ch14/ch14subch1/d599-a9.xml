@@ -32,12 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>New York<hi rendition="#small-caps">San Francisco</hi>,</placeName>
+                    <placeName>New YorkSan Francisco</placeName>
                     <date><date calendar="gregorian" when="1865-11-16">November 16, 1865</date>.]
-                                <placeName><hi rendition="#small-caps">San
-                            Francisco</hi>,</placeName>
-                        <date calendar="gregorian" when="1865-08-17"><hi rendition="#italic"
-                                >October</hi> 21, 1865.</date></date>
+                        <placeName>San Francisco,</placeName> <date calendar="gregorian"
+                        when="1865-08-17">October 21, 1865.</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1865-11-18T23:59:59-05:00" notBefore="1865-11-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -60,7 +58,7 @@
                             1865</date>.]</dateline></opener>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">San Francisco</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">San Francisco</hi></placeName>,
                         <date calendar="gregorian" when="1865-08-17"><hi rendition="#italic"
                                 >October</hi> 21, 1865.</date></dateline></opener>
                 <p>The outrageous order issued by General McDowell, cutting off the last hope of the

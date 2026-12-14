@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Berne,</hi></placeName>
-                    <date calendar="gregorian" when="1864-06-30"><hi rendition="#italic">June</hi>
-                        30, 1864</date>
+                    <placeName>Berne</placeName>
+                    <date calendar="gregorian" when="1864-06-30">June 30, 1864</date>
                     <date notAfter="1864-06-30T23:59:59-05:00" notBefore="1864-06-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>The Federal Council to Mr. Fogg.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Berne,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Berne</hi></placeName>,
                         <date calendar="gregorian" when="1864-06-30"><hi rendition="#italic"
                                 >June</hi> 30, 1864</date>.</dateline></opener>
                 <p>Not having yet up to this time received answer to the note which it had the honor

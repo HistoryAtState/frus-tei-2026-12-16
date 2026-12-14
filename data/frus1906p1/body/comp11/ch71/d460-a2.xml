@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Cuba,<lb/>Department of the
-                            Treasury, Customs Division</hi>,<lb/><hi rendition="#italic"
-                        >Habana</hi></placeName>
-                    <date calendar="gregorian" when="1906-02-14"><hi rendition="#italic">February
-                            14, 1906</hi></date>
+                    <placeName>Republic of Cuba, Department of the Treasury, Customs Division,
+                        Habana</placeName>
+                    <date calendar="gregorian" when="1906-02-14">February 14, 1906</date>
                     <date notAfter="1906-02-14T23:59:59-05:00" notBefore="1906-02-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

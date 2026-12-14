@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Christian Missionary
-                            Society</hi>,<lb/><hi rendition="#italic">Cincinnati
-                        Ohio</hi></placeName>
-                    <date calendar="gregorian" when="1893-08-03"><hi rendition="#italic">August 3,
-                            1893</hi></date>
+                    <placeName>Foreign Christian Missionary Society, Cincinnati Ohio</placeName>
+                    <date calendar="gregorian" when="1893-08-03">August 3, 1893</date>
                     <date notAfter="1893-08-03T23:59:59-05:00" notBefore="1893-08-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

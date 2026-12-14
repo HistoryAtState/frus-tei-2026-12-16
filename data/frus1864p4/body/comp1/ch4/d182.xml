@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                            rendition="#italic">Berlin,</hi></placeName>
-                    <date calendar="gregorian" when="1864-09-07"><hi rendition="#italic"
-                            >September</hi> 7, 1864</date>
+                    <placeName>United States Legation, Berlin</placeName>
+                    <date calendar="gregorian" when="1864-09-07">September 7, 1864</date>
                     <date notAfter="1864-09-07T23:59:59-05:00" notBefore="1864-09-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 29.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                                rendition="#italic">Berlin,</hi></placeName>
+                                rendition="#italic">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1864-09-07"><hi rendition="#italic"
                                 >September</hi> 7, 1864</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

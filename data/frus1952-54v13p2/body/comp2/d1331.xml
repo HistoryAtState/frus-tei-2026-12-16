@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi></placeName>
+                    <placeName>Washington</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date"
                         when="1954-11-19T08:58:00-05:00">November 19, 1954—8:58 a.m.</date>
                     <date notAfter="1954-11-19T08:58:00-05:00" notBefore="1954-11-19T08:58:00-05:00"

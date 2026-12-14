@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>58 <hi rendition="#small-caps">Great Cumberland
-                        Place</hi></placeName>
-                    <date calendar="gregorian" when="1872-05-31T00:00:00+00:00"><hi
-                            rendition="#italic">May</hi> 31, 1872, <hi rendition="#italic"
-                            >midnight</hi></date>
+                    <placeName>58 Great Cumberland Place</placeName>
+                    <date calendar="gregorian" when="1872-05-31T00:00:00+00:00">May 31, 1872,
+                        midnight</date>
                     <date notAfter="1872-05-30T19:00:00-05:00" notBefore="1872-05-30T19:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

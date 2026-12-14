@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate</hi>,<lb/><hi
-                            rendition="#italic">Bordeaux</hi></placeName>
-                    <date calendar="gregorian" when="1899-06-30"><hi rendition="#italic">June 30,
-                            1899</hi></date>
+                    <placeName>United States Consulate, Bordeaux</placeName>
+                    <date calendar="gregorian" when="1899-06-30">June 30, 1899</date>
                     <date notAfter="1899-06-30T23:59:59-05:00" notBefore="1899-06-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

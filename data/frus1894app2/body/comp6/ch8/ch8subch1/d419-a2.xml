@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. S. Nipsic</hi> (3<hi
-                            rendition="#small-caps">rd Rate</hi>),<lb/><hi rendition="#italic"
-                            >Honolulu, Hawaiian Islands</hi></placeName>
-                    <date calendar="gregorian" when="1890-08-22"><hi rendition="#italic">August 22,
-                            1890</hi></date>
+                    <placeName>U. S. S. Nipsic (3rd Rate), Honolulu, Hawaiian Islands</placeName>
+                    <date calendar="gregorian" when="1890-08-22">August 22, 1890</date>
                     <date notAfter="1890-08-22T23:59:59-05:00" notBefore="1890-08-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

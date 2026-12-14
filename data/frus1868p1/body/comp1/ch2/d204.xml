@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>72 <hi rendition="#small-caps">West Twelfth Street, Chicago,
-                            Illinois,</hi></placeName>
-                    <date calendar="gregorian" when="1868-11-30"><hi rendition="#italic"
-                            >November</hi> 30, 1868.</date>
+                    <placeName>72 West Twelfth Street, Chicago, Illinois</placeName>
+                    <date calendar="gregorian" when="1868-11-30">November 30, 1868.</date>
                     <date notAfter="1868-11-30T23:59:59-05:00" notBefore="1868-11-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>72 <hi rendition="#small-caps">West Twelfth Street, Chicago,
-                                Illinois,</hi></placeName>
+                                Illinois</hi></placeName>,
                         <date calendar="gregorian" when="1868-11-30"><hi rendition="#italic"
                                 >November</hi> 30, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I hope you will pardon the liberty I take

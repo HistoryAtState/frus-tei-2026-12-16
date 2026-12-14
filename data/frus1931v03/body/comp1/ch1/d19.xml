@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Peiping</hi></placeName>
+                    <placeName>Peiping</placeName>
                     <date calendar="gregorian" when="1931-09-20T23:00:00+08:00">September 20,
-                        1931—11 p.m. [<hi rendition="#italic">a.m.?</hi>]</date>
+                        1931—11 p.m. [a.m.?]</date>
                     <date notAfter="1931-09-20T10:00:00-05:00" notBefore="1931-09-20T10:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

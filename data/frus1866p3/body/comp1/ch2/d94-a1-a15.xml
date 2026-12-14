@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Cordova, Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-16"><hi rendition="#italic">Saturday,
-                            December</hi> 16, 1865.</date>
+                    <placeName>Cordova, Mexico</placeName>
+                    <date calendar="gregorian" when="1865-12-16">Saturday, December 16, 1865.</date>
                     <date notAfter="1865-12-16T23:59:59-05:00" notBefore="1865-12-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>[From the Missouri Republican.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Cordova, Mexico,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Cordova, Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-16"><hi rendition="#italic"
                                 >Saturday, December</hi> 16, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Dear Sir:</hi> Your kind and much esteemed favor

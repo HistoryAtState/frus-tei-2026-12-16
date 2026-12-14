@@ -29,9 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Mexican Embassy</hi>, <hi rendition="#italic"
-                            >Washington</hi></placeName>
+                    <placeName>Mexican Embassy, Washington</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1912-03-30T10:50:00-05:00"
                         notBefore="1912-03-29T00:00:00-06:36">undated</date>

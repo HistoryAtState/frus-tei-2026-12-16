@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">ministry for foreign affairs</hi>, <lb/>
-                        <hi rendition="#italic">Quito</hi></placeName>
-                    <date calendar="gregorian" when="1913-02-07">
-                        <hi rendition="#italic">February 7, 1913</hi></date>
+                    <placeName>ministry for foreign affairs, Quito</placeName>
+                    <date calendar="gregorian" when="1913-02-07">February 7, 1913</date>
                     <date notAfter="1913-02-07T23:59:59-05:00" notBefore="1913-02-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

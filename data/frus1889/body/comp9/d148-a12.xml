@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. S. Mohican, Off Neiafu
-                            Vavau</hi>,<lb/><hi rendition="#italic">Tonga Islands</hi></placeName>
-                    <date calendar="gregorian" when="1886-09-25"><hi rendition="#italic"
-                            >September</hi> 25, 1886</date>
+                    <placeName>U. S. S. Mohican, Off Neiafu Vavau, Tonga Islands</placeName>
+                    <date calendar="gregorian" when="1886-09-25">September 25, 1886</date>
                     <date notAfter="1886-09-25T23:59:59-05:00" notBefore="1886-09-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

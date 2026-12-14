@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Immigration,<lb/>General
-                            Offices of Bureau of Information</hi>,<lb/><hi rendition="#italic"
-                            >Asuncion</hi> (<hi rendition="#italic">Republic of
-                        Paraguay</hi>)</placeName>
-                    <date calendar="gregorian" when="1901-12-05"><hi rendition="#italic">December 5,
-                            1901</hi></date>
+                    <placeName>Department of Immigration, General Offices of Bureau of Information,
+                        Asuncion (Republic of Paraguay)</placeName>
+                    <date calendar="gregorian" when="1901-12-05">December 5, 1901</date>
                     <date notAfter="1901-12-05T23:59:59-05:00" notBefore="1901-12-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

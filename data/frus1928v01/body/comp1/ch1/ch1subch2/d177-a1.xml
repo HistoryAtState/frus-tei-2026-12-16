@@ -33,10 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName type="venue"><hi rendition="#small-caps">Saranromya
-                        Palace</hi></placeName>
-                    <date calendar="gregorian" when="1928-09-18"><hi rendition="#italic">18
-                            September, 1928</hi></date>
+                    <placeName type="venue">Saranromya Palace</placeName>
+                    <date calendar="gregorian" when="1928-09-18">18 September, 1928</date>
                     <date notAfter="1928-09-18T23:59:59-05:00" notBefore="1928-09-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

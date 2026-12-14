@@ -30,9 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>U.S.S. “<hi rendition="#small-caps">New Hampshire</hi>,”</placeName>
-                    <date calendar="gregorian" when="1920-11-12T06:45:00-05:00"><hi
-                            rendition="#italic">November 12, 1920—6:45 a.m.</hi></date>
+                    <placeName>U.S.S. “New Hampshire,”</placeName>
+                    <date calendar="gregorian" when="1920-11-12T06:45:00-05:00">November 12,
+                        1920—6:45 a.m.</date>
                     <date notAfter="1920-11-12T06:45:00-05:00" notBefore="1920-11-12T06:45:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

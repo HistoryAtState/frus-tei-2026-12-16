@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Santiago</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-09-13"><hi rendition="#italic"
-                            >September</hi> 13, 1862.</date>
+                    <placeName>Santiago</placeName>
+                    <date calendar="gregorian" when="1862-09-13">September 13, 1862.</date>
                     <date notAfter="1862-09-13T23:59:59-05:00" notBefore="1862-09-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Tocornal to Mr. Nelson.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Santiago</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Santiago</hi></placeName>,
                         <date calendar="gregorian" when="1862-09-13"><hi rendition="#italic"
                                 >September</hi> 13, 1862.</date></dateline></opener>
                 <p>The undersigned, minister of foreign relations of Chili, has had the honor to

@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><placeName type="venue"><hi rendition="#small-caps"
-                            >Palace</hi></placeName>, <placeName type="city"><hi
-                                rendition="#small-caps">Tegucigalpa</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1907-01-09"><hi rendition="#italic">January 9,
-                            1907</hi>.</date>
+                    <placeName><placeName type="venue">Palace</placeName>, <placeName
+                        type="city">Tegucigalpa</placeName></placeName>
+                    <date calendar="gregorian" when="1907-01-09">January 9, 1907.</date>
                     <date notAfter="1907-01-09T23:59:59-05:00" notBefore="1907-01-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

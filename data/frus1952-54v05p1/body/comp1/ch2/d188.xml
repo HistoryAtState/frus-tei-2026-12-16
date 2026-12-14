@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Paris</hi></placeName>
+                    <placeName>Paris</placeName>
                     <date calendar="gregorian" when="1953-01-24T21:00:00+01:00">January 24, 1953—9
                         p.m.</date>
                     <date notAfter="1953-01-24T15:00:00-05:00" notBefore="1953-01-24T15:00:00-05:00"

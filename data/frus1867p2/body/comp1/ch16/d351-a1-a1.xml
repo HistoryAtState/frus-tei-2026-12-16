@@ -86,7 +86,7 @@
                 <p>Independence and liberty!</p>
                 <closer>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Mexico,</hi></placeName>
+                                >Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1867-10-30"><hi rendition="#italic"
                                 >October</hi> 30, 1867</date>.</dateline>
                     <lb/> (In consequence of sickness of the citizen minister,) <lb/>

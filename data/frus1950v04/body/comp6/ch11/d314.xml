@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Washington,</placeName>
+                    <placeName>Washington</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
                         notAfter="1950-07-24T23:59:59-04:00" notBefore="1950-07-20T00:00:00-04:00"
                         >undated</date>
@@ -65,7 +65,7 @@
                     <seg rendition="#float-left">
                         <hi rendition="#small-caps">top secret</hi>
                     </seg>
-                    <dateline rendition="#float-right">[<placeName>Washington,</placeName>
+                    <dateline rendition="#float-right">[<placeName>Washington</placeName>,
                         <date ana="#date_undated-inferred-from-document-content"
                             calendar="gregorian" notAfter="1950-07-24T23:59:59-04:00"
                             notBefore="1950-07-20T00:00:00-04:00">undated</date>.]</dateline>

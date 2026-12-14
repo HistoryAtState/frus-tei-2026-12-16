@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">State of New Jersey, Executive
-                            Department</hi>, <hi rendition="#italic">Trenton,</hi></placeName>
-                    <date calendar="gregorian" when="1867-07-12"><hi rendition="#italic"> July</hi>
-                        12, 1867</date>
+                    <placeName>State of New Jersey, Executive Department, Trenton</placeName>
+                    <date calendar="gregorian" when="1867-07-12">July 12, 1867</date>
                     <date notAfter="1867-07-12T23:59:59-05:00" notBefore="1867-07-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">State of New Jersey, Executive
-                                Department</hi>, <hi rendition="#italic">Trenton,</hi></placeName>
+                                Department</hi>, <hi rendition="#italic">Trenton</hi></placeName>,
                         <date calendar="gregorian" when="1867-07-12"><hi rendition="#italic">
                                 July</hi> 12, 1867</date>.</dateline>
                 </opener>

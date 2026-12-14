@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Saigon</hi></placeName>
+                    <placeName>Saigon</placeName>
                     <date calendar="gregorian" when="1950-08-07T17:00:00+08:00">August 7, 1950—5
                         p.m.</date>
                     <date notAfter="1950-08-07T04:00:00-05:00" notBefore="1950-08-07T04:00:00-05:00"

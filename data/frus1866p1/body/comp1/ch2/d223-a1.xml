@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate United States of America</hi>,
-                            <hi rendition="#italic">Toronto</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-07-19"><hi rendition="#italic">July</hi>
-                        19, 1866<hi rendition="#italic">.</hi></date>
+                    <placeName>Consulate United States of America, Toronto</placeName>
+                    <date calendar="gregorian" when="1866-07-19">July 19, 1866.</date>
                     <date notAfter="1866-07-19T23:59:59-05:00" notBefore="1866-07-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <seg rendition="#float-left">No. 113.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate United States of
-                                America</hi>, <hi rendition="#italic">Toronto</hi>,</placeName>
+                                America</hi>, <hi rendition="#italic">Toronto</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-19"><hi rendition="#italic"
                                 >July</hi> 19, 1866<hi rendition="#italic"
                     >.</hi></date></dateline></opener>

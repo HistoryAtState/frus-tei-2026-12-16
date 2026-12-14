@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">St. Petersburg, Russia,</hi></placeName>
-                    <date calendar="gregorian" when="1865-04-15"><hi rendition="#italic">April</hi>
-                        15-27, 1865.</date>
+                    <placeName>Legation of the United States, St. Petersburg, Russia</placeName>
+                    <date calendar="gregorian" when="1865-04-15">April 15-27, 1865.</date>
                     <date notAfter="1865-04-15T23:59:59-05:00" notBefore="1865-04-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <seg rendition="#float-left">No. 68.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">St. Petersburg, Russia,</hi></placeName>
+                            <hi rendition="#italic">St. Petersburg, Russia</hi></placeName>,
                         <date calendar="gregorian" when="1865-04-15"><hi rendition="#italic"
                                 >April</hi> 15-27, 1865.</date></dateline></opener>
                 <p>The American minister has the melancholy duty to inform Prince Gortchacow,

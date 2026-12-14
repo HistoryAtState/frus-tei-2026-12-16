@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">War Office, Buenos Ayres,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-07-11"><hi rendition="#italic">July</hi>
-                        11, 1867</date>
+                    <placeName>War Office, Buenos Ayres</placeName>
+                    <date calendar="gregorian" when="1867-07-11">July 11, 1867</date>
                     <date notAfter="1867-07-11T23:59:59-05:00" notBefore="1867-07-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +53,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">War Office, Buenos Ayres,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">War Office, Buenos Ayres</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-07-11"><hi rendition="#italic"
                                 >July</hi> 11, 1867</date>.</dateline>
                 </opener>

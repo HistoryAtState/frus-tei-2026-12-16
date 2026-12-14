@@ -29,11 +29,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Athens</hi></placeName>
-                    <date><date calendar="gregorian" when="1951-12-13">December 13</date>
-                        <date calendar="gregorian" when="1951-12-12T12:00:00+02:00">[<hi
-                                rendition="#italic">12?</hi>], 1951—noon.</date></date>
+                    <placeName>Athens</placeName>
+                    <date><date calendar="gregorian" when="1951-12-13">December 13</date> <date
+                        calendar="gregorian" when="1951-12-12T12:00:00+02:00">[12?],
+                        1951—noon.</date></date>
                     <date notAfter="1951-12-13T23:59:59-05:00" notBefore="1951-12-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

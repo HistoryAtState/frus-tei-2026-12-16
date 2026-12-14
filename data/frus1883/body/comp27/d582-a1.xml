@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>10 <hi rendition="#small-caps">Willow Street, Brooklyn, N.
-                        Y.</hi></placeName>
-                    <date calendar="gregorian" when="1883-02-04"><hi rendition="#italic"
-                            >February</hi> 4, 1883</date>
+                    <placeName>10 Willow Street, Brooklyn, N. Y.</placeName>
+                    <date calendar="gregorian" when="1883-02-04">February 4, 1883</date>
                     <date notAfter="1883-02-04T23:59:59-05:00" notBefore="1883-02-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

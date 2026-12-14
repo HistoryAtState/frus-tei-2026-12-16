@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">El Paso, Texas</hi></placeName>
-                    <date calendar="gregorian" when="1916-05-01">
-                        <hi rendition="#italic">May 1, 1916</hi></date>
+                    <placeName>El Paso, Texas</placeName>
+                    <date calendar="gregorian" when="1916-05-01">May 1, 1916</date>
                     <date notAfter="1916-05-01T23:59:59-05:00" notBefore="1916-05-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

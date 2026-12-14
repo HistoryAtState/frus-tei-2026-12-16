@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Sherman House</hi>, <hi
-                            rendition="#italic">Chicago,</hi></placeName>
-                    <date calendar="gregorian" when="1866-12-26"><hi rendition="#italic"
-                            >December</hi> 26, 1866</date>
+                    <placeName>Sherman House, Chicago</placeName>
+                    <date calendar="gregorian" when="1866-12-26">December 26, 1866</date>
                     <date notAfter="1866-12-26T23:59:59-05:00" notBefore="1866-12-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Sherman House</hi>, <hi
-                                rendition="#italic">Chicago,</hi></placeName>
+                                rendition="#italic">Chicago</hi></placeName>,
                         <date calendar="gregorian" when="1866-12-26"><hi rendition="#italic"
                                 >December</hi> 26, 1866</date>.</dateline>
                 </opener>

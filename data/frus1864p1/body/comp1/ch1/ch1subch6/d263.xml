@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Portland,</hi></placeName>
-                    <date calendar="gregorian" when="1863-12-11"><hi rendition="#italic"
-                            >December</hi> 11, 1863.</date>
+                    <placeName>Portland</placeName>
+                    <date calendar="gregorian" when="1863-12-11">December 11, 1863.</date>
                     <date notAfter="1863-12-11T23:59:59-05:00" notBefore="1863-12-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Mr. Washburn to Mr. Jackson.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Portland,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Portland</hi></placeName>,
                         <date calendar="gregorian" when="1863-12-11"><hi rendition="#italic"
                                 >December</hi> 11, 1863.</date></dateline></opener>
                 <p>Cargo of Chesapeake was owned entirely by American and Canadian merchants, and

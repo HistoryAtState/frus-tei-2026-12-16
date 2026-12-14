@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tampico,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1865-02-11"><hi rendition="#italic"
-                            >February</hi> 11, 1865.</date>
+                    <placeName>Tampico</placeName>
+                    <date calendar="gregorian" when="1865-02-11">February 11, 1865.</date>
                     <date notAfter="1865-02-11T23:59:59-05:00" notBefore="1865-02-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,8 +53,8 @@
                 <opener>
                     <seg rendition="#float-left">No. 1.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Tampico,</hi>
-                        </placeName>
+                        <placeName><hi rendition="#small-caps">Tampico</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1865-02-11"><hi rendition="#italic"
                                 >February</hi> 11, 1865.</date></dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Consul:</hi> The political chief of this

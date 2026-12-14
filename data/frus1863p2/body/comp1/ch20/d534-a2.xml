@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamship Kearsarge</hi>,
-                            <hi rendition="#italic">Algeciras Bay</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-10-28"><hi rendition="#italic"
-                            >October</hi> 28, 1862.</date>
+                    <placeName>United States Steamship Kearsarge, Algeciras Bay</placeName>
+                    <date calendar="gregorian" when="1862-10-28">October 28, 1862.</date>
                     <date notAfter="1862-10-28T23:59:59-05:00" notBefore="1862-10-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Steamship
                                 Kearsarge</hi>, <hi rendition="#italic">Algeciras
-                            Bay</hi>,</placeName>
+                            Bay</hi></placeName>,
                         <date calendar="gregorian" when="1862-10-28"><hi rendition="#italic"
                                 >October</hi> 28, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

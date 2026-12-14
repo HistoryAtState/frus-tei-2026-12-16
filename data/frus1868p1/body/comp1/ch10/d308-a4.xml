@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamer Oneida,</hi> (3d
-                        rate,) <hi rendition="#italic">Hiogo, Japan,</hi></placeName>
-                    <date calendar="gregorian" when="1868-02-09"><hi rendition="#italic"
-                            >February</hi> 9, 1868.</date>
+                    <placeName>United States Steamer Oneida, (3d rate,) Hiogo, Japan</placeName>
+                    <date calendar="gregorian" when="1868-02-09">February 9, 1868.</date>
                     <date notAfter="1868-02-09T23:59:59-05:00" notBefore="1868-02-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Steamer Oneida,</hi>
-                            (3d rate,) <hi rendition="#italic">Hiogo, Japan,</hi></placeName>
+                            (3d rate,) <hi rendition="#italic">Hiogo, Japan</hi></placeName>,
                         <date calendar="gregorian" when="1868-02-09"><hi rendition="#italic"
                                 >February</hi> 9, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Your communication of the 8th instant is

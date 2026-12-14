@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headqurters Pacific Squadron, on board
-                            Villa de Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1865-10-20"><hi rendition="#italic"
-                            >October</hi> 20, 1865</date>
+                    <placeName>Headqurters Pacific Squadron, on board Villa de Madrid</placeName>
+                    <date calendar="gregorian" when="1865-10-20">October 20, 1865</date>
                     <date notAfter="1865-10-20T23:59:59-05:00" notBefore="1865-10-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headqurters Pacific Squadron, on
-                                board Villa de Madrid,</hi></placeName>
+                                board Villa de Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-20"><hi rendition="#italic"
                                 >October</hi> 20, 1865</date>.</dateline></opener>
                 <p>The undersigned, commander-in-chief of the Spanish squadron in the Pacific, and

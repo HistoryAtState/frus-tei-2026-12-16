@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1864-05-20"><hi rendition="#italic">May</hi>
-                            20–<hi rendition="#italic">June</hi> 1, 1864.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1864-05-20">May 20–June 1, 1864.</date>
                     <date notAfter="1864-05-20T23:59:59-05:00" notBefore="1864-05-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. Stoeckl to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-05-20"><hi rendition="#italic"
                                 >May</hi> 20–<hi rendition="#italic">June</hi> 1,
                         1864.</date></dateline></opener>

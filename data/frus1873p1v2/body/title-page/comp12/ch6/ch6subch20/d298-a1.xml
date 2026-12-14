@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Stockholm</hi>, <hi rendition="#italic"
-                            >le</hi></placeName>
-                    <date calendar="gregorian" when="1868-07-27">27 <hi rendition="#italic"
-                            >Juillet</hi>, 1868</date>
+                    <placeName>Stockholm, le</placeName>
+                    <date calendar="gregorian" when="1868-07-27">27 Juillet, 1868</date>
                     <date notAfter="1868-07-27T23:59:59-05:00" notBefore="1868-07-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

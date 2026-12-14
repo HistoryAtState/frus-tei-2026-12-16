@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">National Palace,</hi>
-                        <hi rendition="#italic">Managua,</hi></placeName>
-                    <date calendar="gregorian" when="1882-09-12"><hi rendition="#italic"
-                            >September</hi> 12, 1882.</date>
+                    <placeName>National Palace, Managua</placeName>
+                    <date calendar="gregorian" when="1882-09-12">September 12, 1882.</date>
                     <date notAfter="1882-09-12T23:59:59-05:00" notBefore="1882-09-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">National Palace,</hi>
-                            <hi rendition="#italic">Managua,</hi></placeName>
+                            <hi rendition="#italic">Managua</hi></placeName>,
                         <date calendar="gregorian" when="1882-09-12"><hi rendition="#italic"
                                 >September</hi> 12, 1882.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir Minister</hi>: I have had the satisfaction to

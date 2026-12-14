@@ -32,8 +32,7 @@
                     <placeName/>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1915-09-07T23:59:59-05:00"
-                        notBefore="1915-09-06T00:00:00-05:00"><hi rendition="#italic">Not
-                        dated</hi></date>
+                        notBefore="1915-09-06T00:00:00-05:00">Not dated</date>
                     <date notAfter="1915-09-07T23:59:59-05:00" notBefore="1915-09-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Hiogo,</hi></placeName>
-                    <date calendar="gregorian" when="1868-02-05"><hi rendition="#italic"
-                            >February</hi> 5, 1868.</date>
+                    <placeName>Hiogo</placeName>
+                    <date calendar="gregorian" when="1868-02-05">February 5, 1868.</date>
                     <date notAfter="1868-02-05T23:59:59-05:00" notBefore="1868-02-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Hiogo,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Hiogo</hi></placeName>,
                         <date calendar="gregorian" when="1868-02-05"><hi rendition="#italic"
                                 >February</hi> 5, 1868.</date></dateline></opener>
                 <p>Present, the representatives of France, Great Britain, Italy, the Netherlands,

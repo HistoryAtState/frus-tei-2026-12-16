@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Corrientes,</hi></placeName>
-                    <date calendar="gregorian" when="1866-05-04"><hi rendition="#italic">May</hi> 4,
-                        1866</date>
+                    <placeName>Corrientes</placeName>
+                    <date calendar="gregorian" when="1866-05-04">May 4, 1866</date>
                     <date notAfter="1866-05-04T23:59:59-05:00" notBefore="1866-05-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Mr. Washburn to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Corrientes,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Corrientes</hi></placeName>,
                         <date calendar="gregorian" when="1866-05-04"><hi rendition="#italic"
                                 >May</hi> 4, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Since my last despatch, of April 27th, the

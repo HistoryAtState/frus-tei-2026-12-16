@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Lima,</hi></placeName>
-                    <date calendar="gregorian" when="1868-08-27"><hi rendition="#italic">August</hi>
-                        27, 1868,</date>
+                    <placeName>Lima</placeName>
+                    <date calendar="gregorian" when="1868-08-27">August 27, 1868</date>
                     <date notAfter="1868-08-27T23:59:59-05:00" notBefore="1868-08-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +52,9 @@
                 <head>[Translation.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Lima,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Lima</hi></placeName>,
                         <date calendar="gregorian" when="1868-08-27"><hi rendition="#italic"
-                                >August</hi> 27, 1868,</date></dateline></opener>
+                                >August</hi> 27, 1868</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Most Excellent Sir:</hi> The fiscal gives his opinion
                     that “as Bernard Prieur has asked from your excellency the payment of $4,979,
                     the value of goods robbed from his armory, situated in Baquijano street, No.

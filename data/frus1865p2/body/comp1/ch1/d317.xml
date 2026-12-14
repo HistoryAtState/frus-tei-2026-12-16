@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-09-22"><hi rendition="#italic"
-                            >September</hi> 22, 1865.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1865-09-22">September 22, 1865.</date>
                     <date notAfter="1865-09-22T23:59:59-05:00" notBefore="1865-09-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Sir F. Bruce to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-09-22"><hi rendition="#italic"
                                 >September</hi> 22, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I transmitted to her Majesty’s government

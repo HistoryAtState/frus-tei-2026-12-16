@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">Acapulco</hi></placeName>
-                    <date calendar="gregorian" when="1912-03-18T09:00:00-06:36">
-                        <hi rendition="#italic">March 18, 1912—9 a.m.</hi>
-                    </date>
+                    <placeName>American Consulate, Acapulco</placeName>
+                    <date calendar="gregorian" when="1912-03-18T09:00:00-06:36">March 18, 1912—9
+                        a.m.</date>
                     <date notAfter="1912-03-18T10:36:00-05:00" notBefore="1912-03-18T10:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Ship De Soto,</hi>
-                        <hi rendition="#italic">Cape Haytien.</hi></placeName>
-                    <date calendar="gregorian" when="1865-11-07"><hi rendition="#italic"
-                            >November</hi> 7, 1865</date>
+                    <placeName>United States Ship De Soto, Cape Haytien.</placeName>
+                    <date calendar="gregorian" when="1865-11-07">November 7, 1865</date>
                     <date notAfter="1865-11-07T23:59:59-05:00" notBefore="1865-11-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

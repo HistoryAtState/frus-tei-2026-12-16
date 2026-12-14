@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Shanghai, General Chamber of
-                            Commerce</hi></placeName>
-                    <date calendar="gregorian" when="1878-08-03"><hi rendition="#italic">August</hi>
-                        3, 1878</date>
+                    <placeName>Shanghai, General Chamber of Commerce</placeName>
+                    <date calendar="gregorian" when="1878-08-03">August 3, 1878</date>
                     <date notAfter="1878-08-03T23:59:59-05:00" notBefore="1878-08-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,18 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Berlin</hi></placeName>
-                    <date calendar="gregorian" when="1945-08-01">August 1, 1945.<note n="1d"
-                            xml:id="d1383fn1d">So dated, although this “top document” was apparently
-                            not signed until a few minutes after midnight, i.e., until August 2. See
-                                <hi rendition="#italic">ante</hi>, <ref target="#pg_596">p. 596,
-                                footnote 38</ref>. The texts of the Protocol published by the
-                            British and Soviet Governments do not include this “top document”, and
-                            they place the signatures and dateline after annex <hi
-                                rendition="#small-caps">ii</hi> at the end of the Protocol. In the
-                            British text the dateline reads, “Berlin, 2nd August, 1945.” In the
-                            Soviet text it reads, in translation, “Berlin, 1 August
-                        1945.”</note></date>
+                    <placeName>Berlin</placeName>
+                    <date calendar="gregorian" when="1945-08-01">August 1, 1945.</date>
                     <date notAfter="1945-08-01T23:59:59-05:00" notBefore="1945-08-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

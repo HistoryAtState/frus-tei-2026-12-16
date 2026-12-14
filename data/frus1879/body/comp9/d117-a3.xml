@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial Royal Austro-Hungarian
-                            Consulate-General</hi>,<lb/><hi rendition="#italic"
-                        >Shanghai</hi></placeName>
-                    <date calendar="gregorian" when="1878-06-20"><hi rendition="#italic">June</hi>
-                        20, 1878</date>
+                    <placeName>Imperial Royal Austro-Hungarian Consulate-General,
+                        Shanghai</placeName>
+                    <date calendar="gregorian" when="1878-06-20">June 20, 1878</date>
                     <date notAfter="1878-06-20T23:59:59-05:00" notBefore="1878-06-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

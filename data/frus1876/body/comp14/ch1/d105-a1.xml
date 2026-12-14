@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Treasury Department,
-                        Washington</hi>.</placeName>
+                    <placeName>Treasury Department, Washington.</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1875-03-31T23:59:59+00:00"
                         notBefore="1875-02-19T00:00:00-04:56">undated</date>

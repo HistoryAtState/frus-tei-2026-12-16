@@ -33,10 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. Revenue Steamer Rush</hi>,<lb/><hi
-                            rendition="#italic">Behring Sea</hi></placeName>
-                    <date calendar="gregorian" when="1887-08-06"><hi rendition="#italic">August</hi>
-                        6, 1887</date>
+                    <placeName>U. S. Revenue Steamer Rush, Behring Sea</placeName>
+                    <date calendar="gregorian" when="1887-08-06">August 6, 1887</date>
                     <date notAfter="1887-08-06T23:59:59-05:00" notBefore="1887-08-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

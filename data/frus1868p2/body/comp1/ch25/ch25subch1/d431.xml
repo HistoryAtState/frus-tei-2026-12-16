@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of State for Foreign
-                            Affairs,</hi>
-                        <hi rendition="#italic">Luque,</hi></placeName>
-                    <date calendar="gregorian" when="1868-07-23"><hi rendition="#italic">July</hi>
-                        23, 1868.</date>
+                    <placeName>Ministry of State for Foreign Affairs, Luque</placeName>
+                    <date calendar="gregorian" when="1868-07-23">July 23, 1868.</date>
                     <date notAfter="1868-07-23T23:59:59-05:00" notBefore="1868-07-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Ministry of State for Foreign
                                 Affairs,</hi>
-                            <hi rendition="#italic">Luque,</hi></placeName>
+                            <hi rendition="#italic">Luque</hi></placeName>,
                         <date calendar="gregorian" when="1868-07-23"><hi rendition="#italic"
                                 >July</hi> 23, 1868.</date></dateline></opener>
                 <p>I have the honor to request of you the immediate delivery of a sealed package of

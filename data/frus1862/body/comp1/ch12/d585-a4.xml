@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">National Palace,</hi>
-                        <hi rendition="#italic">Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1862-03-12"><hi rendition="#italic">March</hi>
-                        12, 1862.</date>
+                    <placeName>National Palace, Mexico</placeName>
+                    <date calendar="gregorian" when="1862-03-12">March 12, 1862.</date>
                     <date notAfter="1862-03-12T23:59:59-05:00" notBefore="1862-03-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener><seg rendition="#center">C 4—Despatch No. 20.]</seg></opener>
                 <opener><dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">National Palace,</hi>
-                            <hi rendition="#italic">Mexico,</hi></placeName>
+                            <hi rendition="#italic">Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1862-03-12"><hi rendition="#italic"
                                 >March</hi> 12, 1862.</date></dateline></opener>
                 <p>The undersigned, minister of foreign relations, has had the honor to receive the

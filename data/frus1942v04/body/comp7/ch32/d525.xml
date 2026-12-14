@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Monrovia</hi></placeName>
+                    <placeName>Monrovia</placeName>
                     <date calendar="gregorian" when="1942-06-06T15:00:00-00:44">June 6, 1942—3
                         p.m.</date>
                     <date notAfter="1942-06-06T10:44:00-05:00" notBefore="1942-06-06T10:44:00-05:00"

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1864-06-29"><hi rendition="#italic">June</hi>
-                        29, 1864.</date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1864-06-29">June 29, 1864.</date>
                     <date notAfter="1864-06-29T23:59:59-05:00" notBefore="1864-06-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1864-06-29"><hi rendition="#italic"
                                 >June</hi> 29, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Monsieur le Ministre</hi>: After the late combat

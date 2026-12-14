@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Jamestown Harbor</hi>, <hi
-                            rendition="#italic">Ponapo</hi></placeName>
-                    <date calendar="gregorian" when="1890-10-23"><hi rendition="#italic">October,
-                            1890</hi></date>
+                    <placeName>Jamestown Harbor, Ponapo</placeName>
+                    <date calendar="gregorian" when="1890-10-23">October, 1890</date>
                     <date notAfter="1890-10-23T23:59:59-05:00" notBefore="1890-10-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

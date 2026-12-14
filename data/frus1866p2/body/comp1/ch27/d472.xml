@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Buenos Ayres,</hi></placeName>
+                    <placeName>Buenos Ayres</placeName>
                     <date calendar="gregorian" when="1866-08-10">August 10, 1866</date>
                     <date notAfter="1866-08-10T23:59:59-05:00" notBefore="1866-08-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -50,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 65.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Buenos Ayres,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Buenos Ayres</hi></placeName>,
                         <date calendar="gregorian" when="1866-08-10">August 10,
                         1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I left Corrientes on the 3d instant, and

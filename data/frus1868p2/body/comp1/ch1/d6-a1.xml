@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1887-12-02"><hi rendition="#italic"
-                            >December</hi> 2, 1887.</date>
+                    <placeName>Legation of the United States of America, Madrid</placeName>
+                    <date calendar="gregorian" when="1887-12-02">December 2, 1887.</date>
                     <date notAfter="1887-12-02T23:59:59-05:00" notBefore="1887-12-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States of
                                 America,</hi>
-                            <hi rendition="#italic">Madrid,</hi></placeName>
+                            <hi rendition="#italic">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1887-12-02"><hi rendition="#italic"
                                 >December</hi> 2, 1887.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I am instructed by the Secretary of State

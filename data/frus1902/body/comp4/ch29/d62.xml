@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Belgium</hi>,<lb/><hi
-                            rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1901-10-20"><hi rendition="#italic">October 20,
-                            1901</hi></date>
+                    <placeName>Legation of Belgium, New York</placeName>
+                    <date calendar="gregorian" when="1901-10-20">October 20, 1901</date>
                     <date notAfter="1901-10-20T23:59:59-05:00" notBefore="1901-10-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

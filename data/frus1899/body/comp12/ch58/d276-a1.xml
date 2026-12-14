@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Arlington Hotel</hi>,<lb/><hi
-                            rendition="#italic">Washington, D. C.</hi></placeName>
-                    <date calendar="gregorian" when="1899-03-28"><hi rendition="#italic">March 28,
-                            1899</hi></date>
+                    <placeName>Arlington Hotel, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1899-03-28">March 28, 1899</date>
                     <date notAfter="1899-03-28T23:59:59-05:00" notBefore="1899-03-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

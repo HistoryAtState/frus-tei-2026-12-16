@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of America
-                            for the Empire of Morocco,</hi>
-                        <hi rendition="#italic">Tangier,</hi></placeName>
-                    <date calendar="gregorian" when="1865-04-28"><hi rendition="#italic">April</hi>
-                        28, 1865.</date>
+                    <placeName>Consulate of the United States of America for the Empire of Morocco,
+                        Tangier</placeName>
+                    <date calendar="gregorian" when="1865-04-28">April 28, 1865.</date>
                     <date notAfter="1865-04-28T23:59:59-05:00" notBefore="1865-04-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
                                 America for the Empire of Morocco,</hi>
-                            <hi rendition="#italic">Tangier,</hi></placeName>
+                            <hi rendition="#italic">Tangier</hi></placeName>,
                         <date calendar="gregorian" when="1865-04-28"><hi rendition="#italic"
                                 >April</hi> 28, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The undersigned, prompted no less by the

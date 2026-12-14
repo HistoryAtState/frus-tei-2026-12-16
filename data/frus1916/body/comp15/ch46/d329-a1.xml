@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Government House</hi>, <lb/>
-                        <hi rendition="#italic">Toronto</hi></placeName>
-                    <date calendar="gregorian" when="1913-06-09">
-                        <hi rendition="#italic">June 9th, 1913</hi></date>
+                    <placeName>Government House, Toronto</placeName>
+                    <date calendar="gregorian" when="1913-06-09">June 9th, 1913</date>
                     <date notAfter="1913-06-09T23:59:59-05:00" notBefore="1913-06-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

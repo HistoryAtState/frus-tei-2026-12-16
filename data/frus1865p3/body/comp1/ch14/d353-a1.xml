@@ -33,13 +33,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexico,</hi>
-                    </placeName>
+                    <placeName>Mexico</placeName>
                     <date><date calendar="gregorian" when="1865-03-09">March 9, 1865</date>.]
-                                <placeName><hi rendition="#small-caps">Mexico,</hi>
-                        </placeName>
-                        <date calendar="gregorian" when="1865-01-18"><hi rendition="#italic"
-                                >January</hi> 18, 1865.</date></date>
+                        <placeName>Mexico,</placeName> <date calendar="gregorian"
+                        when="1865-01-18">January 18, 1865.</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1865-03-10T23:59:59-05:00" notBefore="1865-03-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -63,8 +60,8 @@
                     Empire.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Mexico,</hi>
-                        </placeName>
+                        <placeName><hi rendition="#small-caps">Mexico</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1865-01-18"><hi rendition="#italic"
                                 >January</hi> 18, 1865.</date></dateline></opener>
                 <p>It has come to the knowledge of this department that there are persons exercising

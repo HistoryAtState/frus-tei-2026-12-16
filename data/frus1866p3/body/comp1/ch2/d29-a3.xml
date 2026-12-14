@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paso del Norte, Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-22"><hi rendition="#italic"
-                            >December</hi> 22, 1865.</date>
+                    <placeName>Paso del Norte, Mexico</placeName>
+                    <date calendar="gregorian" when="1865-12-22">December 22, 1865.</date>
                     <date notAfter="1865-12-22T23:59:59-05:00" notBefore="1865-12-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Paso del Norte,
-                            Mexico,</hi></placeName>
+                            Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-22"><hi rendition="#italic"
                                 >December</hi> 22, 1865.</date></dateline></opener>
                 <p>In my letter of the 15th ultimo I announced the departure of President Juarez,

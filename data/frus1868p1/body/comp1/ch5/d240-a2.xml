@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States, St.
-                            Petersburg,</hi></placeName>
-                    <date calendar="julian gregorian" when="1868-08-14"><hi rendition="#italic"
-                            >August</hi> 2–14, 1868.</date>
+                    <placeName>Legation of the United States, St. Petersburg</placeName>
+                    <date calendar="julian gregorian" when="1868-08-14">August 2–14, 1868.</date>
                     <date notAfter="1868-08-14T23:59:59-05:00" notBefore="1868-08-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States, St.
-                                Petersburg,</hi></placeName>
+                                Petersburg</hi></placeName>,
                         <date calendar="julian gregorian" when="1868-08-14"><hi rendition="#italic"
                                 >August</hi> 2–14, 1868.</date></dateline></opener>
                 <p>The undersigned has the honor to acknowledge the receipt of note No. 2530 of his

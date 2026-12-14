@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tamandaré,</hi> (iron-clad,) <hi
-                            rendition="#italic">Off the Island of Guayacaru,</hi></placeName>
-                    <date calendar="gregorian" when="1868-05-25"><hi rendition="#italic">May</hi>
-                        25, 1868,</date>
+                    <placeName>Tamandaré, (iron-clad,) Off the Island of Guayacaru</placeName>
+                    <date calendar="gregorian" when="1868-05-25">May 25, 1868</date>
                     <date notAfter="1868-05-25T23:59:59-05:00" notBefore="1868-05-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,9 +54,9 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Tamandaré,</hi> (iron-clad,) <hi
-                                rendition="#italic">Off the Island of Guayacaru,</hi></placeName>
+                                rendition="#italic">Off the Island of Guayacaru</hi></placeName>,
                         <date calendar="gregorian" when="1868-05-25"><hi rendition="#italic"
-                                >May</hi> 25, 1868,</date></dateline></opener>
+                                >May</hi> 25, 1868</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Illmo. Exmo. Sr.:</hi> In execution of your
                     excellency’s order of yesterday, inclosing a letter from Commander Kirkland,
                     commanding the North American gunboat Wasp, to the American minister, residing

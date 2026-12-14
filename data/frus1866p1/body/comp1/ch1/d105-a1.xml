@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Dublin</hi>, <hi rendition="#italic"
-                            >Ireland,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1866-05-08"><hi rendition="#italic">May</hi> 8,
-                        1866.</date>
+                    <placeName>Dublin, Ireland</placeName>
+                    <date calendar="gregorian" when="1866-05-08">May 8, 1866.</date>
                     <date notAfter="1866-05-08T23:59:59-05:00" notBefore="1866-05-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,8 +51,8 @@
 
                 <opener><dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Dublin</hi>, <hi rendition="#italic"
-                                >Ireland,</hi>
-                        </placeName>
+                                >Ireland</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1866-05-08"><hi rendition="#italic"
                                 >May</hi> 8, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Kind Sir:</hi> I wish to address you in behalf of my

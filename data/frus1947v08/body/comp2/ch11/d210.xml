@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Buenos Aires</hi></placeName>
+                    <placeName>Buenos Aires</placeName>
                     <date calendar="gregorian" when="1947-07-17T19:00:00-03:00">July 17, 1947—7
                         p.m.</date>
                     <date notAfter="1947-07-17T17:00:00-05:00" notBefore="1947-07-17T17:00:00-05:00"

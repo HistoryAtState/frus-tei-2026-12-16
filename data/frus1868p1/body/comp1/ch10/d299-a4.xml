@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan,</hi> (<placeName><hi rendition="#italic"
-                            >Kanagawa,</hi></placeName>) <hi rendition="#italic"
-                        >Yokohama,</hi></placeName>
-                    <date calendar="gregorian" when="1868-01-20"><hi rendition="#italic"
-                            >January</hi> 20, 1868.</date>
+                    <placeName>Legation of the United States in Japan,
+                        (<placeName>Kanagawa,</placeName>) Yokohama</placeName>
+                    <date calendar="gregorian" when="1868-01-20">January 20, 1868.</date>
                     <date notAfter="1868-01-20T23:59:59-05:00" notBefore="1868-01-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -60,8 +57,8 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
                                 Japan,</hi> (<placeName><hi rendition="#italic"
-                                >Kanagawa,</hi></placeName>) <hi rendition="#italic"
-                            >Yokohama,</hi></placeName>
+                                >Kanagawa</hi></placeName>,) <hi rendition="#italic"
+                            >Yokohama</hi></placeName>,
                         <date calendar="gregorian" when="1868-01-20"><hi rendition="#italic"
                                 >January</hi> 20, 1868.</date></dateline></opener>
                 <p>The events in Yedo on yesterday, of which I have this day been officially

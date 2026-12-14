@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United
-                            States</hi>,<lb/><hi rendition="#italic">Port Louis,
-                        Mauritius</hi></placeName>
-                    <date calendar="gregorian" when="1895-08-21"><hi rendition="#italic">August 21,
-                            1895</hi></date>
+                    <placeName>Consulate of the United States, Port Louis, Mauritius</placeName>
+                    <date calendar="gregorian" when="1895-08-21">August 21, 1895</date>
                     <date notAfter="1895-08-21T23:59:59-05:00" notBefore="1895-08-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

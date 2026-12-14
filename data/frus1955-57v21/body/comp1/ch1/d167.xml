@@ -30,9 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Canberra</hi></placeName>
-                    <date calendar="gregorian" when="1957-08-30T10:00:00+10:00"><hi
-                            rendition="#italic">August 30, 1957—10 a.m.</hi></date>
+                    <placeName>Canberra</placeName>
+                    <date calendar="gregorian" when="1957-08-30T10:00:00+10:00">August 30, 1957—10
+                        a.m.</date>
                     <date notAfter="1957-08-29T19:00:00-05:00" notBefore="1957-08-29T19:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Maison Centrale de Nimes,
-                        France</hi></placeName>
-                    <date calendar="gregorian" when="1895-11-22"><hi rendition="#italic">November
-                            22, 1895</hi></date>
+                    <placeName>Maison Centrale de Nimes, France</placeName>
+                    <date calendar="gregorian" when="1895-11-22">November 22, 1895</date>
                     <date notAfter="1895-11-22T23:59:59-05:00" notBefore="1895-11-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate General,</hi>
-                        <hi rendition="#italic">Tampico,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-16"><hi rendition="#italic"
-                            >February</hi> 16, 1865.</date>
+                    <placeName>United States Consulate General, Tampico</placeName>
+                    <date calendar="gregorian" when="1865-02-16">February 16, 1865.</date>
                     <date notAfter="1865-02-16T23:59:59-05:00" notBefore="1865-02-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 9.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate General,</hi>
-                            <hi rendition="#italic">Tampico,</hi></placeName>
+                            <hi rendition="#italic">Tampico</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-16"><hi rendition="#italic"
                                 >February</hi> 16, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to enclose herewith a copy

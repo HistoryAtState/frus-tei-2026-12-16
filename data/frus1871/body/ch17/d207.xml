@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the North German Union,</hi>
-                        <hi rendition="#italic">Washington</hi>, </placeName>
-                    <date calendar="gregorian" when="1871-03-01"><hi rendition="#italic">March</hi>
-                        1, 1871</date>
+                    <placeName>Legation of the North German Union, Washington</placeName>
+                    <date calendar="gregorian" when="1871-03-01">March 1, 1871</date>
                     <date notAfter="1871-03-01T23:59:59-05:00" notBefore="1871-03-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the North German
                                 Union,</hi>
-                            <hi rendition="#italic">Washington</hi>, </placeName>
+                            <hi rendition="#italic">Washington</hi> </placeName>,
                         <date calendar="gregorian" when="1871-03-01"><hi rendition="#italic"
                                 >March</hi> 1, 1871</date>. (Received March 2.)</dateline></opener>
                 <p>With reference to his note of the 9th of February last in regard to the treatment

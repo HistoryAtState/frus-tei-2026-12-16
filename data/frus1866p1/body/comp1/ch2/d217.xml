@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-13"><hi rendition="#italic">July</hi>
-                        13, 1866.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1866-07-13">July 13, 1866.</date>
                     <date notAfter="1866-07-13T23:59:59-05:00" notBefore="1866-07-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Sir F. Bruce to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-13"><hi rendition="#italic"
                                 >July</hi> 13, 1866.</date></dateline></opener>
                 <p>The undersigned has been instructed by her Majesty’s government to state that the

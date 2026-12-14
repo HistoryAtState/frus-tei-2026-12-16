@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tungchow,</hi></placeName>
-                    <date calendar="gregorian" when="1870-08-30"><hi rendition="#italic">August</hi>
-                        30, 1870.</date>
+                    <placeName>Tungchow</placeName>
+                    <date calendar="gregorian" when="1870-08-30">August 30, 1870.</date>
                     <date notAfter="1870-08-30T23:59:59-05:00" notBefore="1870-08-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                     Che Foo.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Tungchow,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Tungchow</hi></placeName>,
                         <date calendar="gregorian" when="1870-08-30"><hi rendition="#italic"
                                 >August</hi> 30, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear, Holwill:</hi> You will, no doubt, have learned

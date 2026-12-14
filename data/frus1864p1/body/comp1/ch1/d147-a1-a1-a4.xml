@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">“Narcissus,’, Simon’s
-                        Bay,</hi></placeName>
-                    <date calendar="gregorian" when="1863-08-07"><hi rendition="#italic">August</hi>
-                        7, 1863.</date>
+                    <placeName>“Narcissus,’, Simon’s Bay</placeName>
+                    <date calendar="gregorian" when="1863-08-07">August 7, 1863.</date>
                     <date notAfter="1863-08-07T23:59:59-05:00" notBefore="1863-08-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">“Narcissus,’, Simon’s
-                            Bay,</hi></placeName>
+                            Bay</hi></placeName>,
                         <date calendar="gregorian" when="1863-08-07"><hi rendition="#italic"
                                 >August</hi> 7, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Captain Forsyth having informed me that the

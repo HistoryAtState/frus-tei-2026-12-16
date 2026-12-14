@@ -32,13 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <placeName type="venue"><hi rendition="#small-caps">Federal Palace of the
-                                Capitol</hi></placeName>, <lb/>
-                        <placeName type="city"><hi rendition="#italic"
-                        >Caracas</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1886-05-07"><hi rendition="#italic">May</hi> 7,
-                        1886</date>
+                    <placeName><placeName type="venue">Federal Palace of the Capitol</placeName>,
+                        <placeName type="city">Caracas</placeName></placeName>
+                    <date calendar="gregorian" when="1886-05-07">May 7, 1886</date>
                     <date notAfter="1886-05-07T23:59:59-05:00" notBefore="1886-05-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

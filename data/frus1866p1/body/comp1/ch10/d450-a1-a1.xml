@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Confidential Agency of Chili in the
-                            United States</hi>, <hi rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1866-02-21"><hi rendition="#italic"
-                            >February</hi> 21, 1866.</date>
+                    <placeName>Confidential Agency of Chili in the United States, New
+                        York</placeName>
+                    <date calendar="gregorian" when="1866-02-21">February 21, 1866.</date>
                     <date notAfter="1866-02-21T23:59:59-05:00" notBefore="1866-02-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

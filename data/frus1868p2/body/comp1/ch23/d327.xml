@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">City of Mexico</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-09-12"><hi rendition="#italic"
-                            >September</hi> 12, 1868.</date>
+                    <placeName>Legation of the United States, City of Mexico</placeName>
+                    <date calendar="gregorian" when="1868-09-12">September 12, 1868.</date>
                     <date notAfter="1868-09-12T23:59:59-05:00" notBefore="1868-09-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 186]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">City of Mexico</hi>,</placeName>
+                                <hi rendition="#italic">City of Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1868-09-12"><hi rendition="#italic"
                                 >September</hi> 12, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: A renewed application having been made by

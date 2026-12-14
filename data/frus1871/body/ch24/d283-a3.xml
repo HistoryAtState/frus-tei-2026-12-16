@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Her Britannic Majesty’s Legation</hi>,
-                            <hi rendition="#italic">Yokohama,</hi></placeName>
-                    <date calendar="gregorian" when="1871-03-06"><hi rendition="#italic">March</hi>
-                        6, 1871.</date>
+                    <placeName>Her Britannic Majesty’s Legation, Yokohama</placeName>
+                    <date calendar="gregorian" when="1871-03-06">March 6, 1871.</date>
                     <date notAfter="1871-03-06T23:59:59-05:00" notBefore="1871-03-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Her Britannic Majesty’s
-                            Legation</hi>, <hi rendition="#italic">Yokohama,</hi></placeName>
+                            Legation</hi>, <hi rendition="#italic">Yokohama</hi></placeName>,
                         <date calendar="gregorian" when="1871-03-06"><hi rendition="#italic"
                                 >March</hi> 6, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir and Dear Colleague:</hi> With reference to the

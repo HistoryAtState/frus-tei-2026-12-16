@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">House of Lords</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-04-05"><hi rendition="#italic">Tuesday,
-                            April</hi> 5, 1864.</date>
+                    <placeName>House of Lords</placeName>
+                    <date calendar="gregorian" when="1864-04-05">Tuesday, April 5, 1864.</date>
                     <date notAfter="1864-04-05T23:59:59-05:00" notBefore="1864-04-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[London Times, April 6, 1864.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">House of Lords</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">House of Lords</hi></placeName>,
                         <date calendar="gregorian" when="1864-04-05"><hi rendition="#italic"
                                 >Tuesday, April</hi> 5, 1864.</date></dateline></opener>
                 <p rendition="#center">THE KEARSARGE—BREACH OF THE ENLISTMENT ACT.</p>

@@ -31,10 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mansion of the Governor-General of the
-                            Island of Cuba</hi>,<lb/><hi rendition="#italic">Habana</hi></placeName>
-                    <date calendar="gregorian" when="1895-09-06"><hi rendition="#italic">September
-                            6, 1895.</hi></date>
+                    <placeName>Mansion of the Governor-General of the Island of Cuba,
+                        Habana</placeName>
+                    <date calendar="gregorian" when="1895-09-06">September 6, 1895.</date>
                     <date notAfter="1895-09-06T23:59:59-05:00" notBefore="1895-09-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

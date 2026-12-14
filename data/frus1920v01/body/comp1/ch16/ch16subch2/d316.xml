@@ -30,9 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tegucigalpa</hi></placeName>
-                    <date calendar="gregorian" when="1920-04-01T10:00:00-05:48"><hi
-                            rendition="#italic">April 1, 1920—10 a.m.</hi></date>
+                    <placeName>Tegucigalpa</placeName>
+                    <date calendar="gregorian" when="1920-04-01T10:00:00-05:48">April 1, 1920—10
+                        a.m.</date>
                     <date notAfter="1920-04-01T10:48:00-05:00" notBefore="1920-04-01T10:48:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

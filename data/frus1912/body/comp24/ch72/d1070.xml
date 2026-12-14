@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">El Paso, Texas</hi></placeName>
+                    <placeName>El Paso, Texas</placeName>
                     <date/>
                     <date notAfter="1912-04-18T23:59:59-05:00" notBefore="1912-04-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-05"><hi rendition="#italic"
-                            >February</hi> 5, 1865.</date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1865-02-05">February 5, 1865.</date>
                     <date notAfter="1865-02-05T23:59:59-05:00" notBefore="1865-02-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>The Minister of Marine to the Minister of Forign Affairs</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-05"><hi rendition="#italic"
                                 >February</hi> 5, 1865.</date></dateline></opener>
                 <p>M. <hi rendition="#small-caps">the Minister and Dear Colleague:</hi> You did me

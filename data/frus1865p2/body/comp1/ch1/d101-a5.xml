@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Custom House</hi>, <hi
-                            rendition="#italic">Quebec</hi>,</placeName>
-                    <date calendar="gregorian" when="1885-01-18"><hi rendition="#italic"
-                            >January</hi> 18, 1885.</date>
+                    <placeName>Custom House, Quebec</placeName>
+                    <date calendar="gregorian" when="1885-01-18">January 18, 1885.</date>
                     <date notAfter="1885-01-18T23:59:59-05:00" notBefore="1885-01-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Custom House</hi>, <hi
-                                rendition="#italic">Quebec</hi>,</placeName>
+                                rendition="#italic">Quebec</hi></placeName>,
                         <date calendar="gregorian" when="1885-01-18"><hi rendition="#italic"
                                 >January</hi> 18, 1885.</date></dateline></opener>
                 <p>S<hi rendition="#small-caps">ir</hi>: I have the honor to acknowledge the receipt

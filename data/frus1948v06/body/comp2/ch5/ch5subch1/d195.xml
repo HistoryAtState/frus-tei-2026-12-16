@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Batavia</hi></placeName>
+                    <placeName>Batavia</placeName>
                     <date calendar="gregorian" when="1948-06-25T11:00:00+08:00">June 25, 1948—11 a.
                         m.</date>
                     <date notAfter="1948-06-24T22:00:00-05:00" notBefore="1948-06-24T22:00:00-05:00"

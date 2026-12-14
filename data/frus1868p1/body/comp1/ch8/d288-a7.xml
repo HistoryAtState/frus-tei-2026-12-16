@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Peking,</hi></placeName>
-                    <date calendar="gregorian" when="1868-08-09"><hi rendition="#italic">August</hi>
-                        9, 1868.</date>
+                    <placeName>Peking</placeName>
+                    <date calendar="gregorian" when="1868-08-09">August 9, 1868.</date>
                     <date notAfter="1868-08-09T23:59:59-05:00" notBefore="1868-08-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener><seg rendition="#center">[Translation.]</seg></opener>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Peking,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Peking</hi></placeName>,
                         <date calendar="gregorian" when="1868-08-09"><hi rendition="#italic"
                                 >August</hi> 9, 1868.</date></dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Minister and Dear Colleague:</hi> Your letter of

@@ -33,8 +33,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Belgrade</hi></placeName>
+                    <placeName>Belgrade</placeName>
                     <date calendar="gregorian" when="1945-06-21T16:00:00+02:00">June 21, 1945—4
                         p.m.</date>
                     <date notAfter="1945-06-21T09:00:00-05:00" notBefore="1945-06-21T09:00:00-05:00"

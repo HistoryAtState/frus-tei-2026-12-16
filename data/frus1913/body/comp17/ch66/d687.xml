@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>U. S. S. <hi rendition="#italic">Petrel</hi>, <lb/>
-                        <hi rendition="#small-caps">Puerto Cortés</hi></placeName>
-                    <date calendar="gregorian" when="1912-02-06">
-                        <hi rendition="#italic">February 6, 1912</hi></date>
+                    <placeName>U. S. S. Petrel, Puerto Cortés</placeName>
+                    <date calendar="gregorian" when="1912-02-06">February 6, 1912</date>
                     <date notAfter="1912-02-06T23:59:59-05:00" notBefore="1912-02-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

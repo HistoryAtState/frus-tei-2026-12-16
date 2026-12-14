@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>U.S.S. “<hi rendition="#small-caps">Martha
-                        Washington</hi>”</placeName>
-                    <date calendar="gregorian" when="1919-10-16"><hi rendition="#italic">October 16,
-                            1919</hi></date>
+                    <placeName>U.S.S. “Martha Washington”</placeName>
+                    <date calendar="gregorian" when="1919-10-16">October 16, 1919</date>
                     <date notAfter="1919-10-16T23:59:59-05:00" notBefore="1919-10-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

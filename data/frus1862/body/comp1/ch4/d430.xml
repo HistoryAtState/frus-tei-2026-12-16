@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Spanish Legation</hi>, <hi
-                            rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-06-28"><hi rendition="#italic">June</hi>
-                        28, 1862.</date>
+                    <placeName>Spanish Legation, Washington</placeName>
+                    <date calendar="gregorian" when="1862-06-28">June 28, 1862.</date>
                     <date notAfter="1862-06-28T23:59:59-05:00" notBefore="1862-06-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Spanish Legation</hi>, <hi
-                                rendition="#italic">Washington</hi>,</placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1862-06-28"><hi rendition="#italic"
                                 >June</hi> 28, 1862.</date></dateline></opener>
                 <p>The undersigned, envoy extraordinary and minister plenipotentiary of her Catholic

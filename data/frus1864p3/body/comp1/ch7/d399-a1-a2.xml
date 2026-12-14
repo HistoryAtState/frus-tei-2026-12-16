@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Canton,</hi></placeName>
-                    <date calendar="gregorian" when="1863-11-15"><hi rendition="#italic"
-                            >November</hi> 15, 1863.</date>
+                    <placeName>Canton</placeName>
+                    <date calendar="gregorian" when="1863-11-15">November 15, 1863.</date>
                     <date notAfter="1863-11-15T23:59:59-05:00" notBefore="1863-11-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Perry to Mr. Walsh</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Canton,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Canton</hi></placeName>,
                         <date calendar="gregorian" when="1863-11-15"><hi rendition="#italic"
                                 >November</hi> 15, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Dear Mr. Walsh</hi>: The documents which you have

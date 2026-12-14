@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ankara</hi>
-                    </placeName>
+                    <placeName>Ankara</placeName>
                     <date ana="#date_undated-inferred-from-document-head" calendar="gregorian"
                         from="1951-10-13" to="1951-10-14">undated</date>
                     <date notAfter="1951-10-14T23:59:59-05:00" notBefore="1951-10-13T00:00:00-05:00"

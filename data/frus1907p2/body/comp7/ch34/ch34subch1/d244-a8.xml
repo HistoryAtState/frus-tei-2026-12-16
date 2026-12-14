@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Sheriff of Yuma County,
-                            Ariz.</hi>,<lb/><hi rendition="#italic">Yuma, Ariz</hi></placeName>
-                    <date calendar="gregorian" when="1907-04-09"><hi rendition="#italic">April 9,
-                            1907</hi></date>
+                    <placeName>Office of the Sheriff of Yuma County, Ariz., Yuma, Ariz</placeName>
+                    <date calendar="gregorian" when="1907-04-09">April 9, 1907</date>
                     <date notAfter="1907-04-09T23:59:59-05:00" notBefore="1907-04-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

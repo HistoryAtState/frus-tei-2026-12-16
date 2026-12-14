@@ -31,13 +31,12 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Joh Teh Hu Ling,
-                        Magistrate</hi></placeName>
+                    <placeName>Joh Teh Hu Ling, Magistrate</placeName>
                     <date
                         ana="#date_conversion-issue-inferred-from-document-content-and-sibling-dates"
                         calendar="chinese-era chinese-lunisolar"
-                        notAfter="1897-12-15T23:59:59+08:05" notBefore="1897-11-01T00:00:00+08:05"
-                            ><hi rendition="#italic">15th 10 Moon Kwansu, 23d Year</hi></date>
+                        notAfter="1897-12-15T23:59:59+08:05"
+                        notBefore="1897-11-01T00:00:00+08:05">15th 10 Moon Kwansu, 23d Year</date>
                     <date notAfter="1897-12-15T10:54:59-05:00" notBefore="1897-10-31T10:55:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

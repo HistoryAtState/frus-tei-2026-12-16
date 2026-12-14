@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British Legation,</hi></placeName>
-                    <date calendar="gregorian" when="1868-01-27"><hi rendition="#italic">Lima,
-                            January</hi> 27, 1868.</date>
+                    <placeName>British Legation</placeName>
+                    <date calendar="gregorian" when="1868-01-27">Lima, January 27, 1868.</date>
                     <date notAfter="1868-01-27T23:59:59-05:00" notBefore="1868-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Mr. Jorningham to Lord Stanley</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">British Legation,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">British Legation</hi></placeName>,
                         <date calendar="gregorian" when="1868-01-27"><hi rendition="#italic">Lima,
                                 January</hi> 27, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord:</hi> I beg to forward to your lordship copy

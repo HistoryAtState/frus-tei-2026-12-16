@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">On Board the United States Cruiser
-                            Charleston</hi>,<lb/><hi rendition="#italic">Rio de
-                        Janeiro</hi></placeName>
-                    <date calendar="gregorian" when="1894-01-01"><hi rendition="#italic">January 1,
-                            1894</hi></date>
+                    <placeName>On Board the United States Cruiser Charleston, Rio de
+                        Janeiro</placeName>
+                    <date calendar="gregorian" when="1894-01-01">January 1, 1894</date>
                     <date notAfter="1894-01-01T23:59:59-05:00" notBefore="1894-01-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi></placeName>
-                    <date calendar="gregorian" when="1871-07-14"><hi rendition="#italic">Washington,
-                            July</hi> 14, 1871.</date>
+                    <placeName>Department of State</placeName>
+                    <date calendar="gregorian" when="1871-07-14">Washington, July 14, 1871.</date>
                     <date notAfter="1871-07-14T23:59:59-05:00" notBefore="1871-07-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. Davis to Sir Edward Thornton</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Department of State,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Department of State</hi></placeName>,
                         <date calendar="gregorian" when="1871-07-14"><hi rendition="#italic"
                                 >Washington, July</hi> 14, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

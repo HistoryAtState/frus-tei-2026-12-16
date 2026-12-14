@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Armies of the United States,
-                            Washington, D. C.,</hi></placeName>
-                    <date calendar="gregorian" when="1865-11-01"><hi rendition="#italic"
-                            >November</hi> 1, 1865.</date>
+                    <placeName>Headquarters Armies of the United States, Washington, D.
+                        C.</placeName>
+                    <date calendar="gregorian" when="1865-11-01">November 1, 1865.</date>
                     <date notAfter="1865-11-01T23:59:59-05:00" notBefore="1865-11-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Armies of the United
-                                States, Washington, D. C.,</hi></placeName>
+                                States, Washington, D. C.</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-01"><hi rendition="#italic"
                                 >November</hi> 1, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to forward for your

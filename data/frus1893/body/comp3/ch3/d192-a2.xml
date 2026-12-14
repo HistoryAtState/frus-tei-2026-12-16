@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Nicaragua,<lb/>Ministry for
-                            Foreign Affairs</hi>,<lb/><hi rendition="#italic">Leon</hi></placeName>
-                    <date calendar="gregorian" when="1892-07-19"><hi rendition="#italic">July 19,
-                            1892</hi>.</date>
+                    <placeName>Republic of Nicaragua, Ministry for Foreign Affairs, Leon</placeName>
+                    <date calendar="gregorian" when="1892-07-19">July 19, 1892.</date>
                     <date notAfter="1892-07-19T23:59:59-05:00" notBefore="1892-07-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

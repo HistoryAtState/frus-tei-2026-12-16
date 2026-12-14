@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Simon’s Town,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-13"><hi rendition="#italic"
-                            >January</hi> 13, 1864.</date>
+                    <placeName>Simon’s Town</placeName>
+                    <date calendar="gregorian" when="1864-01-13">January 13, 1864.</date>
                     <date notAfter="1864-01-13T23:59:59-05:00" notBefore="1864-01-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Hoets to Mr. Graham.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Simon’s Town,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Simon’s Town</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-13"><hi rendition="#italic"
                                 >January</hi> 13, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Pursuant to your letter of the 8th instant,

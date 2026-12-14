@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Treasury Department</hi>, C. S. A., <hi
-                            rendition="#italic">Richmond,</hi></placeName>
-                    <date calendar="gregorian" when="1862-10-21"><hi rendition="#italic"
-                            >October</hi> 21, 1862,</date>
+                    <placeName>Treasury Department, C. S. A., Richmond</placeName>
+                    <date calendar="gregorian" when="1862-10-21">October 21, 1862</date>
                     <date notAfter="1862-10-21T23:59:59-05:00" notBefore="1862-10-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,9 +53,9 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Treasury Department</hi>, C. S. A.,
-                                <hi rendition="#italic">Richmond,</hi></placeName>
+                                <hi rendition="#italic">Richmond</hi></placeName>,
                         <date calendar="gregorian" when="1862-10-21"><hi rendition="#italic"
-                                >October</hi> 21, 1862,</date></dateline></opener>
+                                >October</hi> 21, 1862</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Gentlemen</hi>: The enclosed letter to Mr. James
                     Spence is sent to you for your guidance and consideration.</p>
                 <p>Respectfully, your obedient servant,</p>

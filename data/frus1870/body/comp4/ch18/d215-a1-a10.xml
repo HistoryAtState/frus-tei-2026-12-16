@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of Committee of Privy Council for
-                            Trade,</hi></placeName>
-                    <date calendar="gregorian" when="1869-05-19"><hi rendition="#italic">May</hi>
-                        19, 1869</date>
+                    <placeName>Office of Committee of Privy Council for Trade</placeName>
+                    <date calendar="gregorian" when="1869-05-19">May 19, 1869</date>
                     <date notAfter="1869-05-19T23:59:59-05:00" notBefore="1869-05-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Office of Committee of Privy Council
-                                for Trade,</hi></placeName>
+                                for Trade</hi></placeName>,
                         <date calendar="gregorian" when="1869-05-19"><hi rendition="#italic"
                                 >May</hi> 19, 1869</date>. (Received May 20.)</dateline></opener>
                 <p>In reply to your letter of the 4th March, I am directed by the Lords of the

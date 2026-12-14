@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters of the Paraguay Army</hi>,
-                            <hi rendition="#italic">Paso Pucu</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-12-25"><hi rendition="#italic">December
-                            25,</hi> 1866</date>
+                    <placeName>Headquarters of the Paraguay Army, Paso Pucu</placeName>
+                    <date calendar="gregorian" when="1866-12-25">December 25, 1866</date>
                     <date notAfter="1866-12-25T23:59:59-05:00" notBefore="1866-12-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <seg rendition="#float-left">No. 76.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters of the Paraguay
-                                Army</hi>, <hi rendition="#italic">Paso Pucu</hi>,</placeName>
+                                Army</hi>, <hi rendition="#italic">Paso Pucu</hi></placeName>,
                         <date calendar="gregorian" when="1866-12-25"><hi rendition="#italic"
                                 >December 25,</hi> 1866</date>.</dateline>
                 </opener>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Brussels,</hi></placeName>
-                    <date calendar="gregorian" when="1862-01-14"><hi rendition="#italic"
-                            >January</hi> 14, 1862.</date>
+                    <placeName>Legation of the United States, Brussels</placeName>
+                    <date calendar="gregorian" when="1862-01-14">January 14, 1862.</date>
                     <date notAfter="1862-01-14T23:59:59-05:00" notBefore="1862-01-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 46.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Brussels,</hi></placeName>
+                            <hi rendition="#italic">Brussels</hi></placeName>,
                         <date calendar="gregorian" when="1862-01-14"><hi rendition="#italic"
                                 >January</hi> 14, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The news of the settlement of the “Trent”

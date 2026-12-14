@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1865-03-09"><hi rendition="#italic">March</hi>
-                        9, 1865.</date>
+                    <placeName>Legation of the United States, Paris</placeName>
+                    <date calendar="gregorian" when="1865-03-09">March 9, 1865.</date>
                     <date notAfter="1865-03-09T23:59:59-05:00" notBefore="1865-03-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Paris,</hi></placeName>
+                            <hi rendition="#italic">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1865-03-09"><hi rendition="#italic"
                                 >March</hi> 9, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> On the 16th day of July last the United

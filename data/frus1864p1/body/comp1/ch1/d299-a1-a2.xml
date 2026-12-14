@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Colonial Secretary’s Office</hi>, <hi
-                            rendition="#italic">Mauritius</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-02-03"><hi rendition="#italic"
-                            >February</hi> 3, 1864.</date>
+                    <placeName>Colonial Secretary’s Office, Mauritius</placeName>
+                    <date calendar="gregorian" when="1864-02-03">February 3, 1864.</date>
                     <date notAfter="1864-02-03T23:59:59-05:00" notBefore="1864-02-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Colonial Secretary’s Office</hi>, <hi
-                                rendition="#italic">Mauritius</hi>,</placeName>
+                                rendition="#italic">Mauritius</hi></placeName>,
                         <date calendar="gregorian" when="1864-02-03"><hi rendition="#italic"
                                 >February</hi> 3, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: In reply to your further demand for

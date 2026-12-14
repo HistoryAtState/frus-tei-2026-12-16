@@ -61,7 +61,7 @@
                         Montreal<anchor n="1" xml:id="d108-f1"/>
                     <anchor n="2" xml:id="d108-f2"/>
                 </head>
-                <dateline><placeName>Washington, </placeName>
+                <dateline><placeName>Washington </placeName>,
                     <date calendar="gregorian" when="1972-09-25T17:36:00+00:00">September 25, 1972,
                         17:36Z</date>.</dateline>
                 <p>For USRep ICAO </p>

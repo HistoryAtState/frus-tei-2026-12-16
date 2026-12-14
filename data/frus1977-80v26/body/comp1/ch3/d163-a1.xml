@@ -33,7 +33,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Washington,</placeName>
+                    <placeName>Washington</placeName>
                     <date calendar="gregorian" when="1977-07-11">July 11, 1977</date>
                     <date notAfter="1977-07-11T23:59:59-05:00" notBefore="1977-07-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -72,7 +72,7 @@
                     />
                 </head>
                 <opener><dateline rendition="#float-right">
-                        <placeName>Washington,</placeName>
+                        <placeName>Washington</placeName>,
                         <date calendar="gregorian" when="1977-07-11">July 11, 1977</date>
                     </dateline></opener>
                 <p>To Paul Warnke </p>

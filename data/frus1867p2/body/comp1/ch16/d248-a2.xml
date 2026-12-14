@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">San Antonio, Texas,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-02-12"><hi rendition="#italic"
-                            >February</hi> 12, 1867</date>
+                    <placeName>San Antonio, Texas</placeName>
+                    <date calendar="gregorian" when="1867-02-12">February 12, 1867</date>
                     <date notAfter="1867-02-12T23:59:59-05:00" notBefore="1867-02-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +53,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">San Antonio, Texas,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">San Antonio, Texas</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-02-12"><hi rendition="#italic"
                                 >February</hi> 12, 1867</date>.</dateline>
                 </opener>

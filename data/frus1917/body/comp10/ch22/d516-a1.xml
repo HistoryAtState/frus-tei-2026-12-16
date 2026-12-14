@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>U. S. S. “<hi rendition="#small-caps">Eagle</hi>,” <lb/>
-                        <hi rendition="#italic">Manati, Cuba</hi></placeName>
-                    <date calendar="gregorian" when="1917-03-20">
-                        <hi rendition="#italic">March 20, 1917</hi></date>
+                    <placeName>U. S. S. “Eagle,” Manati, Cuba</placeName>
+                    <date calendar="gregorian" when="1917-03-20">March 20, 1917</date>
                     <date notAfter="1917-03-20T23:59:59-05:00" notBefore="1917-03-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New York, No.</hi> 132 <hi
-                            rendition="#small-caps">Front Street,</hi></placeName>
-                    <date calendar="gregorian" when="1868-08-24"><hi rendition="#italic">August</hi>
-                        24, 1868.</date>
+                    <placeName>New York, No. 132 Front Street</placeName>
+                    <date calendar="gregorian" when="1868-08-24">August 24, 1868.</date>
                     <date notAfter="1868-08-24T23:59:59-05:00" notBefore="1868-08-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">New York, No.</hi> 132 <hi
-                                rendition="#small-caps">Front Street,</hi></placeName>
+                                rendition="#small-caps">Front Street</hi></placeName>,
                         <date calendar="gregorian" when="1868-08-24"><hi rendition="#italic"
                                 >August</hi> 24, 1868.</date></dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Secretary:</hi> I have the honor to inform you

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-01-26"><hi rendition="#italic"
-                            >January</hi> 26, 1863.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1863-01-26">January 26, 1863.</date>
                     <date notAfter="1863-01-26T23:59:59-05:00" notBefore="1863-01-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Lord Lyons to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1863-01-26"><hi rendition="#italic"
                                 >January</hi> 26, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> On receiving from me a copy of the note

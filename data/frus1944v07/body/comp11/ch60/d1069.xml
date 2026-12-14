@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">San Salvador</hi></placeName>
+                    <placeName>San Salvador</placeName>
                     <date calendar="gregorian" when="1944-04-03T22:00:00-06:00">April 3, 1944—10
                         p.m.</date>
                     <date notAfter="1944-04-03T23:00:00-05:00" notBefore="1944-04-03T23:00:00-05:00"

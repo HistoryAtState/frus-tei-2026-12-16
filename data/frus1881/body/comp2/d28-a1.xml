@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><placeName type="city"><hi rendition="#small-caps"
-                            >Vienna</hi></placeName>, <hi rendition="#italic">Dorothee-gasse</hi>
+                    <placeName><placeName type="city">Vienna</placeName>, Dorothee-gasse
                         11</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1881-02-17T23:59:59+01:24"

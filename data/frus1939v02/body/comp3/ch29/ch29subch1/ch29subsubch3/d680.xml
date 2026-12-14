@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Barcelona</hi></placeName>
+                    <placeName>Barcelona</placeName>
                     <date calendar="gregorian" when="1939-01-15T23:00:00+01:00">January 15, 1939—11
                         p.m.</date>
                     <date notAfter="1939-01-15T17:00:00-05:00" notBefore="1939-01-15T17:00:00-05:00"

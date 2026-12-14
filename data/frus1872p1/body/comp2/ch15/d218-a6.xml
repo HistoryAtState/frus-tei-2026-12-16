@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Saint Marc</hi></placeName>
-                    <date calendar="gregorian haitian-republic" when="1872-03-20"><hi
-                            rendition="#italic">March</hi> 20, 1872, <hi rendition="#italic">69th
-                            year of Independence.</hi></date>
+                    <placeName>Saint Marc</placeName>
+                    <date calendar="gregorian haitian-republic" when="1872-03-20">March 20, 1872,
+                        69th year of Independence.</date>
                     <date notAfter="1872-03-20T23:59:59-05:00" notBefore="1872-03-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

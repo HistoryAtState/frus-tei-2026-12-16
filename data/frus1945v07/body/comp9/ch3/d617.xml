@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Kremlin</hi></placeName>
+                    <placeName>Kremlin</placeName>
                     <date calendar="gregorian" when="1945-05-28T20:00:00+03:00">May 28, 1945—8
                         p.m.</date>
                     <date notAfter="1945-05-28T12:00:00-05:00" notBefore="1945-05-28T12:00:00-05:00"

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tung-Chi</hi></placeName>
-                    <date calendar="chinese-era chinese-lunisolar                         gregorian"
-                        when="1871-07-17">10<hi rendition="#italic">th year,</hi> 5<hi
-                            rendition="#italic">th moon,</hi> 30<hi rendition="#italic">th day,</hi>
-                        (July 17, 1871.)</date>
+                    <placeName>Tung-Chi</placeName>
+                    <date calendar="chinese-era chinese-lunisolar gregorian" when="1871-07-17">10th
+                        year, 5th moon, 30th day, (July 17, 1871.)</date>
                     <date notAfter="1871-07-17T23:59:59-05:00" notBefore="1871-07-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

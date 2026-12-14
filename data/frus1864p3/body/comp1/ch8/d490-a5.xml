@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America</hi>, <hi rendition="#italic">Kanagawa, Japan</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-08-18"><hi rendition="#italic">August</hi>
-                        18, 1864.</date>
+                    <placeName>Consulate of the United States of America, Kanagawa,
+                        Japan</placeName>
+                    <date calendar="gregorian" when="1864-08-18">August 18, 1864.</date>
                     <date notAfter="1864-08-18T23:59:59-05:00" notBefore="1864-08-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
                                 America</hi>, <hi rendition="#italic">Kanagawa,
-                            Japan</hi>,</placeName>
+                            Japan</hi></placeName>,
                         <date calendar="gregorian" when="1864-08-18"><hi rendition="#italic"
                                 >August</hi> 18, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I beg herewith to enclose to you copy of a

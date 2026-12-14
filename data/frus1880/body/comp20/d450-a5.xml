@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Military Division,
-                            Missouri</hi>,<lb/><hi rendition="#italic">Chicago</hi></placeName>
-                    <date calendar="gregorian" when="1879-09-08"><hi rendition="#italic"
-                            >September</hi> 8, 1879</date>
+                    <placeName>Headquarters Military Division, Missouri, Chicago</placeName>
+                    <date calendar="gregorian" when="1879-09-08">September 8, 1879</date>
                     <date notAfter="1879-09-08T23:59:59-05:00" notBefore="1879-09-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

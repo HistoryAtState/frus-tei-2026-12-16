@@ -120,8 +120,8 @@
                     <lb/>
                     <dateline rendition="#float-left">
                         <placeName>
-                            <hi rendition="#small-caps">St. Petersburg,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">St. Petersburg</hi>
+                        </placeName>,
                         <date calendar="japanese-nengō gregorian" when="1867-03-18"><hi
                                 rendition="#italic">March</hi> 18, 1867, (corresponding with Keio 3d
                             year Hiuoto, on the 25th day of the 2d month.)</date>

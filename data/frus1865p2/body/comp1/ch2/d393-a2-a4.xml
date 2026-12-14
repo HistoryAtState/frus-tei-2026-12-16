@@ -33,10 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">General Custom-house,</hi>
-                        <hi rendition="#italic">Copenhagen,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-30"><hi rendition="#italic"
-                            >December</hi> 30, 1864.</date>
+                    <placeName>General Custom-house, Copenhagen</placeName>
+                    <date calendar="gregorian" when="1864-12-30">December 30, 1864.</date>
                     <date notAfter="1864-12-30T23:59:59-05:00" notBefore="1864-12-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">General Custom-house,</hi>
-                            <hi rendition="#italic">Copenhagen,</hi></placeName>
+                            <hi rendition="#italic">Copenhagen</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-30"><hi rendition="#italic"
                                 >December</hi> 30, 1864.</date></dateline></opener>
                 <p>The secretary of the general custom-house makes known that the iron-clad vessel

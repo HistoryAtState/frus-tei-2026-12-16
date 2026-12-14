@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Consulate-General</hi>,<lb/><hi
-                            rendition="#italic">Beirut, Syria</hi></placeName>
-                    <date calendar="gregorian" when="1905-10-12"><hi rendition="#italic">October 12,
-                            1905</hi></date>
+                    <placeName>American Consulate-General, Beirut, Syria</placeName>
+                    <date calendar="gregorian" when="1905-10-12">October 12, 1905</date>
                     <date notAfter="1905-10-12T23:59:59-05:00" notBefore="1905-10-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

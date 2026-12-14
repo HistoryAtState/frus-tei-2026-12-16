@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Consular Service</hi>,<lb/><hi
-                            rendition="#italic">Ciudad Porfirio Diaz</hi></placeName>
-                    <date calendar="gregorian" when="1911-11-19"><hi rendition="#italic">November
-                            19, 1911</hi></date>
+                    <placeName>American Consular Service, Ciudad Porfirio Diaz</placeName>
+                    <date calendar="gregorian" when="1911-11-19">November 19, 1911</date>
                     <date notAfter="1911-11-19T23:59:59-05:00" notBefore="1911-11-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

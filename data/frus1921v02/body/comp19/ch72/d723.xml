@@ -30,10 +30,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Reval</hi></placeName>
+                    <placeName>Reval</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
-                        notAfter="1921-03-21T23:59:59-05:00" notBefore="1921-03-21T00:00:00+02:00"
-                            ><hi rendition="#italic">undated</hi></date>
+                        notAfter="1921-03-21T23:59:59-05:00"
+                        notBefore="1921-03-21T00:00:00+02:00">undated</date>
                     <date notAfter="1921-03-21T23:59:59-05:00" notBefore="1921-03-20T17:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

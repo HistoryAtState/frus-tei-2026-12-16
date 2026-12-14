@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Expeditionary column at Laguna, San José
-                            de los Alamos,</hi></placeName>
-                    <date calendar="gregorian" when="1866-02-10"><hi rendition="#italic"
-                            >February</hi> 10, 1866.</date>
+                    <placeName>Expeditionary column at Laguna, San José de los Alamos</placeName>
+                    <date calendar="gregorian" when="1866-02-10">February 10, 1866.</date>
                     <date notAfter="1866-02-10T23:59:59-05:00" notBefore="1866-02-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Expeditionary column at Laguna, San
-                                José de los Alamos,</hi></placeName>
+                                José de los Alamos</hi></placeName>,
                         <date calendar="gregorian" when="1866-02-10"><hi rendition="#italic"
                                 >February</hi> 10, 1866.</date></dateline></opener>
                 <p>I have received your communication, and I am by no means pleased with your reply

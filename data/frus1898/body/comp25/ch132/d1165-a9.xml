@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Swiss Legation in the United
-                            States</hi>,<lb/><hi rendition="#italic">Washington, D.
-                        C.</hi></placeName>
-                    <date calendar="gregorian" when="1898-05-09"><hi rendition="#italic">May 9,
-                            1898</hi></date>
+                    <placeName>Swiss Legation in the United States, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1898-05-09">May 9, 1898</date>
                     <date notAfter="1898-05-09T23:59:59-05:00" notBefore="1898-05-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

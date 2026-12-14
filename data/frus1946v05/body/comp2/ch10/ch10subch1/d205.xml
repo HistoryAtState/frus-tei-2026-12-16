@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Vienna</hi></placeName>
+                    <placeName>Vienna</placeName>
                     <date calendar="gregorian" when="1946-02-26T22:02:00+01:00">February 26,
                         1946—10:02 p.m.</date>
                     <date notAfter="1946-02-26T16:02:00-05:00" notBefore="1946-02-26T16:02:00-05:00"

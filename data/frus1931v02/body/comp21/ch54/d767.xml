@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Nuevo Laredo</hi></placeName>
+                    <placeName>Nuevo Laredo</placeName>
                     <date calendar="gregorian" when="1931-06-13">June 13, 1931</date>
                     <date notAfter="1931-06-13T23:59:59-05:00" notBefore="1931-06-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

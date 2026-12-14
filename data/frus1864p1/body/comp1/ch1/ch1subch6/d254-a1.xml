@@ -33,12 +33,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">St. John, New Brunswick</hi></placeName>
-                    <date><date calendar="gregorian" when="1863-12-10"><hi rendition="#italic"
-                                >December</hi> 10, 1863</date>. <placeName><hi
-                                rendition="#small-caps">St. John, New Brunswick</hi></placeName>,
-                            <date calendar="gregorian" when="1863-12-09"><hi rendition="#italic"
-                                >December</hi> 9, 1863.</date></date>
+                    <placeName>St. John, New Brunswick</placeName>
+                    <date><date calendar="gregorian" when="1863-12-10">December 10, 1863</date>.
+                        <placeName>St. John, New Brunswick</placeName>, <date calendar="gregorian"
+                        when="1863-12-09">December 9, 1863.</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1863-12-11T23:59:59-05:00" notBefore="1863-12-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

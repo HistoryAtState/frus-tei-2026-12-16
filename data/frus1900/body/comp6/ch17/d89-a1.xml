@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Board of Commissioners for
-                            Foreign Missions,<lb/>Congregational House, No</hi>. 14 <hi
-                            rendition="#small-caps">Beacon Street</hi>,<lb/><hi rendition="#italic"
-                            >Boston</hi></placeName>
-                    <date calendar="gregorian" when="1900-02-07"><hi rendition="#italic">February 7,
-                            1900</hi></date>
+                    <placeName>American Board of Commissioners for Foreign Missions, Congregational
+                        House, No. 14 Beacon Street, Boston</placeName>
+                    <date calendar="gregorian" when="1900-02-07">February 7, 1900</date>
                     <date notAfter="1900-02-07T23:59:59-05:00" notBefore="1900-02-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

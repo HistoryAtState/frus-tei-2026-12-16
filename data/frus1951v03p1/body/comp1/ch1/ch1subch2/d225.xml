@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Copenhagen</hi></placeName>
+                    <placeName>Copenhagen</placeName>
                     <date calendar="gregorian" when="1951-01-11T22:00:00+01:00">January 11, 1951—10
                         p. m.</date>
                     <date notAfter="1951-01-11T16:00:00-05:00" notBefore="1951-01-11T16:00:00-05:00"

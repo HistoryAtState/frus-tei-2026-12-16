@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">National Palace,</hi>
-                        <hi rendition="#italic">San Jose,</hi></placeName>
-                    <date calendar="gregorian" when="1862-05-15"><hi rendition="#italic">May</hi>
-                        15, 1862</date>
+                    <placeName>National Palace, San Jose</placeName>
+                    <date calendar="gregorian" when="1862-05-15">May 15, 1862</date>
                     <date notAfter="1862-05-15T23:59:59-05:00" notBefore="1862-05-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">National Palace,</hi>
-                            <hi rendition="#italic">San Jose,</hi></placeName>
+                            <hi rendition="#italic">San Jose</hi></placeName>,
                         <date calendar="gregorian" when="1862-05-15"><hi rendition="#italic"
                                 >May</hi> 15, 1862</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> My government, informed of the legislative

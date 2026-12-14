@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial German Legation</hi>,<lb/><hi
-                            rendition="#italic">Tokyo</hi></placeName>
-                    <date calendar="gregorian" when="1902-05-22"><hi rendition="#italic">May 22,
-                            1902</hi></date>
+                    <placeName>Imperial German Legation, Tokyo</placeName>
+                    <date calendar="gregorian" when="1902-05-22">May 22, 1902</date>
                     <date notAfter="1902-05-22T23:59:59-05:00" notBefore="1902-05-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

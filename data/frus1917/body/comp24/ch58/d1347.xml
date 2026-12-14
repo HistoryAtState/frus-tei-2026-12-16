@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Legation</hi>, <lb/>
-                        <hi rendition="#italic">Managua</hi></placeName>
-                    <date calendar="gregorian" when="1917-02-01T15:00:00-05:45">
-                        <hi rendition="#italic">February 1, 1917, 3 p.m.</hi>
-                    </date>
+                    <placeName>American Legation, Managua</placeName>
+                    <date calendar="gregorian" when="1917-02-01T15:00:00-05:45">February 1, 1917, 3
+                        p.m.</date>
                     <date notAfter="1917-02-01T15:45:00-05:00" notBefore="1917-02-01T15:45:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

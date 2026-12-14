@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">The Missions to Seamen</hi>,<lb/><hi
-                            rendition="#italic">11 Buckingham Street, Strand, London, W.
-                        C.</hi></placeName>
+                    <placeName>The Missions to Seamen, 11 Buckingham Street, Strand, London, W.
+                        C.</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1898-03-15T23:59:59+00:00"
                         notBefore="1898-03-02T00:00:00+00:00">undated</date>

@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Djakarta</hi></placeName>
+                    <placeName>Djakarta</placeName>
                     <date calendar="gregorian" when="1954-12-24T12:00:00+07:30">December 24,
                         1954—noon</date>
                     <date notAfter="1954-12-23T23:30:00-05:00" notBefore="1954-12-23T23:30:00-05:00"

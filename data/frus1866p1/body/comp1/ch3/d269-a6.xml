@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Prefecture of the Bouches of the Rhone,
-                            First Division, Emigration</hi>, <hi rendition="#italic"
-                        >Marseilles</hi></placeName>
-                    <date calendar="gregorian" when="1866-03-27"><hi rendition="#italic">March</hi>
-                        27, 1866.</date>
+                    <placeName>Prefecture of the Bouches of the Rhone, First Division, Emigration,
+                        Marseilles</placeName>
+                    <date calendar="gregorian" when="1866-03-27">March 27, 1866.</date>
                     <date notAfter="1866-03-27T23:59:59-05:00" notBefore="1866-03-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

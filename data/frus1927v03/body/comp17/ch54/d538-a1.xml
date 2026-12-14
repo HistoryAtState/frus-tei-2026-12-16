@@ -106,7 +106,7 @@
                             >edleston</hi>]</signed>
                     <lb/>
                     <dateline rendition="#float-left">[<placeName><hi rendition="#small-caps"
-                                >London</hi>,</placeName>] <date calendar="gregorian"
+                                >London</hi></placeName>,] <date calendar="gregorian"
                             when="1922-03-01"><hi rendition="#italic">March 1,
                         1922</hi></date>.</dateline>
                 </closer>

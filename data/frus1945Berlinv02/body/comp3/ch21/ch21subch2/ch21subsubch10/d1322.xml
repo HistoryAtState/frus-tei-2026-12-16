@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Babelsberg</hi></placeName>
-                    <date calendar="gregorian" when="1945-07-24">July 24, 1945.<note n="2"
-                            xml:id="d1322fn2">So dated in the “Index of Attachments to Summary of
-                            the Negotiations in the Economic Sub-Committee” (file No. 740.00119
-                            (Potsdam)/7–3145).</note>]</date>
+                    <placeName>Babelsberg</placeName>
+                    <date calendar="gregorian" when="1945-07-24">July 24, 1945.]</date>
                     <date notAfter="1945-07-24T23:59:59-05:00" notBefore="1945-07-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

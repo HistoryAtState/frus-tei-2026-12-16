@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>24 <hi rendition="#small-caps">Upper Seymour Street,</hi>
-                        <hi rendition="#italic">Portman Square,</hi></placeName>
-                    <date calendar="gregorian" when="1863-07-16"><hi rendition="#italic">July</hi>
-                        16, 1863.</date>
+                    <placeName>24 Upper Seymour Street, Portman Square</placeName>
+                    <date calendar="gregorian" when="1863-07-16">July 16, 1863.</date>
                     <date notAfter="1863-07-16T23:59:59-05:00" notBefore="1863-07-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>24 <hi rendition="#small-caps">Upper Seymour Street,</hi>
-                            <hi rendition="#italic">Portman Square,</hi></placeName>
+                            <hi rendition="#italic">Portman Square</hi></placeName>,
                         <date calendar="gregorian" when="1863-07-16"><hi rendition="#italic"
                                 >July</hi> 16, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord:</hi> I have the honor to transmit herewith a

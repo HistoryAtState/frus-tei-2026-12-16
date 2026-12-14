@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>New York,</placeName>
+                    <placeName>New York</placeName>
                     <date calendar="gregorian" when="1971-10-07T23:17:00+00:00">October 7, 1971,
                         2317Z</date>
                     <date notAfter="1971-10-07T18:17:00-05:00" notBefore="1971-10-07T18:17:00-05:00"
@@ -70,7 +70,7 @@
 
                 <head>256. Telegram From Secretary of State Rogers to the Department of State<anchor
                         n="1" xml:id="d256-f1"/></head>
-                <opener><dateline rendition="#float-right"><placeName>New York,</placeName>
+                <opener><dateline rendition="#float-right"><placeName>New York</placeName>,
                         <date calendar="gregorian" when="1971-10-07T23:17:00+00:00">October 7, 1971,
                             2317Z</date>.</dateline></opener>
                 <p>3269/Secto 87. Dept pass AmEmbassy Tel Aviv and USINT Cairo.</p>

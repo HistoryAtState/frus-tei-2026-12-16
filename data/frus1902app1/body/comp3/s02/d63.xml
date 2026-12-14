@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Room</hi> 34, <hi rendition="#small-caps"
-                            >Washington Loan and Trust Building</hi>,<lb/><hi rendition="#italic"
-                            >Washington, D. C</hi></placeName>
-                    <date calendar="gregorian" when="1896-12-08"><hi rendition="#italic">December 8,
-                            1896</hi></date>
+                    <placeName>Room 34, Washington Loan and Trust Building, Washington, D.
+                        C</placeName>
+                    <date calendar="gregorian" when="1896-12-08">December 8, 1896</date>
                     <date notAfter="1896-12-08T23:59:59-05:00" notBefore="1896-12-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

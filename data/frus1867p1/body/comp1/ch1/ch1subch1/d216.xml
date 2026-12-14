@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Washington,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-08-22"><hi rendition="#italic">August</hi>
-                        22, 1867</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1867-08-22">August 22, 1867</date>
                     <date notAfter="1867-08-22T23:59:59-05:00" notBefore="1867-08-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +53,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">Washington,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">Washington</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-08-22"><hi rendition="#italic"
                                 >August</hi> 22, 1867</date>.</dateline>
                 </opener>

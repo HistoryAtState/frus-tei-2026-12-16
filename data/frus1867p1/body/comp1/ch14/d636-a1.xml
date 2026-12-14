@@ -124,8 +124,8 @@
                     <lb/>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">Stockholm,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">Stockholm</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-01-19"><hi rendition="#italic"
                                 >January</hi> 19, 1867</date>.</dateline>
                 </closer>

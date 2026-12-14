@@ -30,9 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">British Embassy, <lb/> Washington.</hi>
-                    </placeName>
+                    <placeName>British Embassy, Washington.</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
                         when="1912-12-02">undated</date>
                     <date notAfter="1912-12-02T23:59:59-05:00" notBefore="1912-12-02T00:00:00-05:00"

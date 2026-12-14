@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Panama</hi></placeName>
+                    <placeName>Panama</placeName>
                     <date calendar="gregorian" when="1939-03-08T12:00:00-05:00">March 8,
                         1939—noon</date>
                     <date notAfter="1939-03-08T12:00:00-05:00" notBefore="1939-03-08T12:00:00-05:00"

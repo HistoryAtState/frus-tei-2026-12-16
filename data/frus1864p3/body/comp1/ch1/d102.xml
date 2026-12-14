@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1864-04-29"><hi rendition="#italic">April</hi>
-                        29, 1864.</date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1864-04-29">April 29, 1864.</date>
                     <date notAfter="1864-04-29T23:59:59-05:00" notBefore="1864-04-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. Dayton to Mr. Seward</head>
                 <opener><seg rendition="#float-left">No. 457.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1864-04-29"><hi rendition="#italic"
                                 >April</hi> 29, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Your despatches, from No. 524 to No. 528,

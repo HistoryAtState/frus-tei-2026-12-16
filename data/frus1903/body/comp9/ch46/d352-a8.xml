@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">Santo Domingo
-                        City</hi></placeName>
-                    <date calendar="gregorian" when="1903-10-30"><hi rendition="#italic">October 30,
-                            1903</hi></date>
+                    <placeName>Legation of the United States, Santo Domingo City</placeName>
+                    <date calendar="gregorian" when="1903-10-30">October 30, 1903</date>
                     <date notAfter="1903-10-30T23:59:59-05:00" notBefore="1903-10-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

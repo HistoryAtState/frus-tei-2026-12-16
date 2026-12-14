@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">House of Representatives</hi>,<lb/><hi
-                            rendition="#italic">North Adams, Mass.</hi></placeName>
-                    <date calendar="gregorian" when="1900-10-13"><hi rendition="#italic">October 13,
-                            1900</hi></date>
+                    <placeName>House of Representatives, North Adams, Mass.</placeName>
+                    <date calendar="gregorian" when="1900-10-13">October 13, 1900</date>
                     <date notAfter="1900-10-13T23:59:59-05:00" notBefore="1900-10-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,12 +29,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">San Luis Potosí</hi></placeName>
+                    <placeName>American Consulate, San Luis Potosí</placeName>
                     <date ana="#date_undated-inferred-from-sibling-dates" calendar="gregorian"
-                        notAfter="1915-03-06T23:59:59-06:36" notBefore="1915-03-05T00:00:00-06:36"
-                            ><hi rendition="#italic">undated</hi></date>
+                        notAfter="1915-03-06T23:59:59-06:36"
+                        notBefore="1915-03-05T00:00:00-06:36">undated</date>
                     <date notAfter="1915-03-07T01:35:59-05:00" notBefore="1915-03-05T01:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

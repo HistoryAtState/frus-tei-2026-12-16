@@ -122,7 +122,7 @@
                 <closer>
                     <signed>WESTMANN.</signed>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">St. Petersburg,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">St. Petersburg</hi></placeName>,
                         <date calendar="gregorian" when="1868-07-31"><hi rendition="#italic"
                                 >July</hi> 31, 1868.</date></dateline></closer>
             </div>

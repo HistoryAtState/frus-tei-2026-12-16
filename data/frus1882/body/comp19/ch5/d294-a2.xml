@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Military Division of the
-                            Pacific and Department of California</hi>,<lb/><hi rendition="#italic"
-                            >Presidio, San Francisco, Cal.</hi></placeName>
-                    <date calendar="gregorian" when="1882-03-23"><hi rendition="#italic">March</hi>
-                        23, 1882</date>
+                    <placeName>Headquarters Military Division of the Pacific and Department of
+                        California, Presidio, San Francisco, Cal.</placeName>
+                    <date calendar="gregorian" when="1882-03-23">March 23, 1882</date>
                     <date notAfter="1882-03-23T23:59:59-05:00" notBefore="1882-03-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

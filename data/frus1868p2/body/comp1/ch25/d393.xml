@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Rio de Janeiro, Brazil</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-10-27"><hi rendition="#italic"
-                            >October</hi> 27, 1868.</date>
+                    <placeName>Rio de Janeiro, Brazil</placeName>
+                    <date calendar="gregorian" when="1868-10-27">October 27, 1868.</date>
                     <date notAfter="1868-10-27T23:59:59-05:00" notBefore="1868-10-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                     <seg rendition="#float-left">No. 7.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Rio de Janeiro,
-                            Brazil</hi>,</placeName>
+                            Brazil</hi></placeName>,
                         <date calendar="gregorian" when="1868-10-27"><hi rendition="#italic"
                                 >October</hi> 27, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Shortly after the departure of the mail

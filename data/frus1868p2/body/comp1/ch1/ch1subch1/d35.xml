@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Spain in Washington,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1868-06-30"><hi rendition="#italic">June</hi>
-                        30, 1868.</date>
+                    <placeName>Legation of Spain in Washington, Washington</placeName>
+                    <date calendar="gregorian" when="1868-06-30">June 30, 1868.</date>
                     <date notAfter="1868-06-30T23:59:59-05:00" notBefore="1868-06-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of Spain in Washington,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1868-06-30"><hi rendition="#italic"
                                 >June</hi> 30, 1868.</date></dateline></opener>
                 <p>The untlersigned, envoy extraordinary and minister plenipotentiary of her

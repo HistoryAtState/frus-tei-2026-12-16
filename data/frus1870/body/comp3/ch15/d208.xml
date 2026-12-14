@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America,</hi><hi rendition="#italic"> Minatitlan,
-                        Mexico</hi></placeName>
-                    <date calendar="gregorian" when="1870-10-21"><hi rendition="#italic"
-                            >October</hi> 21, 1870</date>
+                    <placeName>Consulate of the United States of America, Minatitlan,
+                        Mexico</placeName>
+                    <date calendar="gregorian" when="1870-10-21">October 21, 1870</date>
                     <date notAfter="1870-10-21T23:59:59-05:00" notBefore="1870-10-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

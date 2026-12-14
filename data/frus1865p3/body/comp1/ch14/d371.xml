@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        Paris</placeName>
+                    <placeName>Legation of the United States, Paris</placeName>
                     <date calendar="gregorian" when="1865-06-04">June 13, 1865.</date>
                     <date notAfter="1865-06-04T23:59:59-05:00" notBefore="1865-06-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

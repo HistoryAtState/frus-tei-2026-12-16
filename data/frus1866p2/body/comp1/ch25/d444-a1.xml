@@ -32,8 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">National Palace,
-                        Managua,</hi></placeName>
+                    <placeName>National Palace, Managua</placeName>
                     <date calendar="gregorian" when="1866-08-22">August 22, 1866</date>
                     <date notAfter="1866-08-22T23:59:59-05:00" notBefore="1866-08-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -55,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">National Palace,
-                            Managua,</hi></placeName>
+                            Managua</hi></placeName>,
                         <date calendar="gregorian" when="1866-08-22">August 22,
                         1866</date>.</dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Minister:</hi> The undersigned, minister of the

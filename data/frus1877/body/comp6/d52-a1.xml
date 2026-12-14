@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Post-Office Department</hi>,<lb/><hi
-                            rendition="#italic">Washington, D. C.</hi></placeName>
-                    <date calendar="gregorian" when="1877-05-28"><hi rendition="#italic">May</hi>
-                        28, 1877</date>
+                    <placeName>Post-Office Department, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1877-05-28">May 28, 1877</date>
                     <date notAfter="1877-05-28T23:59:59-05:00" notBefore="1877-05-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,8 +32,8 @@
             <settingDesc>
                 <setting>
                     <placeName/>
-                    <date calendar="gregorian" when="1957-09-09T09:15:00"><hi rendition="#italic"
-                            >September 9, 1957, 9:15 a.m.</hi></date>
+                    <date calendar="gregorian" when="1957-09-09T09:15:00">September 9, 1957, 9:15
+                        a.m.</date>
                     <date notAfter="1957-09-09T09:15:00-05:00" notBefore="1957-09-09T09:15:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

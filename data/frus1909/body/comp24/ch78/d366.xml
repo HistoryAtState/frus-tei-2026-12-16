@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial Japanese Embassy</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
+                    <placeName>Imperial Japanese Embassy, Washington</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
                         when="1909-07-17">July 17, 1909</date>
                     <date notAfter="1909-07-17T23:59:59-05:00" notBefore="1909-07-17T00:00:00-05:00"

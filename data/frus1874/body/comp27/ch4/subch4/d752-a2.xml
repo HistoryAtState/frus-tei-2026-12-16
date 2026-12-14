@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Fiscalia Militar Permanente de Esta
-                            Plaza</hi>,<lb/><hi rendition="#italic">Plaza de la
-                        Havana</hi></placeName>
+                    <placeName>Fiscalia Militar Permanente de Esta Plaza, Plaza de la
+                        Havana</placeName>
                     <date calendar="gregorian" when="1871-12-02">1871</date>
                     <date notAfter="1871-12-02T23:59:59-05:00" notBefore="1871-12-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

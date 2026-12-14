@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
-                    <date calendar="gregorian" when="1870-09-05"><hi rendition="#italic"
-                            >September</hi> 5, 1870.</date>
+                    <placeName>Berlin</placeName>
+                    <date calendar="gregorian" when="1870-09-05">September 5, 1870.</date>
                     <date notAfter="1870-09-05T23:59:59-05:00" notBefore="1870-09-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>Mr. Von Thile to Mr. Bancroft.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1870-09-05"><hi rendition="#italic"
                                 >September</hi> 5, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Bear Mr. Bancroft:</hi> You are aware that the French

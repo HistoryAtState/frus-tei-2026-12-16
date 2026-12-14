@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters of the Volunteer Forges of
-                            the Provisional Government of the Hawaiian Islands</hi>,<lb/><hi
-                            rendition="#italic">Honolulu</hi></placeName>
-                    <date calendar="gregorian" when="1893-06-20"><hi rendition="#italic">June 20,
-                            1893</hi></date>
+                    <placeName>Headquarters of the Volunteer Forges of the Provisional Government of
+                        the Hawaiian Islands, Honolulu</placeName>
+                    <date calendar="gregorian" when="1893-06-20">June 20, 1893</date>
                     <date notAfter="1893-06-20T23:59:59-05:00" notBefore="1893-06-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

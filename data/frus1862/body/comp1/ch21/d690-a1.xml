@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1862-02-26"><hi rendition="#italic"
-                            >February</hi> 26, 1862.</date>
+                    <placeName>Madrid</placeName>
+                    <date calendar="gregorian" when="1862-02-26">February 26, 1862.</date>
                     <date notAfter="1862-02-26T23:59:59-05:00" notBefore="1862-02-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>[Telegram.]</head>
                 <opener><seg rendition="#float-left">No. 1.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1862-02-26"><hi rendition="#italic"
                                 >February</hi> 26, 1862.</date></dateline></opener>
                 <p>Pray take the Tangier prisoners in custody aboard your ship if it can be done

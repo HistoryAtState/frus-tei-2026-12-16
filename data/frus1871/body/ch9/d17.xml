@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Cochabamba,</hi></placeName>
-                    <date calendar="gregorian" when="1871-04-11"><hi rendition="#italic">April</hi>
-                        11, 1871</date>
+                    <placeName>Legation of the United States, Cochabamba</placeName>
+                    <date calendar="gregorian" when="1871-04-11">April 11, 1871</date>
                     <date notAfter="1871-04-11T23:59:59-05:00" notBefore="1871-04-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 121.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Cochabamba,</hi></placeName>
+                            <hi rendition="#italic">Cochabamba</hi></placeName>,
                         <date calendar="gregorian" when="1871-04-11"><hi rendition="#italic"
                                 >April</hi> 11, 1871</date>. (Received June 13.)</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Before leaving La Paz I received a letter

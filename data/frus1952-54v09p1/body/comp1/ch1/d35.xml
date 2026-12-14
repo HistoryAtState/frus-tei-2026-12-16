@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Riyadh</hi></placeName>
+                    <placeName>Riyadh</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date"
                         when="1953-05-18T22:00:00+03:00">May 18, 1953—10 p.m.</date>
                     <date notAfter="1953-05-18T14:00:00-05:00" notBefore="1953-05-18T14:00:00-05:00"

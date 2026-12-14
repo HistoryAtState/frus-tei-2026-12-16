@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Privy Council</hi>,<lb/><hi
-                            rendition="#italic">Canada, Ottawa</hi></placeName>
-                    <date calendar="gregorian" when="1897-11-24"><hi rendition="#italic">November
-                            24, 1897</hi></date>
+                    <placeName>Privy Council, Canada, Ottawa</placeName>
+                    <date calendar="gregorian" when="1897-11-24">November 24, 1897</date>
                     <date notAfter="1897-11-24T23:59:59-05:00" notBefore="1897-11-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

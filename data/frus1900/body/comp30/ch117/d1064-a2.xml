@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">South Atlantic Station,<lb/>U. S.
-                            Flagship Chicago, 1st rate</hi>,<lb/><hi rendition="#italic">Ensenada
-                            Argentina</hi></placeName>
-                    <date calendar="gregorian" when="1900-01-21"><hi rendition="#italic">January 21,
-                            1900</hi></date>
+                    <placeName>South Atlantic Station, U. S. Flagship Chicago, 1st rate, Ensenada
+                        Argentina</placeName>
+                    <date calendar="gregorian" when="1900-01-21">January 21, 1900</date>
                     <date notAfter="1900-01-21T23:59:59-05:00" notBefore="1900-01-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

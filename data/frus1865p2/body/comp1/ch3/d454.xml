@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of France to the United
-                            States</hi>, <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-01-03"><hi rendition="#italic"
-                            >January</hi> 3, 1865,</date>
+                    <placeName>Legation of France to the United States, Washington</placeName>
+                    <date calendar="gregorian" when="1865-01-03">January 3, 1865</date>
                     <date notAfter="1865-01-03T23:59:59-05:00" notBefore="1865-01-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +51,9 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of France to the United
-                                States</hi>, <hi rendition="#italic">Washington,</hi></placeName>
+                                States</hi>, <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-01-03"><hi rendition="#italic"
-                                >January</hi> 3, 1865,</date></dateline></opener>
+                                >January</hi> 3, 1865</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In many places, pertaining to Illinois,
                     Michigan, Iowa, Minnesota, Wisconsin, the municipal authorities have recently
                     assessed a tax, the product of which is especially intended as compensation to

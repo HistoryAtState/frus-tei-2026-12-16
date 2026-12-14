@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of Copyright Registry of New South
-                            Wales</hi>,<lb/><hi rendition="#italic">Chancery Square,
-                        Sydney</hi></placeName>
-                    <date calendar="gregorian" when="1892-03-19"><hi rendition="#italic">March 19,
-                            1892</hi></date>
+                    <placeName>Office of Copyright Registry of New South Wales, Chancery Square,
+                        Sydney</placeName>
+                    <date calendar="gregorian" when="1892-03-19">March 19, 1892</date>
                     <date notAfter="1892-03-19T23:59:59-05:00" notBefore="1892-03-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

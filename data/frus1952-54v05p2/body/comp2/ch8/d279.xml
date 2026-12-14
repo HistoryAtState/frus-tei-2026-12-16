@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Luxembourg</hi></placeName>
+                    <placeName>Luxembourg</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date" when="1953-02-08"
                         >February 8, 1953</date>
                     <date notAfter="1953-02-08T23:59:59-05:00" notBefore="1953-02-08T00:00:00-05:00"

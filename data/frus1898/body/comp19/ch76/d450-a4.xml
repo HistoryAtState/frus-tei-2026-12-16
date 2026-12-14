@@ -31,10 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Teheran</hi></placeName>
-                    <date calendar="hijri gregorian" when="1898-04-20"><hi rendition="#italic"
-                            >Zeekadeh 27, 1315</hi> (<hi rendition="#italic">April 20,
-                        1898.</hi>)</date>
+                    <placeName>Teheran</placeName>
+                    <date calendar="hijri gregorian" when="1898-04-20">Zeekadeh 27, 1315 (April 20,
+                        1898.)</date>
                     <date notAfter="1898-04-20T23:59:59-05:00" notBefore="1898-04-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

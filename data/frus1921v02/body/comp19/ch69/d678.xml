@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tokyo</hi></placeName>
-                    <date calendar="gregorian" when="1921-06-07T12:00:00+09:00"><hi
-                            rendition="#italic">June 7, 1921—noon</hi></date>
+                    <placeName>Tokyo</placeName>
+                    <date calendar="gregorian" when="1921-06-07T12:00:00+09:00">June 7,
+                        1921—noon</date>
                     <date notAfter="1921-06-06T22:00:00-05:00" notBefore="1921-06-06T22:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

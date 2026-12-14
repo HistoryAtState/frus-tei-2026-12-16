@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Embassy of the United States of
-                            America</hi>,<hi rendition="#italic">St. Petersburg</hi>.</placeName>
+                    <placeName>Embassy of the United States of America,St. Petersburg.</placeName>
                     <date/>
                     <date notAfter="1901-08-05T23:59:59-05:00" notBefore="1901-08-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

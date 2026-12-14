@@ -33,12 +33,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>London<hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                    <placeName>LondonForeign Office</placeName>
                     <date><date calendar="gregorian" when="1865-06-06">June 6, 1865</date>.]
-                                <placeName><hi rendition="#small-caps">Foreign
-                            Office,</hi></placeName>
-                        <date calendar="gregorian" when="1865-06-02"><hi rendition="#italic"
-                                >June</hi> 2, 1865</date></date>
+                        <placeName>Foreign Office,</placeName> <date calendar="gregorian"
+                        when="1865-06-02">June 2, 1865</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1865-06-08T23:59:59-05:00" notBefore="1865-06-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -62,7 +60,7 @@
                     Admiralty.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi></placeName>,
                         <date calendar="gregorian" when="1865-06-02"><hi rendition="#italic"
                                 >June</hi> 2, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My Lords:</hi> I have the honor to state to your

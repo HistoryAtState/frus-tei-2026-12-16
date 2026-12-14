@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign
-                            Affairs</hi>,<lb/><hi rendition="#italic">Honolulu</hi></placeName>
-                    <date calendar="gregorian" when="1893-12-23"><hi rendition="#italic">December
-                            23, 1893</hi></date>
+                    <placeName>Department of Foreign Affairs, Honolulu</placeName>
+                    <date calendar="gregorian" when="1893-12-23">December 23, 1893</date>
                     <date notAfter="1893-12-23T23:59:59-05:00" notBefore="1893-12-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

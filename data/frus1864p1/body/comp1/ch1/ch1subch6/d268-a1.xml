@@ -32,8 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Province of Nova Scotia,
-                        Halifax,</hi></placeName>
+                    <placeName>Province of Nova Scotia, Halifax</placeName>
                     <date calendar="gregorian" when="1863">1863.</date>
                     <date notAfter="1863-12-31T23:59:59-05:00" notBefore="1863-01-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -55,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Province of Nova Scotia,
-                                Halifax,</hi></placeName>
+                                Halifax</hi></placeName>,
                         <date calendar="gregorian" when="1863">1863.</date></dateline></opener>
                 <p>I, Nathaniel Gunnison, of the city of Halifax, in the county of Halifax, in the
                     province of Nova Scotia, esquire, make oath and say, as follows:</p>

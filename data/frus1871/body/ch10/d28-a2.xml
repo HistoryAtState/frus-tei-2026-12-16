@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Rio de Janeiro,</hi></placeName>
-                    <date calendar="gregorian" when="1871-06-03"><hi rendition="#italic">June</hi>
-                        3, 1871.</date>
+                    <placeName>Legation of the United States, Rio de Janeiro</placeName>
+                    <date calendar="gregorian" when="1871-06-03">June 3, 1871.</date>
                     <date notAfter="1871-06-03T23:59:59-05:00" notBefore="1871-06-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Rio de Janeiro,</hi></placeName>
+                                <hi rendition="#italic">Rio de Janeiro</hi></placeName>,
                         <date calendar="gregorian" when="1871-06-03"><hi rendition="#italic"
                                 >June</hi> 3, 1871.</date></dateline></opener>
                 <p>The undersigned, acting chargé d’affaires of the United States, has the honor to

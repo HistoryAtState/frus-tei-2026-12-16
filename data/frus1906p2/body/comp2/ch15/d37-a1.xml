@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Agriculture</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
+                    <placeName>Department of Agriculture, Washington</placeName>
                     <date ana="#date_apparent-typo-based-on-sibling-dates" calendar="gregorian"
-                        when="1906-12-17"><hi rendition="#italic">December 17, 1996</hi></date>
+                        when="1906-12-17">December 17, 1996</date>
                     <date notAfter="1906-12-17T23:59:59-05:00" notBefore="1906-12-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

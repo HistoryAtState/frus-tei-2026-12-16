@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Yedo</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-07-24"><hi rendition="#italic">July</hi>
-                        24, 1863.</date>
+                    <placeName>Yedo</placeName>
+                    <date calendar="gregorian" when="1863-07-24">July 24, 1863.</date>
                     <date notAfter="1863-07-24T23:59:59-05:00" notBefore="1863-07-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                 <opener><seg rendition="#center">[Enclosure No. 1.—Translation.]</seg></opener>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Yedo</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Yedo</hi></placeName>,
                         <date calendar="gregorian" when="1863-07-24"><hi rendition="#italic"
                                 >July</hi> 24, 1863.</date></dateline></opener>
                 <p><hi rendition="#italic">The Gorogio to the Minister of France:</hi></p>

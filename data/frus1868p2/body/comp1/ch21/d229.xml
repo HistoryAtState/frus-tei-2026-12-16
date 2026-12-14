@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Port-au-Prince,</hi></placeName>
-                    <date calendar="gregorian" when="1868-05-17"><hi rendition="#italic">May</hi>
-                        17, 1868.</date>
+                    <placeName>Legation of the United States, Port-au-Prince</placeName>
+                    <date calendar="gregorian" when="1868-05-17">May 17, 1868.</date>
                     <date notAfter="1868-05-17T23:59:59-05:00" notBefore="1868-05-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 4]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Port-au-Prince,</hi></placeName>
+                            <hi rendition="#italic">Port-au-Prince</hi></placeName>,
                         <date calendar="gregorian" when="1868-05-17"><hi rendition="#italic"
                                 >May</hi> 17, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to state that this country

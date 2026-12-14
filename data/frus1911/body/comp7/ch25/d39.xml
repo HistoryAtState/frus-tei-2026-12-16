@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry for Foreign
-                            Affairs</hi>,<lb/><hi rendition="#small-caps">Consular and Commercial
-                            Bureau</hi>,<lb/><hi rendition="#italic">The Hague</hi></placeName>
-                    <date calendar="gregorian" when="1911-09-30"><hi rendition="#italic">September
-                            30, 1911</hi></date>
+                    <placeName>Ministry for Foreign Affairs, Consular and Commercial Bureau, The
+                        Hague</placeName>
+                    <date calendar="gregorian" when="1911-09-30">September 30, 1911</date>
                     <date notAfter="1911-09-30T23:59:59-05:00" notBefore="1911-09-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

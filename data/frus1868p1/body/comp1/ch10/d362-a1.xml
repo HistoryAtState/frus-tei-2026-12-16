@@ -32,9 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Keiow,</hi></placeName>
-                    <date calendar="japanese-nengō gregorian" when="1868-08-17">(<hi
-                            rendition="#italic">August</hi> 17, 1868.)</date>
+                    <placeName>Keiow</placeName>
+                    <date calendar="japanese-nengō gregorian" when="1868-08-17">(August 17,
+                        1868.)</date>
                     <date notAfter="1868-08-17T23:59:59-05:00" notBefore="1868-08-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <hi rendition="#small-caps">29th Day, 6th Month, 4th Year</hi>,
-                                <placeName><hi rendition="#italic">Keiow,</hi></placeName>
+                                <placeName><hi rendition="#italic">Keiow</hi></placeName>,
                         <date calendar="japanese-nengō gregorian" when="1868-08-17">(<hi
                                 rendition="#italic">August</hi> 17,
                     1868.)</date></dateline></opener>

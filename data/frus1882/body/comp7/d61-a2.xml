@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Special Mission of the United States in
-                            South America</hi>,<lb/><hi rendition="#italic">Arequipa,
-                        Peru</hi></placeName>
-                    <date calendar="gregorian" when="1882-03-28"><hi rendition="#italic">March</hi>
-                        28, 1882</date>
+                    <placeName>Special Mission of the United States in South America, Arequipa,
+                        Peru</placeName>
+                    <date calendar="gregorian" when="1882-03-28">March 28, 1882</date>
                     <date notAfter="1882-03-28T23:59:59-05:00" notBefore="1882-03-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

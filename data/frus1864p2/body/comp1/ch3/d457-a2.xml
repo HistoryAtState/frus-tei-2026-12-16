@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Fredericton,</hi></placeName>
-                    <date calendar="gregorian" when="1864-07-20"><hi rendition="#italic">July</hi>
-                        20,1864,</date>
+                    <placeName>Fredericton</placeName>
+                    <date calendar="gregorian" when="1864-07-20">July 20,1864</date>
                     <date notAfter="1864-07-20T23:59:59-05:00" notBefore="1864-07-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +52,9 @@
                 <head>Mr. Cole to Lord Lyons.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Fredericton,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Fredericton</hi></placeName>,
                         <date calendar="gregorian" when="1864-07-20"><hi rendition="#italic"
-                                >July</hi> 20,1864,</date></dateline></opener>
+                                >July</hi> 20,1864</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">My Lord</hi>: With reference to your lordship’s
                     telegram, under date of the 19th instant, and my reply, sent off the same
                     evening, I have the honor to <pb facs="0698" n="678" xml:id="pg678"/> mention,

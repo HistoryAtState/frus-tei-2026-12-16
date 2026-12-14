@@ -32,8 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>51, <hi rendition="#small-caps">Avenue
-                        Montaigne,<lb/>Paris</hi></placeName>
+                    <placeName>51, Avenue Montaigne, Paris</placeName>
                     <date calendar="gregorian" when="1919-04-26">26 April, 1919</date>
                     <date notAfter="1919-04-26T23:59:59-05:00" notBefore="1919-04-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

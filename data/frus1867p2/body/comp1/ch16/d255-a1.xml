@@ -88,7 +88,7 @@
                     <signed>MAXIMILIAN.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps">San
-                                Juan del Rio,</hi></placeName>
+                                Juan del Rio</hi></placeName>,
                         <date calendar="gregorian" when="1867-02-17"><hi rendition="#italic"
                                 >February</hi> 17, 1867</date>.</dateline>
                 </closer>

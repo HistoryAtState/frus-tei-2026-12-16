@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Hawaiian Legation</hi>,<lb/><hi
-                            rendition="#italic">Washington, D. C.</hi></placeName>
-                    <date calendar="gregorian" when="1886-08-05"><hi rendition="#italic">August</hi>
-                        5, 1886</date>
+                    <placeName>Hawaiian Legation, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1886-08-05">August 5, 1886</date>
                     <date notAfter="1886-08-05T23:59:59-05:00" notBefore="1886-08-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,<lb/>Republic of
-                            Guatemala</hi>,<lb/><hi rendition="#italic">Guatemala</hi></placeName>
-                    <date calendar="gregorian" when="1906-07-23"><hi rendition="#italic">July 23,
-                            1906</hi></date>
+                    <placeName>Department of State, Republic of Guatemala, Guatemala</placeName>
+                    <date calendar="gregorian" when="1906-07-23">July 23, 1906</date>
                     <date notAfter="1906-07-23T23:59:59-05:00" notBefore="1906-07-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

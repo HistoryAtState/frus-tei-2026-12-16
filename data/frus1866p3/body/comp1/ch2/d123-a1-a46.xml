@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Governor and Military
-                            Commandant of the State of Coahuila de Zaragoza, <hi rendition="#italic"
-                                >Rosas</hi></hi>,</placeName>
-                    <date calendar="gregorian" when="1865-12-08"><hi rendition="#italic"
-                            >December</hi> 8, 1865.</date>
+                    <placeName>Office of the Governor and Military Commandant of the State of
+                        Coahuila de Zaragoza, Rosas</placeName>
+                    <date calendar="gregorian" when="1865-12-08">December 8, 1865.</date>
                     <date notAfter="1865-12-08T23:59:59-05:00" notBefore="1865-12-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                 <opener><dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Office of the Governor and Military
                                 Commandant of the State of Coahuila de Zaragoza, <hi
-                                    rendition="#italic">Rosas</hi></hi>,</placeName>
+                                    rendition="#italic">Rosas</hi></hi></placeName>,
                         <date calendar="gregorian" when="1865-12-08"><hi rendition="#italic"
                                 >December</hi> 8, 1865.</date></dateline></opener>
                 <p>As this government and command has received the supreme decree of the 8th of

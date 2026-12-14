@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tsingtao</hi></placeName>
+                    <placeName>Tsingtao</placeName>
                     <date calendar="gregorian" when="1939-11-02T09:00:00+08:00">November 2, 1939—9
                         a.m.</date>
                     <date notAfter="1939-11-01T20:00:00-05:00" notBefore="1939-11-01T20:00:00-05:00"

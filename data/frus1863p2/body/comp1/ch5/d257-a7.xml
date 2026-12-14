@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Peking</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-01-22"><hi rendition="#italic"
-                            >January</hi> 22, 1863.</date>
+                    <placeName>Peking</placeName>
+                    <date calendar="gregorian" when="1863-01-22">January 22, 1863.</date>
                     <date notAfter="1863-01-22T23:59:59-05:00" notBefore="1863-01-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Peking</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Peking</hi></placeName>,
                         <date calendar="gregorian" when="1863-01-22"><hi rendition="#italic"
                                 >January</hi> 22, 1863.</date></dateline></opener>
                 <p>I wish you to understand, that by treaty we have no right to interfere between
