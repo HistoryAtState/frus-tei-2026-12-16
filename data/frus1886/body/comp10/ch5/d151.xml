@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the French Republic in the
-                            United States</hi>,<lb/><hi rendition="#italic"
-                        >Washington</hi></placeName>
-                    <date calendar="gregorian" when="1886-04-28"><hi rendition="#italic">April</hi>
-                        28, 1886</date>
+                    <placeName>Legation of the French Republic in the United States,
+                        Washington</placeName>
+                    <date calendar="gregorian" when="1886-04-28">April 28, 1886</date>
                     <date notAfter="1886-04-28T23:59:59-05:00" notBefore="1886-04-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

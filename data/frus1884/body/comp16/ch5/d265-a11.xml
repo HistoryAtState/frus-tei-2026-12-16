@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Municipality of the City of
-                            Mier,<lb/>Office of the Chief Justice of Guardado, Republican
-                            Council</hi>,<lb/><hi rendition="#italic">Upper
-                        Guardado</hi></placeName>
-                    <date calendar="gregorian" when="1884-01-29"><hi rendition="#italic"
-                            >January</hi> 29, 1884</date>
+                    <placeName>Municipality of the City of Mier, Office of the Chief Justice of
+                        Guardado, Republican Council, Upper Guardado</placeName>
+                    <date calendar="gregorian" when="1884-01-29">January 29, 1884</date>
                     <date notAfter="1884-01-29T23:59:59-05:00" notBefore="1884-01-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

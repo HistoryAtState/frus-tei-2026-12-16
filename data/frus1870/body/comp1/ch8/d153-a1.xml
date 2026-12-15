@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
-                    <date calendar="gregorian" when="1870-07-29"><hi rendition="#italic">July</hi>
-                        29, 1870.</date>
+                    <placeName>Berlin</placeName>
+                    <date calendar="gregorian" when="1870-07-29">July 29, 1870.</date>
                     <date notAfter="1870-07-29T23:59:59-05:00" notBefore="1870-07-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
 
                 <head>[Circular.]</head>
                 <opener><dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1870-07-29"><hi rendition="#italic"
                                 >July</hi> 29, 1870.</date></dateline></opener>
                 <p>I have previously fulfilled, by a telegraphic dispatch to Count Bernstorff, on

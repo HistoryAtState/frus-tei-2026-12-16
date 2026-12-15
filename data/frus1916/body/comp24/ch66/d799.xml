@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">Tampico</hi></placeName>
-                    <date calendar="gregorian" when="1916-10-24T14:00:00-06:41">
-                        <hi rendition="#italic">October 24, 1916, 2 p.m.</hi>
-                    </date>
+                    <placeName>American Consulate, Tampico</placeName>
+                    <date calendar="gregorian" when="1916-10-24T14:00:00-06:41">October 24, 1916, 2
+                        p.m.</date>
                     <date notAfter="1916-10-24T15:41:00-05:00" notBefore="1916-10-24T15:41:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Military Division of West
-                            Mississippi,</hi>
-                        <hi rendition="#italic">New Orleans, La.,</hi></placeName>
-                    <date calendar="gregorian" when="1864-09-15"><hi rendition="#italic"
-                            >September</hi> 15, 1864.</date>
+                    <placeName>Headquarters Military Division of West Mississippi, New Orleans,
+                        La.</placeName>
+                    <date calendar="gregorian" when="1864-09-15">September 15, 1864.</date>
                     <date notAfter="1864-09-15T23:59:59-05:00" notBefore="1864-09-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Military Division of
                                 West Mississippi,</hi>
-                            <hi rendition="#italic">New Orleans, La.,</hi></placeName>
+                            <hi rendition="#italic">New Orleans, La.</hi></placeName>,
                         <date calendar="gregorian" when="1864-09-15"><hi rendition="#italic"
                                 >September</hi> 15, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">General</hi>: The correspondence of Colonel Day, in

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation</hi>,<lb/><hi
-                            rendition="#italic">Teheran</hi></placeName>
-                    <date calendar="gregorian" when="1904-12-12"><hi rendition="#italic">December
-                            12, 1904</hi></date>
+                    <placeName>American Legation, Teheran</placeName>
+                    <date calendar="gregorian" when="1904-12-12">December 12, 1904</date>
                     <date notAfter="1904-12-12T23:59:59-05:00" notBefore="1904-12-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States at Merida
-                            and Sisal,</hi>
-                        <hi rendition="#italic">Merida,</hi></placeName>
-                    <date calendar="gregorian" when="1868-01-05"><hi rendition="#italic"
-                            >January</hi> 5, 1868.</date>
+                    <placeName>Consulate of the United States at Merida and Sisal,
+                        Merida</placeName>
+                    <date calendar="gregorian" when="1868-01-05">January 5, 1868.</date>
                     <date notAfter="1868-01-05T23:59:59-05:00" notBefore="1868-01-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States at
                                 Merida and Sisal,</hi>
-                            <hi rendition="#italic">Merida,</hi></placeName>
+                            <hi rendition="#italic">Merida</hi></placeName>,
                         <date calendar="gregorian" when="1868-01-05"><hi rendition="#italic"
                                 >January</hi> 5, 1868.</date></dateline></opener>
                 <p>hasten to address myself to you, informing you that by virtue of a political

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-05-01"><hi rendition="#italic">May</hi> 1,
-                        1865.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1865-05-01">May 1, 1865.</date>
                     <date notAfter="1865-05-01T23:59:59-05:00" notBefore="1865-05-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Sir F. Bruce to Mr. Hunter</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-05-01"><hi rendition="#italic"
                                 >May</hi> 1, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: As I observe that a large quantity of

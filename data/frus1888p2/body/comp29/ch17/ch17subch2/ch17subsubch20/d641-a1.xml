@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial Ministry of Foreign
-                            Affairs,<lb/>Department of Internal Relations</hi>,<lb/><hi
-                            rendition="#italic">St Petersburg</hi></placeName>
-                    <date calendar="gregorian" when="1888-07-04"><hi rendition="#italic">July</hi> 4
-                        (16), 1888</date>
+                    <placeName>Imperial Ministry of Foreign Affairs, Department of Internal
+                        Relations, St Petersburg</placeName>
+                    <date calendar="gregorian" when="1888-07-04">July 4 (16), 1888</date>
                     <date notAfter="1888-07-04T23:59:59-05:00" notBefore="1888-07-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

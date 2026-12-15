@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Wormley’s Hotel</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1879-10-24"><hi rendition="#italic">October 24,
-                            1879</hi></date>
+                    <placeName>Wormley’s Hotel, Washington</placeName>
+                    <date calendar="gregorian" when="1879-10-24">October 24, 1879</date>
                     <date notAfter="1879-10-24T23:59:59-05:00" notBefore="1879-10-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

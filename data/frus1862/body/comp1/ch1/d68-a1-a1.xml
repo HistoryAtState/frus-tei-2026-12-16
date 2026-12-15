@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Flag-Ship Wabash,</hi>
-                        <hi rendition="#italic">Port Royal Harbor, S. C.,</hi></placeName>
-                    <date calendar="gregorian" when="1862-05-14"><hi rendition="#italic">May</hi>
-                        14, 1862.</date>
+                    <placeName>Flag-Ship Wabash, Port Royal Harbor, S. C.</placeName>
+                    <date calendar="gregorian" when="1862-05-14">May 14, 1862.</date>
                     <date notAfter="1862-05-14T23:59:59-05:00" notBefore="1862-05-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Flag-Ship Wabash,</hi>
-                            <hi rendition="#italic">Port Royal Harbor, S. C.,</hi></placeName>
+                            <hi rendition="#italic">Port Royal Harbor, S. C.</hi></placeName>,
                         <date calendar="gregorian" when="1862-05-14"><hi rendition="#italic"
                                 >May</hi> 14, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have read in the last papers the account

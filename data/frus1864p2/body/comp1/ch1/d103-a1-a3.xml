@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
-                    <date calendar="gregorian" when="1864-08-06"><hi rendition="#italic">August</hi>
-                        6, 1864,</date>
+                    <placeName>Foreign Office</placeName>
+                    <date calendar="gregorian" when="1864-08-06">August 6, 1864</date>
                     <date notAfter="1864-08-06T23:59:59-05:00" notBefore="1864-08-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +52,9 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi></placeName>,
                         <date calendar="gregorian" when="1864-08-06"><hi rendition="#italic"
-                                >August</hi> 6, 1864,</date></dateline></opener>
+                                >August</hi> 6, 1864</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have had the honor to receive your letter
                     of the 30th ultimo, in which you inform me that the attention of the United
                     States government has been drawn to the precise language of the form of

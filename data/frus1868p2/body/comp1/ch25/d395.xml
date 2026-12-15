@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Montevideo, Uruguay</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-11-14"><hi rendition="#italic"
-                            >November</hi> 14, 1868.</date>
+                    <placeName>Montevideo, Uruguay</placeName>
+                    <date calendar="gregorian" when="1868-11-14">November 14, 1868.</date>
                     <date notAfter="1868-11-14T23:59:59-05:00" notBefore="1868-11-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 8.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Montevideo, Uruguay</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Montevideo, Uruguay</hi></placeName>,
                         <date calendar="gregorian" when="1868-11-14"><hi rendition="#italic"
                                 >November</hi> 14, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to inform you that I

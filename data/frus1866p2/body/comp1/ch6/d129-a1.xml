@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Rome,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-10"><hi rendition="#italic">July</hi>
-                        10, 1866</date>
+                    <placeName>Rome</placeName>
+                    <date calendar="gregorian" when="1866-07-10">July 10, 1866</date>
                     <date notAfter="1866-07-10T23:59:59-05:00" notBefore="1866-07-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Rome,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Rome</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-10"><hi rendition="#italic"
                                 >July</hi> 10, 1866</date>.</dateline></opener>
                 <p>I, Henri B. de St. Marie, a native of Canada, British America, aged 33, do swear

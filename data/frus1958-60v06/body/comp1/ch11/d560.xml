@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">U.S. Naval Base, Newport, Rhode
-                        Island</hi></placeName>
+                    <placeName>U.S. Naval Base, Newport, Rhode Island</placeName>
                     <date ana="#date_undated-inferred-from-document-head" calendar="gregorian"
-                        when="1960-07-19T15:15:00-04:00"><hi rendition="#italic">July 19, 1960, 3:15
-                            p.m.</hi></date>
+                        when="1960-07-19T15:15:00-04:00">July 19, 1960, 3:15 p.m.</date>
                     <date notAfter="1960-07-19T14:15:00-05:00" notBefore="1960-07-19T14:15:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

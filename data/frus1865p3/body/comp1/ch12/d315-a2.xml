@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Agency and Consulate General of the
-                            United States of America in Egypt,</hi>
-                        <hi rendition="#italic">Alexandria,</hi></placeName>
-                    <date calendar="gregorian" when="1865-10-20"><hi rendition="#italic"
-                            >October</hi> 20, 1865.</date>
+                    <placeName>Agency and Consulate General of the United States of America in
+                        Egypt, Alexandria</placeName>
+                    <date calendar="gregorian" when="1865-10-20">October 20, 1865.</date>
                     <date notAfter="1865-10-20T23:59:59-05:00" notBefore="1865-10-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Agency and Consulate General of the
                                 United States of America in Egypt,</hi>
-                            <hi rendition="#italic">Alexandria,</hi></placeName>
+                            <hi rendition="#italic">Alexandria</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-20"><hi rendition="#italic"
                                 >October</hi> 20, 1865.</date></dateline></opener>
                 <p>YOUR EXCELLENCY: At an audience which his Highness, accorded me on the 25th of

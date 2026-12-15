@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation</hi>,<lb/><hi
-                            rendition="#italic">Brussels</hi></placeName>
-                    <date calendar="gregorian" when="1908-03-06"><hi rendition="#italic">March 6,
-                            1908</hi></date>
+                    <placeName>American Legation, Brussels</placeName>
+                    <date calendar="gregorian" when="1908-03-06">March 6, 1908</date>
                     <date notAfter="1908-03-06T23:59:59-05:00" notBefore="1908-03-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Moscow via Tokyo</hi></placeName>
+                    <placeName>Moscow via Tokyo</placeName>
                     <date calendar="gregorian" when="1940-06-20T16:00:00+03:00">June 20, 1940—4
                         p.m.</date>
                     <date notAfter="1940-06-20T08:00:00-05:00" notBefore="1940-06-20T08:00:00-05:00"

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Toronto,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-20"><hi rendition="#italic">July</hi>
-                        20, 1866.</date>
+                    <placeName>Toronto</placeName>
+                    <date calendar="gregorian" when="1866-07-20">July 20, 1866.</date>
                     <date notAfter="1866-07-20T23:59:59-05:00" notBefore="1866-07-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Wiley to Mr. Thurston</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Toronto,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Toronto</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-20"><hi rendition="#italic"
                                 >July</hi> 20, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> I desire to call your attention to the

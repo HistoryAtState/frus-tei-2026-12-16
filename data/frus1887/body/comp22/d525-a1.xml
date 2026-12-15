@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>257 <hi rendition="#small-caps">West Forty-fourth
-                            Street</hi>,<lb/><hi rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1887-02-10"><hi rendition="#italic"
-                            >February</hi> 10, 1887</date>
+                    <placeName>257 West Forty-fourth Street, New York</placeName>
+                    <date calendar="gregorian" when="1887-02-10">February 10, 1887</date>
                     <date notAfter="1887-02-10T23:59:59-05:00" notBefore="1887-02-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

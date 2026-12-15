@@ -33,8 +33,7 @@
             <settingDesc>
                 <setting>
                     <placeName>QUEBEC</placeName>
-                    <date calendar="gregorian" when="1864-12-22"><hi rendition="#italic"
-                            >December</hi> 22, 1864,</date>
+                    <date calendar="gregorian" when="1864-12-22">December 22, 1864</date>
                     <date notAfter="1864-12-22T23:59:59-05:00" notBefore="1864-12-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName>QUEBEC</placeName>, <date calendar="gregorian" when="1864-12-22"
                                 ><hi rendition="#italic">December</hi> 22,
-                    1864,</date></dateline></opener>
+                    1864</date>,</dateline></opener>
                 <p>S<hi rendition="#small-caps">ir</hi>: I have the honor to acknowledge the receipt
                     of your despatch of the 15th instant, with its enclosures, respecting two
                     vessels now building at Montreal, alleged to be for the naval service of the

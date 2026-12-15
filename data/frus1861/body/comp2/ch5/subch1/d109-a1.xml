@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Off Southwest Pass of
-                        Mississippi</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-09-19"><hi rendition="#italic"
-                            >September</hi> 19, 1861</date>
+                    <placeName>Off Southwest Pass of Mississippi</placeName>
+                    <date calendar="gregorian" when="1861-09-19">September 19, 1861</date>
                     <date notAfter="1861-09-19T23:59:59-05:00" notBefore="1861-09-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <head><hi rendition="#italic">Captain McKean to Commodore Mervine</hi>.</head>
                 <opener><dateline rendition="#float-right"><hi rendition="#small-caps">United States
                             Steamer Niagara</hi>,<lb/><placeName><hi rendition="#italic">Off
-                                Southwest Pass of Mississippi</hi>,</placeName>
+                                Southwest Pass of Mississippi</hi></placeName>,
                         <date calendar="gregorian" when="1861-09-19"><hi rendition="#italic"
                                 >September</hi> 19, 1861</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Your communication of the 17th instant,

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Antwerp,</hi></placeName>
-                    <date calendar="gregorian" when="1865-07-22"><hi rendition="#italic">July</hi>
-                        22, 1865.</date>
+                    <placeName>Antwerp</placeName>
+                    <date calendar="gregorian" when="1865-07-22">July 22, 1865.</date>
                     <date notAfter="1865-07-22T23:59:59-05:00" notBefore="1865-07-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[Enclosure No. 1.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Antwerp,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Antwerp</hi></placeName>,
                         <date calendar="gregorian" when="1865-07-22"><hi rendition="#italic"
                                 >July</hi> 22, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Enclosed we beg to hand you an address to

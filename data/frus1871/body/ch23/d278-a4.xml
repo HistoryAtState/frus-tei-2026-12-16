@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,
-                            Tegucigalpa</hi>, <hi rendition="#italic">Honduras,</hi></placeName>
-                    <date calendar="gregorian" when="1871-03-26"><hi rendition="#italic">March</hi>
-                        26, 1871,</date>
+                    <placeName>Legation of the United States, Tegucigalpa, Honduras</placeName>
+                    <date calendar="gregorian" when="1871-03-26">March 26, 1871</date>
                     <date notAfter="1871-03-26T23:59:59-05:00" notBefore="1871-03-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,9 +53,9 @@
                     <seg rendition="#float-left">No. 4.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,
-                                Tegucigalpa</hi>, <hi rendition="#italic">Honduras,</hi></placeName>
+                                Tegucigalpa</hi>, <hi rendition="#italic">Honduras</hi></placeName>,
                         <date calendar="gregorian" when="1871-03-26"><hi rendition="#italic"
-                                >March</hi> 26, 1871,</date></dateline></opener>
+                                >March</hi> 26, 1871</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt
                     of your communication of the 24th ultimo, informing me that the government had
                     been informed of the invasion of Honduras by a division of Salvador troops,

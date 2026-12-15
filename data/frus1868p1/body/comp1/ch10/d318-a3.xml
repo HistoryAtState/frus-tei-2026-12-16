@@ -34,10 +34,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Corvette Dupleix</hi>, <hi
-                            rendition="#italic">Osaka Roads,</hi></placeName>
-                    <date calendar="gregorian" when="1868-03-10"><hi rendition="#italic">March</hi>
-                        10, 1868,</date>
+                    <placeName>Corvette Dupleix, Osaka Roads</placeName>
+                    <date calendar="gregorian" when="1868-03-10">March 10, 1868</date>
                     <date notAfter="1868-03-10T23:59:59-05:00" notBefore="1868-03-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -59,9 +57,9 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Corvette Dupleix</hi>, <hi
-                                rendition="#italic">Osaka Roads,</hi></placeName>
+                                rendition="#italic">Osaka Roads</hi></placeName>,
                         <date calendar="gregorian" when="1868-03-10"><hi rendition="#italic"
-                                >March</hi> 10, 1868,</date></dateline></opener>
+                                >March</hi> 10, 1868</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The four wounded who survived the murder of
                     Sakai being convalescent to-day, I questioned them more particularly, and I have
                     collected information, which enables me more correctly to represent the facts in

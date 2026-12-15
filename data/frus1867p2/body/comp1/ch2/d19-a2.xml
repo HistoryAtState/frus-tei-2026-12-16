@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Yedo</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-01-01">12<hi rendition="#italic">th
-                            January,</hi> 1867,</date>
+                    <placeName>Yedo</placeName>
+                    <date calendar="gregorian" when="1867-01-01">12th January, 1867</date>
                     <date notAfter="1867-01-01T23:59:59-05:00" notBefore="1867-01-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +52,9 @@
                 <head> Mr. Von Polsbroeck to Mr. Van Valkenburgh. </head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Yedo</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Yedo</hi></placeName>,
                         <date calendar="gregorian" when="1867-01-01">12<hi rendition="#italic">th
-                                January,</hi> 1867,</date>
+                                January,</hi> 1867</date>,
                     </dateline>
                 </opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to inform you that I

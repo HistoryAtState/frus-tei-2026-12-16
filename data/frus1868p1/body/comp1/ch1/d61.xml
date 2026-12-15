@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">London,</hi></placeName>
-                    <date calendar="gregorian" when="1868-04-08"><hi rendition="#italic">April</hi>
-                        8, 1868.</date>
+                    <placeName>Legation of the United States, London</placeName>
+                    <date calendar="gregorian" when="1868-04-08">April 8, 1868.</date>
                     <date notAfter="1868-04-08T23:59:59-05:00" notBefore="1868-04-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 1568.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">London,</hi></placeName>
+                                <hi rendition="#italic">London</hi></placeName>,
                         <date calendar="gregorian" when="1868-04-08"><hi rendition="#italic"
                                 >April</hi> 8, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In consequence of representations made to

@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Republic, Government of the State
-                            of Sinaloa, and Military Commandancy, Mazatlan,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-10"><hi rendition="#italic"
-                            >January</hi> 24, 1864.</date>
+                    <placeName>Mexican Republic, Government of the State of Sinaloa, and Military
+                        Commandancy, Mazatlan</placeName>
+                    <date calendar="gregorian" when="1864-01-10">January 24, 1864.</date>
                     <date notAfter="1864-01-10T23:59:59-05:00" notBefore="1864-01-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Mexican Republic, Government of the
                                 State of Sinaloa, and Military Commandancy,
-                            Mazatlan,</hi></placeName>
+                            Mazatlan</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-10"><hi rendition="#italic"
                                 >January</hi> 24, 1864.</date></dateline></opener>
                 <p>In La Libertad, official journal of Durango, of the 8th instant, I saw published

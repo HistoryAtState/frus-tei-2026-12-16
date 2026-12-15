@@ -31,9 +31,8 @@
             <settingDesc>
                 <setting>
                     <placeName/>
-                    <date calendar="gregorian" when="1942-05-29T16:45:00">
-                        <hi rendition="#italic">May 29, 1942</hi> (<hi rendition="#italic">4:45
-                            p.m.—6:15 p.m.</hi>)</date>
+                    <date calendar="gregorian" when="1942-05-29T16:45:00">May 29, 1942 (4:45
+                        p.m.—6:15 p.m.)</date>
                     <date notAfter="1942-05-29T16:45:00-05:00" notBefore="1942-05-29T16:45:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

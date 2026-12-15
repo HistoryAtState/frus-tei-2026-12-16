@@ -35,9 +35,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Brazos Santiago,</hi></placeName>
-                    <date calendar="gregorian" when="1867-03-08"><hi rendition="#italic">March</hi>
-                        8</date>
+                    <placeName>Brazos Santiago</placeName>
+                    <date calendar="gregorian" when="1867-03-08">March 8</date>
                     <date notAfter="1867-03-08T23:59:59-05:00" notBefore="1867-03-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -62,7 +61,7 @@
                     of the Mexican chieftains.</head>
                 <opener>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps">Brazos
-                                Santiago,</hi></placeName>
+                                Santiago</hi></placeName>,
                         <date calendar="gregorian" when="1867-03-08"><hi rendition="#italic"
                                 >March</hi> 8</date>.</dateline>
                 </opener>

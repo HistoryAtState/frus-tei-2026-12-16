@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Quito,</hi></placeName>
-                    <date calendar="gregorian" when="1868-08-19"><hi rendition="#italic">August</hi>
-                        19, 1868.</date>
+                    <placeName>Quito</placeName>
+                    <date calendar="gregorian" when="1868-08-19">August 19, 1868.</date>
                     <date notAfter="1868-08-19T23:59:59-05:00" notBefore="1868-08-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[Translation from the National, of Lima, September 2, 1868.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Quito,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Quito</hi></placeName>,
                         <date calendar="gregorian" when="1868-08-19"><hi rendition="#italic"
                                 >August</hi> 19, 1868.</date></dateline></opener>
                 <p>At half-past one o’clock a. m., on the 16th instant, a terrible earthquake

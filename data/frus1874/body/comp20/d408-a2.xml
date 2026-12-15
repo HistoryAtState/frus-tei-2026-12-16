@@ -31,11 +31,11 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office, Tokei</hi></placeName>
+                    <placeName>Foreign Office, Tokei</placeName>
                     <date
                         ana="#date_conversion-issue-inferred-from-document-content-and-sibling-dates"
-                        calendar="gregorian" when="1873-09-20">20<hi rendition="#italic">th of Ninth
-                            month of</hi> 6<hi rendition="#italic">th year, Muyi</hi></date>
+                        calendar="gregorian" when="1873-09-20">20th of Ninth month of 6th year,
+                        Muyi</date>
                     <date notAfter="1873-09-20T23:59:59-05:00" notBefore="1873-09-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

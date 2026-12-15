@@ -30,10 +30,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Washington</hi></placeName>
+                    <placeName>Washington</placeName>
                     <date ana="#date_undated-inferred-from-sibling-dates" calendar="gregorian"
-                        notAfter="1962-05-12T23:59:59-04:00" notBefore="1962-05-11T00:00:00-04:00"
-                            ><hi rendition="#italic">undated</hi></date>
+                        notAfter="1962-05-12T23:59:59-04:00"
+                        notBefore="1962-05-11T00:00:00-04:00">undated</date>
                     <date notAfter="1962-05-12T22:59:59-05:00" notBefore="1962-05-10T23:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

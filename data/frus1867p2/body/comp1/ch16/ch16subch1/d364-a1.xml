@@ -33,11 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Chihuahua,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1866-11-16"><hi rendition="#italic"
-                            >November</hi> 16, 1866</date>
+                    <placeName>Chihuahua</placeName>
+                    <date calendar="gregorian" when="1866-11-16">November 16, 1866</date>
                     <date notAfter="1866-11-16T23:59:59-05:00" notBefore="1866-11-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -61,8 +58,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">Chihuahua,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">Chihuahua</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1866-11-16"><hi rendition="#italic"
                                 >November</hi> 16, 1866</date>.</dateline>
                 </opener>

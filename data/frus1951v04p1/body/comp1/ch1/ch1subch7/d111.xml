@@ -32,8 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Trieste</hi></placeName>
+                    <placeName>Trieste</placeName>
                     <date calendar="gregorian" when="1951-09-03T15:00:00+01:00">September 3, 1951—3
                         p.m.</date>
                     <date notAfter="1951-09-03T09:00:00-05:00" notBefore="1951-09-03T09:00:00-05:00"

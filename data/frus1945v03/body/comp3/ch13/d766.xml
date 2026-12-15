@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Hoechst</hi></placeName>
+                    <placeName>Hoechst</placeName>
                     <date calendar="gregorian" when="1945-07-14T18:00:00+03:00">July 14, 1945—6
                         p.m.</date>
                     <date notAfter="1945-07-14T10:00:00-05:00" notBefore="1945-07-14T10:00:00-05:00"

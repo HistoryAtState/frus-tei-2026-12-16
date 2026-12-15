@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">London</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-07-11"><hi rendition="#italic">July</hi>
-                        11, 1861</date>
+                    <placeName>London</placeName>
+                    <date calendar="gregorian" when="1861-07-11">July 11, 1861</date>
                     <date notAfter="1861-07-11T23:59:59-05:00" notBefore="1861-07-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head><hi rendition="#italic">Mr. Adams to Lord John Russell</hi>.</head>
                 <opener><dateline rendition="#float-right"><hi rendition="#small-caps">Legation of
                             the United States</hi>,<lb/><placeName><hi rendition="#italic"
-                                >London</hi>,</placeName>
+                                >London</hi></placeName>,
                         <date calendar="gregorian" when="1861-07-11"><hi rendition="#italic"
                                 >July</hi> 11, 1861</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My Lord</hi>: From the tenor of the last despatches

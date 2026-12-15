@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Cape Town,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-14"><hi rendition="#italic"
-                            >January</hi> 14, 1864.</date>
+                    <placeName>Cape Town</placeName>
+                    <date calendar="gregorian" when="1864-01-14">January 14, 1864.</date>
                     <date notAfter="1864-01-14T23:59:59-05:00" notBefore="1864-01-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Lieutenant Low, C. S. N., to Sir P. Wodehouse.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Cape Town,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Cape Town</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-14"><hi rendition="#italic"
                                 >January</hi> 14, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I beg to acknowledge receipt of your letter

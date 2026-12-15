@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Colmarberg</hi></placeName>
-                    <date calendar="gregorian" when="1912-02-28">
-                        <hi rendition="#italic">February 28, 1912</hi></date>
+                    <placeName>Colmarberg</placeName>
+                    <date calendar="gregorian" when="1912-02-28">February 28, 1912</date>
                     <date notAfter="1912-02-28T23:59:59-05:00" notBefore="1912-02-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

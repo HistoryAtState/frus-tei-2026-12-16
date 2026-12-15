@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Treasury Department First
-                            Section</hi>,<lb/><hi rendition="#italic">Mexico</hi></placeName>
-                    <date calendar="gregorian" when="1872-03-16"><hi rendition="#italic">March</hi>
-                        16, 1872</date>
+                    <placeName>Treasury Department First Section, Mexico</placeName>
+                    <date calendar="gregorian" when="1872-03-16">March 16, 1872</date>
                     <date notAfter="1872-03-16T23:59:59-05:00" notBefore="1872-03-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Shanghai General Chamber of
-                        Commerce</hi>, <hi rendition="#italic">Shanghai,</hi></placeName>
-                    <date calendar="gregorian" when="1866-04-11"><hi rendition="#italic">April</hi>
-                        11, 1866.</date>
+                    <placeName>Shanghai General Chamber of Commerce, Shanghai</placeName>
+                    <date calendar="gregorian" when="1866-04-11">April 11, 1866.</date>
                     <date notAfter="1866-04-11T23:59:59-05:00" notBefore="1866-04-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Shanghai General Chamber of
-                                Commerce</hi>, <hi rendition="#italic">Shanghai,</hi></placeName>
+                                Commerce</hi>, <hi rendition="#italic">Shanghai</hi></placeName>,
                         <date calendar="gregorian" when="1866-04-11"><hi rendition="#italic"
                                 >April</hi> 11, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to enclose to you a copy

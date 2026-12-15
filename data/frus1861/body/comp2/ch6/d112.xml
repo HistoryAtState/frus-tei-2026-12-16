@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Vienna</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-04-15"><hi rendition="#italic">April</hi>
-                        15, 1861</date>
+                    <placeName>Vienna</placeName>
+                    <date calendar="gregorian" when="1861-04-15">April 15, 1861</date>
                     <date notAfter="1861-04-15T23:59:59-05:00" notBefore="1861-04-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                     <seg rendition="#float-left">No. 20.]</seg>
                     <dateline rendition="#float-right"><hi rendition="#small-caps">Legation of the
                             United States</hi>,<lb/><placeName><hi rendition="#italic"
-                            >Vienna</hi>,</placeName>
+                            >Vienna</hi></placeName>,
                         <date calendar="gregorian" when="1861-04-15"><hi rendition="#italic"
                                 >April</hi> 15, 1861</date>.</dateline>
                 </opener>

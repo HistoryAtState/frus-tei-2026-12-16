@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">London,</hi></placeName>
-                    <date calendar="gregorian" when="1863-09-28"><hi rendition="#italic"
-                            >September</hi> 28, 1863.</date>
+                    <placeName>London</placeName>
+                    <date calendar="gregorian" when="1863-09-28">September 28, 1863.</date>
                     <date notAfter="1863-09-28T23:59:59-05:00" notBefore="1863-09-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. Mason to Earl Russell.—Russell.—(Received October 2)</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">London,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">London</hi></placeName>,
                         <date calendar="gregorian" when="1863-09-28"><hi rendition="#italic"
                                 >September</hi> 28, 1863.</date></dateline></opener>
                 <p>Mr. Mason presents his compliments to Earl Russell, and has the honor to enclose

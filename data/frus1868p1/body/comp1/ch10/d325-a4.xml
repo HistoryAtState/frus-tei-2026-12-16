@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Her Britannic Majesty’s Legation,
-                            Hiogo,</hi></placeName>
-                    <date calendar="gregorian" when="1868-03-29"><hi rendition="#italic">March</hi>
-                        29, 1868.</date>
+                    <placeName>Her Britannic Majesty’s Legation, Hiogo</placeName>
+                    <date calendar="gregorian" when="1868-03-29">March 29, 1868.</date>
                     <date notAfter="1868-03-29T23:59:59-05:00" notBefore="1868-03-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Her Britannic Majesty’s Legation,
-                                Hiogo,</hi></placeName>
+                                Hiogo</hi></placeName>,
                         <date calendar="gregorian" when="1868-03-29"><hi rendition="#italic"
                                 >March</hi> 29, 1868.</date></dateline></opener>
                 <p>The undersigned hereby publishes for general information the annexed translation

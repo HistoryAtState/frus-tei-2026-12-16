@@ -33,11 +33,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State and
-                            Justice,<lb/>Division of State</hi>,<lb/><hi rendition="#italic"
-                            >Habana</hi></placeName>
-                    <date calendar="gregorian" when="1906-07-26"><hi rendition="#italic">July 26,
-                            1906</hi></date>
+                    <placeName>Department of State and Justice, Division of State,
+                        Habana</placeName>
+                    <date calendar="gregorian" when="1906-07-26">July 26, 1906</date>
                     <date notAfter="1906-07-26T23:59:59-05:00" notBefore="1906-07-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

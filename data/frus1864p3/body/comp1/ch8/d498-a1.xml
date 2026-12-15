@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office U.S. Military Telegraph</hi>, <hi
-                            rendition="#italic">War Department</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-10-15"><hi rendition="#italic"
-                            >October</hi> 15, 1864.</date>
+                    <placeName>Office U.S. Military Telegraph, War Department</placeName>
+                    <date calendar="gregorian" when="1864-10-15">October 15, 1864.</date>
                     <date notAfter="1864-10-15T23:59:59-05:00" notBefore="1864-10-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Office U.S. Military Telegraph</hi>,
-                                <hi rendition="#italic">War Department</hi>,</placeName>
+                                <hi rendition="#italic">War Department</hi></placeName>,
                         <date calendar="gregorian" when="1864-10-15"><hi rendition="#italic"
                                 >October</hi> 15, 1864.</date></dateline></opener>
                 <p>The following telegram was received at Washington 5.50 p. m., from San Francisco,

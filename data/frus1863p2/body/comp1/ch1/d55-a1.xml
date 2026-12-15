@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Palace of Fontainebleau</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-06-12"><hi rendition="#italic">June</hi>
-                        12.</date>
+                    <placeName>Palace of Fontainebleau</placeName>
+                    <date calendar="gregorian" when="1863-06-12">June 12.</date>
                     <date notAfter="1863-06-12T23:59:59-05:00" notBefore="1863-06-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Palace of
-                            Fontainebleau</hi>,</placeName>
+                            Fontainebleau</hi></placeName>,
                         <date calendar="gregorian" when="1863-06-12"><hi rendition="#italic"
                                 >June</hi> 12.</date></dateline></opener>
                 <p><hi rendition="#small-caps">General:</hi> The news of the capture of Puebla

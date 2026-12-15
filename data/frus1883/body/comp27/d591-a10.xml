@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States of Venezuela</hi>,<lb/><hi
-                            rendition="#small-caps">Ministry of Foreign Relations</hi>,<lb/><hi
-                            rendition="#italic">Caracas</hi></placeName>
-                    <date calendar="gregorian" when="1881-02-01"><hi rendition="#italic"
-                            >February</hi> 1, 1881</date>
+                    <placeName>United States of Venezuela, Ministry of Foreign Relations,
+                        Caracas</placeName>
+                    <date calendar="gregorian" when="1881-02-01">February 1, 1881</date>
                     <date notAfter="1881-02-01T23:59:59-05:00" notBefore="1881-02-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

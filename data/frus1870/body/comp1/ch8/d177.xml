@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1870-08-29"><hi rendition="#italic">August</hi>
-                        29, 1870.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1870-08-29">August 29, 1870.</date>
                     <date notAfter="1870-08-29T23:59:59-05:00" notBefore="1870-08-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Baron Gerolt to Mr. Fish.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1870-08-29"><hi rendition="#italic"
                                 >August</hi> 29, 1870.</date></dateline></opener>
                 <p>The undersigned, envoy and minister plenipotentiary of the North German Union,

@@ -34,8 +34,7 @@
             <settingDesc>
                 <setting>
                     <placeName>Akron, Ohio</placeName>
-                    <date calendar="gregorian" when="1914-10-27">
-                        <hi rendition="#italic">October 27, 1914</hi></date>
+                    <date calendar="gregorian" when="1914-10-27">October 27, 1914</date>
                     <date notAfter="1914-10-27T23:59:59-05:00" notBefore="1914-10-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

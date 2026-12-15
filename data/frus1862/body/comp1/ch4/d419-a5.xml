@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America</hi>, <hi rendition="#italic">Vigo</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-04-23"><hi rendition="#italic">April</hi>
-                        23, 1862.</date>
+                    <placeName>Consulate of the United States of America, Vigo</placeName>
+                    <date calendar="gregorian" when="1862-04-23">April 23, 1862.</date>
                     <date notAfter="1862-04-23T23:59:59-05:00" notBefore="1862-04-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
-                                America</hi>, <hi rendition="#italic">Vigo</hi>,</placeName>
+                                America</hi>, <hi rendition="#italic">Vigo</hi></placeName>,
                         <date calendar="gregorian" when="1862-04-23"><hi rendition="#italic"
                                 >April</hi> 23, 1862.</date></dateline></opener>
                 <p>I have the honor to acknowledge the receipt of your despatch dated the 16th

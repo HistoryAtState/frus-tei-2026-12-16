@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Department</hi>,<lb/><hi
-                            rendition="#italic">Tokei</hi></placeName>
-                    <date calendar="japanese-nengō" when="1874-07-27"><hi rendition="#italic"
-                            >the</hi> 27<hi rendition="#italic">th of the</hi> 7<hi
-                            rendition="#italic">th month, the</hi> 7<hi rendition="#italic">th year
-                            of Meiji</hi>. (July 27, 1874.)</date>
+                    <placeName>Foreign Department, Tokei</placeName>
+                    <date calendar="japanese-nengō" when="1874-07-27">the 27th of the 7th month, the
+                        7th year of Meiji. (July 27, 1874.)</date>
                     <date notAfter="1874-07-27T23:59:59-05:00" notBefore="1874-07-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Vichy</hi></placeName>
+                    <placeName>Vichy</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1941-08-01T13:50:00-04:00"
                         notBefore="1941-07-29T21:00:00+02:00">undated</date>

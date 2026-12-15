@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Berlin</hi> (via Copenhagen)</placeName>
+                    <placeName>Berlin (via Copenhagen)</placeName>
                     <date calendar="gregorian" when="1939-11-21T16:00:00+01:00">November 21, 1939—4
                         p.m.</date>
                     <date notAfter="1939-11-21T10:00:00-05:00" notBefore="1939-11-21T10:00:00-05:00"

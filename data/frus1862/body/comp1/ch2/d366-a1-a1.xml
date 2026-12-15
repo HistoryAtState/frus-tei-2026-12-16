@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Treasury Department,</hi></placeName>
-                    <date calendar="gregorian" when="1862-05-23"><hi rendition="#italic">May</hi>
-                        23, 1862.</date>
+                    <placeName>Treasury Department</placeName>
+                    <date calendar="gregorian" when="1862-05-23">May 23, 1862.</date>
                     <date notAfter="1862-05-23T23:59:59-05:00" notBefore="1862-05-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Chase to Mr. Stevens.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Treasury Department,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Treasury Department</hi></placeName>,
                         <date calendar="gregorian" when="1862-05-23"><hi rendition="#italic"
                                 >May</hi> 23, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to transmit, herewith, a

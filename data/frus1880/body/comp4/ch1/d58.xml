@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Belgium</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1880-07-23"><hi rendition="#italic">July</hi>
-                        23, 1880</date>
+                    <placeName>Legation of Belgium, Washington</placeName>
+                    <date calendar="gregorian" when="1880-07-23">July 23, 1880</date>
                     <date notAfter="1880-07-23T23:59:59-05:00" notBefore="1880-07-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

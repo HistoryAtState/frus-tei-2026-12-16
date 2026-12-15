@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>20 <hi rendition="#small-caps">Boulevard Montmartre</hi>,<lb/><hi
-                            rendition="#italic">Paris</hi></placeName>
-                    <date calendar="gregorian" when="1887-01-08"><hi rendition="#italic"
-                            >January</hi> 8, 1887</date>
+                    <placeName>20 Boulevard Montmartre, Paris</placeName>
+                    <date calendar="gregorian" when="1887-01-08">January 8, 1887</date>
                     <date notAfter="1887-01-08T23:59:59-05:00" notBefore="1887-01-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

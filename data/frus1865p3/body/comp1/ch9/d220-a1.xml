@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate General of Switzerland,</hi>
-                        <hi rendition="#italic">Washington, D. C.,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1865-01-31"><hi rendition="#italic"
-                            >January</hi> 31, 1865.</date>
+                    <placeName>Consulate General of Switzerland, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1865-01-31">January 31, 1865.</date>
                     <date notAfter="1865-01-31T23:59:59-05:00" notBefore="1865-01-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,8 +54,8 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate General of
                                 Switzerland,</hi>
-                            <hi rendition="#italic">Washington, D. C.,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Washington, D. C.</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1865-01-31"><hi rendition="#italic"
                                 >January</hi> 31, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In compliance with the request of the

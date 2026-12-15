@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate, Tower
-                            Building,</hi>
-                        <hi rendition="#italic">South Water street, Liverpool,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1865-03-21"><hi rendition="#italic">March</hi>
-                        21,1865.</date>
+                    <placeName>United States Consulate, Tower Building, South Water street,
+                        Liverpool</placeName>
+                    <date calendar="gregorian" when="1865-03-21">March 21,1865.</date>
                     <date notAfter="1865-03-21T23:59:59-05:00" notBefore="1865-03-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -59,8 +56,8 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate, Tower
                                 Building,</hi>
-                            <hi rendition="#italic">South Water street, Liverpool,</hi>
-                        </placeName>
+                            <hi rendition="#italic">South Water street, Liverpool</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1865-03-21"><hi rendition="#italic"
                                 >March</hi> 21,1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I wrote you on Sunday last about the

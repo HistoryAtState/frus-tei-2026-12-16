@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">San Luis Potosi,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-06-08"><hi rendition="#italic">June</hi>
-                        8, 1867, <hi rendition="#italic">Twenty minutes past</hi> 8 <hi
-                            rendition="#italic">o’clock, evening.</hi></date>
+                    <placeName>San Luis Potosi</placeName>
+                    <date calendar="gregorian" when="1867-06-08">June 8, 1867, Twenty minutes past 8
+                        o’clock, evening.</date>
                     <date notAfter="1867-06-08T23:59:59-05:00" notBefore="1867-06-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,8 +54,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">San Luis Potosi,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">San Luis Potosi</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-06-08"><hi rendition="#italic"
                                 >June</hi> 8, 1867, <hi rendition="#italic">Twenty minutes past</hi>
                             8 <hi rendition="#italic">o’clock, evening.</hi></date>

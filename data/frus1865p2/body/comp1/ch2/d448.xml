@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                            rendition="#italic">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1865-10-28"><hi rendition="#italic"
-                            >October</hi> 28, 1865.</date>
+                    <placeName>United States Legation, Paris</placeName>
+                    <date calendar="gregorian" when="1865-10-28">October 28, 1865.</date>
                     <date notAfter="1865-10-28T23:59:59-05:00" notBefore="1865-10-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener><seg rendition="#float-left">No. 193.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                                rendition="#italic">Paris,</hi></placeName>
+                                rendition="#italic">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-28"><hi rendition="#italic"
                                 >October</hi> 28, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The assassination of President Lincoln set

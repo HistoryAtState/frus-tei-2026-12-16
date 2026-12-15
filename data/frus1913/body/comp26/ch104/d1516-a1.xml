@@ -32,10 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Legation of Peru</hi>, <lb/>
-                        <hi rendition="#italic">Washington, D. C.</hi>
-                    </placeName>
+                    <placeName>Legation of Peru, Washington, D. C.</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" when="1913-08-10">undated</date>
                     <date notAfter="1913-08-10T23:59:59-05:00" notBefore="1913-08-10T00:00:00-05:00"

@@ -30,11 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">Monrovia,
-                        Liberia</hi></placeName>
-                    <date calendar="gregorian" when="1879-05-30"><hi rendition="#italic">May</hi>
-                        30, 1879</date>
+                    <placeName>Legation of the United States, Monrovia, Liberia</placeName>
+                    <date calendar="gregorian" when="1879-05-30">May 30, 1879</date>
                     <date notAfter="1879-05-30T23:59:59-05:00" notBefore="1879-05-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

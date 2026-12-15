@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">London,</hi></placeName>
-                    <date calendar="gregorian" when="1862-10-03"><hi rendition="#italic"
-                            >October</hi> 3, 1862,</date>
+                    <placeName>Legation of the United States, London</placeName>
+                    <date calendar="gregorian" when="1862-10-03">October 3, 1862</date>
                     <date notAfter="1862-10-03T23:59:59-05:00" notBefore="1862-10-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +51,9 @@
                     <seg rendition="#float-left">No. 229.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">London,</hi></placeName>
+                            <hi rendition="#italic">London</hi></placeName>,
                         <date calendar="gregorian" when="1862-10-03"><hi rendition="#italic"
-                                >October</hi> 3, 1862,</date></dateline></opener>
+                                >October</hi> 3, 1862</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Since the date of my last I have received
                     despatches from the department numbered from 339 to 349, both inclusive.</p>
                 <p>The telegraph intelligence so far outstrips the ordinary course of communication

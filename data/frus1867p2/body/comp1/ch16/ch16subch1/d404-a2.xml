@@ -32,12 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Department of War and Navy,</hi>
-                        <hi rendition="#italic">San Luis Potosi,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-05-15"><hi rendition="#italic">May</hi>
-                        15, 1867</date>
+                    <placeName>Department of War and Navy, San Luis Potosi</placeName>
+                    <date calendar="gregorian" when="1867-05-15">May 15, 1867</date>
                     <date notAfter="1867-05-15T23:59:59-05:00" notBefore="1867-05-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,8 +54,8 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">Department of War and Navy,</hi>
-                            <hi rendition="#italic">San Luis Potosi,</hi>
-                        </placeName>
+                            <hi rendition="#italic">San Luis Potosi</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-05-15"><hi rendition="#italic"
                                 >May</hi> 15, 1867</date>.</dateline>
                 </opener>

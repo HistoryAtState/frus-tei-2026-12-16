@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Rangoon</hi></placeName>
+                    <placeName>Rangoon</placeName>
                     <date calendar="gregorian" when="1947-08-02T12:00:00+06:30">August 2,
                         1947—noon</date>
                     <date notAfter="1947-08-02T00:30:00-05:00" notBefore="1947-08-02T00:30:00-05:00"

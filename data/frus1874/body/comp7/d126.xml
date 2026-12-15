@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Guatemala in the United
-                            States</hi>,<lb/><hi rendition="#small-caps">No.</hi> 13 <hi
-                            rendition="#small-caps">South William Street, New York</hi></placeName>
-                    <date calendar="gregorian" when="1873-11-22"><hi rendition="#italic"
-                            >November</hi> 22, 1873</date>
+                    <placeName>Legation of Guatemala in the United States, No. 13 South William
+                        Street, New York</placeName>
+                    <date calendar="gregorian" when="1873-11-22">November 22, 1873</date>
                     <date notAfter="1873-11-22T23:59:59-05:00" notBefore="1873-11-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

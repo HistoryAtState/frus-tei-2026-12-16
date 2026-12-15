@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation</hi>,<lb/><hi
-                            rendition="#italic">Tokei, Japan</hi></placeName>
-                    <date calendar="gregorian" when="1879-06-16"><hi rendition="#italic">June</hi>
-                        16, 1879</date>
+                    <placeName>United States Legation, Tokei, Japan</placeName>
+                    <date calendar="gregorian" when="1879-06-16">June 16, 1879</date>
                     <date notAfter="1879-06-16T23:59:59-05:00" notBefore="1879-06-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

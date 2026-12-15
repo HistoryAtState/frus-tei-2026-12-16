@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British Consulate,</hi>
-                        <hi rendition="#italic">Shanghai,</hi></placeName>
-                    <date calendar="gregorian" when="1864-03-26"><hi rendition="#italic">March</hi>
-                        26, 1864.</date>
+                    <placeName>British Consulate, Shanghai</placeName>
+                    <date calendar="gregorian" when="1864-03-26">March 26, 1864.</date>
                     <date notAfter="1864-03-26T23:59:59-05:00" notBefore="1864-03-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <seg rendition="#float-left">No. 100.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">British Consulate,</hi>
-                            <hi rendition="#italic">Shanghai,</hi></placeName>
+                            <hi rendition="#italic">Shanghai</hi></placeName>,
                         <date calendar="gregorian" when="1864-03-26"><hi rendition="#italic"
                                 >March</hi> 26, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to enclose, for your

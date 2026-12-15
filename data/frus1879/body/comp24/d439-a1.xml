@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs, Political
-                            Division,</hi></placeName>
-                    <date calendar="gregorian" when="1879-03-14"><hi rendition="#italic">March</hi>
-                        14, 1879</date>
+                    <placeName>Ministry of Foreign Affairs, Political Division</placeName>
+                    <date calendar="gregorian" when="1879-03-14">March 14, 1879</date>
                     <date notAfter="1879-03-14T23:59:59-05:00" notBefore="1879-03-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <head><hi rendition="#italic">Mr. Corvo to Mr. Moran.</hi></head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >Ministry of Foreign Affairs, Political
-                            Division,</hi></placeName><lb/><date calendar="gregorian"
+                            Division</hi></placeName>,<lb/><date calendar="gregorian"
                             when="1879-03-14"><hi rendition="#italic">March</hi> 14,
                         1879</date>.</dateline></opener>
                 <p>The number of American ships which put into the Cape Verde Islands at the season

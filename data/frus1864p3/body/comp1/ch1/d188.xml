@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1864-08-19"><hi rendition="#italic">August</hi>
-                        19, 1864.</date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1864-08-19">August 19, 1864.</date>
                     <date notAfter="1864-08-19T23:59:59-05:00" notBefore="1864-08-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 521.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1864-08-19"><hi rendition="#italic"
                                 >August</hi> 19, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: M. Dronyn de l’Huys recently made complaint

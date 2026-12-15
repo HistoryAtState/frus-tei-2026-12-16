@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State and Foreign
-                            Relations</hi>, <hi rendition="#italic">Luque</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-03-20"><hi rendition="#italic">March</hi>
-                        20, 1868.</date>
+                    <placeName>Department of State and Foreign Relations, Luque</placeName>
+                    <date calendar="gregorian" when="1868-03-20">March 20, 1868.</date>
                     <date notAfter="1868-03-20T23:59:59-05:00" notBefore="1868-03-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State and Foreign
-                                Relations</hi>, <hi rendition="#italic">Luque</hi>,</placeName>
+                                Relations</hi>, <hi rendition="#italic">Luque</hi></placeName>,
                         <date calendar="gregorian" when="1868-03-20"><hi rendition="#italic"
                                 >March</hi> 20, 1868.</date></dateline></opener>
                 <p>The undersigned, chief clerk of the department of foreign affairs, by order of

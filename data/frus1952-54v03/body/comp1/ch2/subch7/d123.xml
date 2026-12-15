@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Stockholm</hi></placeName>
+                    <placeName>Stockholm</placeName>
                     <date calendar="gregorian" when="1953-05-20T11:00:00+01:00">May </date>
                     <date notAfter="1953-05-20T05:00:00-05:00" notBefore="1953-05-20T05:00:00-05:00"
                         type="frus-doc-dateTime"/>

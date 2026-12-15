@@ -31,9 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Rio de Janeiro</hi></placeName>
-                    <date calendar="gregorian" when="1956-12-15T12:00:00-03:00"><hi
-                            rendition="#italic">December 15, 1956—noon</hi></date>
+                    <placeName>Rio de Janeiro</placeName>
+                    <date calendar="gregorian" when="1956-12-15T12:00:00-03:00">December 15,
+                        1956—noon</date>
                     <date notAfter="1956-12-15T10:00:00-05:00" notBefore="1956-12-15T10:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

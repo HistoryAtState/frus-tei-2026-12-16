@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Alexandria, Egypt,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-22"><hi rendition="#italic"
-                            >December</hi> 22, 1864.</date>
+                    <placeName>Alexandria, Egypt</placeName>
+                    <date calendar="gregorian" when="1864-12-22">December 22, 1864.</date>
                     <date notAfter="1864-12-22T23:59:59-05:00" notBefore="1864-12-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                     <seg rendition="#float-left">No. 10.]</seg>
                     <dateline rendition="#float-right"><hi rendition="#small-caps">Agency and
                             Consulate General of the U. S. of America</hi>, <placeName><hi
-                                rendition="#italic">Alexandria, Egypt,</hi></placeName>
+                                rendition="#italic">Alexandria, Egypt</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-22"><hi rendition="#italic"
                                 >December</hi> 22, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> When the Sultan visited Egypt about two

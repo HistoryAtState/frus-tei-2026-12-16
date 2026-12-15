@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Her Britannic Majesty’s Ship
-                            Carysfort</hi>,<lb/><hi rendition="#italic">Woahoo</hi></placeName>
-                    <date calendar="gregorian" when="1843-02-11"><hi rendition="#italic">February
-                            11, 1843</hi></date>
+                    <placeName>Her Britannic Majesty’s Ship Carysfort, Woahoo</placeName>
+                    <date calendar="gregorian" when="1843-02-11">February 11, 1843</date>
                     <date notAfter="1843-02-11T23:59:59-05:00" notBefore="1843-02-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

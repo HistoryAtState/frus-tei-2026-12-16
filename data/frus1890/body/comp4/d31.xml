@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">Guatemala</hi></placeName>
-                    <date calendar="gregorian" when="1890-07-23"><hi rendition="#italic">July</hi>
-                        23, 1890</date>
+                    <placeName>Legation of the United States, Guatemala</placeName>
+                    <date calendar="gregorian" when="1890-07-23">July 23, 1890</date>
                     <date notAfter="1890-07-23T23:59:59-05:00" notBefore="1890-07-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

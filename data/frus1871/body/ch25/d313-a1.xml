@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of the Interior</hi>, <hi
-                            rendition="#italic">Washington, D. C.,</hi></placeName>
-                    <date calendar="gregorian" when="1871-08-01"><hi rendition="#italic">August</hi>
-                        1, 1871.</date>
+                    <placeName>Department of the Interior, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1871-08-01">August 1, 1871.</date>
                     <date notAfter="1871-08-01T23:59:59-05:00" notBefore="1871-08-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of the Interior</hi>, <hi
-                                rendition="#italic">Washington, D. C.,</hi></placeName>
+                                rendition="#italic">Washington, D. C.</hi></placeName>,
                         <date calendar="gregorian" when="1871-08-01"><hi rendition="#italic"
                                 >August</hi> 1, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Before and during the war, portions of the

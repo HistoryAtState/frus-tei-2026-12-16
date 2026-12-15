@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department</hi> of <hi
-                            rendition="#small-caps">State,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1868-04-20"><hi rendition="#italic">April</hi>
-                        20, 1868.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1868-04-20">April 20, 1868.</date>
                     <date notAfter="1868-04-20T23:59:59-05:00" notBefore="1868-04-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +51,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department</hi> of <hi
                                 rendition="#small-caps">State,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1868-04-20"><hi rendition="#italic"
                                 >April</hi> 20, 1868.</date></dateline></opener>
                 <p>The undersigned, Secretary of State of the United States, has the honor to

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Changchun</hi></placeName>
+                    <placeName>Changchun</placeName>
                     <date calendar="gregorian" when="1947-05-20T18:00:00+09:00">May 20, 1947—6
                         p.m.</date>
                     <date notAfter="1947-05-20T04:00:00-05:00" notBefore="1947-05-20T04:00:00-05:00"

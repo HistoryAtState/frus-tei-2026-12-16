@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Hayti in the United
-                            States</hi>,<lb/><hi rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1885-01-13"><hi rendition="#italic"
-                            >January</hi> 13, 1885</date>
+                    <placeName>Legation of Hayti in the United States, New York</placeName>
+                    <date calendar="gregorian" when="1885-01-13">January 13, 1885</date>
                     <date notAfter="1885-01-13T23:59:59-05:00" notBefore="1885-01-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

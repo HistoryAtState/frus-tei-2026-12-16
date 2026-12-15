@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial and Royal Legation of
-                            Austria-Hungary</hi>,<lb/><hi rendition="#italic"
-                        >Peking</hi></placeName>
-                    <date calendar="gregorian" when="1901-04-25"><hi rendition="#italic">April 25,
-                            1901</hi></date>
+                    <placeName>Imperial and Royal Legation of Austria-Hungary, Peking</placeName>
+                    <date calendar="gregorian" when="1901-04-25">April 25, 1901</date>
                     <date notAfter="1901-04-25T23:59:59-05:00" notBefore="1901-04-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

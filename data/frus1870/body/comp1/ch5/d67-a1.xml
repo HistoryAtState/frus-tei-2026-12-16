@@ -74,7 +74,7 @@
                     <signed>GENERAL TROCHU.</signed>
                     <lb/>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1870-08-24"><hi rendition="#italic"
                                 >August</hi> 24, 1870.</date></dateline></closer>
             </div>

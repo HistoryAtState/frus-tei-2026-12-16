@@ -32,11 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>New York<hi rendition="#small-caps">Mexico,</hi></placeName>
+                    <placeName>New YorkMexico</placeName>
                     <date><date calendar="gregorian" when="1865-12-04">December 4, 1865</date>.]
-                                <placeName><hi rendition="#small-caps">Mexico,</hi></placeName>
-                        <date calendar="gregorian" when="1865-11-17"><hi rendition="#italic"
-                                >November</hi> 17, 1865.</date></date>
+                        <placeName>Mexico,</placeName> <date calendar="gregorian"
+                        when="1865-11-17">November 17, 1865.</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1865-12-07T23:59:59-05:00" notBefore="1865-12-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -60,7 +59,7 @@
 
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Mexico,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-17"><hi rendition="#italic"
                                 >November</hi> 17, 1865.</date></dateline></opener>
                 <p>If we may rely on a letter addressed by the emperor Maximilian to his minister of

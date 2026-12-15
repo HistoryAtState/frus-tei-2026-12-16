@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of America
-                            for Sabanilla</hi>. <hi rendition="#italic">Baranquilla</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-16"><hi rendition="#italic"
-                            >December</hi> 16, 1865.</date>
+                    <placeName>Consulate of the United States of America for Sabanilla.
+                        Baranquilla</placeName>
+                    <date calendar="gregorian" when="1865-12-16">December 16, 1865.</date>
                     <date notAfter="1865-12-16T23:59:59-05:00" notBefore="1865-12-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

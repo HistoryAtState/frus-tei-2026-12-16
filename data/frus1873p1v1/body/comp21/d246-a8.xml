@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office</hi>,<lb/><hi
-                            rendition="#italic">Tokei</hi></placeName>
-                    <date calendar="japanese-nengō gregorian" when="1872-08-19"><hi
-                            rendition="#italic">the</hi> 19<hi rendition="#italic">th of</hi> 8<hi
-                            rendition="#italic">th month of the</hi> 5<hi rendition="#italic">th
-                            year Meiji</hi></date>
+                    <placeName>Foreign Office, Tokei</placeName>
+                    <date calendar="japanese-nengō gregorian" when="1872-08-19">the 19th of 8th
+                        month of the 5th year Meiji</date>
                     <date notAfter="1872-08-19T23:59:59-05:00" notBefore="1872-08-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

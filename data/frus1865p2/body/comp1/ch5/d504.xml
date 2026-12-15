@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">St. Petersburg,</hi></placeName>
-                    <date calendar="gregorian" when="1865-04-16"><hi rendition="#italic">April</hi>
-                        16, 1865.</date>
+                    <placeName>St. Petersburg</placeName>
+                    <date calendar="gregorian" when="1865-04-16">April 16, 1865.</date>
                     <date notAfter="1865-04-16T23:59:59-05:00" notBefore="1865-04-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Prince Gortchacow to M. de Stoeckl</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">St. Petersburg,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">St. Petersburg</hi></placeName>,
                         <date calendar="gregorian" when="1865-04-16"><hi rendition="#italic"
                                 >April</hi> 16, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The telegraph has brought us the news of

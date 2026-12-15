@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Post-Office Department,<lb/>Office of
-                            Foreign Mails</hi>,<lb/><hi rendition="#italic">Washington, D.
-                        C.</hi></placeName>
-                    <date calendar="gregorian" when="1878-09-05"><hi rendition="#italic"
-                            >September</hi> 5, 1878</date>
+                    <placeName>Post-Office Department, Office of Foreign Mails, Washington, D.
+                        C.</placeName>
+                    <date calendar="gregorian" when="1878-09-05">September 5, 1878</date>
                     <date notAfter="1878-09-05T23:59:59-05:00" notBefore="1878-09-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-01-20"><hi rendition="#italic"
-                            >January</hi> 20, 1864.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1864-01-20">January 20, 1864.</date>
                     <date notAfter="1864-01-20T23:59:59-05:00" notBefore="1864-01-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Lord Lyons to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-20"><hi rendition="#italic"
                                 >January</hi> 20, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> It has been represented to her Majesty’s

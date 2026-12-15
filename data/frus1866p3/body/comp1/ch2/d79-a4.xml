@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republican Army, Headquarters of the
-                            United Brigades of Sinaloa and Jalisco</hi>, <hi rendition="#italic"
-                            >Concordia</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-12-24"><hi rendition="#italic"
-                            >December</hi> 24, 1865.</date>
+                    <placeName>Republican Army, Headquarters of the United Brigades of Sinaloa and
+                        Jalisco, Concordia</placeName>
+                    <date calendar="gregorian" when="1865-12-24">December 24, 1865.</date>
                     <date notAfter="1865-12-24T23:59:59-05:00" notBefore="1865-12-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Republican Army, Headquarters of the
                                 United Brigades of Sinaloa and Jalisco</hi>, <hi rendition="#italic"
-                                >Concordia</hi>,</placeName>
+                                >Concordia</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-24"><hi rendition="#italic"
                                 >December</hi> 24, 1865.</date></dateline></opener>
                 <p>The circulars and supreme decrees issued on the 28th of October and 8th of

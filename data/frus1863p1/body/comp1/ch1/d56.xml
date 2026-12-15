@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Treasury Department</hi>, C. S. A., <hi
-                            rendition="#italic">Richmond,</hi></placeName>
-                    <date calendar="gregorian" when="1862-10-28"><hi rendition="#italic"
-                            >October</hi> 28, 1862.</date>
+                    <placeName>Treasury Department, C. S. A., Richmond</placeName>
+                    <date calendar="gregorian" when="1862-10-28">October 28, 1862.</date>
                     <date notAfter="1862-10-28T23:59:59-05:00" notBefore="1862-10-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Treasury Department</hi>, C. S. A.,
-                                <hi rendition="#italic">Richmond,</hi></placeName>
+                                <hi rendition="#italic">Richmond</hi></placeName>,
                         <date calendar="gregorian" when="1862-10-28"><hi rendition="#italic"
                                 >October</hi> 28, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sirs</hi>: You will please extend a credit to

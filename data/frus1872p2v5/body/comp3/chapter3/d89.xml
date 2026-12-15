@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Vancouver Island</hi></placeName>
-                    <date calendar="gregorian" when="1872-03-13"><hi rendition="#italic">March</hi>
-                            13<hi rendition="#italic">th,</hi>
-                        <hi rendition="#italic">A</hi>. <hi rendition="#italic">D</hi>. 1872</date>
+                    <placeName>Vancouver Island</placeName>
+                    <date calendar="gregorian" when="1872-03-13">March 13th, A. D. 1872</date>
                     <date notAfter="1872-03-13T23:59:59-05:00" notBefore="1872-03-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -90,7 +88,7 @@
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
                                 America</hi>, <hi rendition="#italic">Victoria</hi>, <hi
                                 rendition="#italic">Vancouver Island</hi>, <hi rendition="#italic"
-                                >British Columbia:</hi></placeName>
+                                >British Columbia</hi></placeName>:
                     </dateline> I, David Eckstein, Consul of the United States of America, residing
                     at Victoria, Vancouver Island, do hereby certify that on this thirteenth day of
                     March, A. D. one thousand eight hundred and seventy-two, personally appeared

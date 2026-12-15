@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Nicaragua, Government and
-                            Intendency of tee District of Siguia</hi>,<lb/><hi rendition="#italic"
-                            >Bluefields</hi></placeName>
-                    <date calendar="gregorian" when="1887-12-16"><hi rendition="#italic"
-                            >December</hi> 16, 1887</date>
+                    <placeName>Republic of Nicaragua, Government and Intendency of tee District of
+                        Siguia, Bluefields</placeName>
+                    <date calendar="gregorian" when="1887-12-16">December 16, 1887</date>
                     <date notAfter="1887-12-16T23:59:59-05:00" notBefore="1887-12-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

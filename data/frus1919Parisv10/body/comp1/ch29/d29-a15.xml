@@ -32,8 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Shipping,<lb/>St. James Park,
-                            London, S. W.</hi> 1</placeName>
+                    <placeName>Ministry of Shipping, St. James Park, London, S. W. 1</placeName>
                     <date calendar="gregorian" when="1919-08-20">20 August, 1919</date>
                     <date notAfter="1919-08-20T23:59:59-05:00" notBefore="1919-08-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

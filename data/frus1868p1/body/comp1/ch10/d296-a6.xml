@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Osaka,</hi></placeName>
-                    <date calendar="gregorian" when="1868-01-14"><hi rendition="#italic"
-                            >January</hi> 14, 1868.</date>
+                    <placeName>Osaka</placeName>
+                    <date calendar="gregorian" when="1868-01-14">January 14, 1868.</date>
                     <date notAfter="1868-01-14T23:59:59-05:00" notBefore="1868-01-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Parkes to Mr. Van Valkenburgh.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Osaka,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Osaka</hi></placeName>,
                         <date calendar="gregorian" when="1868-01-14"><hi rendition="#italic"
                                 >January</hi> 14, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> It will afford me much pleasure to

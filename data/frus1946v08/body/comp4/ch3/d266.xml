@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ulan Bator</hi> via <hi
-                            rendition="#small-caps">Moscow</hi></placeName>
+                    <placeName>Ulan Bator via Moscow</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1946-10-18T21:24:00-05:00"
                         notBefore="1946-10-17T00:00:00+07:00">undated</date>

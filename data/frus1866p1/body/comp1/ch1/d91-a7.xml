@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Philadelphia, 20th</hi> Ward, </placeName>
-                    <date calendar="gregorian" when="1858-05-04"><hi rendition="#italic">May</hi>
-                        <hi rendition="#small-caps">4, 1858.</hi></date>
+                    <placeName>Philadelphia, 20th Ward</placeName>
+                    <date calendar="gregorian" when="1858-05-04">May 4, 1858.</date>
                     <date notAfter="1858-05-04T23:59:59-05:00" notBefore="1858-05-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Philadelphia, 20th</hi> Ward, </placeName>
+                        <placeName><hi rendition="#small-caps">Philadelphia, 20th</hi> Ward </placeName>,
                         <date calendar="gregorian" when="1858-05-04"><hi rendition="#italic"
                                 >May</hi>
                             <hi rendition="#small-caps">4, 1858.</hi></date></dateline></opener>

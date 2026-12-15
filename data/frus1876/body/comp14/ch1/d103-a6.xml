@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Inman Steamship Company</hi>, (<hi
-                            rendition="#small-caps">limited</hi>,) <hi rendition="#small-caps">Late
-                            Liverpool, New York, and Philadelphia Steamship Company</hi>,<lb/><hi
-                            rendition="#italic">Liverpool</hi></placeName>
-                    <date calendar="gregorian" when="1875-03-15"><hi rendition="#italic">March</hi>
-                        15, 1875</date>
+                    <placeName>Inman Steamship Company, (limited,) Late Liverpool, New York, and
+                        Philadelphia Steamship Company, Liverpool</placeName>
+                    <date calendar="gregorian" when="1875-03-15">March 15, 1875</date>
                     <date notAfter="1875-03-15T23:59:59-05:00" notBefore="1875-03-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

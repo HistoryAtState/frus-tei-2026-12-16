@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Supreme Court of Justice</hi>,<lb/><hi
-                            rendition="#italic">Tegucigalpa</hi></placeName>
-                    <date calendar="gregorian" when="1897-02-08"><hi rendition="#italic">February 8,
-                            1897</hi></date>
+                    <placeName>Supreme Court of Justice, Tegucigalpa</placeName>
+                    <date calendar="gregorian" when="1897-02-08">February 8, 1897</date>
                     <date notAfter="1897-02-08T23:59:59-05:00" notBefore="1897-02-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

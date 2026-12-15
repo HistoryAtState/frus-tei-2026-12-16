@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
-                    <date calendar="gregorian" when="1866-04-14"><hi rendition="#italic">April</hi>
-                        14, 1866</date>
+                    <placeName>Berlin</placeName>
+                    <date calendar="gregorian" when="1866-04-14">April 14, 1866</date>
                     <date notAfter="1866-04-14T23:59:59-05:00" notBefore="1866-04-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Baron Thile to Mr. Wright.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1866-04-14"><hi rendition="#italic"
                                 >April</hi> 14, 1866</date>.</dateline></opener>
                 <p>In his note of the 21st of February last Mr. Wright, envoy extraordinary and

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paso del Norte</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-10-01"><hi rendition="#italic"
-                            >October</hi> 1, 1865.</date>
+                    <placeName>Paso del Norte</placeName>
+                    <date calendar="gregorian" when="1865-10-01">October 1, 1865.</date>
                     <date notAfter="1865-10-01T23:59:59-05:00" notBefore="1865-10-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paso del Norte</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Paso del Norte</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-01"><hi rendition="#italic"
                                 >October</hi> 1, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Esteemed Friend</hi>: I am sure that I could never

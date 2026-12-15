@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Royal Alfred, at
-                        Halifax,</hi></placeName>
-                    <date calendar="gregorian" when="1870-08-31"><hi rendition="#italic">August</hi>
-                        31, 1870.</date>
+                    <placeName>Royal Alfred, at Halifax</placeName>
+                    <date calendar="gregorian" when="1870-08-31">August 31, 1870.</date>
                     <date notAfter="1870-08-31T23:59:59-05:00" notBefore="1870-08-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Royal Alfred, at
-                            Halifax,</hi></placeName>
+                            Halifax</hi></placeName>,
                         <date calendar="gregorian" when="1870-08-31"><hi rendition="#italic"
                                 >August</hi> 31, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

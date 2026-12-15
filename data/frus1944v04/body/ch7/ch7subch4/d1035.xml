@@ -30,9 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Vladivostok</hi>, via <hi
-                            rendition="#small-caps">Moscow</hi></placeName>
+                    <placeName>Vladivostok, via Moscow</placeName>
                     <date calendar="gregorian" when="1944-01-08T15:00:00+03:00">January 8, 1944—3
                         p.m.</date>
                     <date notAfter="1944-01-08T07:00:00-05:00" notBefore="1944-01-08T07:00:00-05:00"

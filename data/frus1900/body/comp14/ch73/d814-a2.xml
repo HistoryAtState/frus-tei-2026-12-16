@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Honduras,<lb/>Ministry of
-                            Foreign Affairs</hi>,<lb/><hi rendition="#italic"
-                        >Tegucigalpa.</hi></placeName>
+                    <placeName>Republic of Honduras, Ministry of Foreign Affairs,
+                        Tegucigalpa.</placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1900-07-27T23:59:59-05:00" notBefore="1900-07-27T00:00:00-05:00"

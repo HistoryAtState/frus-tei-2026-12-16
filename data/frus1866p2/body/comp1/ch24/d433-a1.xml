@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States at the
-                            Republic of Honduras,</hi>
-                        <hi rendition="#italic">Tegucigalpa,</hi></placeName>
-                    <date calendar="gregorian" when="1866-05-22"><hi rendition="#italic">May</hi>
-                        22, 1866</date>
+                    <placeName>Legation of the United States at the Republic of Honduras,
+                        Tegucigalpa</placeName>
+                    <date calendar="gregorian" when="1866-05-22">May 22, 1866</date>
                     <date notAfter="1866-05-22T23:59:59-05:00" notBefore="1866-05-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States at the
                                 Republic of Honduras,</hi>
-                            <hi rendition="#italic">Tegucigalpa,</hi></placeName>
+                            <hi rendition="#italic">Tegucigalpa</hi></placeName>,
                         <date calendar="gregorian" when="1866-05-22"><hi rendition="#italic"
                                 >May</hi> 22, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to enclose to you a

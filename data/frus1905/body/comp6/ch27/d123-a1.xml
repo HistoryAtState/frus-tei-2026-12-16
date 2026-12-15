@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs</hi>,<lb/><hi
-                            rendition="#italic">Rio de Janeiro</hi></placeName>
-                    <date calendar="gregorian" when="1905-06-14"><hi rendition="#italic">June 14,
-                            1905</hi></date>
+                    <placeName>Ministry of Foreign Affairs, Rio de Janeiro</placeName>
+                    <date calendar="gregorian" when="1905-06-14">June 14, 1905</date>
                     <date notAfter="1905-06-14T23:59:59-05:00" notBefore="1905-06-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

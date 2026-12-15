@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Chamber of Commerce and
-                            Manufactures</hi>,<lb/><hi rendition="#italic">Glasgow</hi></placeName>
-                    <date calendar="gregorian" when="1898-02-21"><hi rendition="#italic">February
-                            21, 1898</hi></date>
+                    <placeName>Chamber of Commerce and Manufactures, Glasgow</placeName>
+                    <date calendar="gregorian" when="1898-02-21">February 21, 1898</date>
                     <date notAfter="1898-02-21T23:59:59-05:00" notBefore="1898-02-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

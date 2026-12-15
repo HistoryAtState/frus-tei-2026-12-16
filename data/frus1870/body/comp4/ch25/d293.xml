@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Leon,</hi>
-                        <date calendar="gregorian" when="1870-03-02"><hi rendition="#italic"
-                                >March</hi> 2, 1870</date>. (Received April 11, 1870.)</placeName>
+                    <placeName>Leon, <date calendar="gregorian" when="1870-03-02">March 2,
+                        1870</date>. (Received April 11, 1870.)</placeName>
                     <date/>
                     <date notAfter="1870-03-02T23:59:59-05:00" notBefore="1870-03-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

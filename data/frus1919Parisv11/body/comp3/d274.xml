@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. S. “George Washington,” at
-                        Sea</hi></placeName>
+                    <placeName>U. S. S. “George Washington,” at Sea</placeName>
                     <date calendar="gregorian" when="1919-06-29">June 29, 1919</date>
                     <date notAfter="1919-06-29T23:59:59-05:00" notBefore="1919-06-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

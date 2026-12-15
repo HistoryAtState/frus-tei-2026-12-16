@@ -360,7 +360,7 @@
                     <signed>MARIANO VARELA.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps">Buenos
-                                Ayres,</hi></placeName>
+                                Ayres</hi></placeName>,
                         <date calendar="gregorian" when="1867-05-23"><hi rendition="#italic"
                                 >May</hi> 23, 1867</date>.</dateline>
                 </closer>

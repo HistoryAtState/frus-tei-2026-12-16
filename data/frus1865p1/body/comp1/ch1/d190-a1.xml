@@ -32,13 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">War Department,</hi>
-                        <hi rendition="#italic">Washington, D. C.</hi></placeName>
+                    <placeName>War Department, Washington, D. C.</placeName>
                     <date><date calendar="gregorian" when="1865-04-24">April 24, 1865</date>.]
-                                <placeName><hi rendition="#small-caps">War Department,</hi>
-                            <hi rendition="#italic">Washington, D. C.</hi></placeName>
-                        <date calendar="gregorian" when="1865-04-22"><hi rendition="#italic"
-                                >April</hi> 22—10 p. m</date></date>
+                        <placeName>War Department, Washington, D. C.</placeName> <date
+                        calendar="gregorian" when="1865-04-22">April 22—10 p. m</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1865-04-24T23:59:59-05:00" notBefore="1865-04-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Quito,</hi></placeName>
-                    <date calendar="gregorian" when="1865-11-04"><hi rendition="#italic"
-                            >November</hi> 4, 1865</date>
+                    <placeName>Quito</placeName>
+                    <date calendar="gregorian" when="1865-11-04">November 4, 1865</date>
                     <date notAfter="1865-11-04T23:59:59-05:00" notBefore="1865-11-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <head>Mr. Bustamente to Mr. Hassaurek.</head>
                 <opener>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Quito,</hi></placeName>
+                                >Quito</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-04"><hi rendition="#italic"
                                 >November</hi> 4, 1865</date>.</dateline></opener>
                 <p>The governor of Guayaquil having represented to the government the bad condition

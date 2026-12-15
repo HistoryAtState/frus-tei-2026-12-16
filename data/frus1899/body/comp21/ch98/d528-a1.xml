@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consular
-                            Agency</hi>,<lb/><hi rendition="#italic">Bluefields,
-                        Nicaragua</hi></placeName>
-                    <date calendar="gregorian" when="1899-02-05"><hi rendition="#italic">February 5,
-                            1899</hi></date>
+                    <placeName>United States Consular Agency, Bluefields, Nicaragua</placeName>
+                    <date calendar="gregorian" when="1899-02-05">February 5, 1899</date>
                     <date notAfter="1899-02-05T23:59:59-05:00" notBefore="1899-02-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

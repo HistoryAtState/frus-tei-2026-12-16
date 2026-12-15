@@ -29,12 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">San José, Costa Rica,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-01-04"><hi rendition="#italic"
-                            >January—;</hi>.</date>
+                    <placeName>Legation of the United States, San José, Costa Rica</placeName>
+                    <date calendar="gregorian" when="1867-01-04">January—;.</date>
                     <date notAfter="1867-01-04T23:59:59-05:00" notBefore="1867-01-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +52,8 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">San José, Costa Rica,</hi>
-                        </placeName>
+                            <hi rendition="#italic">San José, Costa Rica</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-01-04"><hi rendition="#italic"
                                 >January—;</hi>.</date>
                     </dateline>

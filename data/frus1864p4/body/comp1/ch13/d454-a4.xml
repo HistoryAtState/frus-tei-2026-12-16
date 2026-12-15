@@ -117,7 +117,7 @@
                 <p>Yours, truly,</p>
                 <closer>
                     <dateline rendition="#float-left">
-                        <placeName><hi rendition="#small-caps">Manchester,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Manchester</hi></placeName>,
                         <date calendar="gregorian" when="1863-10-11"><hi rendition="#italic"
                                 >October</hi> 11, 1863</date>.</dateline>
                     <lb/>

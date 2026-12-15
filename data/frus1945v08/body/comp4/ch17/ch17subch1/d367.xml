@@ -29,10 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName type="venue">
-                        <hi rendition="#small-caps">Palace of Saadabad</hi>,<note n="95"
-                            xml:id="d367fn95">Royal summer palace at Shimran, a suburb of
-                            Tehran.</note></placeName>
+                    <placeName type="venue">Palace of Saadabad</placeName>
                     <date calendar="gregorian" when="1945-09-10">September 10, 1945</date>
                     <date notAfter="1945-09-10T23:59:59-05:00" notBefore="1945-09-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -58,8 +55,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName type="venue">
-                            <hi rendition="#small-caps">Palace of Saadabad</hi>,<anchor n="95"
-                                xml:id="d367-f2"/></placeName>
+                            <hi rendition="#small-caps">Palace of Saadabad</hi></placeName>,<anchor
+                                n="95" xml:id="d367-f2"/>
                         <date calendar="gregorian" when="1945-09-10">September 10,
                         1945</date>.</dateline>
                 </opener>

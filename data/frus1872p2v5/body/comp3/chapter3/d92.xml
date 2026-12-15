@@ -29,9 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States of America</hi>, <hi
-                            rendition="#italic">Territory of Washington</hi>, <hi
-                            rendition="#italic">ss:</hi></placeName>
+                    <placeName>United States of America, Territory of Washington, ss</placeName>
                     <date/>
                     <date notAfter="1872-03-16T23:59:59-05:00" notBefore="1872-03-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -55,7 +53,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States of America</hi>, <hi
                                 rendition="#italic">Territory of Washington</hi>, <hi
-                                rendition="#italic">ss:</hi></placeName>
+                                rendition="#italic">ss</hi></placeName>:
                     </dateline>
                 </opener>
                 <p>I, Francis Tarbell, of the City of Olympia, County of Thurston, and Territory
@@ -104,7 +102,7 @@
                     <dateline rendition="#float-left">
                         <placeName><hi rendition="#small-caps">Territory of Washington</hi>, <hi
                                 rendition="#italic">County of Thurston</hi>, <hi rendition="#italic"
-                                >ss:</hi></placeName></dateline>
+                                >ss</hi></placeName>:</dateline>
                     <lb/> Before me, Joseph H. Houghton, Clerk of the Supreme Court of said
                     Territory, came Francis Tarbell, who, being first duly sworn, did depose and say
                     that he had carefully read the foregoing statement, and knew the contents

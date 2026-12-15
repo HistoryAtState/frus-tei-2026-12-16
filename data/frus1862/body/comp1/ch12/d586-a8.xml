@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Cordoba,</hi></placeName>
-                    <date calendar="gregorian" when="1862-04-16">
-                        <hi rendition="#italic">April</hi> 16, 1862.</date>
+                    <placeName>Cordoba</placeName>
+                    <date calendar="gregorian" when="1862-04-16">April 16, 1862.</date>
                     <date notAfter="1862-04-16T23:59:59-05:00" notBefore="1862-04-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                         relations.</hi></head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Cordoba,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Cordoba</hi></placeName>,
                         <date calendar="gregorian" when="1862-04-16">
                             <hi rendition="#italic">April</hi> 16, 1862.</date></dateline></opener>
                 <p>The undersigned, plenipotentiaries of his Majesty the Emperor of the French, have

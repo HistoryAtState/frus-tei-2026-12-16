@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Naco, Ariz.</hi></placeName>
-                    <date calendar="gregorian" when="1912-09-11T12:00:00-07:00">
-                        <hi rendition="#italic">September 11, 1912—12 noon</hi></date>
+                    <placeName>Naco, Ariz.</placeName>
+                    <date calendar="gregorian" when="1912-09-11T12:00:00-07:00">September 11,
+                        1912—12 noon</date>
                     <date notAfter="1912-09-11T14:00:00-05:00" notBefore="1912-09-11T14:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

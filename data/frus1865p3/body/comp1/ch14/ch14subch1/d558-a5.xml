@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Superior Political Prefecture Of The
-                            Department Of Sinaloa, Mazatlan,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-02"><hi rendition="#italic"
-                            >February</hi> 2, 1865.</date>
+                    <placeName>Superior Political Prefecture Of The Department Of Sinaloa,
+                        Mazatlan</placeName>
+                    <date calendar="gregorian" when="1865-02-02">February 2, 1865.</date>
                     <date notAfter="1865-02-02T23:59:59-05:00" notBefore="1865-02-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Superior Political Prefecture Of The
-                                Department Of Sinaloa, Mazatlan,</hi></placeName>
+                                Department Of Sinaloa, Mazatlan</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-02"><hi rendition="#italic"
                                 >February</hi> 2, 1865.</date></dateline></opener>
                 <p>Excellency: Your official letter of yesterday has informed me of the decree

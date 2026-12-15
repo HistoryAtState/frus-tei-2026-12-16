@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>U. S. <hi rendition="#small-caps">Ship Niagara, Corunna,
-                        Spain,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-28"><hi rendition="#italic"
-                            >February</hi> 28, 1865.</date>
+                    <placeName>U. S. Ship Niagara, Corunna, Spain</placeName>
+                    <date calendar="gregorian" when="1865-02-28">February 28, 1865.</date>
                     <date notAfter="1865-02-28T23:59:59-05:00" notBefore="1865-02-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>U. S. <hi rendition="#small-caps">Ship Niagara, Corunna,
-                                Spain,</hi></placeName>
+                                Spain</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-28"><hi rendition="#italic"
                                 >February</hi> 28, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> I had the honor of receiving yesterday

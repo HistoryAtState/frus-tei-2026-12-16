@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate-General of Guatemala</hi>, 345
-                            <hi rendition="#small-caps">Produce Exchange,</hi><lb/><hi
-                            rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1886-02-13"><hi rendition="#italic"
-                            >February</hi> 13, 1886</date>
+                    <placeName>Consulate-General of Guatemala, 345 Produce Exchange, New
+                        York</placeName>
+                    <date calendar="gregorian" when="1886-02-13">February 13, 1886</date>
                     <date notAfter="1886-02-13T23:59:59-05:00" notBefore="1886-02-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

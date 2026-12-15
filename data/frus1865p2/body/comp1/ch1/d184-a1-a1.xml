@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Grand Trunk Railway of Canada</hi>, <hi
-                            rendition="#italic">Managing Director’s Office at
-                        Quebec</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-03-09"><hi rendition="#italic">March</hi>
-                        9, 1865.</date>
+                    <placeName>Grand Trunk Railway of Canada, Managing Director’s Office at
+                        Quebec</placeName>
+                    <date calendar="gregorian" when="1865-03-09">March 9, 1865.</date>
                     <date notAfter="1865-03-09T23:59:59-05:00" notBefore="1865-03-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Grand Trunk Railway of Canada</hi>,
                                 <hi rendition="#italic">Managing Director’s Office at
-                            Quebec</hi>,</placeName>
+                            Quebec</hi></placeName>,
                         <date calendar="gregorian" when="1865-03-09"><hi rendition="#italic"
                                 >March</hi> 9, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord:</hi> Referring to the interview which I had

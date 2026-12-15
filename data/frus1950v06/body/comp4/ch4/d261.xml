@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Taipei</hi></placeName>
+                    <placeName>Taipei</placeName>
                     <date calendar="gregorian" when="1950-08-18T12:00:00+09:00">August 18,
                         1950—noon</date>
                     <date notAfter="1950-08-17T22:00:00-05:00" notBefore="1950-08-17T22:00:00-05:00"

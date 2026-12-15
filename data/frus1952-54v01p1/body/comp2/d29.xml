@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">White House</hi></placeName>
+                    <placeName>White House</placeName>
                     <date calendar="gregorian" when="1954-12-10T09:05:00-05:00">9:05 a.m., December
                         10, 1954</date>
                     <date notAfter="1954-12-10T09:05:00-05:00" notBefore="1954-12-10T09:05:00-05:00"

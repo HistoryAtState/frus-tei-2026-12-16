@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Embassy</hi>, <lb/>
-                        <hi rendition="#italic">Tokyo</hi></placeName>
-                    <date calendar="gregorian" when="1913-11-11T13:00:00+09:00">
-                        <hi rendition="#italic">Nov. 11, 1913—1 p.m.</hi>
-                    </date>
+                    <placeName>American Embassy, Tokyo</placeName>
+                    <date calendar="gregorian" when="1913-11-11T13:00:00+09:00">Nov. 11, 1913—1
+                        p.m.</date>
                     <date notAfter="1913-11-10T23:00:00-05:00" notBefore="1913-11-10T23:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

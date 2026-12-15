@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consular Agency of the United
-                            States</hi>,<lb/><hi rendition="#italic">Victoria</hi></placeName>
-                    <date calendar="gregorian" when="1890-12-20"><hi rendition="#italic"
-                            >December</hi> 20, 1890</date>
+                    <placeName>Consular Agency of the United States, Victoria</placeName>
+                    <date calendar="gregorian" when="1890-12-20">December 20, 1890</date>
                     <date notAfter="1890-12-20T23:59:59-05:00" notBefore="1890-12-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

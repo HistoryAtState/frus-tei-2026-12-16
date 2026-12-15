@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Brussels,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-17">17<hi rendition="#italic">th
-                            seventh month,</hi> 1866.</date>
+                    <placeName>Brussels</placeName>
+                    <date calendar="gregorian" when="1866-07-17">17th seventh month, 1866.</date>
                     <date notAfter="1866-07-17T23:59:59-05:00" notBefore="1866-07-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>[Translation.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Brussels,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Brussels</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-17">17<hi rendition="#italic">th
                                 seventh month,</hi> 1866.</date></dateline></opener>
                 <p>S<hi rendition="#small-caps">ire</hi>: The article from the Moniteur Français,

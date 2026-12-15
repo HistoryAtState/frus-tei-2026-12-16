@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Aux Cayes,</hi></placeName>
+                    <placeName>Aux Cayes</placeName>
                     <date calendar="gregorian" when="1866-08-07">August 7, 1866</date>
                     <date notAfter="1866-08-07T23:59:59-05:00" notBefore="1866-08-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -52,7 +52,7 @@
                 <head>Mr. Loring to Mr. Peck.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Aux Cayes,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Aux Cayes</hi></placeName>,
                         <date calendar="gregorian" when="1866-08-07">August 7,
                         1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Your letter to Mr. De Long is before me,

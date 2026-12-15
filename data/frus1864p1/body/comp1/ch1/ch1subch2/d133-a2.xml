@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Custom-House,</hi>
-                        <hi rendition="#italic">Liverpool,</hi></placeName>
-                    <date calendar="gregorian" when="1864-02-26"><hi rendition="#italic"
-                            >February</hi> 26, 1864.</date>
+                    <placeName>Custom-House, Liverpool</placeName>
+                    <date calendar="gregorian" when="1864-02-26">February 26, 1864.</date>
                     <date notAfter="1864-02-26T23:59:59-05:00" notBefore="1864-02-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Custom-House,</hi>
-                            <hi rendition="#italic">Liverpool,</hi></placeName>
+                            <hi rendition="#italic">Liverpool</hi></placeName>,
                         <date calendar="gregorian" when="1864-02-26"><hi rendition="#italic"
                                 >February</hi> 26, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Honorable Sirs:</hi> I have this morning received

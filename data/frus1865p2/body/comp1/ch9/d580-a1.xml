@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1864-11-09"><hi rendition="#italic"
-                            >November</hi> 9, 1864.</date>
+                    <placeName>Madrid</placeName>
+                    <date calendar="gregorian" when="1864-11-09">November 9, 1864.</date>
                     <date notAfter="1864-11-09T23:59:59-05:00" notBefore="1864-11-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Perry to Mr. Adams</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1864-11-09"><hi rendition="#italic"
                                 >November</hi> 9, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> I hasten to enclose for your use a

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Amman</hi></placeName>
+                    <placeName>Amman</placeName>
                     <date calendar="gregorian" when="1949-01-11T18:00:00+02:00">January 11, 1949—6
                         p. m.</date>
                     <date notAfter="1949-01-11T11:00:00-05:00" notBefore="1949-01-11T11:00:00-05:00"

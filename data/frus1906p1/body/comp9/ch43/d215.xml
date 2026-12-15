@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Royal Embassy of Italy</hi>,<lb/><hi
-                            rendition="#italic">Washington, D. C.</hi></placeName>
+                    <placeName>Royal Embassy of Italy, Washington, D. C.</placeName>
                     <date/>
                     <date notAfter="1906-03-11T23:59:59-05:00" notBefore="1906-03-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

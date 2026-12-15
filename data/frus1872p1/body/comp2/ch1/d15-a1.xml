@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Her Britannic Majesty’s Legation</hi>.
-                            [<date
-                            ana="#date_undated-inferred-from-document-content-and-sibling-dates"
-                            calendar="gregorian" when="1871-05-12"><hi rendition="#italic">May</hi>
-                            12, 1871</date>]</placeName>
+                    <placeName>Her Britannic Majesty’s Legation. [<date
+                        ana="#date_undated-inferred-from-document-content-and-sibling-dates"
+                        calendar="gregorian" when="1871-05-12">May 12, 1871</date>]</placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1871-05-12T23:59:59-05:00" notBefore="1871-05-12T00:00:00-05:00"

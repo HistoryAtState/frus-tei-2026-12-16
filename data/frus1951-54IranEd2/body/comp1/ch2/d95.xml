@@ -74,7 +74,7 @@
                         State<anchor n="1" xml:id="d95-f1"/>
                 </head>
                 <dateline rendition="#float-right">
-                    <placeName>London,</placeName>
+                    <placeName>London</placeName>,
                     <date calendar="gregorian" when="1952-07-21T18:00:00+01:00">July 21, 1952, 6
                         p.m.</date>
                 </dateline>

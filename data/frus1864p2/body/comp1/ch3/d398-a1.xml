@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Treasury Department</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-06-01"><hi rendition="#italic">June</hi>
-                        1,1864.</date>
+                    <placeName>Treasury Department</placeName>
+                    <date calendar="gregorian" when="1864-06-01">June 1,1864.</date>
                     <date notAfter="1864-06-01T23:59:59-05:00" notBefore="1864-06-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[Extracts of a letter from Mr. Chase to Mr. Seward]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Treasury Department</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Treasury Department</hi></placeName>,
                         <date calendar="gregorian" when="1864-06-01"><hi rendition="#italic"
                                 >June</hi> 1,1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In answer to your communication of April

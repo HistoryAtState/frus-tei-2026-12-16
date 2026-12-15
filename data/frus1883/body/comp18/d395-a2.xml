@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State for the Treasury and
-                            Public Credit, Mexico, Section 1st</hi>,<lb/><hi rendition="#italic"
-                            >Maritime custom-house at La Paz, district court of Lower California, La
-                            Paz</hi>.</placeName>
+                    <placeName>Department of State for the Treasury and Public Credit, Mexico,
+                        Section 1st, Maritime custom-house at La Paz, district court of Lower
+                        California, La Paz.</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1883-05-03T23:59:59-06:36"
                         notBefore="1883-04-26T00:00:00-04:32">undated</date>

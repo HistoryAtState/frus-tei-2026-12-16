@@ -30,12 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">National Steamship Company</hi>, (<hi
-                            rendition="#small-caps">limited</hi>,)<lb/><hi rendition="#small-caps"
-                            >Drury Buildings</hi>, 21 <hi rendition="#small-caps">Water
-                            Street</hi>,<lb/><hi rendition="#italic">Liverpool</hi></placeName>
-                    <date calendar="gregorian" when="1875-03-23"><hi rendition="#italic">March</hi>
-                        23, 1875</date>
+                    <placeName>National Steamship Company, (limited,) Drury Buildings, 21 Water
+                        Street, Liverpool</placeName>
+                    <date calendar="gregorian" when="1875-03-23">March 23, 1875</date>
                     <date notAfter="1875-03-23T23:59:59-05:00" notBefore="1875-03-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

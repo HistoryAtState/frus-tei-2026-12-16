@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Cairo,</placeName>
+                    <placeName>Cairo</placeName>
                     <date calendar="gregorian" when="1972-05-22T12:15:00+00:00">May 22, 1972,
                         1215Z</date>
                     <date notAfter="1972-05-22T07:15:00-05:00" notBefore="1972-05-22T07:15:00-05:00"
@@ -60,7 +60,7 @@
 
                 <head>290. Telegram From the Interests Section in Egypt to the Department of
                         State<anchor n="1" xml:id="d290-f1"/></head>
-                <opener><dateline rendition="#float-right"><placeName>Cairo,</placeName>
+                <opener><dateline rendition="#float-right"><placeName>Cairo</placeName>,
                         <date calendar="gregorian" when="1972-05-22T12:15:00+00:00">May 22, 1972,
                             1215Z</date>.</dateline></opener>
                 <p>1506. Ref: Cairo 1009.<anchor n="2" xml:id="d290-f2"/></p>

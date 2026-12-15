@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>30 <hi rendition="#small-caps">Great Winchester
-                        Street,</hi></placeName>
-                    <date calendar="gregorian" when="1862-03-21"><hi rendition="#italic">March</hi>
-                        21, 1862.</date>
+                    <placeName>30 Great Winchester Street</placeName>
+                    <date calendar="gregorian" when="1862-03-21">March 21, 1862.</date>
                     <date notAfter="1862-03-21T23:59:59-05:00" notBefore="1862-03-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <seg rendition="#float-left">No. 1.]</seg>
                     <dateline rendition="#float-right">
                         <placeName>30 <hi rendition="#small-caps">Great Winchester
-                            Street,</hi></placeName>
+                            Street</hi></placeName>,
                         <date calendar="gregorian" when="1862-03-21"><hi rendition="#italic"
                                 >March</hi> 21, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Gentlemen:</hi> I will take your freight—say 290

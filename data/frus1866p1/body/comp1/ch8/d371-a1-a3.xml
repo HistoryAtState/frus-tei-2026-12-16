@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate General of the United
-                            States</hi>, <hi rendition="#italic">Shanghai,</hi></placeName>
-                    <date calendar="gregorian" when="1865-06-27"><hi rendition="#italic">June</hi>
-                        27, 1865.</date>
+                    <placeName>Consulate General of the United States, Shanghai</placeName>
+                    <date calendar="gregorian" when="1865-06-27">June 27, 1865.</date>
                     <date notAfter="1865-06-27T23:59:59-05:00" notBefore="1865-06-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate General of the United
-                                States</hi>, <hi rendition="#italic">Shanghai,</hi></placeName>
+                                States</hi>, <hi rendition="#italic">Shanghai</hi></placeName>,
                         <date calendar="gregorian" when="1865-06-27"><hi rendition="#italic"
                                 >June</hi> 27, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Referring to my despatch of June 9, I now

@@ -30,9 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Kuibyshev</hi> (<hi rendition="#small-caps"
-                            >Moscow</hi>)</placeName>
+                    <placeName>Kuibyshev (Moscow)</placeName>
                     <date calendar="gregorian" when="1943-02-22T16:00:00+03:00">February 22, 1943—4
                         p.m.</date>
                     <date notAfter="1943-02-22T08:00:00-05:00" notBefore="1943-02-22T08:00:00-05:00"

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>27 <hi rendition="#small-caps">Leadenhall Street,
-                        London,</hi></placeName>
-                    <date calendar="gregorian" when="1862-03-21"><hi rendition="#italic">March</hi>
-                        21, 1862.</date>
+                    <placeName>27 Leadenhall Street, London</placeName>
+                    <date calendar="gregorian" when="1862-03-21">March 21, 1862.</date>
                     <date notAfter="1862-03-21T23:59:59-05:00" notBefore="1862-03-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <seg rendition="#float-left">No. 2.]</seg>
                     <dateline rendition="#float-right">
                         <placeName>27 <hi rendition="#small-caps">Leadenhall Street,
-                            London,</hi></placeName>
+                            London</hi></placeName>,
                         <date calendar="gregorian" when="1862-03-21"><hi rendition="#italic"
                                 >March</hi> 21, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Gentlemen</hi>: In consideration of your undertaking

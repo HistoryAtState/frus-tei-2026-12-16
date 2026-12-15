@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Standard Oil Company of New York</hi>, <lb/>
-                        <hi rendition="#italic">Kiukiang, China</hi></placeName>
-                    <date calendar="gregorian" when="1916-08-17">
-                        <hi rendition="#italic">August 17, 1916</hi></date>
+                    <placeName>Standard Oil Company of New York, Kiukiang, China</placeName>
+                    <date calendar="gregorian" when="1916-08-17">August 17, 1916</date>
                     <date notAfter="1916-08-17T23:59:59-05:00" notBefore="1916-08-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

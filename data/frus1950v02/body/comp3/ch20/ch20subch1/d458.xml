@@ -29,9 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Guatemala</hi> [<hi rendition="#small-caps"
-                            >City</hi>]</placeName>
+                    <placeName>Guatemala [City]</placeName>
                     <date calendar="gregorian" when="1950-05-17">May 17, 1950</date>
                     <date notAfter="1950-05-17T23:59:59-05:00" notBefore="1950-05-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

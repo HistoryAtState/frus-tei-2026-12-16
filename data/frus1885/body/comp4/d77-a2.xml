@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">North Atlantic Station,<lb/>United States
-                            Flagship Tennessee</hi> (<hi rendition="#small-caps">first
-                            rate</hi>),<lb/><hi rendition="#italic">New Orleans,
-                        La.</hi></placeName>
-                    <date calendar="gregorian" when="1885-03-26"><hi rendition="#italic">March</hi>
-                        26, 1885</date>
+                    <placeName>North Atlantic Station, United States Flagship Tennessee (first
+                        rate), New Orleans, La.</placeName>
+                    <date calendar="gregorian" when="1885-03-26">March 26, 1885</date>
                     <date notAfter="1885-03-26T23:59:59-05:00" notBefore="1885-03-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

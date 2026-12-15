@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State for Foreign
-                            Affairs.</hi><lb/><hi rendition="#italic">Port au
-                        Frince</hi></placeName>
-                    <date calendar="gregorian" when="1872-07-27"><hi rendition="#italic">July</hi>
-                        27, 1872</date>
+                    <placeName>Department of State for Foreign Affairs. Port au Frince</placeName>
+                    <date calendar="gregorian" when="1872-07-27">July 27, 1872</date>
                     <date notAfter="1872-07-27T23:59:59-05:00" notBefore="1872-07-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the Untted States,</hi>
-                        <hi rendition="#italic">Buenos Ayrcs</hi><hi rendition="#small-caps"><hi
-                                rendition="#italic">,</hi></hi></placeName>
-                    <date calendar="gregorian" when="1866-05-12"><hi rendition="#small-caps"><hi
-                                rendition="#italic">May</hi></hi> 12, 1866</date>
+                    <placeName>Legation of the Untted States, Buenos Ayrcs</placeName>
+                    <date calendar="gregorian" when="1866-05-12">May 12, 1866</date>
                     <date notAfter="1866-05-12T23:59:59-05:00" notBefore="1866-05-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the Untted States,</hi>
                             <hi rendition="#italic">Buenos Ayrcs</hi><hi rendition="#small-caps"><hi
-                                    rendition="#italic">,</hi></hi></placeName>
+                                    rendition="#italic"></hi></hi></placeName>,
                         <date calendar="gregorian" when="1866-05-12"><hi rendition="#small-caps"><hi
                                     rendition="#italic">May</hi></hi> 12,
                     1866</date>.</dateline></opener>

@@ -34,9 +34,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
-                    <date calendar="gregorian" when="1862-01-31"><hi rendition="#italic"
-                            >January</hi> 31, 1862</date>
+                    <placeName>Foreign Office</placeName>
+                    <date calendar="gregorian" when="1862-01-31">January 31, 1862</date>
                     <date notAfter="1862-01-31T23:59:59-05:00" notBefore="1862-01-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +56,7 @@
                         commissioners of the admiralty</hi></head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi></placeName>,
                         <date calendar="gregorian" when="1862-01-31"><hi rendition="#italic"
                                 >January</hi> 31, 1862</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My Lords:</hi> Her Majesty being fully determined to

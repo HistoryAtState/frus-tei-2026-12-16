@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Commercial
-                            Agency</hi>,<lb/><hi rendition="#italic">Vancouver, British
-                            Columbia</hi></placeName>
-                    <date calendar="gregorian" when="1895-02-12"><hi rendition="#italic">Feb. 12,
-                            1895</hi></date>
+                    <placeName>United States Commercial Agency, Vancouver, British
+                        Columbia</placeName>
+                    <date calendar="gregorian" when="1895-02-12">Feb. 12, 1895</date>
                     <date notAfter="1895-02-12T23:59:59-05:00" notBefore="1895-02-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

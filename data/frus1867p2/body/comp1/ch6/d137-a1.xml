@@ -32,12 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Ministerio dos Negocios Estrangeiros,</hi>
-                        <hi rendition="#italic">Rio de Janeiro,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-01-31"><hi rendition="#italic"
-                            >January</hi> 31, 1867</date>
+                    <placeName>Ministerio dos Negocios Estrangeiros, Rio de Janeiro</placeName>
+                    <date calendar="gregorian" when="1867-01-31">January 31, 1867</date>
                     <date notAfter="1867-01-31T23:59:59-05:00" notBefore="1867-01-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -59,8 +55,8 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">Ministerio dos Negocios Estrangeiros,</hi>
-                            <hi rendition="#italic">Rio de Janeiro,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Rio de Janeiro</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-01-31"><hi rendition="#italic"
                                 >January</hi> 31, 1867</date>.</dateline>
                 </opener>

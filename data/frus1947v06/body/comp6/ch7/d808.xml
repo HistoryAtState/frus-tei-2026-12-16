@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">The Hague</hi></placeName>
+                    <placeName>The Hague</placeName>
                     <date calendar="gregorian" when="1947-08-03T01:00:00+01:00">August 3, 1947—1
                         a.m.</date>
                     <date notAfter="1947-08-02T19:00:00-05:00" notBefore="1947-08-02T19:00:00-05:00"

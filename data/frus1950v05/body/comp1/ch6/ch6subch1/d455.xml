@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Amman</hi></placeName>
+                    <placeName>Amman</placeName>
                     <date calendar="gregorian" when="1950-04-25">April 25, 1950</date>
                     <date notAfter="1950-04-25T23:59:59-05:00" notBefore="1950-04-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

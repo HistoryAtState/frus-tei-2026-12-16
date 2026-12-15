@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation</hi>,<lb/><hi
-                            rendition="#italic">Montevideo</hi></placeName>
-                    <date calendar="gregorian" when="1906-04-26"><hi rendition="#italic">April 26,
-                            1906</hi>.</date>
+                    <placeName>American Legation, Montevideo</placeName>
+                    <date calendar="gregorian" when="1906-04-26">April 26, 1906.</date>
                     <date notAfter="1906-04-26T23:59:59-05:00" notBefore="1906-04-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New York,</hi></placeName>
-                    <date calendar="gregorian" when="1870-12-08"><hi rendition="#italic"
-                            >December</hi> 8, 1870.</date>
+                    <placeName>New York</placeName>
+                    <date calendar="gregorian" when="1870-12-08">December 8, 1870.</date>
                     <date notAfter="1870-12-08T23:59:59-05:00" notBefore="1870-12-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New York,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">New York</hi></placeName>,
                         <date calendar="gregorian" when="1870-12-08"><hi rendition="#italic"
                                 >December</hi> 8, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The Secretary of State of the United States

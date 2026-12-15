@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Naval Division of the Mexican Gulf, on
-                            board the Frigate Magellan, off the Rio Grande,</hi></placeName>
-                    <date calendar="gregorian" when="1865-11-06"><hi rendition="#italic"
-                            >November</hi> 6, 1865.</date>
+                    <placeName>Naval Division of the Mexican Gulf, on board the Frigate Magellan,
+                        off the Rio Grande</placeName>
+                    <date calendar="gregorian" when="1865-11-06">November 6, 1865.</date>
                     <date notAfter="1865-11-06T23:59:59-05:00" notBefore="1865-11-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener><seg rendition="#center">[Translation.]</seg></opener>
                 <opener><dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Naval Division of the Mexican Gulf,
-                                on board the Frigate Magellan, off the Rio Grande,</hi></placeName>
+                                on board the Frigate Magellan, off the Rio Grande</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-06"><hi rendition="#italic"
                                 >November</hi> 6, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">General:</hi> I have been exactly informed as to the

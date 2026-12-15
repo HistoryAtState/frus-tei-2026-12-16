@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris</hi></placeName>
+                    <placeName>Paris</placeName>
                     <date ana="#date_imprecise-inferred-from-document-content" calendar="gregorian"
-                        when="1898-12-03T15:00:00+00:09"><hi rendition="#italic">December 3,
-                            1898</hi></date>
+                        when="1898-12-03T15:00:00+00:09">December 3, 1898</date>
                     <date notAfter="1898-12-03T09:51:00-05:00" notBefore="1898-12-03T09:51:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

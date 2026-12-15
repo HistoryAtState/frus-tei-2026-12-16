@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Copenhagen,</hi></placeName>
-                    <date calendar="gregorian" when="1866-04-23"><hi rendition="#italic">April</hi>
-                        23, 1866</date>
+                    <placeName>Legation of the United States, Copenhagen</placeName>
+                    <date calendar="gregorian" when="1866-04-23">April 23, 1866</date>
                     <date notAfter="1866-04-23T23:59:59-05:00" notBefore="1866-04-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 13.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Copenhagen,</hi></placeName>
+                            <hi rendition="#italic">Copenhagen</hi></placeName>,
                         <date calendar="gregorian" when="1866-04-23"><hi rendition="#italic"
                                 >April</hi> 23, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Your despatch of the 26th of March, No. 11,

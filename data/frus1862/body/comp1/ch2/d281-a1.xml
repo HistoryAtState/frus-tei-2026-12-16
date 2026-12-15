@@ -31,10 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1862-05-23T07:00:00+00:09"><hi
-                            rendition="#italic">Friday, May</hi> 23, 7 <hi rendition="#italic"
-                            >a.m.</hi></date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1862-05-23T07:00:00+00:09">Friday, May 23, 7
+                        a.m.</date>
                     <date notAfter="1862-05-23T01:51:00-05:00" notBefore="1862-05-23T01:51:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>(From our own correspondent.)</head>
                 <opener>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Paris,</hi></placeName>
+                                >Paris</hi></placeName>,
                         <date calendar="gregorian" when="1862-05-23T07:00:00+00:09"><hi
                                 rendition="#italic">Friday, May</hi> 23, 7 <hi rendition="#italic"
                                 >a.m.</hi></date></dateline></opener>

@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">London</hi></placeName>
+                    <placeName>London</placeName>
                     <date calendar="gregorian" when="1936-02-08T14:00:00+00:00">February 8, 1936—2
                         p.m.</date>
                     <date notAfter="1936-02-08T09:00:00-05:00" notBefore="1936-02-08T09:00:00-05:00"

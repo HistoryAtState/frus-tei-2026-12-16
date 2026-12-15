@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Merchants’ Exchange</hi>,<lb/><hi
-                            rendition="#italic">No. 134 East Bay Street, Charleston, S.
-                        C.</hi></placeName>
-                    <date calendar="gregorian" when="1892-03-09"><hi rendition="#italic">March 9,
-                            1892</hi></date>
+                    <placeName>Merchants’ Exchange, No. 134 East Bay Street, Charleston, S.
+                        C.</placeName>
+                    <date calendar="gregorian" when="1892-03-09">March 9, 1892</date>
                     <date notAfter="1892-03-09T23:59:59-05:00" notBefore="1892-03-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

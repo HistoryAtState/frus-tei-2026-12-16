@@ -31,9 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Ejército Libertador</hi>, <lb/>
-                        <hi rendition="#small-caps">General Headquarters</hi></placeName>
+                    <placeName>Ejército Libertador, General Headquarters</placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1915-08-29T23:59:59-05:00" notBefore="1915-08-29T00:00:00-05:00"

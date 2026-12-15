@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-03-17"><hi rendition="#italic">March</hi>
-                        17, 1865.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1865-03-17">March 17, 1865.</date>
                     <date notAfter="1865-03-17T23:59:59-05:00" notBefore="1865-03-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#float-left">No. 71.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-03-17"><hi rendition="#italic"
                                 >March</hi> 17, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have now to recur to some suggestions

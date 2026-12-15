@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Warsaw</hi></placeName>
+                    <placeName>Warsaw</placeName>
                     <date calendar="gregorian" when="1945-11-09T13:00:00+01:00">November 9, 1945—1
                         p.m.</date>
                     <date notAfter="1945-11-09T07:00:00-05:00" notBefore="1945-11-09T07:00:00-05:00"

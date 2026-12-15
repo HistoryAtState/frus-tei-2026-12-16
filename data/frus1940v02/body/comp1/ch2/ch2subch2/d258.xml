@@ -29,9 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Paris</hi>
-                    </placeName>
+                    <placeName>Paris</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
                         notAfter="1940-02-13T16:35:00-05:00" notBefore="1940-02-12T09:00:00-05:00"
                         >undated</date>

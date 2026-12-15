@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate General of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Havana,</hi></placeName>
-                    <date calendar="gregorian" when="1868-06-04"><hi rendition="#italic">June</hi>
-                        4, 1868.</date>
+                    <placeName>Consulate General of the United States of America, Havana</placeName>
+                    <date calendar="gregorian" when="1868-06-04">June 4, 1868.</date>
                     <date notAfter="1868-06-04T23:59:59-05:00" notBefore="1868-06-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate General of the United
                                 States of America,</hi>
-                            <hi rendition="#italic">Havana,</hi></placeName>
+                            <hi rendition="#italic">Havana</hi></placeName>,
                         <date calendar="gregorian" when="1868-06-04"><hi rendition="#italic"
                                 >June</hi> 4, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Most Excellent Sir:</hi> At the interview which I had

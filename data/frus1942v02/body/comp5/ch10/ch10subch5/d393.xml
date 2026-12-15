@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Algiers</hi></placeName>
-                    <date calendar="gregorian" when="1942-10-15">October 15 (<hi rendition="#italic"
-                            >14</hi>?), 1942</date>
+                    <placeName>Algiers</placeName>
+                    <date calendar="gregorian" when="1942-10-15">October 15 (14?), 1942</date>
                     <date notAfter="1942-10-15T23:59:59-05:00" notBefore="1942-10-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

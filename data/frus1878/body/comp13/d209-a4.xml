@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Fort Walsh, Cypress Hills, N. W.
-                        T.</hi></placeName>
-                    <date calendar="gregorian" when="1878-02-02"><hi rendition="#italic"
-                            >February</hi> 2, 1878</date>
+                    <placeName>Fort Walsh, Cypress Hills, N. W. T.</placeName>
+                    <date calendar="gregorian" when="1878-02-02">February 2, 1878</date>
                     <date notAfter="1878-02-02T23:59:59-05:00" notBefore="1878-02-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

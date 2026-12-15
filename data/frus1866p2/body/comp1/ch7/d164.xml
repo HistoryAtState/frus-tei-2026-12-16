@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Copenhagen,</hi></placeName>
-                    <date calendar="gregorian" when="1866-11-01"><hi rendition="#italic"
-                            >November</hi> 1, 1866</date>
+                    <placeName>Legation of the United States, Copenhagen</placeName>
+                    <date calendar="gregorian" when="1866-11-01">November 1, 1866</date>
                     <date notAfter="1866-11-01T23:59:59-05:00" notBefore="1866-11-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 40.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Copenhagen,</hi></placeName>
+                            <hi rendition="#italic">Copenhagen</hi></placeName>,
                         <date calendar="gregorian" when="1866-11-01"><hi rendition="#italic"
                                 >November</hi> 1, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Within a few days past some of the leading

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Anglo-American Telegraph Company
-                            Limited</hi>,<lb/>26 <hi rendition="#italic">Old Broad Street, London,
-                            E. C.</hi></placeName>
-                    <date calendar="gregorian" when="1873-06-27"><hi rendition="#italic">June</hi>
-                        27, 1873</date>
+                    <placeName>Anglo-American Telegraph Company Limited, 26 Old Broad Street,
+                        London, E. C.</placeName>
+                    <date calendar="gregorian" when="1873-06-27">June 27, 1873</date>
                     <date notAfter="1873-06-27T23:59:59-05:00" notBefore="1873-06-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

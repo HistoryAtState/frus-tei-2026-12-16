@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Chinese Legation</hi>,<lb/><hi
-                            rendition="#italic">Washington, D. C.</hi></placeName>
+                    <placeName>Chinese Legation, Washington, D. C.</placeName>
                     <date calendar="gregorian" type="received-date" when="1885-08-05">August 5,
                         1885</date>
                     <date notAfter="1885-08-05T23:59:59-05:00" notBefore="1885-08-05T00:00:00-05:00"

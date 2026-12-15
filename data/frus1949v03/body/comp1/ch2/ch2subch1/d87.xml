@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Bremen</hi></placeName>
+                    <placeName>Bremen</placeName>
                     <date calendar="gregorian" when="1949-03-15T20:00:00+01:00">March 15, 1949—8
                         p.m.</date>
                     <date notAfter="1949-03-15T14:00:00-05:00" notBefore="1949-03-15T14:00:00-05:00"

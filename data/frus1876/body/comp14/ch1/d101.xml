@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">The South Wales Atlantic Steamship
-                            Company</hi>, (<hi rendition="#small-caps">limited</hi>,)<lb/>1 <hi
-                            rendition="#italic">Dock Chambers, Cardiff</hi></placeName>
-                    <date calendar="gregorian" when="1875-02-23"><hi rendition="#italic"
-                            >February</hi> 23, 1875</date>
+                    <placeName>The South Wales Atlantic Steamship Company, (limited,) 1 Dock
+                        Chambers, Cardiff</placeName>
+                    <date calendar="gregorian" when="1875-02-23">February 23, 1875</date>
                     <date notAfter="1875-02-23T23:59:59-05:00" notBefore="1875-02-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

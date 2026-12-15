@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamer Wateree</hi>, <hi
-                            rendition="#italic">Panama Bay</hi></placeName>
-                    <date calendar="gregorian" when="1865-07-24"><hi rendition="#italic">July</hi>
-                        24, 1865.</date>
+                    <placeName>United States Steamer Wateree, Panama Bay</placeName>
+                    <date calendar="gregorian" when="1865-07-24">July 24, 1865.</date>
                     <date notAfter="1865-07-24T23:59:59-05:00" notBefore="1865-07-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

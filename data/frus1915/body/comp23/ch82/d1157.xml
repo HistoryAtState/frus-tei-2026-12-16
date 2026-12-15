@@ -30,12 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Confidential Agency of the Provisional
-                            Government of Mexico</hi>, <lb/>
-                        <hi rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1915-09-22">
-                        <hi rendition="#italic">September 22, 1915</hi></date>
+                    <placeName>Confidential Agency of the Provisional Government of Mexico,
+                        Washington</placeName>
+                    <date calendar="gregorian" when="1915-09-22">September 22, 1915</date>
                     <date notAfter="1915-09-22T23:59:59-05:00" notBefore="1915-09-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

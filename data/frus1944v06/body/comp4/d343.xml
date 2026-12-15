@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Kweilin</hi></placeName>
+                    <placeName>Kweilin</placeName>
                     <date calendar="gregorian" when="1944-05-11T08:00:00+07:00">May 11, 1944—8
                         a.m.</date>
                     <date notAfter="1944-05-10T20:00:00-05:00" notBefore="1944-05-10T20:00:00-05:00"

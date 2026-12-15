@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British Consulate</hi>,<lb/><hi
-                            rendition="#italic">Batum</hi></placeName>
-                    <date calendar="gregorian" when="1906-05-21"><hi rendition="#italic">May 21,
-                            1906</hi></date>
+                    <placeName>British Consulate, Batum</placeName>
+                    <date calendar="gregorian" when="1906-05-21">May 21, 1906</date>
                     <date notAfter="1906-05-21T23:59:59-05:00" notBefore="1906-05-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

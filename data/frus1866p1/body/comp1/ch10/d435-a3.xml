@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1866-01-05"><hi rendition="#small-caps"
-                            >January</hi> 5, 1866.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1866-01-05">January 5, 1866.</date>
                     <date notAfter="1866-01-05T23:59:59-05:00" notBefore="1866-01-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
 
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1866-01-05"><hi rendition="#small-caps"
                                 >January</hi> 5, 1866.</date></dateline></opener>
                 <p>This morning the Peruvian minister and an officer of the Peruvian navy visited

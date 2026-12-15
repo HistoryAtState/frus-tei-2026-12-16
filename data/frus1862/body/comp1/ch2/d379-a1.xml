@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New Orleans</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-08-29"><hi rendition="#italic">August</hi>
-                        29, 1862.</date>
+                    <placeName>New Orleans</placeName>
+                    <date calendar="gregorian" when="1862-08-29">August 29, 1862.</date>
                     <date notAfter="1862-08-29T23:59:59-05:00" notBefore="1862-08-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>No. 1.</head>
                 <opener><seg rendition="#center">[Translation.]</seg></opener>
                 <opener><dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New Orleans</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">New Orleans</hi></placeName>,
                         <date calendar="gregorian" when="1862-08-29"><hi rendition="#italic"
                                 >August</hi> 29, 1862.</date></dateline></opener>
                 <p>Mr.<hi rendition="#small-caps">Consul:</hi> On the 14th of March last we bought

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Treasury Chambers,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-14"><hi rendition="#italic">July</hi>
-                        14, 1866.</date>
+                    <placeName>Treasury Chambers</placeName>
+                    <date calendar="gregorian" when="1866-07-14">July 14, 1866.</date>
                     <date notAfter="1866-07-14T23:59:59-05:00" notBefore="1866-07-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 10,001.]<lb/>No. 10,898.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Treasury Chambers,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Treasury Chambers</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-14"><hi rendition="#italic"
                                 >July</hi> 14, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I am commanded by the lords commissioners

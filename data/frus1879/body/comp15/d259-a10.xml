@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Collector-General’s Office</hi>,<lb/><hi
-                            rendition="#italic">Honolulu, H. I.</hi></placeName>
-                    <date calendar="gregorian" when="1878-07-18"><hi rendition="#italic">July</hi>
-                        18, 1878</date>
+                    <placeName>Collector-General’s Office, Honolulu, H. I.</placeName>
+                    <date calendar="gregorian" when="1878-07-18">July 18, 1878</date>
                     <date notAfter="1878-07-18T23:59:59-05:00" notBefore="1878-07-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

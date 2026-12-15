@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Department of the East</hi>,
-                            <hi rendition="#italic">New York</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-12-04"><hi rendition="#italic"
-                            >December</hi> 4, 1864.</date>
+                    <placeName>Headquarters Department of the East, New York</placeName>
+                    <date calendar="gregorian" when="1864-12-04">December 4, 1864.</date>
                     <date notAfter="1864-12-04T23:59:59-05:00" notBefore="1864-12-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Department of the
-                                East</hi>, <hi rendition="#italic">New York</hi>,</placeName>
+                                East</hi>, <hi rendition="#italic">New York</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-04"><hi rendition="#italic"
                                 >December</hi> 4, 1864.</date></dateline></opener>
                 <p>Respectfully forwarded, with enclosed papers, to Major General Halleck, chief of

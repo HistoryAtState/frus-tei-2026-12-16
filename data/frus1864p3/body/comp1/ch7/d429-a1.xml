@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of France in China,</hi>
-                        <hi rendition="#italic">Peking,</hi></placeName>
-                    <date calendar="gregorian" when="1864-06-16"><hi rendition="#italic">June</hi>
-                        16, 1864.</date>
+                    <placeName>Legation of France in China, Peking</placeName>
+                    <date calendar="gregorian" when="1864-06-16">June 16, 1864.</date>
                     <date notAfter="1864-06-16T23:59:59-05:00" notBefore="1864-06-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of France in China,</hi>
-                            <hi rendition="#italic">Peking,</hi></placeName>
+                            <hi rendition="#italic">Peking</hi></placeName>,
                         <date calendar="gregorian" when="1864-06-16"><hi rendition="#italic"
                                 >June</hi> 16, 1864.</date></dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Minister</hi>: For a long time numerous acts of

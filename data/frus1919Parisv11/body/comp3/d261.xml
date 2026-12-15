@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New York, N. Y.,</hi></placeName>
+                    <placeName>New York, N. Y.</placeName>
                     <date calendar="gregorian" when="1919-06-05">June 5, 1919</date>
                     <date notAfter="1919-06-05T23:59:59-05:00" notBefore="1919-06-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -51,7 +51,7 @@
                 <head><hi rendition="#italic">Senator Elihu Root to Mr. Henry White</hi><anchor
                         n="46" xml:id="d261-f1"/></head>
                 <opener><dateline rendition="#float-right">[<placeName><hi rendition="#small-caps"
-                                >New York, N. Y.,</hi></placeName>] <date calendar="gregorian"
+                                >New York, N. Y.</hi></placeName>,] <date calendar="gregorian"
                             when="1919-06-05">June 5, 1919</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My Dear White</hi>: Do not think because I have not
                     written to you that I have been unappreciative of your very welcome and

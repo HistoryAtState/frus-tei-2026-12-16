@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,<lb/>Office of
-                            Foreign Relations, Section</hi> 1,<lb/><hi rendition="#italic"
-                            >Mexico</hi></placeName>
-                    <date calendar="gregorian" when="1887-06-06"><hi rendition="#italic">June</hi>
-                        6, 1887</date>
+                    <placeName>Department of State, Office of Foreign Relations, Section 1,
+                        Mexico</placeName>
+                    <date calendar="gregorian" when="1887-06-06">June 6, 1887</date>
                     <date notAfter="1887-06-06T23:59:59-05:00" notBefore="1887-06-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

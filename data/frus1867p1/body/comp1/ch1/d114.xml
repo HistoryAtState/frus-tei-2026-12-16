@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of The United States</hi>, <hi
-                            rendition="#italic">London,</hi></placeName>
-                    <date calendar="gregorian" when="1867-08-09"><hi rendition="#italic">August</hi>
-                        9, 1867</date>
+                    <placeName>Legation of The United States, London</placeName>
+                    <date calendar="gregorian" when="1867-08-09">August 9, 1867</date>
                     <date notAfter="1867-08-09T23:59:59-05:00" notBefore="1867-08-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 1421.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of The United States</hi>,
-                                <hi rendition="#italic">London,</hi></placeName>
+                                <hi rendition="#italic">London</hi></placeName>,
                         <date calendar="gregorian" when="1867-08-09"><hi rendition="#italic"
                                 >August</hi> 9, 1867</date>.</dateline>
                 </opener>

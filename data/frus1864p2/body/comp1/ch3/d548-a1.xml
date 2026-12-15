@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Quebec,</hi></placeName>
-                    <date calendar="gregorian" when="1864-10-22"><hi rendition="#italic"
-                            >October</hi> 22, 1864.</date>
+                    <placeName>Quebec</placeName>
+                    <date calendar="gregorian" when="1864-10-22">October 22, 1864.</date>
                     <date notAfter="1864-10-22T23:59:59-05:00" notBefore="1864-10-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Viscount Monck to Mr. Burnley.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Quebec,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Quebec</hi></placeName>,
                         <date calendar="gregorian" when="1864-10-22"><hi rendition="#italic"
                                 >October</hi> 22, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

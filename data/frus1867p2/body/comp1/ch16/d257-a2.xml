@@ -32,12 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Legation of France in Mexico,</hi>
-                        <hi rendition="#italic">Mexico,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1837-04-11"><hi rendition="#italic">April</hi>
-                        11, 1837</date>
+                    <placeName>Legation of France in Mexico, Mexico</placeName>
+                    <date calendar="gregorian" when="1837-04-11">April 11, 1837</date>
                     <date notAfter="1837-04-11T23:59:59-05:00" notBefore="1837-04-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,8 +54,8 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">Legation of France in Mexico,</hi>
-                            <hi rendition="#italic">Mexico,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Mexico</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1837-04-11"><hi rendition="#italic"
                                 >April</hi> 11, 1837</date>.</dateline>
                 </opener>

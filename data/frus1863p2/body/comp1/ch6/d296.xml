@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">San Yldefonso</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-07-29"><hi rendition="#italic">July</hi>
-                        29, 1863.</date>
+                    <placeName>Legation of the United States, San Yldefonso</placeName>
+                    <date calendar="gregorian" when="1863-07-29">July 29, 1863.</date>
                     <date notAfter="1863-07-29T23:59:59-05:00" notBefore="1863-07-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 103.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">San Yldefonso</hi>,</placeName>
+                                <hi rendition="#italic">San Yldefonso</hi></placeName>,
                         <date calendar="gregorian" when="1863-07-29"><hi rendition="#italic"
                                 >July</hi> 29, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I beg to congratulate the President on the

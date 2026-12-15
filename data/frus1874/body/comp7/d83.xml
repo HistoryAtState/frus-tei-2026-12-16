@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation in Central
-                            America</hi>,<lb/><hi rendition="#italic">Punta Arenas</hi></placeName>
-                    <date calendar="gregorian" when="1873-12-10"><hi rendition="#italic"
-                            >December</hi> 10, 1873</date>
+                    <placeName>United States Legation in Central America, Punta Arenas</placeName>
+                    <date calendar="gregorian" when="1873-12-10">December 10, 1873</date>
                     <date notAfter="1873-12-10T23:59:59-05:00" notBefore="1873-12-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

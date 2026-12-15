@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">London,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-21"><hi rendition="#italic"
-                            >February</hi> 21, 1865</date>
+                    <placeName>London</placeName>
+                    <date calendar="gregorian" when="1865-02-21">February 21, 1865</date>
                     <date notAfter="1865-02-21T23:59:59-05:00" notBefore="1865-02-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Barnstorff to Earl Russell</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">London,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">London</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-21"><hi rendition="#italic"
                                 >February</hi> 21, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My Lord:</hi> The government of the King my gracious

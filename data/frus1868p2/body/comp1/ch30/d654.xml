@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Carthagena, U. S. C.,</hi></placeName>
-                    <date calendar="gregorian" when="1868-04-12"><hi rendition="#italic">April</hi>
-                        12, 1868.</date>
+                    <placeName>Consulate of the United States of America, Carthagena, U. S.
+                        C.</placeName>
+                    <date calendar="gregorian" when="1868-04-12">April 12, 1868.</date>
                     <date notAfter="1868-04-12T23:59:59-05:00" notBefore="1868-04-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
                                 America,</hi>
-                            <hi rendition="#italic">Carthagena, U. S. C.,</hi></placeName>
+                            <hi rendition="#italic">Carthagena, U. S. C.</hi></placeName>,
                         <date calendar="gregorian" when="1868-04-12"><hi rendition="#italic"
                                 >April</hi> 12, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I consider it my duty to inform you that

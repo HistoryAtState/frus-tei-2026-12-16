@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>New York,</placeName>
+                    <placeName>New York</placeName>
                     <date calendar="gregorian" when="1972-02-28T07:55:00+00:00">February 28, 1972,
                         0755Z</date>
                     <date notAfter="1972-02-28T02:55:00-05:00" notBefore="1972-02-28T02:55:00-05:00"
@@ -63,7 +63,7 @@
 
                 <head>279. Telegram From the Mission to the United Nations to the Department of
                         State<anchor n="1" xml:id="d279-f1"/></head>
-                <opener><dateline rendition="#float-right"><placeName>New York,</placeName>
+                <opener><dateline rendition="#float-right"><placeName>New York</placeName>,
                         <date calendar="gregorian" when="1972-02-28T07:55:00+00:00">February 28,
                             1972, 0755Z</date>.</dateline></opener>
                 <p>710. Lebanon/Israel in SC. PM Feb 27, Amb Bush made following statement in

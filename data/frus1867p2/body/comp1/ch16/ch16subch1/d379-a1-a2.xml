@@ -32,13 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Fourth Military Division, General-in-Chief,</hi>
-                        <hi rendition="#italic">Colima,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-02-01">
-                        <hi rendition="#italic">February 1, 1867.</hi>
-                    </date>
+                    <placeName>Fourth Military Division, General-in-Chief, Colima</placeName>
+                    <date calendar="gregorian" when="1867-02-01">February 1, 1867.</date>
                     <date notAfter="1867-02-01T23:59:59-05:00" notBefore="1867-02-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -60,8 +55,8 @@
                         <placeName>
                             <hi rendition="#small-caps">Fourth Military Division,
                                 General-in-Chief,</hi>
-                            <hi rendition="#italic">Colima,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Colima</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-02-01">
                             <hi rendition="#italic">February 1, 1867.</hi>
                         </date>

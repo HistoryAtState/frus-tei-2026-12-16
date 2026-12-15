@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Pretoria</hi></placeName>
+                    <placeName>Pretoria</placeName>
                     <date calendar="gregorian" when="1951-12-13T12:00:00+02:00">December 13,
                         1951—noon</date>
                     <date notAfter="1951-12-13T05:00:00-05:00" notBefore="1951-12-13T05:00:00-05:00"

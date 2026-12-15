@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Commercial Agency</hi>, <hi
-                            rendition="#italic">Piedras Negras,</hi></placeName>
-                    <date calendar="gregorian" when="1871-07-22"><hi rendition="#italic">July</hi>
-                        22, 1871.</date>
+                    <placeName>United States Commercial Agency, Piedras Negras</placeName>
+                    <date calendar="gregorian" when="1871-07-22">July 22, 1871.</date>
                     <date notAfter="1871-07-22T23:59:59-05:00" notBefore="1871-07-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Commercial Agency</hi>,
-                                <hi rendition="#italic">Piedras Negras,</hi></placeName>
+                                <hi rendition="#italic">Piedras Negras</hi></placeName>,
                         <date calendar="gregorian" when="1871-07-22"><hi rendition="#italic"
                                 >July</hi> 22, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In my communication of June 11 I had the

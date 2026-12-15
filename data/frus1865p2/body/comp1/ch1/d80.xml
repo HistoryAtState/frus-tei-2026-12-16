@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-01-17"><hi rendition="#italic"
-                            >January</hi> 17, 1865,</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1865-01-17">January 17, 1865</date>
                     <date notAfter="1865-01-17T23:59:59-05:00" notBefore="1865-01-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,9 +49,9 @@
                 <head>Mr. Burnley to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-01-17"><hi rendition="#italic"
-                                >January</hi> 17, 1865,</date></dateline></opener>
+                                >January</hi> 17, 1865</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt
                     of your letter of the 14th instant, and to inform you, in reply, that copies of
                     it shall be forwarded to her Majesty’s government and to the lieutenant governor

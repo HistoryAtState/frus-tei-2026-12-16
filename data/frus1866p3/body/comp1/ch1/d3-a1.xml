@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Monterey, Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1866-08-28"><hi rendition="#italic">August</hi>
-                        28, 1866.</date>
+                    <placeName>Monterey, Mexico</placeName>
+                    <date calendar="gregorian" when="1866-08-28">August 28, 1866.</date>
                     <date notAfter="1866-08-28T23:59:59-05:00" notBefore="1866-08-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>Mr. Ulrich to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Monterey, Mexico,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Monterey, Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1866-08-28"><hi rendition="#italic"
                                 >August</hi> 28, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Enclosed is a statement of grievances from

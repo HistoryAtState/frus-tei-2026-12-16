@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs</hi>,<lb/><hi
-                            rendition="#italic">St. Petersburg</hi></placeName>
-                    <date calendar="gregorian" when="1909-08-31"><hi rendition="#italic">August
-                            31</hi> (<hi rendition="#italic">September 13</hi>), <hi
-                            rendition="#italic">1909</hi></date>
+                    <placeName>Ministry of Foreign Affairs, St. Petersburg</placeName>
+                    <date calendar="gregorian" when="1909-08-31">August 31 (September 13),
+                        1909</date>
                     <date notAfter="1909-08-31T23:59:59-05:00" notBefore="1909-08-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

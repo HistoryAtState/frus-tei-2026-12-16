@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tel Aviv</hi></placeName>
+                    <placeName>Tel Aviv</placeName>
                     <date calendar="gregorian" when="1948-08-22T23:00:00+04:00">August 22, 1948—11
                         p. m.</date>
                     <date notAfter="1948-08-22T14:00:00-05:00" notBefore="1948-08-22T14:00:00-05:00"

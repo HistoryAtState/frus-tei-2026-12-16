@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>D<hi rendition="#small-caps">epartment of</hi> S<hi
-                            rendition="#small-caps">tate</hi>, <hi rendition="#italic"
-                            >Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1869-01-02"><hi rendition="#italic"
-                            >January</hi> 2, 1869.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1869-01-02">January 2, 1869.</date>
                     <date notAfter="1869-01-02T23:59:59-05:00" notBefore="1869-01-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName>D<hi rendition="#small-caps">epartment of</hi> S<hi
                                 rendition="#small-caps">tate</hi>, <hi rendition="#italic"
-                                >Washington,</hi></placeName>
+                                >Washington</hi></placeName>,
                         <date calendar="gregorian" when="1869-01-02"><hi rendition="#italic"
                                 >January</hi> 2, 1869.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Your dispatch of the 19th of December last,

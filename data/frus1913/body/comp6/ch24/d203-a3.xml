@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Ministry of Finance</hi>, <lb/>
-                        <hi rendition="#italic">Peking</hi></placeName>
-                    <date calendar="gregorian" when="1912-10-02">
-                        <hi rendition="#italic">October 2, 1912</hi></date>
+                    <placeName>Ministry of Finance, Peking</placeName>
+                    <date calendar="gregorian" when="1912-10-02">October 2, 1912</date>
                     <date notAfter="1912-10-02T23:59:59-05:00" notBefore="1912-10-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamer Shamokin,</hi>
-                        <hi rendition="#italic">Tres Bocas,</hi></placeName>
-                    <date calendar="gregorian" when="1866-11-03"><hi rendition="#italic"
-                            >November</hi> 3, 1866</date>
+                    <placeName>United States Steamer Shamokin, Tres Bocas</placeName>
+                    <date calendar="gregorian" when="1866-11-03">November 3, 1866</date>
                     <date notAfter="1866-11-03T23:59:59-05:00" notBefore="1866-11-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Steamer Shamokin,</hi>
-                            <hi rendition="#italic">Tres Bocas,</hi></placeName>
+                            <hi rendition="#italic">Tres Bocas</hi></placeName>,
                         <date calendar="gregorian" when="1866-11-03"><hi rendition="#italic"
                                 >November</hi> 3, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I arrived at this place on this war steamer

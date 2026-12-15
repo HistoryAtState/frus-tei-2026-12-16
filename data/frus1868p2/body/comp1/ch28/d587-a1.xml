@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">La Guayra,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1868-08-31"><hi rendition="#italic">August</hi>
-                        31, 1868.</date>
+                    <placeName>La Guayra</placeName>
+                    <date calendar="gregorian" when="1868-08-31">August 31, 1868.</date>
                     <date notAfter="1868-08-31T23:59:59-05:00" notBefore="1868-08-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,8 +52,8 @@
                 <head>[Translation.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">La Guayra,</hi>
-                        </placeName>
+                        <placeName><hi rendition="#small-caps">La Guayra</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1868-08-31"><hi rendition="#italic"
                                 >August</hi> 31, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: The merchants of this city hasten to tender

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United
-                            States</hi>,<lb/><hi rendition="#italic">Cape Haitien</hi></placeName>
-                    <date calendar="gregorian" when="1902-08-12"><hi rendition="#italic">August 12,
-                            1902</hi></date>
+                    <placeName>Consulate of the United States, Cape Haitien</placeName>
+                    <date calendar="gregorian" when="1902-08-12">August 12, 1902</date>
                     <date notAfter="1902-08-12T23:59:59-05:00" notBefore="1902-08-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

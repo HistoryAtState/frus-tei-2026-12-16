@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Montevideo</hi></placeName>
-                    <date calendar="gregorian" when="1917-06-15T18:00:00-03:44">
-                        <hi rendition="#italic">June 15, 1917, 6 p.m.</hi>
-                    </date>
+                    <placeName>Montevideo</placeName>
+                    <date calendar="gregorian" when="1917-06-15T18:00:00-03:44">June 15, 1917, 6
+                        p.m.</date>
                     <date notAfter="1917-06-15T16:44:00-05:00" notBefore="1917-06-15T16:44:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

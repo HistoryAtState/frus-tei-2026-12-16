@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Relations of
-                            Salvador</hi>,<lb/><hi rendition="#italic">National Palace, San
-                            Salvador</hi></placeName>
-                    <date calendar="gregorian" when="1872-09-01"><hi rendition="#italic"
-                            >September</hi> 1, 1872</date>
+                    <placeName>Ministry of Foreign Relations of Salvador, National Palace, San
+                        Salvador</placeName>
+                    <date calendar="gregorian" when="1872-09-01">September 1, 1872</date>
                     <date notAfter="1872-09-01T23:59:59-05:00" notBefore="1872-09-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

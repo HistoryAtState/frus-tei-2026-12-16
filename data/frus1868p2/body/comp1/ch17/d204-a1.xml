@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Santiago,</hi></placeName>
-                    <date calendar="gregorian" when="1868-03-24"><hi rendition="#italic">March</hi>
-                        24, 1868.</date>
+                    <placeName>Santiago</placeName>
+                    <date calendar="gregorian" when="1868-03-24">March 24, 1868.</date>
                     <date notAfter="1868-03-24T23:59:59-05:00" notBefore="1868-03-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Señor Fontecilla to Mr. Kilpatrick.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Santiago,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Santiago</hi></placeName>,
                         <date calendar="gregorian" when="1868-03-24"><hi rendition="#italic"
                                 >March</hi> 24, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have had the honor to receive the note of

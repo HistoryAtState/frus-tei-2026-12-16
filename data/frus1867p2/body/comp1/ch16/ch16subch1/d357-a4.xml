@@ -77,7 +77,7 @@
                     <signed>W. H. McKEE.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps">New
-                                York,</hi></placeName>
+                                York</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-24"><hi rendition="#italic"
                                 >July</hi> 24, 1866</date>.</dateline>
                 </closer>
@@ -88,7 +88,7 @@
                         <signed>JESUS G. ORTEGA.</signed>
                         <lb/>
                         <dateline rendition="#float-left"><placeName><hi rendition="#small-caps">New
-                                    York,</hi></placeName>
+                                    York</hi></placeName>,
                             <date calendar="gregorian" when="1866-07-24"><hi rendition="#italic"
                                     >July</hi> 24, 1866</date>.</dateline>
                     </closer>

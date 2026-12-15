@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate-General of the United States of
-                            America,<lb/>Apia, Samoa</hi>,<lb/><hi rendition="#italic"
-                        >Apia</hi></placeName>
-                    <date calendar="gregorian" when="1888-02-01"><hi rendition="#italic"
-                            >February</hi> 1, 1888</date>
+                    <placeName>Consulate-General of the United States of America, Apia, Samoa,
+                        Apia</placeName>
+                    <date calendar="gregorian" when="1888-02-01">February 1, 1888</date>
                     <date notAfter="1888-02-01T23:59:59-05:00" notBefore="1888-02-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

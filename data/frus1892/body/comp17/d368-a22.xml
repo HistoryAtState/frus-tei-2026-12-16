@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ponape, Caroline Island</hi></placeName>
-                    <date calendar="gregorian" when="1890-10-19"><hi rendition="#italic">October 19,
-                            1890</hi></date>
+                    <placeName>Ponape, Caroline Island</placeName>
+                    <date calendar="gregorian" when="1890-10-19">October 19, 1890</date>
                     <date notAfter="1890-10-19T23:59:59-05:00" notBefore="1890-10-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

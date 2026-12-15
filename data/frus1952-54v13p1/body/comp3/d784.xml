@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Hanoi</hi></placeName>
+                    <placeName>Hanoi</placeName>
                     <date calendar="gregorian" when="1954-04-24T11:00:00+08:00">April 24, 1954—11
                         a.m.</date>
                     <date notAfter="1954-04-23T22:00:00-05:00" notBefore="1954-04-23T22:00:00-05:00"

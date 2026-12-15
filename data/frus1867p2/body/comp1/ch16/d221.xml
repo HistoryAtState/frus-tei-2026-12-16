@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Brazos Santiago,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1866-12-13"><hi rendition="#italic"
-                            >December</hi> 13, 1866</date>
+                    <placeName>Brazos Santiago</placeName>
+                    <date calendar="gregorian" when="1866-12-13">December 13, 1866</date>
                     <date notAfter="1866-12-13T23:59:59-05:00" notBefore="1866-12-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,8 +51,8 @@
                     <seg rendition="#float-left">No. 6.]</seg>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">Brazos Santiago,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">Brazos Santiago</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1866-12-13"><hi rendition="#italic"
                                 >December</hi> 13, 1866</date>.</dateline>
                 </opener>

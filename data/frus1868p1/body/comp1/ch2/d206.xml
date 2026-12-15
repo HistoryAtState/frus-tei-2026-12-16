@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
-                    <date calendar="gregorian" when="1868-12-24"><hi rendition="#italic"
-                            >December</hi> 24, 1868.</date>
+                    <placeName>Foreign Office</placeName>
+                    <date calendar="gregorian" when="1868-12-24">December 24, 1868.</date>
                     <date notAfter="1868-12-24T23:59:59-05:00" notBefore="1868-12-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>Lord Clarendon to Mr. Thornton</head>
                 <opener><seg rendition="#float-left">No. 9.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi></placeName>,
                         <date calendar="gregorian" when="1868-12-24"><hi rendition="#italic"
                                 >December</hi> 24, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Her Majesty’s government, since their

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mayor’s Office</hi>, <hi
-                            rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1855-10-15"><hi rendition="#italic"
-                            >October</hi> 15, 1855</date>
+                    <placeName>Mayor’s Office, New York</placeName>
+                    <date calendar="gregorian" when="1855-10-15">October 15, 1855</date>
                     <date notAfter="1855-10-15T23:59:59-05:00" notBefore="1855-10-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,10 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America,</hi><hi rendition="#italic"> Aguas Calientes,</hi></placeName>
-                    <date calendar="gregorian" when="1870-10-07"><hi rendition="#italic"
-                            >October</hi> 7, 1870.</date>
+                    <placeName>Consulate of the United States of America, Aguas
+                        Calientes</placeName>
+                    <date calendar="gregorian" when="1870-10-07">October 7, 1870.</date>
                     <date notAfter="1870-10-07T23:59:59-05:00" notBefore="1870-10-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
                                 America,</hi><hi rendition="#italic"> Aguas
-                            Calientes,</hi></placeName>
+                            Calientes</hi></placeName>,
                         <date calendar="gregorian" when="1870-10-07"><hi rendition="#italic"
                                 >October</hi> 7, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In obedience to the request contained in

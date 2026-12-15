@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Chungking</hi></placeName>
+                    <placeName>Chungking</placeName>
                     <date calendar="gregorian" when="1945-03-02T09:00:00+07:00">March 2, 1945—9
                         a.m.</date>
                     <date notAfter="1945-03-01T21:00:00-05:00" notBefore="1945-03-01T21:00:00-05:00"

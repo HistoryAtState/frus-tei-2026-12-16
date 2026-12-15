@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Brooklyn,</hi></placeName>
-                    <date calendar="gregorian" when="1862-09-09"><hi rendition="#italic"
-                            >September</hi> 9, 1862.</date>
+                    <placeName>Brooklyn</placeName>
+                    <date calendar="gregorian" when="1862-09-09">September 9, 1862.</date>
                     <date notAfter="1862-09-09T23:59:59-05:00" notBefore="1862-09-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. Yrisarri to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Brooklyn,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Brooklyn</hi></placeName>,
                         <date calendar="gregorian" when="1862-09-09"><hi rendition="#italic"
                                 >September</hi> 9, 1862.</date></dateline></opener>
                 <p>The undersigned, minister plenipotentiary of the republics of Guatemala and

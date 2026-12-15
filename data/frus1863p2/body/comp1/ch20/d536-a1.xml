@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                            rendition="#italic">Lisbon</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-11-05"><hi rendition="#italic"
-                            >November</hi> 5, 1862.</date>
+                    <placeName>United States Legation, Lisbon</placeName>
+                    <date calendar="gregorian" when="1862-11-05">November 5, 1862.</date>
                     <date notAfter="1862-11-05T23:59:59-05:00" notBefore="1862-11-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                                rendition="#italic">Lisbon</hi>,</placeName>
+                                rendition="#italic">Lisbon</hi></placeName>,
                         <date calendar="gregorian" when="1862-11-05"><hi rendition="#italic"
                                 >November</hi> 5, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have received your report of the cruise

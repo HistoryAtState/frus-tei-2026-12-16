@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. Treasury Department,<lb/>Secret
-                            Service Division, Office of Chief</hi>,<lb/><hi rendition="#italic"
-                            >Washington, D. C.</hi></placeName>
-                    <date calendar="gregorian" when="1888-01-18"><hi rendition="#italic"
-                            >January</hi> 18, 1888</date>
+                    <placeName>U. S. Treasury Department, Secret Service Division, Office of Chief,
+                        Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1888-01-18">January 18, 1888</date>
                     <date notAfter="1888-01-18T23:59:59-05:00" notBefore="1888-01-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

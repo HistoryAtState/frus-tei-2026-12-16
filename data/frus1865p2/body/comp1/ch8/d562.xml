@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Peking,</hi></placeName>
+                    <placeName>Legation of the United States, Peking</placeName>
                     <date calendar="gregorian" when="1865-08-12">[without date, received August 12,
                         1865.]</date>
                     <date notAfter="1865-08-12T23:59:59-05:00" notBefore="1865-08-12T00:00:00-05:00"
@@ -53,7 +52,7 @@
                     <seg rendition="#float-left">No. 111.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Peking,</hi></placeName>
+                            <hi rendition="#italic">Peking</hi></placeName>,
                         <date calendar="gregorian" when="1865-08-12">[without date, received August
                             12, 1865.]</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The enclosed communication of December 8,

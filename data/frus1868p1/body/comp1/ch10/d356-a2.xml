@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Yokohama,</hi></placeName>
-                    <date calendar="gregorian" when="1868-06-24"><hi rendition="#italic">June</hi>
-                        24, 1868.</date>
+                    <placeName>Yokohama</placeName>
+                    <date calendar="gregorian" when="1868-06-24">June 24, 1868.</date>
                     <date notAfter="1868-06-24T23:59:59-05:00" notBefore="1868-06-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Yokohama,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Yokohama</hi></placeName>,
                         <date calendar="gregorian" when="1868-06-24"><hi rendition="#italic"
                                 >June</hi> 24, 1868.</date></dateline></opener>
                 <p>By my letter of the 30th March I instructed you not to allow Prussian subjects to

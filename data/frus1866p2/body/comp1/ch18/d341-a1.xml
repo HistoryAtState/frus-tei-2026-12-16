@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">San José, Costa Rica,</hi></placeName>
-                    <date calendar="gregorian" when="1865-11-27"><hi rendition="#italic"
-                            >November</hi> 27, 1865</date>
+                    <placeName>San José, Costa Rica</placeName>
+                    <date calendar="gregorian" when="1865-11-27">November 27, 1865</date>
                     <date notAfter="1865-11-27T23:59:59-05:00" notBefore="1865-11-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">San José, Costa
-                            Rica,</hi></placeName>
+                            Rica</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-27"><hi rendition="#italic"
                                 >November</hi> 27, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Señor:</hi> The undersigned, North American citizens,

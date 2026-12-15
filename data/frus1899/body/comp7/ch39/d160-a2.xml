@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the United States Miilitary
-                            Governor in the Philippine Islands</hi>,<lb/><hi rendition="#italic"
-                            >Manila, P. I.</hi></placeName>
-                    <date calendar="gregorian" when="1899-04-01"><hi rendition="#italic">April 1,
-                            1899</hi></date>
+                    <placeName>Office of the United States Miilitary Governor in the Philippine
+                        Islands, Manila, P. I.</placeName>
+                    <date calendar="gregorian" when="1899-04-01">April 1, 1899</date>
                     <date notAfter="1899-04-01T23:59:59-05:00" notBefore="1899-04-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

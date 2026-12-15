@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of Secretary-General of
-                            State,<lb/>Cajamarca</hi></placeName>
-                    <date calendar="gregorian" when="1881-11-15"><hi rendition="#italic"
-                            >November</hi> 15, 1881</date>
+                    <placeName>Office of Secretary-General of State, Cajamarca</placeName>
+                    <date calendar="gregorian" when="1881-11-15">November 15, 1881</date>
                     <date notAfter="1881-11-15T23:59:59-05:00" notBefore="1881-11-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

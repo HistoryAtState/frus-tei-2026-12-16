@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Guayaquil,</hi></placeName>
+                    <placeName>Guayaquil</placeName>
                     <date calendar="gregorian" when="1866-08-12">August 12, 1866</date>
                     <date notAfter="1866-08-12T23:59:59-05:00" notBefore="1866-08-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -53,7 +53,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Guayaquil,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Guayaquil</hi></placeName>,
                         <date calendar="gregorian" when="1866-08-12">August 12,
                         1866</date>.</dateline></opener>
                 <p>We, the undersigned, merchants, certify that the present rate of exchange for 90

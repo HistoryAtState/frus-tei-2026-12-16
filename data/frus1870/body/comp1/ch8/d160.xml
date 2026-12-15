@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
-                    <date calendar="gregorian" when="1870-09-11"><hi rendition="#italic"
-                            >September</hi> 11, 1870</date>
+                    <placeName>Berlin</placeName>
+                    <date calendar="gregorian" when="1870-09-11">September 11, 1870</date>
                     <date notAfter="1870-09-11T23:59:59-05:00" notBefore="1870-09-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener><seg rendition="#center">[Cable telegram.]</seg></opener>
                 <head>Mr. Bancroft to Mr. Fish.</head>
                 <opener><dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1870-09-11"><hi rendition="#italic"
                                 >September</hi> 11, 1870</date>. (Received September
                     11.)</dateline></opener>

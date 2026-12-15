@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Shanghai,</hi></placeName>
-                    <date calendar="gregorian" when="1866-07-09"><hi rendition="#small-caps"
-                            >July</hi> 9, 1866.</date>
+                    <placeName>Shanghai</placeName>
+                    <date calendar="gregorian" when="1866-07-09">July 9, 1866.</date>
                     <date notAfter="1866-07-09T23:59:59-05:00" notBefore="1866-07-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <head>Mr. Winchester et al. to Vic. De Montmorand</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Shanghai,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Shanghai</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-09"><hi rendition="#small-caps"
                                 >July</hi> 9, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir and Colleague</hi>: We have had before us,

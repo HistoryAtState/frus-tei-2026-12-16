@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Consulate-General</hi>,<lb/><hi
-                            rendition="#italic">Yokohama Japan,</hi></placeName>
-                    <date calendar="gregorian" when="1906-10-17"><hi rendition="#italic">October 17,
-                            1906</hi></date>
+                    <placeName>American Consulate-General, Yokohama Japan</placeName>
+                    <date calendar="gregorian" when="1906-10-17">October 17, 1906</date>
                     <date notAfter="1906-10-17T23:59:59-05:00" notBefore="1906-10-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     Wright.</hi></head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >American Consulate-General</hi>,<lb/><hi rendition="#italic"
-                                >Yokohama Japan,</hi></placeName>, <date calendar="gregorian"
+                                >Yokohama Japan</hi></placeName>,, <date calendar="gregorian"
                             when="1906-10-17"><hi rendition="#italic">October 17,
                         1906</hi></date>.</dateline>
                     <seg rendition="#float-left">No. 1258.]</seg></opener>

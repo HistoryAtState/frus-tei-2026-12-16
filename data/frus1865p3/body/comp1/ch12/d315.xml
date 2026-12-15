@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Agency and Consulate General of the U. S.
-                            of America</hi>, <hi rendition="#italic">Cairo, Egypt,</hi></placeName>
-                    <date calendar="gregorian" when="1865-11-18"><hi rendition="#italic"
-                            >November</hi> 18, 1865.</date>
+                    <placeName>Agency and Consulate General of the U. S. of America, Cairo,
+                        Egypt</placeName>
+                    <date calendar="gregorian" when="1865-11-18">November 18, 1865.</date>
                     <date notAfter="1865-11-18T23:59:59-05:00" notBefore="1865-11-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Agency and Consulate General of the
                                 U. S. of America</hi>, <hi rendition="#italic">Cairo,
-                            Egypt,</hi></placeName>
+                            Egypt</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-18"><hi rendition="#italic"
                                 >November</hi> 18, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> On the 16th instant I called on his

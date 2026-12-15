@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Rome</hi></placeName>
+                    <placeName>Rome</placeName>
                     <date ana="#date_imprecise-inferred-from-document-content" calendar="gregorian"
-                        from="1915-08-31" to="1915-09-01">
-                        <hi rendition="#italic">August 31, 1915</hi>.</date>
+                        from="1915-08-31" to="1915-09-01">August 31, 1915.</date>
                     <date notAfter="1915-09-01T23:59:59-05:00" notBefore="1915-08-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

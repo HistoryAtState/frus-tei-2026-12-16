@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America</hi>, <hi rendition="#italic">Aspinwall</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-11-13"><hi rendition="#italic"
-                            >November</hi> 13, 1865.</date>
+                    <placeName>Consulate of the United States of America, Aspinwall</placeName>
+                    <date calendar="gregorian" when="1865-11-13">November 13, 1865.</date>
                     <date notAfter="1865-11-13T23:59:59-05:00" notBefore="1865-11-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
-                                America</hi>, <hi rendition="#italic">Aspinwall</hi>,</placeName>
+                                America</hi>, <hi rendition="#italic">Aspinwall</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-13"><hi rendition="#italic"
                                 >November</hi> 13, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have received your second note, dated

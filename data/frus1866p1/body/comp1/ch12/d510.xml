@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-26"><hi rendition="#italic"
-                            >December</hi> 26, 1865.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1865-12-26">December 26, 1865.</date>
                     <date notAfter="1865-12-26T23:59:59-05:00" notBefore="1865-12-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Count Wydenbruck to Mr. Seward,.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-26"><hi rendition="#italic"
                                 >December</hi> 26, 1865.</date></dateline></opener>
                 <p>The Austrian agricultural society, under the patronage of his imperial highness,

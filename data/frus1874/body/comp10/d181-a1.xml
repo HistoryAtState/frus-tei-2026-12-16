@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States of Colombia,<lb/>Office of
-                            Foreign Affairs</hi>,<lb/><hi rendition="#italic"
-                        >Bogota</hi></placeName>
-                    <date calendar="gregorian" when="1873-12-16"><hi rendition="#italic"
-                            >December</hi> 16, 1873</date>
+                    <placeName>United States of Colombia, Office of Foreign Affairs,
+                        Bogota</placeName>
+                    <date calendar="gregorian" when="1873-12-16">December 16, 1873</date>
                     <date notAfter="1873-12-16T23:59:59-05:00" notBefore="1873-12-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State in the Office of
-                            Foreign Relations</hi>,<lb/><hi rendition="#italic"
-                        >Tegucigalpa</hi></placeName>
-                    <date calendar="gregorian" when="1896-10-01"><hi rendition="#italic">October 1,
-                            1896</hi></date>
+                    <placeName>Department of State in the Office of Foreign Relations,
+                        Tegucigalpa</placeName>
+                    <date calendar="gregorian" when="1896-10-01">October 1, 1896</date>
                     <date notAfter="1896-10-01T23:59:59-05:00" notBefore="1896-10-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                            rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-04-17"><hi rendition="#italic">April</hi>
-                        17, 1868.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1868-04-17">April 17, 1868.</date>
                     <date notAfter="1868-04-17T23:59:59-05:00" notBefore="1868-04-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                                rendition="#italic">Washington</hi>,</placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1868-04-17"><hi rendition="#italic"
                                 >April</hi> 17, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Referring to your communication of the 23d

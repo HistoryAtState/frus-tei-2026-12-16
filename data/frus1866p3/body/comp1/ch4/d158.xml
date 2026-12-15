@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate United States of America at
-                            Panama</hi>, <hi rendition="#italic">United States of
-                        Colombia</hi></placeName>
-                    <date calendar="gregorian" when="1865-07-25"><hi rendition="#italic">July</hi>
-                        25, 1865.</date>
+                    <placeName>Consulate United States of America at Panama, United States of
+                        Colombia</placeName>
+                    <date calendar="gregorian" when="1865-07-25">July 25, 1865.</date>
                     <date notAfter="1865-07-25T23:59:59-05:00" notBefore="1865-07-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

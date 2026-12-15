@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. S. “McCormick” at
-                        Nanking</hi></placeName>
-                    <date calendar="gregorian" when="1927-05-03T13:00:00+08:00"><hi
-                            rendition="#italic">May 3, 1927—1 p.m.</hi></date>
+                    <placeName>U. S. S. “McCormick” at Nanking</placeName>
+                    <date calendar="gregorian" when="1927-05-03T13:00:00+08:00">May 3, 1927—1
+                        p.m.</date>
                     <date notAfter="1927-05-03T00:00:00-05:00" notBefore="1927-05-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

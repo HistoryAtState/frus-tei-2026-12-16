@@ -32,12 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Mexico<hi rendition="#small-caps">San Luis Potosi,</hi></placeName>
+                    <placeName>MexicoSan Luis Potosi</placeName>
                     <date><date calendar="gregorian" when="1868-01-23">January 23, 1868</date>.]
-                                <placeName><hi rendition="#small-caps">San Luis
-                            Potosi,</hi></placeName>
-                        <date calendar="gregorian" when="1868-01-23"><hi rendition="#italic"
-                                >January</hi> 23, 1868</date></date>
+                        <placeName>San Luis Potosi,</placeName> <date calendar="gregorian"
+                        when="1868-01-23">January 23, 1868</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1868-01-24T23:59:59-05:00" notBefore="1868-01-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -61,7 +59,7 @@
                 <head>[Telegram.—Translation.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">San Luis Potosi,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">San Luis Potosi</hi></placeName>,
                         <date calendar="gregorian" when="1868-01-23"><hi rendition="#italic"
                                 >January</hi> 23, 1868</date>. (Received in Mexico, at 12.25 a.
                         m.)</dateline></opener>

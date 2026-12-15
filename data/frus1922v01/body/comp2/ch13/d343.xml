@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tirana</hi></placeName>
-                    <date calendar="gregorian" when="1922-06-28T15:00:00+01:00"><hi
-                            rendition="#italic">June 28, 1922—3 p.m.</hi></date>
+                    <placeName>Tirana</placeName>
+                    <date calendar="gregorian" when="1922-06-28T15:00:00+01:00">June 28, 1922—3
+                        p.m.</date>
                     <date notAfter="1922-06-28T09:00:00-05:00" notBefore="1922-06-28T09:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

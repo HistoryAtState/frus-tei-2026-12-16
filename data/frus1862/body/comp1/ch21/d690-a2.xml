@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1862-02-26"><hi rendition="#italic">February
-                            26,</hi> 1862.</date>
+                    <placeName>Legation of the United States, Madrid</placeName>
+                    <date calendar="gregorian" when="1862-02-26">February 26, 1862.</date>
                     <date notAfter="1862-02-26T23:59:59-05:00" notBefore="1862-02-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <seg rendition="#float-left">No. 2.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Madrid,</hi></placeName>
+                            <hi rendition="#italic">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1862-02-26"><hi rendition="#italic"
                                 >February 26,</hi> 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Captain</hi>: After welcoming you to this coast,

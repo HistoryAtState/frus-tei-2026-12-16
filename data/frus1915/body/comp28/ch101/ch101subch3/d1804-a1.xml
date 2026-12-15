@@ -32,13 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">The Panama Canal, <lb/> Police and Fire
-                            Division</hi>, <lb/>
-                        <hi rendition="#italic">Balboa Heights, Canal Zone</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1915-04-05">
-                        <hi rendition="#italic">April 5, 1915</hi></date>
+                    <placeName>The Panama Canal, Police and Fire Division, Balboa Heights, Canal
+                        Zone</placeName>
+                    <date calendar="gregorian" when="1915-04-05">April 5, 1915</date>
                     <date notAfter="1915-04-05T23:59:59-05:00" notBefore="1915-04-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

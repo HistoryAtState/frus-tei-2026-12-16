@@ -30,11 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1941-11-03">November 3,<note n="31"
-                            xml:id="d326fn1">Date as in original memorandum. Note, however,
-                            reference in final sentence to instruction of November 25.</note>
-                        1941</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1941-11-03">November 3, 1941</date>
                     <date notAfter="1941-11-03T23:59:59-05:00" notBefore="1941-11-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

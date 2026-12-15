@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">London</hi></placeName>
-                    <date calendar="gregorian" when="1806-12-31"><hi rendition="#italic">the</hi>
-                            31<hi rendition="#italic">st day of December</hi>, 1806</date>
+                    <placeName>London</placeName>
+                    <date calendar="gregorian" when="1806-12-31">the 31st day of December,
+                        1806</date>
                     <date notAfter="1806-12-31T23:59:59-05:00" notBefore="1806-12-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

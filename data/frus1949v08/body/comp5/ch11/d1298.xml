@@ -30,9 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">On Board</hi> S. S. “<hi rendition="#small-caps"
-                            >Lakeland Victory</hi>”,</placeName>
+                    <placeName>On Board S. S. “Lakeland Victory”</placeName>
                     <date calendar="gregorian" when="1949-12-11">December 11, 1949</date>
                     <date notAfter="1949-12-11T23:59:59-05:00" notBefore="1949-12-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -59,7 +57,7 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">On Board</hi> S. S. “<hi
-                                rendition="#small-caps">Lakeland Victory</hi>”,</placeName>
+                                rendition="#small-caps">Lakeland Victory</hi>”</placeName>,
                         <date calendar="gregorian" when="1949-12-11">December 11,
                         1949</date>.<lb/>[Received December 13—12:55 p. m.]</dateline>
                 </opener>

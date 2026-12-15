@@ -33,9 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Shanghai,</hi></placeName>
-                    <date calendar="gregorian" when="1866-09-25"><hi rendition="#italic"
-                            >September</hi> 25, 1866.</date>
+                    <placeName>Shanghai</placeName>
+                    <date calendar="gregorian" when="1866-09-25">September 25, 1866.</date>
                     <date notAfter="1866-09-25T23:59:59-05:00" notBefore="1866-09-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                         Robert Smith, pilot at Shanghai.</hi></head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Shanghai,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Shanghai</hi></placeName>,
                         <date calendar="gregorian" when="1866-09-25"><hi rendition="#italic"
                                 >September</hi> 25, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In reply to your request to give you some

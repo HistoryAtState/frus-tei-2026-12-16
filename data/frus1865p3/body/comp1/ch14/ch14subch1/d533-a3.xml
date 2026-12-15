@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign Affairs and of
-                            Government, National Palace, Chihuahua,</hi></placeName>
-                    <date calendar="gregorian" when="1865-01-27"><hi rendition="#italic"
-                            >January</hi> 27, 1865.</date>
+                    <placeName>Department of Foreign Affairs and of Government, National Palace,
+                        Chihuahua</placeName>
+                    <date calendar="gregorian" when="1865-01-27">January 27, 1865.</date>
                     <date notAfter="1865-01-27T23:59:59-05:00" notBefore="1865-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                     <seg rendition="#float-left">No. 36.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Foreign Affairs and of
-                                Government, National Palace, Chihuahua,</hi></placeName>
+                                Government, National Palace, Chihuahua</hi></placeName>,
                         <date calendar="gregorian" when="1865-01-27"><hi rendition="#italic"
                                 >January</hi> 27, 1865.</date></dateline></opener>
                 <p>By your note No. 290 of the 14th of November last, the President has been

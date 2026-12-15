@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Ministry of Foreign Affairs</hi>, <lb/>
-                        <hi rendition="#italic">Copenhagen</hi></placeName>
-                    <date calendar="gregorian" when="1900-06-18">
-                        <hi rendition="#italic">June 18, 1900</hi></date>
+                    <placeName>Ministry of Foreign Affairs, Copenhagen</placeName>
+                    <date calendar="gregorian" when="1900-06-18">June 18, 1900</date>
                     <date notAfter="1900-06-18T23:59:59-05:00" notBefore="1900-06-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

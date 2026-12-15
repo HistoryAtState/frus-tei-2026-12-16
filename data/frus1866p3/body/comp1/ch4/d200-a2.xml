@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Bogota</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-08-22"><hi rendition="#italic">August</hi>
-                        22, 1866.</date>
+                    <placeName>Bogota</placeName>
+                    <date calendar="gregorian" when="1866-08-22">August 22, 1866.</date>
                     <date notAfter="1866-08-22T23:59:59-05:00" notBefore="1866-08-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Burton to Señor Morro</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Bogota</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Bogota</hi></placeName>,
                         <date calendar="gregorian" when="1866-08-22"><hi rendition="#italic"
                                 >August</hi> 22, 1866.</date></dateline></opener>
                 <p>The minister resident of the United States of America has the honor to present

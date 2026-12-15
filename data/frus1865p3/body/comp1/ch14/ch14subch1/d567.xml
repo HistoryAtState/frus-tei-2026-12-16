@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Legation, New
-                        York,</hi></placeName>
-                    <date calendar="gregorian" when="1865-08-01">12<hi rendition="#italic">th of
-                            August</hi>, 1865.</date>
+                    <placeName>Mexican Legation, New York</placeName>
+                    <date calendar="gregorian" when="1865-08-01">12th of August, 1865.</date>
                     <date notAfter="1865-08-01T23:59:59-05:00" notBefore="1865-08-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Mexican Legation, New
-                            York,</hi></placeName>
+                            York</hi></placeName>,
                         <date calendar="gregorian" when="1865-08-01">12<hi rendition="#italic">th of
                                 August</hi>, 1865.</date></dateline></opener>
                 <p>M. Romero presents his compliments to Mr. Seward, and has the honor to transmit

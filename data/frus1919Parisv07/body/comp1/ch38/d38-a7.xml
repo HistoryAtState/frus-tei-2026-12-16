@@ -32,10 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Supreme Command of the Allied Armies <lb/>
-                            General Staff</hi>
-                    </placeName>
+                    <placeName>Supreme Command of the Allied Armies , General Staff</placeName>
                     <date ana="#date_undated-inferred-from-outside-research" calendar="gregorian"
                         notAfter="1919-08-18T17:00:00+01:00" notBefore="1919-08-15T00:00:00+03:00"
                         >undated</date>

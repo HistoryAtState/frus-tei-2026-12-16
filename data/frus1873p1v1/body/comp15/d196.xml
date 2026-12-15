@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Catskill Station</hi></placeName>
-                    <date calendar="gregorian" when="1873-07-18"><hi rendition="#italic">July</hi>
-                        18, 1873</date>
+                    <placeName>Catskill Station</placeName>
+                    <date calendar="gregorian" when="1873-07-18">July 18, 1873</date>
                     <date notAfter="1873-07-18T23:59:59-05:00" notBefore="1873-07-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamer Osceola</hi>, <hi
-                            rendition="#italic">Boston Navy Yard</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-01-18"><hi rendition="#italic"
-                            >January</hi> 18, 1864.</date>
+                    <placeName>United States Steamer Osceola, Boston Navy Yard</placeName>
+                    <date calendar="gregorian" when="1864-01-18">January 18, 1864.</date>
                     <date notAfter="1864-01-18T23:59:59-05:00" notBefore="1864-01-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Steamer Osceola</hi>,
-                                <hi rendition="#italic">Boston Navy Yard</hi>,</placeName>
+                                <hi rendition="#italic">Boston Navy Yard</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-18"><hi rendition="#italic"
                                 >January</hi> 18, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In compliance with the department’s order

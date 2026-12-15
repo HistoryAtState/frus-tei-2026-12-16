@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Shanghai, China,</hi></placeName>
-                    <date calendar="gregorian" when="1864-04-01"><hi rendition="#italic">April</hi>
-                        1, 1864.</date>
+                    <placeName>Shanghai, China</placeName>
+                    <date calendar="gregorian" when="1864-04-01">April 1, 1864.</date>
                     <date notAfter="1864-04-01T23:59:59-05:00" notBefore="1864-04-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Shanghai, China,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Shanghai, China</hi></placeName>,
                         <date calendar="gregorian" when="1864-04-01"><hi rendition="#italic"
                                 >April</hi> 1, 1864.</date></dateline></opener>
                 <p>I hereby certify that I was present at the execution of “John Buckley,” examined

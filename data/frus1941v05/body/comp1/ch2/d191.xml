@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Bangkok</hi></placeName>
+                    <placeName>Bangkok</placeName>
                     <date calendar="gregorian" when="1941-06-21T11:00:00+07:00">June 21, 1941—11
                         a.m.</date>
                     <date notAfter="1941-06-20T23:00:00-05:00" notBefore="1941-06-20T23:00:00-05:00"

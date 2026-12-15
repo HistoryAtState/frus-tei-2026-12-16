@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Department of the
-                            Pacific,</hi>
-                        <hi rendition="#italic">San Francisco,</hi></placeName>
-                    <date calendar="gregorian" when="1865-01-06"><hi rendition="#italic"
-                            >January</hi> 6, 1865.</date>
+                    <placeName>Headquarters Department of the Pacific, San Francisco</placeName>
+                    <date calendar="gregorian" when="1865-01-06">January 6, 1865.</date>
                     <date notAfter="1865-01-06T23:59:59-05:00" notBefore="1865-01-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Department of the
                                 Pacific,</hi>
-                            <hi rendition="#italic">San Francisco,</hi></placeName>
+                            <hi rendition="#italic">San Francisco</hi></placeName>,
                         <date calendar="gregorian" when="1865-01-06"><hi rendition="#italic"
                                 >January</hi> 6, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign Relations and of
-                            Government</hi>, <hi rendition="#italic">Chihuahua</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-07-06"><hi rendition="#italic">July</hi>
-                        6, 1866.</date>
+                    <placeName>Department of Foreign Relations and of Government,
+                        Chihuahua</placeName>
+                    <date calendar="gregorian" when="1866-07-06">July 6, 1866.</date>
                     <date notAfter="1866-07-06T23:59:59-05:00" notBefore="1866-07-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +57,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Foreign Relations and
                                 of Government</hi>, <hi rendition="#italic"
-                            >Chihuahua</hi>,</placeName>
+                            >Chihuahua</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-06"><hi rendition="#italic"
                                 >July</hi> 6, 1866.</date></dateline></opener>
                 <p>With your note (No. 389) of the 24th of May last you enclosed to me copy of the

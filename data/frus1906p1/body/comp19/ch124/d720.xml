@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Secretary General of the
-                            Third Pan-American Conference</hi>,<lb/><hi rendition="#italic">Rio de
-                            Janeiro</hi></placeName>
-                    <date calendar="gregorian" when="1906-07-26"><hi rendition="#italic">July 26,
-                            1906</hi></date>
+                    <placeName>Office of the Secretary General of the Third Pan-American Conference,
+                        Rio de Janeiro</placeName>
+                    <date calendar="gregorian" when="1906-07-26">July 26, 1906</date>
                     <date notAfter="1906-07-26T23:59:59-05:00" notBefore="1906-07-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

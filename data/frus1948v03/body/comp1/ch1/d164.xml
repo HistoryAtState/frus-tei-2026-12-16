@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Lisbon</hi></placeName>
-                    <date calendar="gregorian" when="1948-10-08T09:00:00+00:00">
-                        <hi rendition="#small-caps">October</hi> 8, 1948—9 a. m.</date>
+                    <placeName>Lisbon</placeName>
+                    <date calendar="gregorian" when="1948-10-08T09:00:00+00:00">October 8, 1948—9 a.
+                        m.</date>
                     <date notAfter="1948-10-08T04:00:00-05:00" notBefore="1948-10-08T04:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

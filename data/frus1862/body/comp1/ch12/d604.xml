@@ -30,9 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tehuacan,</hi></placeName>
-                    <date calendar="gregorian" when="1862-03-20"><hi rendition="#italic">March</hi>
-                        20, 1862.</date>
+                    <placeName>Tehuacan</placeName>
+                    <date calendar="gregorian" when="1862-03-20">March 20, 1862.</date>
                     <date notAfter="1862-03-20T23:59:59-05:00" notBefore="1862-03-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <opener><seg rendition="#center">[Translation.—No. 1.]</seg></opener>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Tehuacan,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Tehuacan</hi></placeName>,
                         <date calendar="gregorian" when="1862-03-20"><hi rendition="#italic"
                                 >March</hi> 20, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Dear General:</hi> What has occurred since your

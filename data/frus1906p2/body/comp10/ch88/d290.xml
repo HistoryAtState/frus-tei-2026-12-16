@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation</hi>,<lb/><hi
-                            rendition="#italic">San José, Costa Rica,</hi></placeName>
-                    <date calendar="gregorian" when="1906-07-05"><hi rendition="#italic">July 5,
-                            1906</hi></date>
+                    <placeName>American Legation, San José, Costa Rica</placeName>
+                    <date calendar="gregorian" when="1906-07-05">July 5, 1906</date>
                     <date notAfter="1906-07-05T23:59:59-05:00" notBefore="1906-07-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                     State</hi>.</head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >American Legation</hi>,<lb/><hi rendition="#italic">San José, Costa
-                                Rica,</hi></placeName>
+                                Rica</hi></placeName>,
                         <date calendar="gregorian" when="1906-07-05"><hi rendition="#italic">July 5,
                                 1906</hi></date>.</dateline>
                     <seg rendition="#float-left">No. 1173.]</seg></opener>

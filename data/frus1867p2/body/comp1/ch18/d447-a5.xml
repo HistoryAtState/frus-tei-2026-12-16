@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Asunoion</hi>,</placeName>
-                    <date calendar="gregorian" when="1807-03-20"><hi rendition="#italic">March</hi>
-                        20, 1807</date>
+                    <placeName>Legation of the United States, Asunoion</placeName>
+                    <date calendar="gregorian" when="1807-03-20">March 20, 1807</date>
                     <date notAfter="1807-03-20T23:59:59-05:00" notBefore="1807-03-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Asunoion</hi>,</placeName>
+                                <hi rendition="#italic">Asunoion</hi></placeName>,
                         <date calendar="gregorian" when="1807-03-20"><hi rendition="#italic"
                                 >March</hi> 20, 1807</date>.</dateline>
                 </opener>

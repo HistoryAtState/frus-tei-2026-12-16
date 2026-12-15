@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Company A, Frontier
-                            Battalion</hi>,<lb/><hi rendition="#italic">Ysleta</hi></placeName>
-                    <date calendar="gregorian" when="1880-11-20"><hi rendition="#italic"
-                            >November</hi> 20, 1880</date>
+                    <placeName>Headquarters Company A, Frontier Battalion, Ysleta</placeName>
+                    <date calendar="gregorian" when="1880-11-20">November 20, 1880</date>
                     <date notAfter="1880-11-20T23:59:59-05:00" notBefore="1880-11-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

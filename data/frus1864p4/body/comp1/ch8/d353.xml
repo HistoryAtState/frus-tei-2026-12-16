@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Copenhagen</hi></placeName>
-                    <date calendar="gregorian" when="1864-04-20"><hi rendition="#italic">April</hi>
-                        20, 1864</date>
+                    <placeName>Legation of the United States, Copenhagen</placeName>
+                    <date calendar="gregorian" when="1864-04-20">April 20, 1864</date>
                     <date notAfter="1864-04-20T23:59:59-05:00" notBefore="1864-04-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

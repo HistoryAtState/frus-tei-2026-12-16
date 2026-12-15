@@ -33,10 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Chamber of Deputies,</hi>
-                        <hi rendition="#italic">Chili,</hi></placeName>
-                    <date calendar="gregorian" when="1867-10-24"><hi rendition="#italic"
-                            >October</hi> 24, 1867.</date>
+                    <placeName>Chamber of Deputies, Chili</placeName>
+                    <date calendar="gregorian" when="1867-10-24">October 24, 1867.</date>
                     <date notAfter="1867-10-24T23:59:59-05:00" notBefore="1867-10-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Chamber of Deputies,</hi>
-                            <hi rendition="#italic">Chili,</hi></placeName>
+                            <hi rendition="#italic">Chili</hi></placeName>,
                         <date calendar="gregorian" when="1867-10-24"><hi rendition="#italic"
                                 >October</hi> 24, 1867.</date></dateline></opener>
                 <p>In this war with Spain, the cabinet is accused of double dealing: I will answer

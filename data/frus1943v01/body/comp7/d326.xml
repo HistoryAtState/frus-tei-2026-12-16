@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Mexico</hi></placeName>
+                    <placeName>Mexico</placeName>
                     <date calendar="gregorian" when="1943-07-23T11:00:00-06:00">July 23, 1943—11
                         a.m.</date>
                     <date notAfter="1943-07-23T12:00:00-05:00" notBefore="1943-07-23T12:00:00-05:00"

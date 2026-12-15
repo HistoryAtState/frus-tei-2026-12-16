@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>30 <hi rendition="#small-caps">Mincing Lane, E. C.</hi>,<lb/><hi
-                            rendition="#italic">London</hi></placeName>
-                    <date calendar="gregorian" when="1902-06-16"><hi rendition="#italic">June 16,
-                            1902</hi></date>
+                    <placeName>30 Mincing Lane, E. C., London</placeName>
+                    <date calendar="gregorian" when="1902-06-16">June 16, 1902</date>
                     <date notAfter="1902-06-16T23:59:59-05:00" notBefore="1902-06-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

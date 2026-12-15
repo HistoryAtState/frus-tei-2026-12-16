@@ -33,11 +33,11 @@
                 <setting>
                     <placeName>Washington</placeName>
                     <date><date ana="#date_undated-inferred-from-document-head" calendar="gregorian"
-                            type="conversation-or-meeting-date" when="1955-10-20T09:30:00-04:00"
-                            >October 20, 1955, 9:30 a.m.</date> and <date
-                            ana="#date_undated-inferred-from-document-head" calendar="gregorian"
-                            type="conversation-or-meeting-date" when="1955-10-20T14:00:00-04:00"
-                            >October 20, 1955, 2 p.m.</date></date>
+                        type="conversation-or-meeting-date" when="1955-10-20T09:30:00-04:00">October
+                        20, 1955, 9:30 a.m.</date> and <date
+                        ana="#date_undated-inferred-from-document-head" calendar="gregorian"
+                        type="conversation-or-meeting-date" when="1955-10-20T14:00:00-04:00">October
+                        20, 1955, 2 p.m.</date></date>
                     <date notAfter="1955-10-20T08:30:00-05:00" notBefore="1955-10-20T08:30:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

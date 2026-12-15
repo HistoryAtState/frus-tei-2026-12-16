@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Her Majesty’s Consulate</hi>, <hi
-                            rendition="#italic">Shanghai</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-08-03"><hi rendition="#italic">August</hi>
-                        3, 1865.</date>
+                    <placeName>Her Majesty’s Consulate, Shanghai</placeName>
+                    <date calendar="gregorian" when="1865-08-03">August 3, 1865.</date>
                     <date notAfter="1865-08-03T23:59:59-05:00" notBefore="1865-08-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <seg rendition="#float-left">No. 381.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Her Majesty’s Consulate</hi>, <hi
-                                rendition="#italic">Shanghai</hi>,</placeName>
+                                rendition="#italic">Shanghai</hi></placeName>,
                         <date calendar="gregorian" when="1865-08-03"><hi rendition="#italic"
                                 >August</hi> 3, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: In reply to your letter of yesterday’s

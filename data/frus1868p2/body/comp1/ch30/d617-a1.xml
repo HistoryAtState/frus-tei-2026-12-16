@@ -117,7 +117,7 @@
                 </postscript>
                 <closer>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Medellin,</hi></placeName>
+                                >Medellin</hi></placeName>,
                         <date calendar="gregorian" when="1867-05-10"><hi rendition="#italic"
                                 >May</hi> 10, 1867</date>.</dateline>
                 </closer>

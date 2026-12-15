@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Union of American Hebrew
-                            Congregations,<lb/>Board of Delegates on Civil and Religious
-                            Rights</hi>,<lb/><hi rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1880-10-18"><hi rendition="#italic"
-                            >October</hi> 18, 1880</date>
+                    <placeName>Union of American Hebrew Congregations, Board of Delegates on Civil
+                        and Religious Rights, New York</placeName>
+                    <date calendar="gregorian" when="1880-10-18">October 18, 1880</date>
                     <date notAfter="1880-10-18T23:59:59-05:00" notBefore="1880-10-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

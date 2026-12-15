@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Flag-Steamer Philadelphia,</hi>
-                        <hi rendition="#italic">Port Royal Harbor, S. C.,</hi></placeName>
-                    <date calendar="gregorian" when="1864-09-28"><hi rendition="#italic"
-                            >September</hi> 28, 1864.</date>
+                    <placeName>Flag-Steamer Philadelphia, Port Royal Harbor, S. C.</placeName>
+                    <date calendar="gregorian" when="1864-09-28">September 28, 1864.</date>
                     <date notAfter="1864-09-28T23:59:59-05:00" notBefore="1864-09-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Flag-Steamer Philadelphia,</hi>
-                            <hi rendition="#italic">Port Royal Harbor, S. C.,</hi></placeName>
+                            <hi rendition="#italic">Port Royal Harbor, S. C.</hi></placeName>,
                         <date calendar="gregorian" when="1864-09-28"><hi rendition="#italic"
                                 >September</hi> 28, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I beg leave to state, for the information

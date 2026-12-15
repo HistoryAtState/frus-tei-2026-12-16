@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Manila</hi></placeName>
+                    <placeName>Manila</placeName>
                     <date ana="#date_imprecise-inferred-from-document-content" calendar="gregorian"
                         notAfter="1951-08-28T23:59:59-04:00" notBefore="1951-08-24T00:00:00+08:00"
                         when="1951-08">August [?], 1951</date>

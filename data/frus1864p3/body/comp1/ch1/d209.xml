@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1864-09-30"><hi rendition="#italic"
-                            >September</hi> 30, 1864.</date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1864-09-30">September 30, 1864.</date>
                     <date notAfter="1864-09-30T23:59:59-05:00" notBefore="1864-09-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 543.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1864-09-30"><hi rendition="#italic"
                                 >September</hi> 30, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I saw M. Drouyn de l’Huys on yesterday. He

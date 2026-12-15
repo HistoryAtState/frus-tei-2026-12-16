@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United
-                            States</hi>,<lb/><hi rendition="#italic">Barbados</hi></placeName>
-                    <date calendar="gregorian" when="1898-04-29"><hi rendition="#italic">April 29,
-                            1898</hi></date>
+                    <placeName>Consulate of the United States, Barbados</placeName>
+                    <date calendar="gregorian" when="1898-04-29">April 29, 1898</date>
                     <date notAfter="1898-04-29T23:59:59-05:00" notBefore="1898-04-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

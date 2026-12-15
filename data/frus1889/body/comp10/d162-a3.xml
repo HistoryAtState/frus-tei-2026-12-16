@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States
-                            Consulate-General</hi>,<lb/><hi rendition="#italic">Halifax, Nova
-                            Scotia</hi></placeName>
-                    <date calendar="gregorian" when="1889-06-15"><hi rendition="#italic">June</hi>
-                        15, 1889</date>
+                    <placeName>United States Consulate-General, Halifax, Nova Scotia</placeName>
+                    <date calendar="gregorian" when="1889-06-15">June 15, 1889</date>
                     <date notAfter="1889-06-15T23:59:59-05:00" notBefore="1889-06-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

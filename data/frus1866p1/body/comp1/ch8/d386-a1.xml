@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">His Most Faithful Majesty’s
-                        Legation</hi>, <hi rendition="#italic">In Charlestown,
-                        Massachusetts,</hi></placeName>
-                    <date calendar="gregorian" when="1866-02-21"><hi rendition="#italic"
-                            >February</hi> 21, 1866.</date>
+                    <placeName>His Most Faithful Majesty’s Legation, In Charlestown,
+                        Massachusetts</placeName>
+                    <date calendar="gregorian" when="1866-02-21">February 21, 1866.</date>
                     <date notAfter="1866-02-21T23:59:59-05:00" notBefore="1866-02-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">His Most Faithful Majesty’s
                                 Legation</hi>, <hi rendition="#italic">In Charlestown,
-                                Massachusetts,</hi></placeName>
+                                Massachusetts</hi></placeName>,
                         <date calendar="gregorian" when="1866-02-21"><hi rendition="#italic"
                                 >February</hi> 21, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I am directed by his Majesty’s government

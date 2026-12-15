@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Station, Light-house Point,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1864-07-20"><hi rendition="#italic">July</hi>
-                        20, 1864.</date>
+                    <placeName>Station, Light-house Point</placeName>
+                    <date calendar="gregorian" when="1864-07-20">July 20, 1864.</date>
                     <date notAfter="1864-07-20T23:59:59-05:00" notBefore="1864-07-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,8 +50,8 @@
                 <pb facs="0184" n="110" sameAs="frus:frus1866p1/pg110"/>
 
                 <opener><dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Station, Light-house Point,</hi>
-                        </placeName>
+                        <placeName><hi rendition="#small-caps">Station, Light-house Point</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1864-07-20"><hi rendition="#italic"
                                 >July</hi> 20, 1864.</date></dateline></opener>
                 <p>I certify on honor that I have carefully examined the officer whose name is borne

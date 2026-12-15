@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Stockholm,</hi></placeName>
-                    <date calendar="gregorian" when="1865-04-30"><hi rendition="#italic">April</hi>
-                        30, 1865.</date>
+                    <placeName>Legation of the United States, Stockholm</placeName>
+                    <date calendar="gregorian" when="1865-04-30">April 30, 1865.</date>
                     <date notAfter="1865-04-30T23:59:59-05:00" notBefore="1865-04-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#float-left">No. 17.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Stockholm,</hi></placeName>
+                            <hi rendition="#italic">Stockholm</hi></placeName>,
                         <date calendar="gregorian" when="1865-04-30"><hi rendition="#italic"
                                 >April</hi> 30, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: On the evening of the 26th of April a

@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Kioto,</hi></placeName>
-                    <date calendar="gregorian japanese-nengō" when="1867-10-18"><hi
-                            rendition="#italic">the 20th day of the 9th month of the 3d year of K.
-                            U.</hi>, (<hi rendition="#italic">October</hi> 18, 1867</date>
+                    <placeName>Kioto</placeName>
+                    <date calendar="gregorian japanese-nengō" when="1867-10-18">the 20th day of the
+                        9th month of the 3d year of K. U., (October 18, 1867</date>
                     <date notAfter="1867-10-18T23:59:59-05:00" notBefore="1867-10-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>[Untitled]</head>
                 <opener>
                     <dateline rendition="#center"><hi rendition="#italic">Proclamation issued at
-                            Miako,</hi> (<placeName><hi rendition="#italic">Kioto,</hi></placeName>)
+                            Miako,</hi> (<placeName><hi rendition="#italic">Kioto</hi></placeName>,)
                             <hi rendition="#italic">on</hi>
                         <date calendar="gregorian japanese-nengō" when="1867-10-18"><hi
                                 rendition="#italic">the 20th day of the 9th month of the 3d year of

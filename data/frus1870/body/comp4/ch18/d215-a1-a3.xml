@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Pekin,</hi></placeName>
-                    <date calendar="gregorian" when="1868-11-09"><hi rendition="#italic"
-                            >November</hi> 9, 1868.</date>
+                    <placeName>Pekin</placeName>
+                    <date calendar="gregorian" when="1868-11-09">November 9, 1868.</date>
                     <date notAfter="1868-11-09T23:59:59-05:00" notBefore="1868-11-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Sir Rutherford Alcock to Prince Kung.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Pekin,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Pekin</hi></placeName>,
                         <date calendar="gregorian" when="1868-11-09"><hi rendition="#italic"
                                 >November</hi> 9, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> As arranged in our interview this

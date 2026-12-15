@@ -71,7 +71,7 @@
                         other signatures.)</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Madrid,</hi></placeName>
+                                >Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1868-10-08"><hi rendition="#italic"
                                 >October</hi> 8, 1868</date>.</dateline></closer>
                 <postscript>
@@ -101,7 +101,7 @@
                                 Provisional Government.</hi></signed>
                         <lb/>
                         <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                    >Madrid,</hi></placeName>
+                                    >Madrid</hi></placeName>,
                             <date calendar="gregorian" when="1868-10-08"><hi rendition="#italic"
                                     >October</hi> 8, 1868</date>.</dateline></closer>
                 </postscript>

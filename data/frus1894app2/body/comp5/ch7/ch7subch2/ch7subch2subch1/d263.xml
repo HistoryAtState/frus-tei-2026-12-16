@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Honolulu, Hawaiian
-                        Islands,</hi></placeName>
-                    <date calendar="gregorian" when="1893-07-07"><hi rendition="#italic">July 7,
-                            1893.</hi></date>
+                    <placeName>Honolulu, Hawaiian Islands</placeName>
+                    <date calendar="gregorian" when="1893-07-07">July 7, 1893.</date>
                     <date notAfter="1893-07-07T23:59:59-05:00" notBefore="1893-07-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 12.]</seg>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Honolulu, Hawaiian Islands,</hi></placeName><lb/><date
+                                >Honolulu, Hawaiian Islands</hi></placeName>,<lb/><date
                             calendar="gregorian" when="1893-07-07"><hi rendition="#italic">July 7,
                                 1893.</hi></date></dateline>
                 </opener>

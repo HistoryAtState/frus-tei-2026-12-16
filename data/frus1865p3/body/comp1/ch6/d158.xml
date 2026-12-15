@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States at
-                            Rome,</hi></placeName>
-                    <date calendar="gregorian" when="1865-05-13"><hi rendition="#italic">May</hi>
-                        13, 1865.</date>
+                    <placeName>Legation of the United States at Rome</placeName>
+                    <date calendar="gregorian" when="1865-05-13">May 13, 1865.</date>
                     <date notAfter="1865-05-13T23:59:59-05:00" notBefore="1865-05-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 39]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States at
-                                Rome,</hi></placeName>
+                                Rome</hi></placeName>,
                         <date calendar="gregorian" when="1865-05-13"><hi rendition="#italic"
                                 >May</hi> 13, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I duly received a copy of the circular from

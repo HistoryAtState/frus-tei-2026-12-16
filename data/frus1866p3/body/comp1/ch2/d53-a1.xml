@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate General of the Republic of
-                            Mexico in the United States</hi>, <hi rendition="#italic">New
-                        York</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-03-23"><hi rendition="#italic">March</hi>
-                        23, 1866.</date>
+                    <placeName>Consulate General of the Republic of Mexico in the United States, New
+                        York</placeName>
+                    <date calendar="gregorian" when="1866-03-23">March 23, 1866.</date>
                     <date notAfter="1866-03-23T23:59:59-05:00" notBefore="1866-03-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate General of the Republic of
                                 Mexico in the United States</hi>, <hi rendition="#italic">New
-                                York</hi>,</placeName>
+                                York</hi></placeName>,
                         <date calendar="gregorian" when="1866-03-23"><hi rendition="#italic"
                                 >March</hi> 23, 1866.</date></dateline></opener>
                 <p>I have the honor to bring to your knowledge that at this moment a trustworthy

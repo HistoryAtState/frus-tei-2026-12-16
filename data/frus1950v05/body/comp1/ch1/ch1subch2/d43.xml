@@ -30,11 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1950-11-06">November [<hi rendition="#italic"
-                            >6?</hi>],<note n="1" xml:id="d43fn1">The conversation reported here
-                            presumably took place on November 6. The memorandum of conversation
-                            carries a drafting date of November 8–13, 1950.</note> 1950</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1950-11-06">November [6?], 1950</date>
                     <date notAfter="1950-11-06T23:59:59-05:00" notBefore="1950-11-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

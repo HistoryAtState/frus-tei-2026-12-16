@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Caracas</hi></placeName>
-                    <date calendar="gregorian" when="1866-01-20"><hi rendition="#italic"
-                            >January</hi> 20, 1866,</date>
+                    <placeName>Legation of the United States, Caracas</placeName>
+                    <date calendar="gregorian" when="1866-01-20">January 20, 1866</date>
                     <date notAfter="1866-01-20T23:59:59-05:00" notBefore="1866-01-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
                                 <hi rendition="#italic">Caracas</hi></placeName>, <date
                             calendar="gregorian" when="1866-01-20"><hi rendition="#italic"
-                                >January</hi> 20, 1866,</date></dateline></opener>
+                                >January</hi> 20, 1866</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: It is near two months since the undersigned
                     was assured by your excellency, in your note of the 25th of November last, that
                     the government of Venezuela had ordered an investigation as to the cause of the

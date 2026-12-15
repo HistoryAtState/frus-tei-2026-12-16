@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
-                    <date calendar="gregorian" when="1866-05-07"><hi rendition="#italic">May</hi> 7,
-                        1866</date>
+                    <placeName>Berlin</placeName>
+                    <date calendar="gregorian" when="1866-05-07">May 7, 1866</date>
                     <date notAfter="1866-05-07T23:59:59-05:00" notBefore="1866-05-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[Extra.—Translation.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Berlin,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1866-05-07"><hi rendition="#italic"
                                 >May</hi> 7, 1866</date>.</dateline></opener>
                 <p>About 5 o’clock Monday afternoon, as Count Bismarck was returning on foot from a

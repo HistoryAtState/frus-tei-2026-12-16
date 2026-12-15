@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Oslo</hi></placeName>
+                    <placeName>Oslo</placeName>
                     <date calendar="gregorian" when="1951-08-01T18:00:00+01:00">August 1, 1951—6 p.
                         m</date>
                     <date notAfter="1951-08-01T12:00:00-05:00" notBefore="1951-08-01T12:00:00-05:00"

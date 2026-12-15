@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Downing Street,</hi></placeName>
-                    <date calendar="gregorian" when="1870-04-30"><hi rendition="#italic">April</hi>
-                        30, 1870.</date>
+                    <placeName>Downing Street</placeName>
+                    <date calendar="gregorian" when="1870-04-30">April 30, 1870.</date>
                     <date notAfter="1870-04-30T23:59:59-05:00" notBefore="1870-04-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>Mr. Rogers to the secretary of the admiralty.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Downing Street,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Downing Street</hi></placeName>,
                         <date calendar="gregorian" when="1870-04-30"><hi rendition="#italic"
                                 >April</hi> 30, 1870.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In Mr. Secretary Cardwell’s letter to the

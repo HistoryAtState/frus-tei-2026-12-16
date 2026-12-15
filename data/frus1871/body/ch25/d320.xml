@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1871-09-29"><hi rendition="#italic"
-                            >September</hi> 29, 1871</date>
+                    <placeName>Legation of the United States, Mexico</placeName>
+                    <date calendar="gregorian" when="1871-09-29">September 29, 1871</date>
                     <date notAfter="1871-09-29T23:59:59-05:00" notBefore="1871-09-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 450.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Mexico,</hi></placeName>
+                                <hi rendition="#italic">Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1871-09-29"><hi rendition="#italic"
                                 >September</hi> 29, 1871</date>. (Received October
                     13.)</dateline></opener>

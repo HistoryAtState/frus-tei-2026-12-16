@@ -30,12 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New York</hi></placeName>
-                    <date calendar="gregorian" when="1911-02-25"><hi rendition="#italic">February
-                            25,</hi><note n="1" xml:id="d24fn1">This letter was evidently written
-                            four days before the signing of the report (inclosure. below) was
-                            completed, on the 29th.</note>
-                        <hi rendition="#italic">1911</hi></date>
+                    <placeName>New York</placeName>
+                    <date calendar="gregorian" when="1911-02-25">February 25, 1911</date>
                     <date notAfter="1911-02-25T23:59:59-05:00" notBefore="1911-02-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

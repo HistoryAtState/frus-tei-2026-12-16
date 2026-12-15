@@ -29,13 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">Chihuahua</hi> (<hi rendition="#italic">via El Paso,
-                            Tex.</hi>)</placeName>
-                    <date calendar="gregorian" when="1912-03-05T11:00:00-07:04">
-                        <hi rendition="#italic">March 5, 1912—11 a.m.</hi>
-                    </date>
+                    <placeName>American Consulate, Chihuahua (via El Paso, Tex.)</placeName>
+                    <date calendar="gregorian" when="1912-03-05T11:00:00-07:04">March 5, 1912—11
+                        a.m.</date>
                     <date notAfter="1912-03-05T13:04:00-05:00" notBefore="1912-03-05T13:04:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

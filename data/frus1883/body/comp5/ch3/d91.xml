@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Chinese Legation</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1883-10-02"><hi rendition="#italic"
-                            >October</hi> 2, 1883</date>
+                    <placeName>Chinese Legation, Washington</placeName>
+                    <date calendar="gregorian" when="1883-10-02">October 2, 1883</date>
                     <date notAfter="1883-10-02T23:59:59-05:00" notBefore="1883-10-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

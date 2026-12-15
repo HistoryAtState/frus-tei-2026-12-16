@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Westminster chambers</hi>,<lb/><hi
-                            rendition="#italic">9 Victoria Street, Westminster, S.
-                        W.</hi></placeName>
-                    <date calendar="gregorian" when="1900-11-07"><hi rendition="#italic">November 7,
-                            1900</hi></date>
+                    <placeName>Westminster chambers, 9 Victoria Street, Westminster, S.
+                        W.</placeName>
+                    <date calendar="gregorian" when="1900-11-07">November 7, 1900</date>
                     <date notAfter="1900-11-07T23:59:59-05:00" notBefore="1900-11-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

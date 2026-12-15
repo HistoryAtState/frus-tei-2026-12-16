@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation</hi>,<lb/><hi
-                            rendition="#italic">La Union, Salvador,</hi></placeName>
-                    <date calendar="gregorian" when="1907-04-19"><hi rendition="#italic">April 19,
-                            1907</hi></date>
+                    <placeName>American Legation, La Union, Salvador</placeName>
+                    <date calendar="gregorian" when="1907-04-19">April 19, 1907</date>
                     <date notAfter="1907-04-19T23:59:59-05:00" notBefore="1907-04-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#center">[Telegram.—Paraphrase.]</seg></opener>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >American Legation</hi>,<lb/><hi rendition="#italic">La Union,
-                                Salvador,</hi></placeName>
+                                Salvador</hi></placeName>,
                         <date calendar="gregorian" when="1907-04-19"><hi rendition="#italic">April
                                 19, 1907</hi></date>.</dateline></opener>
                 <p>Reports that the Salvadorean minister for foreign affairs states that the

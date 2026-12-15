@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate,
-                            Martinique</hi>,<lb/><hi rendition="#italic">St. Pierre</hi></placeName>
-                    <date calendar="gregorian" when="1877-11-04"><hi rendition="#italic"
-                            >November</hi> 4, 1877</date>
+                    <placeName>United States Consulate, Martinique, St. Pierre</placeName>
+                    <date calendar="gregorian" when="1877-11-04">November 4, 1877</date>
                     <date notAfter="1877-11-04T23:59:59-05:00" notBefore="1877-11-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

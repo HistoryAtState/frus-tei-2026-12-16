@@ -32,9 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-05"><hi rendition="#italic"
-                            >February</hi> 5, 1865—7 1/2 o’clock.</date>
+                    <placeName>Madrid</placeName>
+                    <date calendar="gregorian" when="1865-02-05">February 5, 1865—7 1/2
+                        o’clock.</date>
                     <date notAfter="1865-02-05T23:59:59-05:00" notBefore="1865-02-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +53,7 @@
                 <head>[Enclosure No. 1.—&amp;c.,Telegraphic despatch.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-05"><hi rendition="#italic"
                                 >February</hi> 5, 1865—7 1/2 o’clock.</date></dateline></opener>
                 <p>It is the iron-clad steamer Stonewall, Captain V. G. Page; 3 cannon; 300

@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America</hi>,<lb/><hi rendition="#italic">Budapest</hi></placeName>
-                    <date calendar="gregorian" when="1880-12-12"><hi rendition="#italic"
-                            >December</hi> 12, 1880</date>
+                    <placeName>Consulate of the United States of America, Budapest</placeName>
+                    <date calendar="gregorian" when="1880-12-12">December 12, 1880</date>
                     <date notAfter="1880-12-12T23:59:59-05:00" notBefore="1880-12-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

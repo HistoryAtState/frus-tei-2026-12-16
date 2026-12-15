@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of State,
-                        Palace</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-01-30"><hi rendition="#italic"
-                            >January</hi> 30, 1867,</date>
+                    <placeName>Ministry of State, Palace</placeName>
+                    <date calendar="gregorian" when="1867-01-30">January 30, 1867</date>
                     <date notAfter="1867-01-30T23:59:59-05:00" notBefore="1867-01-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -59,9 +57,9 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Ministry of State,
-                            Palace</hi>,</placeName>
+                            Palace</hi></placeName>,
                         <date calendar="gregorian" when="1867-01-30"><hi rendition="#italic"
-                                >January</hi> 30, 1867,</date>
+                                >January</hi> 30, 1867</date>,
                     </dateline>
                 </opener>
                 <p>The minister of state of her Catholic Majesty has the honor to return, enclosed

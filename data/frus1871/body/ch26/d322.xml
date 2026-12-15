@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                            rendition="#italic">Leon,</hi></placeName>
-                    <date calendar="gregorian" when="1871-05-22"><hi rendition="#italic">May</hi>
-                        22, 1871.</date>
+                    <placeName>United States Legation, Leon</placeName>
+                    <date calendar="gregorian" when="1871-05-22">May 22, 1871.</date>
                     <date notAfter="1871-05-22T23:59:59-05:00" notBefore="1871-05-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 79.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation</hi>, <hi
-                                rendition="#italic">Leon,</hi></placeName>
+                                rendition="#italic">Leon</hi></placeName>,
                         <date calendar="gregorian" when="1871-05-22"><hi rendition="#italic"
                                 >May</hi> 22, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I beg to acknowledge the receipt of your

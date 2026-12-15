@@ -30,9 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Copenhagen</hi>
-                    </placeName>
+                    <placeName>Copenhagen</placeName>
                     <date calendar="gregorian" when="1918-12-13T18:00:00+01:00">December 13, 1918—6
                         p.m.</date>
                     <date notAfter="1918-12-13T12:00:00-05:00" notBefore="1918-12-13T12:00:00-05:00"

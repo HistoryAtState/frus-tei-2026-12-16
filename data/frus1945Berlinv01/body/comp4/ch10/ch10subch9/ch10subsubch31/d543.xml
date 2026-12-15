@@ -33,8 +33,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">On Board the</hi> U. S. S. “<hi
-                            rendition="#small-caps">Brazil</hi>”</placeName>
+                    <placeName>On Board the U. S. S. “Brazil”</placeName>
                     <date calendar="gregorian" when="1945-07-11">11 July 1945</date>
                     <date notAfter="1945-07-11T23:59:59-05:00" notBefore="1945-07-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

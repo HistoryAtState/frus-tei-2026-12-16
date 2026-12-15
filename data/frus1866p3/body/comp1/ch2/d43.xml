@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1866-03-09"><hi rendition="#italic">March</hi>
-                        9, 1866.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1866-03-09">March 9, 1866.</date>
                     <date notAfter="1866-03-09T23:59:59-05:00" notBefore="1866-03-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. Romero to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1866-03-09"><hi rendition="#italic"
                                 >March</hi> 9, 1866.</date></dateline></opener>
                 <p>My <hi rendition="#small-caps">Dear Sir:</hi> I have the honor to remit to you

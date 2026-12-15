@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Custom-house</hi>,<lb/><hi
-                            rendition="#italic">Shelburne, Nova Scotia</hi></placeName>
-                    <date calendar="gregorian" when="1887-10-14"><hi rendition="#italic"
-                            >October</hi> 14, 1887</date>
+                    <placeName>Custom-house, Shelburne, Nova Scotia</placeName>
+                    <date calendar="gregorian" when="1887-10-14">October 14, 1887</date>
                     <date notAfter="1887-10-14T23:59:59-05:00" notBefore="1887-10-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

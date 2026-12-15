@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation in
-                            Venezuela</hi>,<lb/><hi rendition="#italic">Caracas, via
-                        Haiti</hi></placeName>
-                    <date calendar="gregorian" when="1898-05-15"><hi rendition="#italic">May 15,
-                            1898</hi></date>
+                    <placeName>United States Legation in Venezuela, Caracas, via Haiti</placeName>
+                    <date calendar="gregorian" when="1898-05-15">May 15, 1898</date>
                     <date notAfter="1898-05-15T23:59:59-05:00" notBefore="1898-05-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

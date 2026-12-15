@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Harrisburg, Pa.</hi></placeName>
-                    <date calendar="gregorian" when="1898-01-20"><hi rendition="#italic">January 20,
-                            1898</hi></date>
+                    <placeName>Harrisburg, Pa.</placeName>
+                    <date calendar="gregorian" when="1898-01-20">January 20, 1898</date>
                     <date notAfter="1898-01-20T23:59:59-05:00" notBefore="1898-01-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

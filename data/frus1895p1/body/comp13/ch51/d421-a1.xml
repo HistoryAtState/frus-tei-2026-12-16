@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">President’s Office,<lb/>The Mutual Life
-                            Insurance Company of New York</hi></placeName>
-                    <date calendar="gregorian" when="1895-05-31"><hi rendition="#italic">May 31,
-                            1895</hi></date>
+                    <placeName>President’s Office, The Mutual Life Insurance Company of New
+                        York</placeName>
+                    <date calendar="gregorian" when="1895-05-31">May 31, 1895</date>
                     <date notAfter="1895-05-31T23:59:59-05:00" notBefore="1895-05-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

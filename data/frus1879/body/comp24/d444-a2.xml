@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America</hi>,<lb/><hi rendition="#italic">Santiago, Cape Verde
-                            Islands</hi></placeName>
-                    <date calendar="gregorian" when="1879-04-28"><hi rendition="#italic">April</hi>
-                        28, 1879</date>
+                    <placeName>Consulate of the United States of America, Santiago, Cape Verde
+                        Islands</placeName>
+                    <date calendar="gregorian" when="1879-04-28">April 28, 1879</date>
                     <date notAfter="1879-04-28T23:59:59-05:00" notBefore="1879-04-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

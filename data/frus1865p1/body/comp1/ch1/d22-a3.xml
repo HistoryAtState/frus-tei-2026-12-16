@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Department of the
-                            East,</hi><hi rendition="#italic">New York City,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-17"><hi rendition="#italic">
-                            December</hi> 17, 1864</date>
+                    <placeName>Headquarters Department of the East,New York City</placeName>
+                    <date calendar="gregorian" when="1864-12-17">December 17, 1864</date>
                     <date notAfter="1864-12-17T23:59:59-05:00" notBefore="1864-12-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Department of the
-                                East,</hi><hi rendition="#italic">New York City,</hi></placeName>
+                                East,</hi><hi rendition="#italic">New York City</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-17"><hi rendition="#italic">
                                 December</hi> 17, 1864</date>.</dateline></opener>
                 <p>The President of the United States having disapproved of that portion of

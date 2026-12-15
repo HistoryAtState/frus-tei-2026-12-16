@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Vienna</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-01-27"><hi rendition="#italic"
-                            >January</hi> 27, 1863.</date>
+                    <placeName>Legation of the United States, Vienna</placeName>
+                    <date calendar="gregorian" when="1863-01-27">January 27, 1863.</date>
                     <date notAfter="1863-01-27T23:59:59-05:00" notBefore="1863-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#float-left">No. 17.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Vienna</hi>,</placeName>
+                                <hi rendition="#italic">Vienna</hi></placeName>,
                         <date calendar="gregorian" when="1863-01-27"><hi rendition="#italic"
                                 >January</hi> 27, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

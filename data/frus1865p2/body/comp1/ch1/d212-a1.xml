@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Government House,</hi>
-                        <hi rendition="#italic">Nassau,</hi></placeName>
-                    <date calendar="gregorian" when="1865-04-03"><hi rendition="#italic">April</hi>
-                        3, 1865.</date>
+                    <placeName>Government House, Nassau</placeName>
+                    <date calendar="gregorian" when="1865-04-03">April 3, 1865.</date>
                     <date notAfter="1865-04-03T23:59:59-05:00" notBefore="1865-04-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Government House,</hi>
-                            <hi rendition="#italic">Nassau,</hi></placeName>
+                            <hi rendition="#italic">Nassau</hi></placeName>,
                         <date calendar="gregorian" when="1865-04-03"><hi rendition="#italic"
                                 >April</hi> 3, 1865.</date></dateline></opener>
                 <p>SIR: In reply to your despatch of the 10th instant, enclosing a letter from Mr.

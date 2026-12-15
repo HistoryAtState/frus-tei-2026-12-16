@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters of the Division of Texas,
-                            Brownsville,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-02"><hi rendition="#italic"
-                            >December</hi> 2, 1864.</date>
+                    <placeName>Headquarters of the Division of Texas, Brownsville</placeName>
+                    <date calendar="gregorian" when="1864-12-02">December 2, 1864.</date>
                     <date notAfter="1864-12-02T23:59:59-05:00" notBefore="1864-12-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters of the Division of
-                                Texas, Brownsville,</hi></placeName>
+                                Texas, Brownsville</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-02"><hi rendition="#italic"
                                 >December</hi> 2, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">General:</hi> I have the honor to acknowledge the

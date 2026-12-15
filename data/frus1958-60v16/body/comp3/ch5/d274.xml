@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">New York</hi></placeName>
+                    <placeName>New York</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date"
                         when="1959-09-22T12:10:00-04:00"><hi rendition="#italic">September 22, 1959,
                             12:10 p.m.</hi></date>

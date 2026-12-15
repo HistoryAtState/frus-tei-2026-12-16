@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of United States Superintendent of
-                            Immigration,<lb/>Barge Office</hi>,<lb/><hi rendition="#italic">New York
-                            City</hi></placeName>
-                    <date calendar="gregorian" when="1891-12-23"><hi rendition="#italic">December
-                            23, 1891</hi></date>
+                    <placeName>Office of United States Superintendent of Immigration, Barge Office,
+                        New York City</placeName>
+                    <date calendar="gregorian" when="1891-12-23">December 23, 1891</date>
                     <date notAfter="1891-12-23T23:59:59-05:00" notBefore="1891-12-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

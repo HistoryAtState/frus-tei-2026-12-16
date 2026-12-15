@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Law Offices Gartner &amp;
-                            Steward</hi>,<lb/><hi rendition="#small-caps">Patents and Patent
-                            Causes</hi>,<lb/><hi rendition="#italic">United Bank Buildings Paterson,
-                            N. J.</hi></placeName>
-                    <date calendar="gregorian" when="1906-04-20"><hi rendition="#italic">April 20,
-                            1906</hi></date>
+                    <placeName>Law Offices Gartner &amp; Steward, Patents and Patent Causes, United
+                        Bank Buildings Paterson, N. J.</placeName>
+                    <date calendar="gregorian" when="1906-04-20">April 20, 1906</date>
                     <date notAfter="1906-04-20T23:59:59-05:00" notBefore="1906-04-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

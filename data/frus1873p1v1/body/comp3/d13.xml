@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation to the Argentine
-                            Republic</hi>,<lb/><hi rendition="#italic">Buenos Ayres</hi></placeName>
-                    <date calendar="gregorian" when="1873-06-13"><hi rendition="#italic">June</hi>
-                        13, 1873</date>
+                    <placeName>Legation to the Argentine Republic, Buenos Ayres</placeName>
+                    <date calendar="gregorian" when="1873-06-13">June 13, 1873</date>
                     <date notAfter="1873-06-13T23:59:59-05:00" notBefore="1873-06-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

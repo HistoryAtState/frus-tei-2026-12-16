@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName type="venue">U. S. S. “<hi rendition="#small-caps"
-                        >Potomac</hi>”</placeName>
+                    <placeName type="venue">U. S. S. “Potomac”</placeName>
                     <date calendar="gregorian" when="1937-11-30T23:55:00">November 30, 1937—11:55
                         p.m.</date>
                     <date notAfter="1937-11-30T23:55:00-05:00" notBefore="1937-11-30T23:55:00-05:00"

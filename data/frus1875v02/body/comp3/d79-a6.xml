@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of Germany</hi>,<lb/><hi
-                            rendition="#italic">Hioga-Osaka</hi></placeName>
-                    <date calendar="gregorian" when="1875-04-12"><hi rendition="#italic">April</hi>
-                        12, 1875</date>
+                    <placeName>Consulate of Germany, Hioga-Osaka</placeName>
+                    <date calendar="gregorian" when="1875-04-12">April 12, 1875</date>
                     <date notAfter="1875-04-12T23:59:59-05:00" notBefore="1875-04-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

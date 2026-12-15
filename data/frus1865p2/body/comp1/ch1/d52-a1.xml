@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Attorney General for Upper
-                            Canada,</hi>
-                        <hi rendition="#italic">Quebec,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-24"><hi rendition="#italic"
-                            >December</hi> 24, 1864.</date>
+                    <placeName>Department of Attorney General for Upper Canada, Quebec</placeName>
+                    <date calendar="gregorian" when="1864-12-24">December 24, 1864.</date>
                     <date notAfter="1864-12-24T23:59:59-05:00" notBefore="1864-12-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Attorney General for
                                 Upper Canada,</hi>
-                            <hi rendition="#italic">Quebec,</hi></placeName>
+                            <hi rendition="#italic">Quebec</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-24"><hi rendition="#italic"
                                 >December</hi> 24, 1864.</date></dateline></opener>
                 <p>S<hi rendition="#small-caps">ir</hi>: With reference to your letter of the 6th

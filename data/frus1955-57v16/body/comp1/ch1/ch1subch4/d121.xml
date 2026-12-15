@@ -31,9 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Dhahran</hi></placeName>
-                    <date calendar="gregorian" when="1956-08-23T22:00:00+03:00"><hi
-                            rendition="#italic">August 23, 1956—10 p.m.</hi></date>
+                    <placeName>Dhahran</placeName>
+                    <date calendar="gregorian" when="1956-08-23T22:00:00+03:00">August 23, 1956—10
+                        p.m.</date>
                     <date notAfter="1956-08-23T14:00:00-05:00" notBefore="1956-08-23T14:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

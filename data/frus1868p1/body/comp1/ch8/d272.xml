@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Peking</hi>,</placeName>
+                    <placeName>Legation of the United States, Peking</placeName>
                     <date ana="#date_imprecise-inferred-from-date-rules" calendar="gregorian"
-                        from="1868-07-01" to="1868-07-31"><hi rendition="#italic">July</hi> —,
-                        1868.</date>
+                        from="1868-07-01" to="1868-07-31">July —, 1868.</date>
                     <date notAfter="1868-07-31T23:59:59-05:00" notBefore="1868-07-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 16.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Peking</hi>,</placeName>
+                                <hi rendition="#italic">Peking</hi></placeName>,
                         <date ana="#date_imprecise-inferred-from-date-rules" calendar="gregorian"
                             from="1868-07-01" to="1868-07-31"><hi rendition="#italic">July</hi> —,
                             1868.</date></dateline></opener>

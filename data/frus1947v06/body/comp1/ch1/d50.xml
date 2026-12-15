@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Rangoon</hi></placeName>
+                    <placeName>Rangoon</placeName>
                     <date calendar="gregorian" when="1947-09-19T11:00:00+06:30">September 19,
-                        1947—11 a.m. [<hi rendition="#italic">p.m.</hi>]</date>
+                        1947—11 a.m. [p.m.]</date>
                     <date notAfter="1947-09-18T23:30:00-05:00" notBefore="1947-09-18T23:30:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

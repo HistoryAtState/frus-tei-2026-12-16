@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Treasury Chambers,</hi></placeName>
-                    <date calendar="gregorian" when="1863-11-03"><hi rendition="#italic"
-                            >November</hi> 3, 1863.</date>
+                    <placeName>Treasury Chambers</placeName>
+                    <date calendar="gregorian" when="1863-11-03">November 3, 1863.</date>
                     <date notAfter="1863-11-03T23:59:59-05:00" notBefore="1863-11-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -65,7 +64,7 @@
                         </table></seg></opener>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Treasury Chambers,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Treasury Chambers</hi></placeName>,
                         <date calendar="gregorian" when="1863-11-03"><hi rendition="#italic"
                                 >November</hi> 3, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Gentlemen:</hi> I am commanded by the lords

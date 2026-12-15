@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial Ministry of Foreign
-                            Affairs</hi>,<lb/><hi rendition="#small-caps">Department of Internal
-                            Relations</hi>,<lb/><hi rendition="#italic">St.
-                        Petersburg</hi></placeName>
-                    <date calendar="gregorian" when="1884-03-05"><hi rendition="#italic">March</hi>
-                        5 (17), 1884</date>
+                    <placeName>Imperial Ministry of Foreign Affairs, Department of Internal
+                        Relations, St. Petersburg</placeName>
+                    <date calendar="gregorian" when="1884-03-05">March 5 (17), 1884</date>
                     <date notAfter="1884-03-05T23:59:59-05:00" notBefore="1884-03-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

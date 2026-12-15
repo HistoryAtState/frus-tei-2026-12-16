@@ -32,11 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>New York<hi rendition="#small-caps">Washington,</hi></placeName>
+                    <placeName>New YorkWashington</placeName>
                     <date><date calendar="gregorian" when="1867-01-08">January 8, 1867</date>.]
-                                <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                        <date calendar="gregorian" when="1867-01-08"><hi rendition="#italic"
-                                >January</hi> 8</date></date>
+                        <placeName>Washington,</placeName> <date calendar="gregorian"
+                        when="1867-01-08">January 8</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1866-12-29T23:59:59-05:00" notBefore="1866-12-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -60,7 +59,7 @@
                 </opener>
                 <head>Mexico–Rumors about the French troops.</head>
                 <opener><dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1867-01-08"><hi rendition="#italic"
                                 >January</hi> 8</date>.</dateline></opener>
                 <p>Reports, said to be well founded, are current that some 12,000 of the French

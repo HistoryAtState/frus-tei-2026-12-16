@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ling Shan, San Ho County</hi> (35 miles
-                        east of Pekin)</placeName>
-                    <date calendar="gregorian" when="1900-05-16"><hi rendition="#italic">May 16,
-                            1900</hi></date>
+                    <placeName>Ling Shan, San Ho County (35 miles east of Pekin)</placeName>
+                    <date calendar="gregorian" when="1900-05-16">May 16, 1900</date>
                     <date notAfter="1900-05-16T23:59:59-05:00" notBefore="1900-05-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

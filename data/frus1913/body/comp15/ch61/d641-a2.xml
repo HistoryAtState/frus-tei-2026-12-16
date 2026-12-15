@@ -31,13 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <placeName type="venue"><hi rendition="#small-caps">Palace of the Executive
-                                Power</hi></placeName>, <lb/>
-                        <placeName type="city"><hi rendition="#italic"
-                        >Guatemala</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1913-05-12">
-                        <hi rendition="#italic">May 12, 1913</hi></date>
+                    <placeName><placeName type="venue">Palace of the Executive Power</placeName>,
+                        <placeName type="city">Guatemala</placeName></placeName>
+                    <date calendar="gregorian" when="1913-05-12">May 12, 1913</date>
                     <date notAfter="1913-05-12T23:59:59-05:00" notBefore="1913-05-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,8 +31,8 @@
             <settingDesc>
                 <setting>
                     <placeName/>
-                    <date ana="#date_editorial-correction" calendar="gregorian" when="1955-01-27"
-                            ><hi rendition="#italic">January 26 [27], 1955</hi></date>
+                    <date ana="#date_editorial-correction" calendar="gregorian"
+                        when="1955-01-27">January 26 [27], 1955</date>
                     <date notAfter="1955-01-27T23:59:59-05:00" notBefore="1955-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

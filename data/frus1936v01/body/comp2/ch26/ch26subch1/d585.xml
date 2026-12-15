@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Sydney</hi></placeName>
+                    <placeName>Sydney</placeName>
                     <date calendar="gregorian" when="1936-04-02T14:00:00+10:00">April 2, 1936—2
                         p.m.</date>
                     <date notAfter="1936-04-01T23:00:00-05:00" notBefore="1936-04-01T23:00:00-05:00"

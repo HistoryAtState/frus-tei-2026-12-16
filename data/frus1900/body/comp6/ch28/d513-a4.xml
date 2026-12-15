@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate</hi>,<lb/><hi
-                            rendition="#italic">Hankau China</hi></placeName>
-                    <date calendar="gregorian" when="1899-11-10"><hi rendition="#italic">November
-                            10, 1899</hi></date>
+                    <placeName>United States Consulate, Hankau China</placeName>
+                    <date calendar="gregorian" when="1899-11-10">November 10, 1899</date>
                     <date notAfter="1899-11-10T23:59:59-05:00" notBefore="1899-11-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

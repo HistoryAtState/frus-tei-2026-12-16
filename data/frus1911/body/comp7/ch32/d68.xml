@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>H. I. C. M. S. “<hi rendition="#small-caps">Hai Chi</hi>,”<lb/><hi
-                            rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1911-09-24"><hi rendition="#italic">September
-                            24, 1911</hi></date>
+                    <placeName>H. I. C. M. S. “Hai Chi,” New York</placeName>
+                    <date calendar="gregorian" when="1911-09-24">September 24, 1911</date>
                     <date notAfter="1911-09-24T23:59:59-05:00" notBefore="1911-09-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

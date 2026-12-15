@@ -30,11 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the Republic of
-                            Nicaragua</hi>,<lb/><hi rendition="#italic">Washington, D.
-                        C.</hi></placeName>
-                    <date calendar="gregorian" when="1887-10-01"><hi rendition="#italic"
-                            >October</hi> 1, 1887</date>
+                    <placeName>Legation of the Republic of Nicaragua, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1887-10-01">October 1, 1887</date>
                     <date notAfter="1887-10-01T23:59:59-05:00" notBefore="1887-10-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

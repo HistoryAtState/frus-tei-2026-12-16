@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office for Foreign Affairs,</hi>
-                        <hi rendition="#italic">Buenos Ayres,</hi></placeName>
-                    <date calendar="gregorian" when="1866-10-23"><hi rendition="#italic"
-                            >October</hi> 23, 1866</date>
+                    <placeName>Office for Foreign Affairs, Buenos Ayres</placeName>
+                    <date calendar="gregorian" when="1866-10-23">October 23, 1866</date>
                     <date notAfter="1866-10-23T23:59:59-05:00" notBefore="1866-10-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Office for Foreign Affairs,</hi>
-                            <hi rendition="#italic">Buenos Ayres,</hi></placeName>
+                            <hi rendition="#italic">Buenos Ayres</hi></placeName>,
                         <date calendar="gregorian" when="1866-10-23"><hi rendition="#italic"
                                 >October</hi> 23, 1866</date>.</dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Ministfr</hi>: I have the honor to say, in answer

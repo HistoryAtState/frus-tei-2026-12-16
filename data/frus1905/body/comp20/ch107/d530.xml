@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Genovareggia</hi></placeName>
-                    <date calendar="gregorian" when="1905-10-30"><hi rendition="#italic">October 30,
-                            1905</hi></date>
+                    <placeName>Genovareggia</placeName>
+                    <date calendar="gregorian" when="1905-10-30">October 30, 1905</date>
                     <date notAfter="1905-10-30T23:59:59-05:00" notBefore="1905-10-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

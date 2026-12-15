@@ -29,11 +29,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi></placeName>
+                    <placeName>Washington</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1921-12-01T15:30:00-05:00"
-                        notBefore="1921-11-30T00:00:00-05:00"><hi rendition="#italic"
-                        >undated.</hi></date>
+                        notBefore="1921-11-30T00:00:00-05:00">undated.</date>
                     <date notAfter="1921-12-01T15:30:00-05:00" notBefore="1921-11-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

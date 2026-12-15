@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of Minister of Foreign
-                            Affairs</hi>,<lb/><hi rendition="#italic">Guatemala</hi></placeName>
-                    <date calendar="gregorian" when="1901-09-06"><hi rendition="#italic">September
-                            6, 1901</hi></date>
+                    <placeName>Office of Minister of Foreign Affairs, Guatemala</placeName>
+                    <date calendar="gregorian" when="1901-09-06">September 6, 1901</date>
                     <date notAfter="1901-09-06T23:59:59-05:00" notBefore="1901-09-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

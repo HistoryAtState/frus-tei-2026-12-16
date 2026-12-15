@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate-General of the United
-                            States</hi>,<lb/><hi rendition="#italic">Shanghai</hi></placeName>
-                    <date calendar="gregorian" when="1900-07-17"><hi rendition="#italic">July 17,
-                            1900</hi></date>
+                    <placeName>Consulate-General of the United States, Shanghai</placeName>
+                    <date calendar="gregorian" when="1900-07-17">July 17, 1900</date>
                     <date notAfter="1900-07-17T23:59:59-05:00" notBefore="1900-07-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

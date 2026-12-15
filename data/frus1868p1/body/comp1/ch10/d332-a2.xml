@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Yokohama,</hi></placeName>
-                    <date calendar="gregorian" when="1868-04-24"><hi rendition="#italic">April</hi>
-                        24, 1868.</date>
+                    <placeName>Legation of the United States in Japan, Yokohama</placeName>
+                    <date calendar="gregorian" when="1868-04-24">April 24, 1868.</date>
                     <date notAfter="1868-04-24T23:59:59-05:00" notBefore="1868-04-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Yokohama,</hi></placeName>
+                                Japan</hi>, <hi rendition="#italic">Yokohama</hi></placeName>,
                         <date calendar="gregorian" when="1868-04-24"><hi rendition="#italic"
                                 >April</hi> 24, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

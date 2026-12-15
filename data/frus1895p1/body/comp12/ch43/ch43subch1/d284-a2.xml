@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Prison of Clairvaux, Village of
-                            Clairvaux</hi>,<lb/><hi rendition="#italic">Department of Aube, Republic
-                            of France</hi></placeName>
+                    <placeName>Prison of Clairvaux, Village of Clairvaux, Department of Aube,
+                        Republic of France</placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1895-08-28T23:59:59-05:00" notBefore="1895-08-28T00:00:00-05:00"

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                            rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-07-05"><hi rendition="#italic">July</hi>
-                        5, 1865,</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1865-07-05">July 5, 1865</date>
                     <date notAfter="1865-07-05T23:59:59-05:00" notBefore="1865-07-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +51,9 @@
                     <seg rendition="#float-left">No. 190.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                                rendition="#italic">Washington,</hi></placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-07-05"><hi rendition="#italic"
-                                >July</hi> 5, 1865,</date></dateline></opener>
+                                >July</hi> 5, 1865</date>,</dateline></opener>
                 <p>S<hi rendition="#small-caps">ir</hi>: I have received your despatch No. 118, of
                     the 15th ultimo, enclosing a copy of your note of the 12th of May last to Mr.
                     Drouyn de Lhuys, and of his reply of the 14th ultimo, in which he informs you

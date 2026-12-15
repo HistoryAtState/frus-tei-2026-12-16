@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan,</hi>
-                        <hi rendition="#italic">Kanagawa,</hi></placeName>
-                    <date calendar="gregorian" when="1865-01-21"><hi rendition="#italic"
-                            >January</hi> 21, 1865</date>
+                    <placeName>Legation of the United States in Japan, Kanagawa</placeName>
+                    <date calendar="gregorian" when="1865-01-21">January 21, 1865</date>
                     <date notAfter="1865-01-21T23:59:59-05:00" notBefore="1865-01-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
                                 Japan,</hi>
-                            <hi rendition="#italic">Kanagawa,</hi></placeName>
+                            <hi rendition="#italic">Kanagawa</hi></placeName>,
                         <date calendar="gregorian" when="1865-01-21"><hi rendition="#italic"
                                 >January</hi> 21, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> If the gunboat has not sailed, I hope

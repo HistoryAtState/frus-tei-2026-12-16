@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">La Paz</hi></placeName>
+                    <placeName>La Paz</placeName>
                     <date calendar="gregorian" when="1932-12-10T18:00:00-04:00">December 10, 1932—6
                         p.m.</date>
                     <date notAfter="1932-12-10T17:00:00-05:00" notBefore="1932-12-10T17:00:00-05:00"

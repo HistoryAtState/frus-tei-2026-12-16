@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Kanagawa</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-03-02"><hi rendition="#italic">March</hi>
-                        2, 1864.</date>
+                    <placeName>Legation of the United States in Japan, Kanagawa</placeName>
+                    <date calendar="gregorian" when="1864-03-02">March 2, 1864.</date>
                     <date notAfter="1864-03-02T23:59:59-05:00" notBefore="1864-03-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <seg rendition="#float-left">No. 32.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Kanagawa</hi>,</placeName>
+                                Japan</hi>, <hi rendition="#italic">Kanagawa</hi></placeName>,
                         <date calendar="gregorian" when="1864-03-02"><hi rendition="#italic"
                                 >March</hi> 2, 1864.</date></dateline></opener>
                 <p>Not doubting that your embassy which recently left Japan has for its object the

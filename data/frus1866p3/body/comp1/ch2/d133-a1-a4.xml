@@ -32,15 +32,12 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Passo del Norte<hi rendition="#small-caps">Department of Foreign
-                            Relations and Government, Consulate of Mexico in San Francisco</hi>, <hi
-                            rendition="#italic">San Francisco</hi></placeName>
+                    <placeName>Passo del NorteDepartment of Foreign Relations and Government,
+                        Consulate of Mexico in San Francisco, San Francisco</placeName>
                     <date><date calendar="gregorian" when="1866-05-31">May 31, 1866</date>.]
-                                <placeName><hi rendition="#small-caps">Department of Foreign
-                                Relations and Government, Consulate of Mexico in San Francisco</hi>,
-                                <hi rendition="#italic">San Francisco</hi></placeName>, <date
-                            calendar="gregorian" when="1866-04-13"><hi rendition="#italic"
-                                >April</hi> 13, 1866.</date></date>
+                        <placeName>Department of Foreign Relations and Government, Consulate of
+                        Mexico in San Francisco, San Francisco</placeName>, <date
+                        calendar="gregorian" when="1866-04-13">April 13, 1866.</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1866-11-21T23:59:59-05:00" notBefore="1866-11-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

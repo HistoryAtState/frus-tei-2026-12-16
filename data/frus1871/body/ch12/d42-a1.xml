@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Letter from the Foreign
-                        Office,</hi></placeName>
-                    <date calendar="gregorian" when="1871-03-28"><hi rendition="#italic">March</hi>
-                        28, 1871.</date>
+                    <placeName>Letter from the Foreign Office</placeName>
+                    <date calendar="gregorian" when="1871-03-28">March 28, 1871.</date>
                     <date notAfter="1871-03-28T23:59:59-05:00" notBefore="1871-03-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Letter from the Foreign
-                            Office,</hi></placeName>
+                            Office</hi></placeName>,
                         <date calendar="gregorian" when="1871-03-28"><hi rendition="#italic"
                                 >March</hi> 28, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> We were honored on the 7th of this month by

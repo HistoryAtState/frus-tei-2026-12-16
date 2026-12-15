@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">House of Representatives,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-02-26"><hi rendition="#italic">Sitting of
-                            February</hi> 26, 1867</date>
+                    <placeName>House of Representatives</placeName>
+                    <date calendar="gregorian" when="1867-02-26">Sitting of February 26, 1867</date>
                     <date notAfter="1867-02-26T23:59:59-05:00" notBefore="1867-02-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -60,8 +57,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">House of Representatives,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">House of Representatives</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-02-26"><hi rendition="#italic">Sitting
                                 of February</hi> 26, 1867</date>.</dateline>
                 </opener>

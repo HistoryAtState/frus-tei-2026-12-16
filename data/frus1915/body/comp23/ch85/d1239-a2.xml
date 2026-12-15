@@ -32,9 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Technical Commission of the Port</hi>, <lb/>
-                        <hi rendition="#small-caps">Tampico, First District</hi></placeName>
+                    <placeName>Technical Commission of the Port, Tampico, First District</placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1915-02-07T23:59:59-05:00" notBefore="1915-02-07T00:00:00-05:00"

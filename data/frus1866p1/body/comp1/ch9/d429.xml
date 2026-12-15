@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States of
-                            America</hi>, <hi rendition="#italic">San Sebastian, Madrid</hi>, </placeName>
-                    <date calendar="gregorian" when="1866-09-15"><hi rendition="#italic"
-                            >September</hi> 15, 1866.</date>
+                    <placeName>Legation of the United States of America, San Sebastian,
+                        Madrid</placeName>
+                    <date calendar="gregorian" when="1866-09-15">September 15, 1866.</date>
                     <date notAfter="1866-09-15T23:59:59-05:00" notBefore="1866-09-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                     <seg rendition="#float-left">No. 58.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States of
-                                America</hi>, <hi rendition="#italic">San Sebastian, Madrid</hi>, </placeName>
+                                America</hi>, <hi rendition="#italic">San Sebastian, Madrid</hi> </placeName>,
                         <date calendar="gregorian" when="1866-09-15"><hi rendition="#italic"
                                 >September</hi> 15, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> As I advised you in my despatch No. 49,

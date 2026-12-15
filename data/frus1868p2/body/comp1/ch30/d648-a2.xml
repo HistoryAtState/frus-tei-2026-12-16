@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Interior and Foreign
-                            Relations,</hi>
-                        <hi rendition="#italic">Bogota,</hi></placeName>
-                    <date calendar="gregorian" when="1868-03-24"><hi rendition="#italic">March</hi>
-                        24, 1868.</date>
+                    <placeName>Office of the Interior and Foreign Relations, Bogota</placeName>
+                    <date calendar="gregorian" when="1868-03-24">March 24, 1868.</date>
                     <date notAfter="1868-03-24T23:59:59-05:00" notBefore="1868-03-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Office of the Interior and Foreign
                                 Relations,</hi>
-                            <hi rendition="#italic">Bogota,</hi></placeName>
+                            <hi rendition="#italic">Bogota</hi></placeName>,
                         <date calendar="gregorian" when="1868-03-24"><hi rendition="#italic"
                                 >March</hi> 24, 1868.</date></dateline></opener>
                 <p>I have had the honor to receive the note of 20th January last, in which your

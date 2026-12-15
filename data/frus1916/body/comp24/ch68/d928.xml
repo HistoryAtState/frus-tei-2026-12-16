@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Eagle Pass, Texas</hi></placeName>
-                    <date calendar="gregorian" when="1916-06-25T12:00:00-06:00">
-                        <hi rendition="#italic">June 25, 1916, noon</hi></date>
+                    <placeName>Eagle Pass, Texas</placeName>
+                    <date calendar="gregorian" when="1916-06-25T12:00:00-06:00">June 25, 1916,
+                        noon</date>
                     <date notAfter="1916-06-25T13:00:00-05:00" notBefore="1916-06-25T13:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Her Britannic Majesty’s
-                            Legation,<lb/>United States of Colombia</hi>,<lb/><hi
-                            rendition="#italic">Bogota</hi></placeName>
-                    <date calendar="gregorian" when="1879-03-20"><hi rendition="#italic">March</hi>
-                        20, 1879</date>
+                    <placeName>Her Britannic Majesty’s Legation, United States of Colombia,
+                        Bogota</placeName>
+                    <date calendar="gregorian" when="1879-03-20">March 20, 1879</date>
                     <date notAfter="1879-03-20T23:59:59-05:00" notBefore="1879-03-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

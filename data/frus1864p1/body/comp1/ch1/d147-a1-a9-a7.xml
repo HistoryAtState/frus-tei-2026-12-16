@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">“Tuscaloosa,” Simon’s Bay,</hi>
-                        <hi rendition="#italic">Cape of Good Hope,</hi></placeName>
-                    <date calendar="gregorian" when="1863-12-28"><hi rendition="#italic"
-                            >December</hi> 28, 1863.</date>
+                    <placeName>“Tuscaloosa,” Simon’s Bay, Cape of Good Hope</placeName>
+                    <date calendar="gregorian" when="1863-12-28">December 28, 1863.</date>
                     <date notAfter="1863-12-28T23:59:59-05:00" notBefore="1863-12-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">“Tuscaloosa,” Simon’s Bay,</hi>
-                            <hi rendition="#italic">Cape of Good Hope,</hi></placeName>
+                            <hi rendition="#italic">Cape of Good Hope</hi></placeName>,
                         <date calendar="gregorian" when="1863-12-28"><hi rendition="#italic"
                                 >December</hi> 28, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to enclose for your

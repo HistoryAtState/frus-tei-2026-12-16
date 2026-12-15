@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New Archangel, Sitka</hi>,</placeName>
-                    <date calendar="julian gregorian" when="1867-10-26"><hi rendition="#italic"
-                            >October</hi> 14–26, 1867.</date>
+                    <placeName>New Archangel, Sitka</placeName>
+                    <date calendar="julian gregorian" when="1867-10-26">October 14–26, 1867.</date>
                     <date notAfter="1867-10-26T23:59:59-05:00" notBefore="1867-10-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">New Archangel,
-                            Sitka</hi>,</placeName>
+                            Sitka</hi></placeName>,
                         <date calendar="julian gregorian" when="1867-10-26"><hi rendition="#italic"
                                 >October</hi> 14–26, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">General</hi>: Referring to remark 2, at the foot of

@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">New Delhi</hi></placeName>
+                    <placeName>New Delhi</placeName>
                     <date calendar="gregorian" when="1943-02-19T17:00:00+06:30">February 19, 1943—5
                         p.m.</date>
                     <date notAfter="1943-02-19T05:30:00-05:00" notBefore="1943-02-19T05:30:00-05:00"

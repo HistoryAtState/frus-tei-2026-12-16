@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Army of the Island of
-                            Cuba,<lb/>Captaincy-General, Office of the Staff</hi>,<lb/><hi
-                            rendition="#italic">Habana</hi></placeName>
-                    <date calendar="gregorian" when="1896-06-28"><hi rendition="#italic">June 28,
-                            1896.</hi></date>
+                    <placeName>Army of the Island of Cuba, Captaincy-General, Office of the Staff,
+                        Habana</placeName>
+                    <date calendar="gregorian" when="1896-06-28">June 28, 1896.</date>
                     <date notAfter="1896-06-28T23:59:59-05:00" notBefore="1896-06-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

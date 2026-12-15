@@ -32,12 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Department oF Relations,</hi>
-                        <hi rendition="#italic">Mexico,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-09-09"><hi rendition="#italic"
-                            >September</hi> 9, 1867</date>
+                    <placeName>Department oF Relations, Mexico</placeName>
+                    <date calendar="gregorian" when="1867-09-09">September 9, 1867</date>
                     <date notAfter="1867-09-09T23:59:59-05:00" notBefore="1867-09-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -61,8 +57,8 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">Department oF Relations,</hi>
-                            <hi rendition="#italic">Mexico,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Mexico</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-09-09"><hi rendition="#italic"
                                 >September</hi> 9, 1867</date>.</dateline>
                 </opener>

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Peking,</hi></placeName>
-                    <date calendar="gregorian" when="1863-11-02"><hi rendition="#italic"
-                            >November</hi> 2, 1863.</date>
+                    <placeName>Peking</placeName>
+                    <date calendar="gregorian" when="1863-11-02">November 2, 1863.</date>
                     <date notAfter="1863-11-02T23:59:59-05:00" notBefore="1863-11-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Note from the Foreign Office to Mr. Burlingame.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Peking,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Peking</hi></placeName>,
                         <date calendar="gregorian" when="1863-11-02"><hi rendition="#italic"
                                 >November</hi> 2, 1863.</date></dateline></opener>
                 <p>At 8 o’clock yesterday morning we received the translation in Chinese sent us by

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">The Hague</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-05-27"><hi rendition="#italic">May</hi>
-                        27, 1861</date>
+                    <placeName>The Hague</placeName>
+                    <date calendar="gregorian" when="1861-05-27">May 27, 1861</date>
                     <date notAfter="1861-05-27T23:59:59-05:00" notBefore="1861-05-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 56.]</seg>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps">The
-                                Hague</hi>,</placeName>
+                                Hague</hi></placeName>,
                         <date calendar="gregorian" when="1861-05-27"><hi rendition="#italic"
                                 >May</hi> 27, 1861</date>.</dateline>
                 </opener>

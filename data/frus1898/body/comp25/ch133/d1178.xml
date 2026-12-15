@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Guatemalan Legation</hi>,<lb/><hi
-                            rendition="#italic">Long Branch, N. J.</hi></placeName>
-                    <date calendar="gregorian" when="1898-07-20"><hi rendition="#italic">July 20,
-                            1898</hi></date>
+                    <placeName>Guatemalan Legation, Long Branch, N. J.</placeName>
+                    <date calendar="gregorian" when="1898-07-20">July 20, 1898</date>
                     <date notAfter="1898-07-20T23:59:59-05:00" notBefore="1898-07-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

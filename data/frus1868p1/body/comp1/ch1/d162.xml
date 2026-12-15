@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                            rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1869-01-12"><hi rendition="#italic"
-                            >January</hi> 12, 1869.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1869-01-12">January 12, 1869.</date>
                     <date notAfter="1869-01-12T23:59:59-05:00" notBefore="1869-01-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 59.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                                rendition="#italic">Washington</hi>,</placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1869-01-12"><hi rendition="#italic"
                                 >January</hi> 12, 1869.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Owing to the delay of the steamer, your

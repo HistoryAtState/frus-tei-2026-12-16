@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Dublin Metropolitan Police,</hi>
-                        <hi rendition="#italic">Superintendent’s Office, G
-                        Division,</hi></placeName>
-                    <date calendar="gregorian" when="1864-02-24"><hi rendition="#italic"
-                            >February</hi> 24, 1864.</date>
+                    <placeName>Dublin Metropolitan Police, Superintendent’s Office, G
+                        Division</placeName>
+                    <date calendar="gregorian" when="1864-02-24">February 24, 1864.</date>
                     <date notAfter="1864-02-24T23:59:59-05:00" notBefore="1864-02-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Dublin Metropolitan Police,</hi>
                             <hi rendition="#italic">Superintendent’s Office, G
-                            Division,</hi></placeName>, <date calendar="gregorian" when="1864-02-24"
+                            Division</hi></placeName>,, <date calendar="gregorian" when="1864-02-24"
                                 ><hi rendition="#italic">February</hi> 24,
                     1864.</date></dateline></opener>
                 <p>Referring to my report of yesterday respecting P. J. Finney, I beg to state that

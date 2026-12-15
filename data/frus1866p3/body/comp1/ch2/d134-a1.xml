@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Turin</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-11-06"><hi rendition="#italic"
-                            >November</hi> 6, 1866.</date>
+                    <placeName>Turin</placeName>
+                    <date calendar="gregorian" when="1866-11-06">November 6, 1866.</date>
                     <date notAfter="1866-11-06T23:59:59-05:00" notBefore="1866-11-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Letter from Señor Castillo in Turin to Maximilian in Mexico</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Turin</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Turin</hi></placeName>,
                         <date calendar="gregorian" when="1866-11-06"><hi rendition="#italic"
                                 >November</hi> 6, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sire</hi>: I present your majesty my most respectful

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Monrovia</hi></placeName>
-                    <date calendar="gregorian" when="1868-01-24"><hi rendition="#italic"
-                            >January</hi> 24, 1868.</date>
+                    <placeName>Legation of the United States, Monrovia</placeName>
+                    <date calendar="gregorian" when="1868-01-24">January 24, 1868.</date>
                     <date notAfter="1868-01-24T23:59:59-05:00" notBefore="1868-01-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

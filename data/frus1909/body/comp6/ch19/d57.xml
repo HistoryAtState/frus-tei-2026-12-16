@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">The White House</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1909-06-15"><hi rendition="#italic">June 15,
-                            1909</hi></date>
+                    <placeName>The White House, Washington</placeName>
+                    <date calendar="gregorian" when="1909-06-15">June 15, 1909</date>
                     <date notAfter="1909-06-15T23:59:59-05:00" notBefore="1909-06-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

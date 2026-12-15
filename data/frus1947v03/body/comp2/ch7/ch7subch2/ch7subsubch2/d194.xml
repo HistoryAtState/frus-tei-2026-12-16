@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Warsaw</hi></placeName>
+                    <placeName>Warsaw</placeName>
                     <date calendar="gregorian" when="1947-07-10T14:00:00+02:00">July 10, 1947—2 p.
                         m.</date>
                     <date notAfter="1947-07-10T07:00:00-05:00" notBefore="1947-07-10T07:00:00-05:00"

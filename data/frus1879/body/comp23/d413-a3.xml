@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate</hi>,<lb/><hi
-                            rendition="#italic">Callao</hi></placeName>
-                    <date calendar="gregorian" when="1879-03-13"><hi rendition="#italic">March</hi>
-                        13, 1879</date>
+                    <placeName>United States Consulate, Callao</placeName>
+                    <date calendar="gregorian" when="1879-03-13">March 13, 1879</date>
                     <date notAfter="1879-03-13T23:59:59-05:00" notBefore="1879-03-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

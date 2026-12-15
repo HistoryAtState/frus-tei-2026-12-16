@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Columbia, Ministry Foreign
-                            Relations</hi>,<lb/><hi rendition="#italic">Bogotá</hi></placeName>
-                    <date calendar="gregorian" when="1886-10-20"><hi rendition="#italic"
-                            >October</hi> 20, 1886</date>
+                    <placeName>Republic of Columbia, Ministry Foreign Relations, Bogotá</placeName>
+                    <date calendar="gregorian" when="1886-10-20">October 20, 1886</date>
                     <date notAfter="1886-10-20T23:59:59-05:00" notBefore="1886-10-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

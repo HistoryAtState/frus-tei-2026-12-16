@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Steamer Persia, near New York
-                            Harbor,</hi></placeName>
-                    <date calendar="gregorian" when="1865-10-03"><hi rendition="#italic">Evening of
-                            October</hi> 3, 1865.</date>
+                    <placeName>Steamer Persia, near New York Harbor</placeName>
+                    <date calendar="gregorian" when="1865-10-03">Evening of October 3, 1865.</date>
                     <date notAfter="1865-10-03T23:59:59-05:00" notBefore="1865-10-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 79.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Steamer Persia, near New York
-                                Harbor,</hi></placeName>
+                                Harbor</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-03"><hi rendition="#italic">Evening
                                 of October</hi> 3, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to report the arrival on

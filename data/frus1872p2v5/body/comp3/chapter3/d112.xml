@@ -32,10 +32,9 @@
                 <setting>
                     <placeName/>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
-                        notAfter="1846-05-23T23:59:59-00:01" notBefore="1846-05-17T00:00:00-00:01"
-                            ><hi rendition="#italic">Precise date not stated</hi>, <hi
-                            rendition="#italic">but from internal evidence certainly later than</hi>
-                        <hi rendition="#italic">May</hi> 16, 1846</date>
+                        notAfter="1846-05-23T23:59:59-00:01"
+                        notBefore="1846-05-17T00:00:00-00:01">Precise date not stated, but from
+                        internal evidence certainly later than May 16, 1846</date>
                     <date notAfter="1846-05-23T19:00:59-05:00" notBefore="1846-05-16T19:01:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

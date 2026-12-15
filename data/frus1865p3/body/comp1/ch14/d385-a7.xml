@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Matamoras,</hi></placeName>
-                    <date calendar="gregorian" when="1865-05-02"><hi rendition="#italic">May</hi>
-                        31, 1865.</date>
+                    <placeName>Matamoras</placeName>
+                    <date calendar="gregorian" when="1865-05-02">May 31, 1865.</date>
                     <date notAfter="1865-05-02T23:59:59-05:00" notBefore="1865-05-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 180.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Matamoras,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Matamoras</hi></placeName>,
                         <date calendar="gregorian" when="1865-05-02"><hi rendition="#italic"
                                 >May</hi> 31, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">General</hi>: I <hi rendition="#small-caps">have</hi>

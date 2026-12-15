@@ -31,10 +31,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U.S.S. George Washington</hi></placeName>
+                    <placeName>U.S.S. George Washington</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
-                        notAfter="1919-07-02T16:20:00-05:00" notBefore="1919-06-27T15:00:00+04:53"
-                            ><hi rendition="#italic">undated</hi></date>
+                        notAfter="1919-07-02T16:20:00-05:00"
+                        notBefore="1919-06-27T15:00:00+04:53">undated</date>
                     <date notAfter="1919-07-02T16:20:00-05:00" notBefore="1919-06-27T05:07:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

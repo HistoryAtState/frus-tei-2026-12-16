@@ -32,12 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>London<hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                    <placeName>LondonForeign Office</placeName>
                     <date><date calendar="gregorian" when="1865-10-10">October 10</date>.]
-                                <placeName><hi rendition="#small-caps">Foreign
-                            Office,</hi></placeName>
-                        <date calendar="gregorian" when="1865-10-10"><hi rendition="#italic"
-                                >October</hi> 10, 1865</date></date>
+                        <placeName>Foreign Office,</placeName> <date calendar="gregorian"
+                        when="1865-10-10">October 10, 1865</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1865-10-12T23:59:59-05:00" notBefore="1865-10-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -61,7 +59,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-10"><hi rendition="#italic"
                                 >October</hi> 10, 1865</date>.</dateline></opener>
                 <p>The following correspondence has passed between Mr. Adams, the United States

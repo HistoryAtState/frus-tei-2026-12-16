@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan,</hi><hi rendition="#italic"> Yokohama</hi></placeName>
-                    <date calendar="gregorian" when="1869-05-21"><hi rendition="#italic">May</hi>
-                        21, 1869</date>
+                    <placeName>Legation of the United States in Japan, Yokohama</placeName>
+                    <date calendar="gregorian" when="1869-05-21">May 21, 1869</date>
                     <date notAfter="1869-05-21T23:59:59-05:00" notBefore="1869-05-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">The Hague</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-04-02"><hi rendition="#italic">April</hi>
-                        2, 1861</date>
+                    <placeName>The Hague</placeName>
+                    <date calendar="gregorian" when="1861-04-02">April 2, 1861</date>
                     <date notAfter="1861-04-02T23:59:59-05:00" notBefore="1861-04-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                     <seg rendition="#float-left">No. 52.]</seg>
                     <dateline rendition="#float-right"><hi rendition="#small-caps">Legation of the
                             United States</hi>,<lb/><placeName><hi rendition="#italic">The
-                                Hague</hi>,</placeName>
+                                Hague</hi></placeName>,
                         <date calendar="gregorian" when="1861-04-02"><hi rendition="#italic"
                                 >April</hi> 2, 1861</date>.</dateline>
                 </opener>

@@ -30,8 +30,7 @@
             <settingDesc>
                 <setting>
                     <placeName/>
-                    <date calendar="gregorian" when="1911-11-13">
-                        <hi rendition="#small-caps">November</hi> 13, 1911</date>
+                    <date calendar="gregorian" when="1911-11-13">November 13, 1911</date>
                     <date notAfter="1911-11-13T23:59:59-05:00" notBefore="1911-11-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

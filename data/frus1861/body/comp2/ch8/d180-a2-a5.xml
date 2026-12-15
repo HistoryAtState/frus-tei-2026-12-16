@@ -32,8 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Captaincy of the Port of
-                        Havana</hi></placeName>
+                    <placeName>Captaincy of the Port of Havana</placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1861-09-10T23:59:59-05:00" notBefore="1861-09-10T00:00:00-05:00"
@@ -88,7 +87,7 @@
                 <closer><signed>BLAS G. DE QUESADA.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Havana</hi>,</placeName>
+                                >Havana</hi></placeName>,
                         <date calendar="gregorian" when="1861-09-09"><hi rendition="#italic"
                                 >September</hi> 9, 1861</date>.</dateline></closer>
                 <postscript>

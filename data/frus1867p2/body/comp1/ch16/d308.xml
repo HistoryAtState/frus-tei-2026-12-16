@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Consulate of the United States,</hi>
-                        <hi rendition="#italic">City of Mexico,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-07-20"><hi rendition="#italic">July</hi>
-                        20, 1867, (9 o’clock a. m.)</date>
+                    <placeName>Consulate of the United States, City of Mexico</placeName>
+                    <date calendar="gregorian" when="1867-07-20">July 20, 1867, (9 o’clock a.
+                        m.)</date>
                     <date notAfter="1867-07-20T23:59:59-05:00" notBefore="1867-07-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +53,8 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">Consulate of the United States,</hi>
-                            <hi rendition="#italic">City of Mexico,</hi>
-                        </placeName>
+                            <hi rendition="#italic">City of Mexico</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-07-20"><hi rendition="#italic"
                                 >July</hi> 20, 1867, (9 o’clock a. m.)</date>
                     </dateline>

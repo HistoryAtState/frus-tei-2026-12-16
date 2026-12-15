@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Manila</hi></placeName>
+                    <placeName>Manila</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date"
                         when="1954-09-05T16:00:00+08:00">September 5, 1954—4 p.m.</date>
                     <date notAfter="1954-09-05T03:00:00-05:00" notBefore="1954-09-05T03:00:00-05:00"

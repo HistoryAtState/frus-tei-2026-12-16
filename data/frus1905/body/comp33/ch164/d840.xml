@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Russian Embassy</hi>,<lb/><hi
-                            rendition="#italic">Magnolia, Mass.</hi></placeName>
-                    <date calendar="gregorian" when="1905-07-26"><hi rendition="#italic">July 26,
-                            1905</hi></date>
+                    <placeName>Russian Embassy, Magnolia, Mass.</placeName>
+                    <date calendar="gregorian" when="1905-07-26">July 26, 1905</date>
                     <date notAfter="1905-07-26T23:59:59-05:00" notBefore="1905-07-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

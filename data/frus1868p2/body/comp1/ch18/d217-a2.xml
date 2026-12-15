@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States at San
-                            JosÉ,</hi>
-                        <hi rendition="#italic">Costa Rica,</hi></placeName>
-                    <date calendar="gregorian" when="1868-11-04"><hi rendition="#italic"
-                            >November</hi> 4, 1868,</date>
+                    <placeName>Legation of the United States at San JosÉ, Costa Rica</placeName>
+                    <date calendar="gregorian" when="1868-11-04">November 4, 1868</date>
                     <date notAfter="1868-11-04T23:59:59-05:00" notBefore="1868-11-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,9 +54,9 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States at San
                                 JosÉ,</hi>
-                            <hi rendition="#italic">Costa Rica,</hi></placeName>
+                            <hi rendition="#italic">Costa Rica</hi></placeName>,
                         <date calendar="gregorian" when="1868-11-04"><hi rendition="#italic"
-                                >November</hi> 4, 1868,</date></dateline></opener>
+                                >November</hi> 4, 1868</date>,</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt
                     of your note of yesterday, by which I am informed that Señor Dr. Don José Maria
                     Castro was divested of the office of President <pb facs="0397" n="337"

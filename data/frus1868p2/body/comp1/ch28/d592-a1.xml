@@ -33,10 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Caracas,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1868-10-01"><hi rendition="#italic"
-                            >October</hi> 1, 1868,</date>
+                    <placeName>Caracas</placeName>
+                    <date calendar="gregorian" when="1868-10-01">October 1, 1868</date>
                     <date notAfter="1868-10-01T23:59:59-05:00" notBefore="1868-10-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,10 +54,10 @@
 
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Caracas,</hi>
-                        </placeName>
+                        <placeName><hi rendition="#small-caps">Caracas</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1868-10-01"><hi rendition="#italic"
-                                >October</hi> 1, 1868,</date> 5<hi rendition="#italic">th year of
+                                >October</hi> 1, 1868</date>, 5<hi rendition="#italic">th year of
                             the Law and the</hi> 10<hi rendition="#italic">th of the
                             Federation.</hi></dateline></opener>
                 <p><hi rendition="#italic">To the Citizen President of the State of

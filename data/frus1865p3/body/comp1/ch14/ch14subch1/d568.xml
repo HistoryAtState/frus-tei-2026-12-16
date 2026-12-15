@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Legation to the United States,
-                            New York,</hi></placeName>
-                    <date calendar="gregorian" when="1865-09-14"><hi rendition="#italic"
-                            >September</hi> 14, 1865.</date>
+                    <placeName>Mexican Legation to the United States, New York</placeName>
+                    <date calendar="gregorian" when="1865-09-14">September 14, 1865.</date>
                     <date notAfter="1865-09-14T23:59:59-05:00" notBefore="1865-09-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Mexican Legation to the United
-                                States, New York,</hi></placeName>
+                                States, New York</hi></placeName>,
                         <date calendar="gregorian" when="1865-09-14"><hi rendition="#italic"
                                 >September</hi> 14, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Mr. Secretary</hi>: I have the honor to remit to you

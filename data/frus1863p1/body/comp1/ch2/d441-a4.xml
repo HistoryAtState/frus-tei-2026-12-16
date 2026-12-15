@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Presidency of St. Thomas and St.
-                            John’s</hi>, <hi rendition="#italic">St. Thomas</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-03-02"><hi rendition="#italic">March</hi>
-                        2, 1863.</date>
+                    <placeName>Presidency of St. Thomas and St. John’s, St. Thomas</placeName>
+                    <date calendar="gregorian" when="1863-03-02">March 2, 1863.</date>
                     <date notAfter="1863-03-02T23:59:59-05:00" notBefore="1863-03-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Presidency of St. Thomas and St.
-                                John’s</hi>, <hi rendition="#italic">St. Thomas</hi>,</placeName>
+                                John’s</hi>, <hi rendition="#italic">St. Thomas</hi></placeName>,
                         <date calendar="gregorian" when="1863-03-02"><hi rendition="#italic"
                                 >March</hi> 2, 1863.</date></dateline></opener>
                 <p>With reference to the consul’s honored question in his communication of 26th

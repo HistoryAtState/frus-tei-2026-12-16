@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">London</hi></placeName>
+                    <placeName>London</placeName>
                     <date calendar="gregorian" when="1952-06-28T12:30:00+01:00">June 28,
                         1952—12:30–1:30 p.m.</date>
                     <date notAfter="1952-06-28T06:30:00-05:00" notBefore="1952-06-28T06:30:00-05:00"

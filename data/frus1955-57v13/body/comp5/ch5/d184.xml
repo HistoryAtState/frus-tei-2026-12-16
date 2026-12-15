@@ -33,8 +33,8 @@
                 <setting>
                     <placeName/>
                     <date ana="#date_undated-inferred-from-sibling-dates" calendar="gregorian"
-                        notAfter="1955-10-30T23:59:59-05:00" notBefore="1955-10-26T00:00:00-05:00"
-                            ><hi rendition="#italic">Undated</hi></date>
+                        notAfter="1955-10-30T23:59:59-05:00"
+                        notBefore="1955-10-26T00:00:00-05:00">Undated</date>
                     <date notAfter="1955-10-30T23:59:59-05:00" notBefore="1955-10-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

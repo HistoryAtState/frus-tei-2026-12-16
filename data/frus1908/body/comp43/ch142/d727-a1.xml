@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Diplomatic Corps</hi>,<lb/><hi
-                            rendition="#italic">Asuncion, Paraguay</hi></placeName>
-                    <date calendar="gregorian" when="1908-07-02"><hi rendition="#italic">July 2–8,
-                            1908</hi></date>
+                    <placeName>Diplomatic Corps, Asuncion, Paraguay</placeName>
+                    <date calendar="gregorian" when="1908-07-02">July 2–8, 1908</date>
                     <date notAfter="1908-07-02T23:59:59-05:00" notBefore="1908-07-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

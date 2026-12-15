@@ -30,9 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Bar Harbor, Me.</hi></placeName>
-                    <date calendar="gregorian" when="1905-08-18"><hi rendition="#italic">August 18,
-                            1905</hi></date>
+                    <placeName>Bar Harbor, Me.</placeName>
+                    <date calendar="gregorian" when="1905-08-18">August 18, 1905</date>
                     <date notAfter="1905-08-18T23:59:59-05:00" notBefore="1905-08-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

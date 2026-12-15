@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Casablanca</hi></placeName>
+                    <placeName>Casablanca</placeName>
                     <date calendar="gregorian" when="1940-10-22T16:00:00+01:00">October 22, 1940—4
                         p.m.</date>
                     <date notAfter="1940-10-22T10:00:00-05:00" notBefore="1940-10-22T10:00:00-05:00"

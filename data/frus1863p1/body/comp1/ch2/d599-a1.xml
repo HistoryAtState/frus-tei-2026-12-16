@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>3 <hi rendition="#small-caps">Park Place,</hi>
-                        <hi rendition="#italic">New York,</hi></placeName>
-                    <date calendar="gregorian" when="1863-06-13"><hi rendition="#italic">June</hi>
-                        13, 1863.</date>
+                    <placeName>3 Park Place, New York</placeName>
+                    <date calendar="gregorian" when="1863-06-13">June 13, 1863.</date>
                     <date notAfter="1863-06-13T23:59:59-05:00" notBefore="1863-06-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>3 <hi rendition="#small-caps">Park Place,</hi>
-                            <hi rendition="#italic">New York,</hi></placeName>
+                            <hi rendition="#italic">New York</hi></placeName>,
                         <date calendar="gregorian" when="1863-06-13"><hi rendition="#italic"
                                 >June</hi> 13, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> On applying at the New York custom-house

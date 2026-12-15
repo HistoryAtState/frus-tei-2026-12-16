@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Metz,</hi></placeName>
-                    <date calendar="gregorian" when="1865-07-10"><hi rendition="#italic">July</hi>
-                        10, 1865.</date>
+                    <placeName>Metz</placeName>
+                    <date calendar="gregorian" when="1865-07-10">July 10, 1865.</date>
                     <date notAfter="1865-07-10T23:59:59-05:00" notBefore="1865-07-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[Translation.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Metz,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Metz</hi></placeName>,
                         <date calendar="gregorian" when="1865-07-10"><hi rendition="#italic"
                                 >July</hi> 10, 1865.</date></dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Consul:</hi> I come to ask from your kindness, as

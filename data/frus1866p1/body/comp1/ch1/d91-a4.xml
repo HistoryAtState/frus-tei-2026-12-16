@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Philadelphia,</hi></placeName>
-                    <date calendar="gregorian" when="1866-04-14"><hi rendition="#italic">April</hi>
-                        14, 1866</date>
+                    <placeName>Philadelphia</placeName>
+                    <date calendar="gregorian" when="1866-04-14">April 14, 1866</date>
                     <date notAfter="1866-04-14T23:59:59-05:00" notBefore="1866-04-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <pb facs="0185" n="111" xml:id="pg111"/>
 
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Philadelphia,</hi></placeName>
+                                >Philadelphia</hi></placeName>,
                         <date calendar="gregorian" when="1866-04-14"><hi rendition="#italic"
                                 >April</hi> 14, 1866</date>.</dateline></opener>
                 <p>I herewith certify that Michael Kirwan, late colonel thirteenth regiment

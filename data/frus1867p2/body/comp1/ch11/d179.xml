@@ -29,12 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">United States Legation,</hi>
-                        <hi rendition="#italic">Quito,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-05-18"><hi rendition="#italic">May</hi>
-                        18, 1867</date>
+                    <placeName>United States Legation, Quito</placeName>
+                    <date calendar="gregorian" when="1867-05-18">May 18, 1867</date>
                     <date notAfter="1867-05-18T23:59:59-05:00" notBefore="1867-05-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +52,8 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">United States Legation,</hi>
-                            <hi rendition="#italic">Quito,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Quito</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-05-18"><hi rendition="#italic"
                                 >May</hi> 18, 1867</date>.</dateline>
                 </opener>

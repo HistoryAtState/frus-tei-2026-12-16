@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Babelsberg</hi></placeName>
+                    <placeName>Babelsberg</placeName>
                     <date calendar="gregorian" when="1946-07-26">July 26, 1946</date>
                     <date notAfter="1946-07-26T23:59:59-05:00" notBefore="1946-07-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

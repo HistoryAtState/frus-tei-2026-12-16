@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">“North Kona,</hi></placeName>
-                    <date calendar="gregorian" when="1868-10-09"><hi rendition="#italic"
-                            >October</hi> 9, 1868.</date>
+                    <placeName>“North Kona</placeName>
+                    <date calendar="gregorian" when="1868-10-09">October 9, 1868.</date>
                     <date notAfter="1868-10-09T23:59:59-05:00" notBefore="1868-10-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>From the camp at Kainaliu.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">“North Kona,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">“North Kona</hi></placeName>,
                         <date calendar="gregorian" when="1868-10-09"><hi rendition="#italic"
                                 >October</hi> 9, 1868.</date></dateline></opener>
                 <p><hi rendition="#italic">“To the Editor of the Commercial Advertiser:</hi></p>

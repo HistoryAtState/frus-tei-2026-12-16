@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office Assistant Inspector General,</hi>
-                        <hi rendition="#italic">District of Vicksburg,</hi></placeName>
-                    <date calendar="gregorian" when="1864-07-09"><hi rendition="#italic">July</hi>
-                        9, 1864.</date>
+                    <placeName>Office Assistant Inspector General, District of Vicksburg</placeName>
+                    <date calendar="gregorian" when="1864-07-09">July 9, 1864.</date>
                     <date notAfter="1864-07-09T23:59:59-05:00" notBefore="1864-07-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Office Assistant Inspector
                                 General,</hi>
-                            <hi rendition="#italic">District of Vicksburg,</hi></placeName>
+                            <hi rendition="#italic">District of Vicksburg</hi></placeName>,
                         <date calendar="gregorian" when="1864-07-09"><hi rendition="#italic"
                                 >July</hi> 9, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Colonel</hi>: I have the honor to return the enclosed
@@ -85,7 +83,7 @@
                 </postscript>
                 <closer>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Headquarters Military Dis’t West Mississippi,</hi></placeName>
+                                >Headquarters Military Dis’t West Mississippi</hi></placeName>,
                         <date calendar="gregorian" when="1864-07-29"><hi rendition="#italic">July
                                 29,</hi> 1864</date>.</dateline>
                     <lb/> A true copy: <lb/>

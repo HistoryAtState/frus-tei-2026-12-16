@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of
-                            America</hi>, <hi rendition="#italic">Munich</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-08-22"><hi rendition="#italic">August</hi>
-                        22, 1863.</date>
+                    <placeName>Consulate of the United States of America, Munich</placeName>
+                    <date calendar="gregorian" when="1863-08-22">August 22, 1863.</date>
                     <date notAfter="1863-08-22T23:59:59-05:00" notBefore="1863-08-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#float-left">No. 16.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States of
-                                America</hi>, <hi rendition="#italic">Munich</hi>,</placeName>
+                                America</hi>, <hi rendition="#italic">Munich</hi></placeName>,
                         <date calendar="gregorian" when="1863-08-22"><hi rendition="#italic"
                                 >August</hi> 22, 1863.</date></dateline></opener>
                 <p>S<hi rendition="#small-caps">ir:</hi></p>

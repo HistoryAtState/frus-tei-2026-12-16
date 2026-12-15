@@ -32,16 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Sable and Searle’s American Passenger
-                            Offices,</hi>
-                        <hi rendition="#italic">Atlantic Royal Mail Steam Navigation Company,
-                            (limited,) Passenger Department</hi>, 19 <hi rendition="#italic"
-                            >Waters., Liverpool,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-18"><hi rendition="#italic"
-                            >January</hi> 18, 1864.<note n="*" xml:id="d246fn1">Offices: Dublin, 56
-                            Sackville street; Liverpool, 19 Water street and 13 Regent street;
-                            Galway, Eyre square; Londonderry, Foyle street; Queenstown, Quay; New
-                            York, 23 Broadway; Boston, Broad street.</note></date>
+                    <placeName>Sable and Searle’s American Passenger Offices, Atlantic Royal Mail
+                        Steam Navigation Company, (limited,) Passenger Department, 19 Waters.,
+                        Liverpool</placeName>
+                    <date calendar="gregorian" when="1864-01-18">January 18, 1864.</date>
                     <date notAfter="1864-01-18T23:59:59-05:00" notBefore="1864-01-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -65,7 +59,7 @@
                                 Offices,</hi>
                             <hi rendition="#italic">Atlantic Royal Mail Steam Navigation Company,
                                 (limited,) Passenger Department</hi>, 19 <hi rendition="#italic"
-                                >Waters., Liverpool,</hi></placeName>
+                                >Waters., Liverpool</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-18"><hi rendition="#italic"
                                 >January</hi> 18, 1864.<anchor n="*" xml:id="d246-f1"
                         /></date></dateline></opener>

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Aylmer, Canada West,</hi></placeName>
-                    <date calendar="gregorian" when="1865-06-20"><hi rendition="#italic">June</hi>
-                        20, 1865.</date>
+                    <placeName>Aylmer, Canada West</placeName>
+                    <date calendar="gregorian" when="1865-06-20">June 20, 1865.</date>
                     <date notAfter="1865-06-20T23:59:59-05:00" notBefore="1865-06-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Mr. Tindall to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Aylmer, Canada West,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Aylmer, Canada West</hi></placeName>,
                         <date calendar="gregorian" when="1865-06-20"><hi rendition="#italic"
                                 >June</hi> 20, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I am directed to transmit to you the

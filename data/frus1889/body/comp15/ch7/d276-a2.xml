@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Chief of
-                            Engineers,<lb/>United States Army</hi>,<lb/><hi rendition="#italic"
-                            >Washington, D. C.</hi></placeName>
-                    <date calendar="gregorian" when="1888-12-17"><hi rendition="#italic"
-                            >December</hi> 17, 1888</date>
+                    <placeName>Office of the Chief of Engineers, United States Army, Washington, D.
+                        C.</placeName>
+                    <date calendar="gregorian" when="1888-12-17">December 17, 1888</date>
                     <date notAfter="1888-12-17T23:59:59-05:00" notBefore="1888-12-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

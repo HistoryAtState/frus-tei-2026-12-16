@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Hong Kong</hi></placeName>
+                    <placeName>Hong Kong</placeName>
                     <date calendar="gregorian" when="1950-11-03T09:00:00+08:00">November 3, 1950—9
                         a. m.</date>
                     <date notAfter="1950-11-02T20:00:00-05:00" notBefore="1950-11-02T20:00:00-05:00"

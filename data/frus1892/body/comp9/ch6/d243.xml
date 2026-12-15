@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British Legation</hi></placeName>
-                    <date calendar="gregorian" when="1892-08-20"><hi rendition="#italic">August 20,
-                            1892</hi></date>
+                    <placeName>British Legation</placeName>
+                    <date calendar="gregorian" when="1892-08-20">August 20, 1892</date>
                     <date notAfter="1892-08-20T23:59:59-05:00" notBefore="1892-08-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

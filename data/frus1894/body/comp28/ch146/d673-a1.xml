@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Federal Department of Foreign
-                            Affairs</hi>,<lb/><hi rendition="#italic">Federal Department of Foreign
-                            Affairs</hi><lb/><hi rendition="#small-caps">Political Division,
-                            No.</hi> 3433,<lb/><hi rendition="#italic">Berne</hi></placeName>
-                    <date calendar="gregorian" when="1892-09-12"><hi rendition="#italic">September
-                            12, 1892</hi></date>
+                    <placeName>Federal Department of Foreign Affairs, Federal Department of Foreign
+                        Affairs, Political Division, No. 3433, Berne</placeName>
+                    <date calendar="gregorian" when="1892-09-12">September 12, 1892</date>
                     <date notAfter="1892-09-12T23:59:59-05:00" notBefore="1892-09-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

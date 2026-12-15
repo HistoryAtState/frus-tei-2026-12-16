@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Pacific,</hi>
-                        <hi rendition="#italic">Falmouth,</hi></placeName>
-                    <date calendar="gregorian" when="1862-04-14T15:00:00-04:56"><hi
-                            rendition="#italic">April</hi> 14, 1862—3 <hi rendition="#italic">p.
-                            m.</hi></date>
+                    <placeName>Pacific, Falmouth</placeName>
+                    <date calendar="gregorian" when="1862-04-14T15:00:00-04:56">April 14, 1862—3 p.
+                        m.</date>
                     <date notAfter="1862-04-14T14:56:00-05:00" notBefore="1862-04-14T14:56:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <seg rendition="#float-left">No. 5.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Pacific,</hi>
-                            <hi rendition="#italic">Falmouth,</hi></placeName>
+                            <hi rendition="#italic">Falmouth</hi></placeName>,
                         <date calendar="gregorian" when="1862-04-14T15:00:00-04:56"><hi
                                 rendition="#italic">April</hi> 14, 1862—3 <hi rendition="#italic">p.
                                 m.</hi></date></dateline></opener>

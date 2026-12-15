@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate</hi>,<lb/><hi
-                            rendition="#italic">Cork</hi> (<hi rendition="#italic"
-                        >Queenstown</hi>)</placeName>
-                    <date calendar="gregorian" when="1882-02-18"><hi rendition="#italic"
-                            >February</hi> 18, 1882</date>
+                    <placeName>United States Consulate, Cork (Queenstown)</placeName>
+                    <date calendar="gregorian" when="1882-02-18">February 18, 1882</date>
                     <date notAfter="1882-02-18T23:59:59-05:00" notBefore="1882-02-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

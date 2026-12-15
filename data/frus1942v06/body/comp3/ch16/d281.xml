@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">San José</hi></placeName>
+                    <placeName>San José</placeName>
                     <date calendar="gregorian" when="1942-05-27T17:00:00-06:00">May 27, 1942—5
                         p.m.</date>
                     <date notAfter="1942-05-27T18:00:00-05:00" notBefore="1942-05-27T18:00:00-05:00"

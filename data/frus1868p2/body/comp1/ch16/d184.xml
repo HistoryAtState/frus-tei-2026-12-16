@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Fuerte Establecimiento,</hi></placeName>
-                    <date calendar="gregorian" when="1868-02-19"><hi rendition="#italic"
-                            >February</hi> 19</date>
+                    <placeName>Fuerte Establecimiento</placeName>
+                    <date calendar="gregorian" when="1868-02-19">February 19</date>
                     <date notAfter="1868-02-19T23:59:59-05:00" notBefore="1868-02-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>The war in the north–Attack of Humaita–Official dispatch.</head>
                 <opener>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps">Fuerte
-                                Establecimiento,</hi></placeName>
+                                Establecimiento</hi></placeName>,
                         <date calendar="gregorian" when="1868-02-19"><hi rendition="#italic"
                                 >February</hi> 19</date>.</dateline></opener>
                 <p>To his Excellency <hi rendition="#small-caps">Baron de Herval:</hi></p>

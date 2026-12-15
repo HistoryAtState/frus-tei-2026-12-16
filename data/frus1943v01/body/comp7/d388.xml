@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Izmir</hi></placeName>
+                    <placeName>Izmir</placeName>
                     <date calendar="gregorian" when="1943-12-01T21:00:00+02:00">December 1, 1943—9
                         p.m.</date>
                     <date notAfter="1943-12-01T14:00:00-05:00" notBefore="1943-12-01T14:00:00-05:00"

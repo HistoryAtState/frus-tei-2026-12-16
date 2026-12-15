@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Managua</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-12-21"><hi rendition="#italic"
-                            >December</hi> 21, 1867.</date>
+                    <placeName>Managua</placeName>
+                    <date calendar="gregorian" when="1867-12-21">December 21, 1867.</date>
                     <date notAfter="1867-12-21T23:59:59-05:00" notBefore="1867-12-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Señor Ayon to Mr. Dickinson.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Managua</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Managua</hi></placeName>,
                         <date calendar="gregorian" when="1867-12-21"><hi rendition="#italic"
                                 >December</hi> 21, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: With your official note, dated 17th

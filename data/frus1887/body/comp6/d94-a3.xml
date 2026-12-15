@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Legation,
-                        Guatemala</hi></placeName>
-                    <date calendar="gregorian" when="1887-07-02"><hi rendition="#italic">July</hi>
-                        2, 1887</date>
+                    <placeName>Mexican Legation, Guatemala</placeName>
+                    <date calendar="gregorian" when="1887-07-02">July 2, 1887</date>
                     <date notAfter="1887-07-02T23:59:59-05:00" notBefore="1887-07-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

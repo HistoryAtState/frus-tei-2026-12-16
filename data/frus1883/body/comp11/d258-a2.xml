@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">C. J. Guy, Solicitor</hi>,
-                            &amp;c.,<lb/><hi rendition="#italic">London</hi></placeName>
-                    <date calendar="gregorian" when="1883-10-26"><hi rendition="#italic"
-                            >October</hi> 26, 1883</date>
+                    <placeName>C. J. Guy, Solicitor, &amp;c., London</placeName>
+                    <date calendar="gregorian" when="1883-10-26">October 26, 1883</date>
                     <date notAfter="1883-10-26T23:59:59-05:00" notBefore="1883-10-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

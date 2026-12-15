@@ -31,10 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Boundary
-                            Commission,<lb/>Second Crossing of Mouse River</hi></placeName>
-                    <date calendar="gregorian" when="1873-09-22"><hi rendition="#italic"
-                            >September</hi> 22, 1873</date>
+                    <placeName>United States Boundary Commission, Second Crossing of Mouse
+                        River</placeName>
+                    <date calendar="gregorian" when="1873-09-22">September 22, 1873</date>
                     <date notAfter="1873-09-22T23:59:59-05:00" notBefore="1873-09-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial German Legation</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1892-08-13"><hi rendition="#italic">August 13,
-                            1892</hi></date>
+                    <placeName>Imperial German Legation, Washington</placeName>
+                    <date calendar="gregorian" when="1892-08-13">August 13, 1892</date>
                     <date notAfter="1892-08-13T23:59:59-05:00" notBefore="1892-08-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">La Paz</hi></placeName>
+                    <placeName>La Paz</placeName>
                     <date calendar="gregorian" when="1944-10-27T11:00:00-04:00">October 27, 1944—11
                         a.m.</date>
                     <date notAfter="1944-10-27T10:00:00-05:00" notBefore="1944-10-27T10:00:00-05:00"

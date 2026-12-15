@@ -31,9 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Pearl Harbor, T.H.</hi></placeName>
-                    <date calendar="gregorian" when="1959-05-29T14:00:00-10:00"><hi
-                            rendition="#italic">May 29, 1959—2 p.m.</hi></date>
+                    <placeName>Pearl Harbor, T.H.</placeName>
+                    <date calendar="gregorian" when="1959-05-29T14:00:00-10:00">May 29, 1959—2
+                        p.m.</date>
                     <date notAfter="1959-05-29T19:00:00-05:00" notBefore="1959-05-29T19:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

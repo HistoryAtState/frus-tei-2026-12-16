@@ -33,9 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Shan-hai-kwan</hi></placeName>
-                    <date calendar="gregorian" when="1901-04-09"><hi rendition="#italic">April 9,
-                            1901</hi></date>
+                    <placeName>Shan-hai-kwan</placeName>
+                    <date calendar="gregorian" when="1901-04-09">April 9, 1901</date>
                     <date notAfter="1901-04-09T23:59:59-05:00" notBefore="1901-04-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

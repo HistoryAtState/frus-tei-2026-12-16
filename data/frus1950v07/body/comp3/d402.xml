@@ -30,11 +30,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tokyo</hi></placeName>
+                    <placeName>Tokyo</placeName>
                     <date><date calendar="gregorian" when="1950-08-08T10:30:00+10:00">August 8,
-                            1950—10:30 a. m.</date> to <date calendar="gregorian"
-                            when="1950-08-08T12:55:00+10:00">12:55 p. m.</date></date>
+                        1950—10:30 a. m.</date> to <date calendar="gregorian"
+                        when="1950-08-08T12:55:00+10:00">12:55 p. m.</date></date>
                     <date notAfter="1950-08-07T19:30:00-05:00" notBefore="1950-08-07T19:30:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of the Interior,<lb/>Office of
-                            Indian Affairs</hi>,<lb/><hi rendition="#italic"
-                        >Washington</hi></placeName>
-                    <date calendar="gregorian" when="1902-09-09"><hi rendition="#italic">Sept. 9,
-                            1902</hi></date>
+                    <placeName>Department of the Interior, Office of Indian Affairs,
+                        Washington</placeName>
+                    <date calendar="gregorian" when="1902-09-09">Sept. 9, 1902</date>
                     <date notAfter="1902-09-09T23:59:59-05:00" notBefore="1902-09-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

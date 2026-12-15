@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate General</hi>, <hi
-                            rendition="#italic">Alexandria</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-11-12"><hi rendition="#italic"
-                            >November</hi> 12, 1862.</date>
+                    <placeName>United States Consulate General, Alexandria</placeName>
+                    <date calendar="gregorian" when="1862-11-12">November 12, 1862.</date>
                     <date notAfter="1862-11-12T23:59:59-05:00" notBefore="1862-11-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No 24.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate General</hi>,
-                                <hi rendition="#italic">Alexandria</hi>,</placeName>
+                                <hi rendition="#italic">Alexandria</hi></placeName>,
                         <date calendar="gregorian" when="1862-11-12"><hi rendition="#italic"
                                 >November</hi> 12, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I am informed by an intelligent proprietor,

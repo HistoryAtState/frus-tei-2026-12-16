@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Sup’t of Recruiting for
-                            Massachusetts,</hi>
-                        <hi rendition="#italic">Fancuil Hall, Boston,</hi></placeName>
-                    <date calendar="gregorian" when="1864-10-19"><hi rendition="#italic"
-                            >October</hi> 19, 1864.</date>
+                    <placeName>Headquarters Sup’t of Recruiting for Massachusetts, Fancuil Hall,
+                        Boston</placeName>
+                    <date calendar="gregorian" when="1864-10-19">October 19, 1864.</date>
                     <date notAfter="1864-10-19T23:59:59-05:00" notBefore="1864-10-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Sup’t of Recruiting for
                                 Massachusetts,</hi>
-                            <hi rendition="#italic">Fancuil Hall, Boston,</hi></placeName>
+                            <hi rendition="#italic">Fancuil Hall, Boston</hi></placeName>,
                         <date calendar="gregorian" when="1864-10-19"><hi rendition="#italic"
                                 >October</hi> 19, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Colonel;</hi> In so far as the communication you send

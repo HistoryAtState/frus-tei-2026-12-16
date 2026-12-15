@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation</hi>,<lb/><hi
-                            rendition="#italic">Bogota</hi></placeName>
+                    <placeName>American Legation, Bogota</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1909-03-18T23:59:59-05:00"
                         notBefore="1909-03-17T00:00:00-05:00">undated</date>

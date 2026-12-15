@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate-General of the United
-                            States</hi>,<lb/><hi rendition="#italic">Newchwang,
-                        Manchuria</hi></placeName>
-                    <date calendar="gregorian" when="1906-02-26"><hi rendition="#italic">February
-                            26, 1906</hi></date>
+                    <placeName>Consulate-General of the United States, Newchwang,
+                        Manchuria</placeName>
+                    <date calendar="gregorian" when="1906-02-26">February 26, 1906</date>
                     <date notAfter="1906-02-26T23:59:59-05:00" notBefore="1906-02-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

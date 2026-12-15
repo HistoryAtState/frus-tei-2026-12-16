@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of Cost a Rica</hi>,<lb/><hi
-                            rendition="#italic">Panama</hi></placeName>
-                    <date calendar="gregorian" when="1887-09-23"><hi rendition="#italic"
-                            >September</hi> 23, 1887</date>
+                    <placeName>Consulate of Cost a Rica, Panama</placeName>
+                    <date calendar="gregorian" when="1887-09-23">September 23, 1887</date>
                     <date notAfter="1887-09-23T23:59:59-05:00" notBefore="1887-09-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

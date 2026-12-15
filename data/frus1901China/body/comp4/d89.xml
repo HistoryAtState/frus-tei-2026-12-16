@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Commissioner of the United States to
-                            China</hi>,<lb/><hi rendition="#italic">Peking</hi></placeName>
-                    <date calendar="gregorian" when="1901-03-19"><hi rendition="#italic">March 19,
-                            1901</hi></date>
+                    <placeName>Commissioner of the United States to China, Peking</placeName>
+                    <date calendar="gregorian" when="1901-03-19">March 19, 1901</date>
                     <date notAfter="1901-03-19T23:59:59-05:00" notBefore="1901-03-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

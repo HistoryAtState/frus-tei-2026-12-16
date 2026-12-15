@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Expeditionary Corps of Mexico, Office of
-                            the Marshal Commander-in-Chief, Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1865-11-16"><hi rendition="#italic"
-                            >November</hi> 16, 1865.</date>
+                    <placeName>Expeditionary Corps of Mexico, Office of the Marshal
+                        Commander-in-Chief, Mexico</placeName>
+                    <date calendar="gregorian" when="1865-11-16">November 16, 1865.</date>
                     <date notAfter="1865-11-16T23:59:59-05:00" notBefore="1865-11-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                     <seg rendition="#float-left">No. 1403.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Expeditionary Corps of Mexico, Office
-                                of the Marshal Commander-in-Chief, Mexico,</hi></placeName>
+                                of the Marshal Commander-in-Chief, Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-16"><hi rendition="#italic"
                                 >November</hi> 16, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">General:</hi> I received your favor through the

@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Geneva</hi></placeName>
+                    <placeName>Geneva</placeName>
                     <date calendar="gregorian" when="1934-01-22T18:00:00+01:00">January 22, 1934—6
                         p.m.</date>
                     <date notAfter="1934-01-22T12:00:00-05:00" notBefore="1934-01-22T12:00:00-05:00"

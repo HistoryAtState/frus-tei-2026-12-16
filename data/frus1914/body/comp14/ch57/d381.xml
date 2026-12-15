@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Esmeraldas</hi></placeName>
+                    <placeName>Esmeraldas</placeName>
                     <date ana="#date_undated-inferred-from-outside-research" calendar="gregorian"
-                        when="1914-02-14"><hi rendition="#italic">undated</hi></date>
+                        when="1914-02-14">undated</date>
                     <date notAfter="1914-02-14T23:59:59-05:00" notBefore="1914-02-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

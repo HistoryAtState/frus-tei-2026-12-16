@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Stockholm,</hi></placeName>
-                    <date calendar="gregorian" when="1864-03-15"><hi rendition="#italic">March</hi>
-                        15, 1864.</date>
+                    <placeName>Stockholm</placeName>
+                    <date calendar="gregorian" when="1864-03-15">March 15, 1864.</date>
                     <date notAfter="1864-03-15T23:59:59-05:00" notBefore="1864-03-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Manderstrom to Mr. Haldeman</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Stockholm,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Stockholm</hi></placeName>,
                         <date calendar="gregorian" when="1864-03-15"><hi rendition="#italic"
                                 >March</hi> 15, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: By a letter dated yesterday, you did me the

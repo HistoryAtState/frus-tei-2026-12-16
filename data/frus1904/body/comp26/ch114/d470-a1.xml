@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Executive Office, State of
-                            Texas</hi>,<lb/><hi rendition="#italic">Austin</hi></placeName>
-                    <date calendar="gregorian" when="1904-10-03"><hi rendition="#italic">October 3,
-                            1904</hi></date>
+                    <placeName>Executive Office, State of Texas, Austin</placeName>
+                    <date calendar="gregorian" when="1904-10-03">October 3, 1904</date>
                     <date notAfter="1904-10-03T23:59:59-05:00" notBefore="1904-10-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

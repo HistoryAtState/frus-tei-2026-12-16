@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Treasury Department</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1904-03-12"><hi rendition="#italic">March 12,
-                            1904</hi></date>
+                    <placeName>Treasury Department, Washington</placeName>
+                    <date calendar="gregorian" when="1904-03-12">March 12, 1904</date>
                     <date notAfter="1904-03-12T23:59:59-05:00" notBefore="1904-03-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

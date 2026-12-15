@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">St. Petersburg</hi></placeName>
+                    <placeName>St. Petersburg</placeName>
                     <date/>
                     <date notAfter="1878-06-03T23:59:59-05:00" notBefore="1878-06-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

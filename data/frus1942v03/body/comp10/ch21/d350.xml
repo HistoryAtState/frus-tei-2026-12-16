@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Helsinki</hi></placeName>
+                    <placeName>Helsinki</placeName>
                     <date calendar="gregorian" when="1942-01-09T10:00:00+02:00">January 9, 1942—10
                         a.m.</date>
                     <date notAfter="1942-01-09T03:00:00-05:00" notBefore="1942-01-09T03:00:00-05:00"

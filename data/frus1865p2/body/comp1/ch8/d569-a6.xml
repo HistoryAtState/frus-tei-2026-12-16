@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation oF the United States,</hi>
-                        <hi rendition="#italic">Peking,</hi></placeName>
-                    <date calendar="gregorian" when="1865-05-05"><hi rendition="#italic">May</hi> 5,
-                        1865.</date>
+                    <placeName>Legation oF the United States, Peking</placeName>
+                    <date calendar="gregorian" when="1865-05-05">May 5, 1865.</date>
                     <date notAfter="1865-05-05T23:59:59-05:00" notBefore="1865-05-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation oF the United States,</hi>
-                            <hi rendition="#italic">Peking,</hi></placeName>
+                            <hi rendition="#italic">Peking</hi></placeName>,
                         <date calendar="gregorian" when="1865-05-05"><hi rendition="#italic"
                                 >May</hi> 5, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Last month I was informed by Mr. Seward,

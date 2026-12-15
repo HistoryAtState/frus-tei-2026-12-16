@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Russian Imperial Legation</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1898-03-27"><hi rendition="#italic">March
-                            27</hi> (<hi rendition="#italic">April 8</hi>), <hi rendition="#italic"
-                            >1898</hi></date>
+                    <placeName>Russian Imperial Legation, Washington</placeName>
+                    <date calendar="gregorian" when="1898-03-27">March 27 (April 8), 1898</date>
                     <date notAfter="1898-03-27T23:59:59-05:00" notBefore="1898-03-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

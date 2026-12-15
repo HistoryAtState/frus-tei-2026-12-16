@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs, General
-                            Division of Commercial and Consular Affairs, First Bureau</hi>,<lb/><hi
-                            rendition="#italic">Lisbon</hi></placeName>
-                    <date calendar="gregorian" when="1908-10-22"><hi rendition="#italic">October 22,
-                            1908</hi></date>
+                    <placeName>Ministry of Foreign Affairs, General Division of Commercial and
+                        Consular Affairs, First Bureau, Lisbon</placeName>
+                    <date calendar="gregorian" when="1908-10-22">October 22, 1908</date>
                     <date notAfter="1908-10-22T23:59:59-05:00" notBefore="1908-10-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Newfoundland Customs,<lb/>Revenue
-                            Preventive Service, Inspector’s Office</hi>,<lb/><hi rendition="#italic"
-                            >Steamship Fiona</hi></placeName>
-                    <date calendar="gregorian" when="1905-11-30"><hi rendition="#italic">November
-                            30, 1905</hi></date>
+                    <placeName>Newfoundland Customs, Revenue Preventive Service, Inspector’s Office,
+                        Steamship Fiona</placeName>
+                    <date calendar="gregorian" when="1905-11-30">November 30, 1905</date>
                     <date notAfter="1905-11-30T23:59:59-05:00" notBefore="1905-11-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

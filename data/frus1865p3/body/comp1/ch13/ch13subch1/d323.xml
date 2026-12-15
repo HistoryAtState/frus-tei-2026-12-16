@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate,</hi>
-                        <hi rendition="#italic">Tunis,</hi></placeName>
-                    <date calendar="gregorian" when="1865-06-17"><hi rendition="#italic">June</hi>
-                        17, 1865.</date>
+                    <placeName>United States Consulate, Tunis</placeName>
+                    <date calendar="gregorian" when="1865-06-17">June 17, 1865.</date>
                     <date notAfter="1865-06-17T23:59:59-05:00" notBefore="1865-06-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 71.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate,</hi>
-                            <hi rendition="#italic">Tunis,</hi></placeName>
+                            <hi rendition="#italic">Tunis</hi></placeName>,
                         <date calendar="gregorian" when="1865-06-17"><hi rendition="#italic"
                                 >June</hi> 17, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to report a state of

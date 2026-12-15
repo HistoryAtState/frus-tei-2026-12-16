@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Dakar</hi></placeName>
+                    <placeName>Dakar</placeName>
                     <date calendar="gregorian" when="1942-10-28T08:00:00+00:00">October 28, 1942—8
                         a.m.</date>
                     <date notAfter="1942-10-28T03:00:00-05:00" notBefore="1942-10-28T03:00:00-05:00"

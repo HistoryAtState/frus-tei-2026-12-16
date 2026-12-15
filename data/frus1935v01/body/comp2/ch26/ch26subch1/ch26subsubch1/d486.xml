@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Addis Ababa</hi></placeName>
+                    <placeName>Addis Ababa</placeName>
                     <date calendar="gregorian" when="1935-07-03T12:00:00+02:35">July 3,
                         1935—noon</date>
                     <date notAfter="1935-07-03T04:25:00-05:00" notBefore="1935-07-03T04:25:00-05:00"

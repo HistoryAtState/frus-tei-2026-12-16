@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Her Majesty’s Ship Osprey</hi>,<lb/><hi
-                            rendition="#italic">Sitka</hi></placeName>
-                    <date calendar="gregorian" when="1879-03-10"><hi rendition="#italic">March</hi>
-                        10, 1879</date>
+                    <placeName>Her Majesty’s Ship Osprey, Sitka</placeName>
+                    <date calendar="gregorian" when="1879-03-10">March 10, 1879</date>
                     <date notAfter="1879-03-10T23:59:59-05:00" notBefore="1879-03-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

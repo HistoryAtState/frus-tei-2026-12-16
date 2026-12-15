@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs and
-                            Worship</hi>,<lb/><hi rendition="#italic">Sophia</hi></placeName>
-                    <date calendar="gregorian" when="1909-05-02"><hi rendition="#italic">May 2/15,
-                            1909</hi></date>
+                    <placeName>Ministry of Foreign Affairs and Worship, Sophia</placeName>
+                    <date calendar="gregorian" when="1909-05-02">May 2/15, 1909</date>
                     <date notAfter="1909-05-02T23:59:59-05:00" notBefore="1909-05-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

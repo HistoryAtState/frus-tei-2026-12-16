@@ -33,10 +33,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Commonwealth of Massachusetts, Insurance
-                            Department</hi>,<lb/><hi rendition="#italic">Boston</hi></placeName>
-                    <date calendar="gregorian" when="1895-11-25"><hi rendition="#italic">November
-                            25, 1895</hi></date>
+                    <placeName>Commonwealth of Massachusetts, Insurance Department,
+                        Boston</placeName>
+                    <date calendar="gregorian" when="1895-11-25">November 25, 1895</date>
                     <date notAfter="1895-11-25T23:59:59-05:00" notBefore="1895-11-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New York,</hi></placeName>
-                    <date calendar="gregorian" when="1868-11-24"><hi rendition="#italic"
-                            >November</hi> 24, 1868.</date>
+                    <placeName>New York</placeName>
+                    <date calendar="gregorian" when="1868-11-24">November 24, 1868.</date>
                     <date notAfter="1868-11-24T23:59:59-05:00" notBefore="1868-11-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Señor Garcia to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New York,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">New York</hi></placeName>,
                         <date calendar="gregorian" when="1868-11-24"><hi rendition="#italic"
                                 >November</hi> 24, 1868.</date></dateline></opener>
                 <p>Yesterday I addressed the following telegram to the Secretary of the Treasury:

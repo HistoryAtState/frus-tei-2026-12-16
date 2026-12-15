@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Pretoria Club</hi>,<lb/><hi
-                            rendition="#italic">Pretoria</hi></placeName>
-                    <date calendar="gregorian" when="1896-01-27"><hi rendition="#italic">January 27,
-                            1896</hi></date>
+                    <placeName>Pretoria Club, Pretoria</placeName>
+                    <date calendar="gregorian" when="1896-01-27">January 27, 1896</date>
                     <date notAfter="1896-01-27T23:59:59-05:00" notBefore="1896-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

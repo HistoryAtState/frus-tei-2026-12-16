@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>U. S. S. “<hi rendition="#small-caps">Brooklyn</hi>,”</placeName>
-                    <date calendar="gregorian" when="1918-08-15T14:16:00+08:47">
-                        <hi rendition="#italic">August 15, 1918—2:16 p. m.</hi>
-                    </date>
+                    <placeName>U. S. S. “Brooklyn,”</placeName>
+                    <date calendar="gregorian" when="1918-08-15T14:16:00+08:47">August 15, 1918—2:16
+                        p. m.</date>
                     <date notAfter="1918-08-15T00:29:00-05:00" notBefore="1918-08-15T00:29:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

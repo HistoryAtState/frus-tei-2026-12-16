@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Switzerland</hi>,<lb/><hi
-                            rendition="#italic">Washington, D. C.</hi></placeName>
-                    <date calendar="gregorian" when="1907-09-03"><hi rendition="#italic">September
-                            3, 1907</hi></date>
+                    <placeName>Legation of Switzerland, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1907-09-03">September 3, 1907</date>
                     <date notAfter="1907-09-03T23:59:59-05:00" notBefore="1907-09-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

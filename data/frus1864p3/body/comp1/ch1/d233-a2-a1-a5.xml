@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Commonwealth of Massachusetts,</hi>
-                        <hi rendition="#italic">Executive Department, Boston,</hi></placeName>
-                    <date calendar="gregorian" when="1864-11-18"><hi rendition="#italic">Nov,</hi>
-                        18, 1864.</date>
+                    <placeName>Commonwealth of Massachusetts, Executive Department,
+                        Boston</placeName>
+                    <date calendar="gregorian" when="1864-11-18">Nov, 18, 1864.</date>
                     <date notAfter="1864-11-18T23:59:59-05:00" notBefore="1864-11-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Commonwealth of Massachusetts,</hi>
-                            <hi rendition="#italic">Executive Department, Boston,</hi></placeName>
+                            <hi rendition="#italic">Executive Department, Boston</hi></placeName>,
                         <date calendar="gregorian" when="1864-11-18"><hi rendition="#italic"
                                 >Nov,</hi> 18, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Referring to the communications I have had

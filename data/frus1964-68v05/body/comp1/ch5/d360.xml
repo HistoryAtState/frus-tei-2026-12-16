@@ -32,7 +32,7 @@
                 <setting>
                     <placeName>Paris</placeName>
                     <date calendar="gregorian" when="1967-10-20T23:46:00+00:00">October 20, 1967,
-                        2634Z [<hi rendition="#italic">sic</hi>]</date>
+                        2634Z [sic]</date>
                     <date notAfter="1967-10-20T18:46:00-05:00" notBefore="1967-10-20T18:46:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,12 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Imperial Legation of Brazil,</hi>
-                        <hi rendition="#italic">New York,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-01-22"><hi rendition="#italic"
-                            >January</hi> 22, 1867</date>
+                    <placeName>Imperial Legation of Brazil, New York</placeName>
+                    <date calendar="gregorian" when="1867-01-22">January 22, 1867</date>
                     <date notAfter="1867-01-22T23:59:59-05:00" notBefore="1867-01-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,8 +54,8 @@
                     <dateline rendition="#float-right">
                         <placeName>
                             <hi rendition="#small-caps">Imperial Legation of Brazil,</hi>
-                            <hi rendition="#italic">New York,</hi>
-                        </placeName>
+                            <hi rendition="#italic">New York</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-01-22"><hi rendition="#italic"
                                 >January</hi> 22, 1867</date>.</dateline>
                 </opener>

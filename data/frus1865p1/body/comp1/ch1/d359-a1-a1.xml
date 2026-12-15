@@ -32,14 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">London,</hi></placeName>
+                    <placeName>Legation of the United States, London</placeName>
                     <date><date calendar="gregorian" when="1865-10-21">October 21, 1865</date>.]
-                                <placeName><hi rendition="#small-caps">Legation of the United
-                                States,</hi>
-                            <hi rendition="#italic">London,</hi></placeName>
-                        <date calendar="gregorian" when="1865-10-21"><hi rendition="#italic"
-                                >October</hi> 21, 1865</date></date>
+                        <placeName>Legation of the United States, London,</placeName> <date
+                        calendar="gregorian" when="1865-10-21">October 21, 1865</date></date>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1865-10-27T23:59:59-05:00" notBefore="1865-10-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
@@ -63,7 +59,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">London,</hi></placeName>
+                            <hi rendition="#italic">London</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-21"><hi rendition="#italic"
                                 >October</hi> 21, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My Lord</hi>: Under instructions from my government,

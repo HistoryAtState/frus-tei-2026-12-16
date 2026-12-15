@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Teheran</hi></placeName>
-                    <date calendar="gregorian" when="1919-08-11T18:00:00+03:25"><hi
-                            rendition="#italic">August 11, 1919, 6 p.m.</hi></date>
+                    <placeName>Teheran</placeName>
+                    <date calendar="gregorian" when="1919-08-11T18:00:00+03:25">August 11, 1919, 6
+                        p.m.</date>
                     <date notAfter="1919-08-11T09:35:00-05:00" notBefore="1919-08-11T09:35:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

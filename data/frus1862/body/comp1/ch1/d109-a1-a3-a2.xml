@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi>
-                        <hi rendition="#italic">Philadelphia,</hi></placeName>
-                    <date calendar="gregorian" when="1800-05-03"><hi rendition="#italic">May</hi> 3,
-                        1800.</date>
+                    <placeName>Department of State, Philadelphia</placeName>
+                    <date calendar="gregorian" when="1800-05-03">May 3, 1800.</date>
                     <date notAfter="1800-05-03T23:59:59-05:00" notBefore="1800-05-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State,</hi>
-                            <hi rendition="#italic">Philadelphia,</hi></placeName>
+                            <hi rendition="#italic">Philadelphia</hi></placeName>,
                         <date calendar="gregorian" when="1800-05-03"><hi rendition="#italic"
                                 >May</hi> 3, 1800.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In reference to your letter of the 2d

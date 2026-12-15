@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation</hi>,<lb/><hi
-                            rendition="#italic">Stockholm</hi></placeName>
-                    <date calendar="gregorian" when="1907-12-10"><hi rendition="#italic">December
-                            10, 1907</hi></date>
+                    <placeName>American Legation, Stockholm</placeName>
+                    <date calendar="gregorian" when="1907-12-10">December 10, 1907</date>
                     <date notAfter="1907-12-10T23:59:59-05:00" notBefore="1907-12-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Confederate States of America,</hi>
-                        <hi rendition="#italic">Navy Department, Richmond,</hi></placeName>
-                    <date calendar="gregorian" when="1862-07-12"><hi rendition="#italic">July</hi>
-                        12, 1862.</date>
+                    <placeName>Confederate States of America, Navy Department, Richmond</placeName>
+                    <date calendar="gregorian" when="1862-07-12">July 12, 1862.</date>
                     <date notAfter="1862-07-12T23:59:59-05:00" notBefore="1862-07-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Confederate States of America,</hi>
-                            <hi rendition="#italic">Navy Department, Richmond,</hi></placeName>
+                            <hi rendition="#italic">Navy Department, Richmond</hi></placeName>,
                         <date calendar="gregorian" when="1862-07-12"><hi rendition="#italic"
                                 >July</hi> 12, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Your letter of the 29th of March last

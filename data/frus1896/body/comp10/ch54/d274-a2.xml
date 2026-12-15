@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">The Texas and Northwestern Produce
-                            Company</hi>,<lb/><hi rendition="#italic">Prince’s Chambers, 26 Pall
-                            Mall, Manchester</hi></placeName>
-                    <date calendar="gregorian" when="1895-04-10"><hi rendition="#italic">April 10,
-                            1895</hi></date>
+                    <placeName>The Texas and Northwestern Produce Company, Prince’s Chambers, 26
+                        Pall Mall, Manchester</placeName>
+                    <date calendar="gregorian" when="1895-04-10">April 10, 1895</date>
                     <date notAfter="1895-04-10T23:59:59-05:00" notBefore="1895-04-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

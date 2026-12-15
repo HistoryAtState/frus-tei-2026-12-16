@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Yokohama,</hi></placeName>
-                    <date calendar="gregorian" when="1870-01-11"><hi rendition="#italic"
-                            >January</hi> 11, 1870.</date>
+                    <placeName>Yokohama</placeName>
+                    <date calendar="gregorian" when="1870-01-11">January 11, 1870.</date>
                     <date notAfter="1870-01-11T23:59:59-05:00" notBefore="1870-01-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Yokohama,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Yokohama</hi></placeName>,
                         <date calendar="gregorian" when="1870-01-11"><hi rendition="#italic"
                                 >January</hi> 11, 1870.</date></dateline></opener>
                 <p><hi rendition="#italic">The minister of France to their excellencies the

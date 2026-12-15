@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>375 <hi rendition="#small-caps">West Washington Street,
-                        Chicago,</hi></placeName>
-                    <date calendar="gregorian" when="1866-12-27"><hi rendition="#italic"
-                            >December</hi> 27, 1866</date>
+                    <placeName>375 West Washington Street, Chicago</placeName>
+                    <date calendar="gregorian" when="1866-12-27">December 27, 1866</date>
                     <date notAfter="1866-12-27T23:59:59-05:00" notBefore="1866-12-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>375 <hi rendition="#small-caps">West Washington Street,
-                                Chicago,</hi></placeName>
+                                Chicago</hi></placeName>,
                         <date calendar="gregorian" when="1866-12-27"><hi rendition="#italic"
                                 >December</hi> 27, 1866</date>.</dateline>
                 </opener>

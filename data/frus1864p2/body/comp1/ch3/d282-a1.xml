@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British Consultate, New
-                        York</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-02-18"><hi rendition="#italic"
-                            >February</hi> 18, 1864.</date>
+                    <placeName>British Consultate, New York</placeName>
+                    <date calendar="gregorian" when="1864-02-18">February 18, 1864.</date>
                     <date notAfter="1864-02-18T23:59:59-05:00" notBefore="1864-02-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">British Consultate, New
-                            York</hi>,</placeName>
+                            York</hi></placeName>,
                         <date calendar="gregorian" when="1864-02-18"><hi rendition="#italic"
                                 >February</hi> 18, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord</hi>: Referring to my despatch of the 16th

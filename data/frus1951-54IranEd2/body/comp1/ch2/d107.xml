@@ -68,7 +68,7 @@
                         xml:id="d107-f1"/>
                 </head>
                 <dateline rendition="#float-right">
-                    <placeName>Tehran,</placeName>
+                    <placeName>Tehran</placeName>,
                     <date calendar="gregorian" when="1952-07-31T14:00:00+03:30">July 31, 1952, 2
                         p.m.</date>
                 </dateline>

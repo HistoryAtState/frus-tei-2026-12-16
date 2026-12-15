@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States, Port au
-                            Prince</hi>, <hi rendition="#italic">Hayti,</hi></placeName>
-                    <date calendar="gregorian" when="1871-10-03"><hi rendition="#italic"
-                            >October</hi> 3, 1871</date>
+                    <placeName>Legation of the United States, Port au Prince, Hayti</placeName>
+                    <date calendar="gregorian" when="1871-10-03">October 3, 1871</date>
                     <date notAfter="1871-10-03T23:59:59-05:00" notBefore="1871-10-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <seg rendition="#float-left">No. 91.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States, Port
-                                au Prince</hi>, <hi rendition="#italic">Hayti,</hi></placeName>
+                                au Prince</hi>, <hi rendition="#italic">Hayti</hi></placeName>,
                         <date calendar="gregorian" when="1871-10-03"><hi rendition="#italic"
                                 >October</hi> 3, 1871</date>. (Received October
                     21.)</dateline></opener>

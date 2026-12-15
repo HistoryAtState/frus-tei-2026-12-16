@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. S. San Francisco</hi>,<lb/><hi
-                            rendition="#italic">Marseilles, France</hi></placeName>
-                    <date calendar="gregorian" when="1895-11-15"><hi rendition="#italic">November
-                            15, 1895</hi></date>
+                    <placeName>U. S. S. San Francisco, Marseilles, France</placeName>
+                    <date calendar="gregorian" when="1895-11-15">November 15, 1895</date>
                     <date notAfter="1895-11-15T23:59:59-05:00" notBefore="1895-11-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

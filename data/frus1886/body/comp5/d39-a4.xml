@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate-General of Honduras in the
-                            United States of America</hi>,<lb/><hi rendition="#italic">New
-                        York</hi></placeName>
-                    <date calendar="gregorian" when="1886-01-18"><hi rendition="#italic"
-                            >January</hi> 18, 1886</date>
+                    <placeName>Consulate-General of Honduras in the United States of America, New
+                        York</placeName>
+                    <date calendar="gregorian" when="1886-01-18">January 18, 1886</date>
                     <date notAfter="1886-01-18T23:59:59-05:00" notBefore="1886-01-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

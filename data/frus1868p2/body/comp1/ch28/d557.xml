@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Caracas,</hi></placeName>
-                    <date calendar="gregorian" when="1867-12-10"><hi rendition="#italic"
-                            >December</hi> 10, 1867.</date>
+                    <placeName>Legation of the United States, Caracas</placeName>
+                    <date calendar="gregorian" when="1867-12-10">December 10, 1867.</date>
                     <date notAfter="1867-12-10T23:59:59-05:00" notBefore="1867-12-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 2.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Caracas,</hi></placeName>
+                            <hi rendition="#italic">Caracas</hi></placeName>,
                         <date calendar="gregorian" when="1867-12-10"><hi rendition="#italic"
                                 >December</hi> 10, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I beg to inform the department that we

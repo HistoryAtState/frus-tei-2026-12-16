@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">War Department</hi>, <hi
-                            rendition="#italic">Washington City</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-07-01"><hi rendition="#italic">July</hi>
-                        1, 1868.</date>
+                    <placeName>War Department, Washington City</placeName>
+                    <date calendar="gregorian" when="1868-07-01">July 1, 1868.</date>
                     <date notAfter="1868-07-01T23:59:59-05:00" notBefore="1868-07-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">War Department</hi>, <hi
-                                rendition="#italic">Washington City</hi>,</placeName>
+                                rendition="#italic">Washington City</hi></placeName>,
                         <date calendar="gregorian" when="1868-07-01"><hi rendition="#italic"
                                 >July</hi> 1, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to send herewith a copy of

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Spain</hi>, <hi
-                            rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-16"><hi rendition="#italic"
-                            >December</hi> 16, 1865.</date>
+                    <placeName>Legation of Spain, Washington</placeName>
+                    <date calendar="gregorian" when="1865-12-16">December 16, 1865.</date>
                     <date notAfter="1865-12-16T23:59:59-05:00" notBefore="1865-12-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of Spain</hi>, <hi
-                                rendition="#italic">Washington,</hi></placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-16"><hi rendition="#italic"
                                 >December</hi> 16, 1865.</date></dateline></opener>
                 <p>The minister of Spain presents his compliments to the honorable Secretary of

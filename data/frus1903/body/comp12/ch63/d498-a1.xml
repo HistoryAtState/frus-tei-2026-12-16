@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington, D. C,</hi></placeName>
-                    <date calendar="gregorian" when="1903-05-23"><hi rendition="#italic">May 23,
-                            1903.</hi></date>
+                    <placeName>Washington, D. C</placeName>
+                    <date calendar="gregorian" when="1903-05-23">May 23, 1903.</date>
                     <date notAfter="1903-05-23T23:59:59-05:00" notBefore="1903-05-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <opener><seg rendition="#center">[Inclosure.]</seg></opener>
                 <head><hi rendition="#italic">Mr. Foster to Mr. Sifton.</hi></head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Washington, D. C,</hi></placeName>
+                                >Washington, D. C</hi></placeName>,
                         <date calendar="gregorian" when="1903-05-23"><hi rendition="#italic">May 23,
                                 1903.</hi></date></dateline></opener>
                 <p rendition="#flush">To the Hon. <hi rendition="#small-caps">Clifford

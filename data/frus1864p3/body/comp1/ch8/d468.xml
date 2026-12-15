@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Kanagawa</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-01-07"><hi rendition="#italic"
-                            >January</hi> 7, 1864.</date>
+                    <placeName>Legation of the United States in Japan, Kanagawa</placeName>
+                    <date calendar="gregorian" when="1864-01-07">January 7, 1864.</date>
                     <date notAfter="1864-01-07T23:59:59-05:00" notBefore="1864-01-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 7.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Kanagawa</hi>,</placeName>
+                                Japan</hi>, <hi rendition="#italic">Kanagawa</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-07"><hi rendition="#italic"
                                 >January</hi> 7, 1864.</date></dateline></opener>
                 <p>The Tycoon’s palace again destroyed by fire accidentally.</p>

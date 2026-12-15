@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Madrid</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-06-25"><hi rendition="#italic">June</hi>
-                        25, 1865.</date>
+                    <placeName>Legation of the United States, Madrid</placeName>
+                    <date calendar="gregorian" when="1865-06-25">June 25, 1865.</date>
                     <date notAfter="1865-06-25T23:59:59-05:00" notBefore="1865-06-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 212.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Madrid</hi>,</placeName>
+                                <hi rendition="#italic">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1865-06-25"><hi rendition="#italic"
                                 >June</hi> 25, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> On the evening of the 21st instant I had

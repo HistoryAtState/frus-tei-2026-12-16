@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1862-08-29"><hi rendition="#italic">August</hi>
-                        29, 1862.</date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1862-08-29">August 29, 1862.</date>
                     <date notAfter="1862-08-29T23:59:59-05:00" notBefore="1862-08-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 185.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1862-08-29"><hi rendition="#italic"
                                 >August</hi> 29, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have to-day called the attention of Mr.

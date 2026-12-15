@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Her Majesty’s Steamer Majestic,</hi>
-                        <hi rendition="#italic">Rock Ferry,</hi></placeName>
-                    <date calendar="gregorian" when="1863-10-28"><hi rendition="#italic"
-                            >October</hi> 28, 1863.</date>
+                    <placeName>Her Majesty’s Steamer Majestic, Rock Ferry</placeName>
+                    <date calendar="gregorian" when="1863-10-28">October 28, 1863.</date>
                     <date notAfter="1863-10-28T23:59:59-05:00" notBefore="1863-10-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Her Majesty’s Steamer Majestic,</hi>
-                            <hi rendition="#italic">Rock Ferry,</hi></placeName>
+                            <hi rendition="#italic">Rock Ferry</hi></placeName>,
                         <date calendar="gregorian" when="1863-10-28"><hi rendition="#italic"
                                 >October</hi> 28, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Gentlemen:</hi> With reference to your letter of this

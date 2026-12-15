@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Military Agent in China</hi>,<lb/><hi
-                            rendition="#italic">Port Arthur</hi></placeName>
-                    <date calendar="gregorian" when="1901-05-16"><hi rendition="#italic">May 16,
-                            1901</hi></date>
+                    <placeName>Military Agent in China, Port Arthur</placeName>
+                    <date calendar="gregorian" when="1901-05-16">May 16, 1901</date>
                     <date notAfter="1901-05-16T23:59:59-05:00" notBefore="1901-05-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

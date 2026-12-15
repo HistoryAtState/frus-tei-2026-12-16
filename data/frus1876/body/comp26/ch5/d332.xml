@@ -30,11 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Agency and Consulate-General of the
-                            United States</hi>,<lb/><hi rendition="#italic">Cairo,
-                        Egypt,</hi></placeName>
-                    <date calendar="gregorian" when="1876-02-18"><hi rendition="#italic"
-                            >February</hi> 18, 1876</date>
+                    <placeName>Agency and Consulate-General of the United States, Cairo,
+                        Egypt</placeName>
+                    <date calendar="gregorian" when="1876-02-18">February 18, 1876</date>
                     <date notAfter="1876-02-18T23:59:59-05:00" notBefore="1876-02-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <head>No. 323.<lb/><hi rendition="#italic">Mr. Comanos to Mr. Fish.</hi></head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >Agency and Consulate-General of the United States</hi>,<lb/><hi
-                                rendition="#italic">Cairo, Egypt,</hi></placeName>, <date
+                                rendition="#italic">Cairo, Egypt</hi></placeName>,, <date
                             calendar="gregorian" when="1876-02-18"><hi rendition="#italic"
                                 >February</hi> 18, 1876</date>. (Received March 15.)</dateline>
                     <seg rendition="#float-left">No. 5.]</seg></opener>

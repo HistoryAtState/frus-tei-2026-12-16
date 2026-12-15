@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Petrópolis</hi></placeName>
+                    <placeName>Petrópolis</placeName>
                     <date calendar="gregorian" when="1947-08-18T01:00:00-03:00">August 18, 1947—1
                         a.m.</date>
                     <date notAfter="1947-08-17T23:00:00-05:00" notBefore="1947-08-17T23:00:00-05:00"

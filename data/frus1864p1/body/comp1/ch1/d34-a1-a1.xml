@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Manchester,</hi></placeName>
-                    <date calendar="gregorian" when="1862-11-14"><hi rendition="#italic"
-                            >November</hi> 14, 1862.</date>
+                    <placeName>Manchester</placeName>
+                    <date calendar="gregorian" when="1862-11-14">November 14, 1862.</date>
                     <date notAfter="1862-11-14T23:59:59-05:00" notBefore="1862-11-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Messrs. Alexander Collie &amp; Brother to Captain J. Wilkinson.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Manchester,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Manchester</hi></placeName>,
                         <date calendar="gregorian" when="1862-11-14"><hi rendition="#italic"
                                 >November</hi> 14, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> In the event of the Giraffe being sent

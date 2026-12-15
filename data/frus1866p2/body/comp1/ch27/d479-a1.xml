@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">South Atlantic Squadron, Flagship
-                            Brooklyn,</hi>
-                        <hi rendition="#italic">Rio de Janeiro,</hi></placeName>
-                    <date calendar="gregorian" when="1866-09-16"><hi rendition="#italic"
-                            >September</hi> 16, 1866</date>
+                    <placeName>South Atlantic Squadron, Flagship Brooklyn, Rio de
+                        Janeiro</placeName>
+                    <date calendar="gregorian" when="1866-09-16">September 16, 1866</date>
                     <date notAfter="1866-09-16T23:59:59-05:00" notBefore="1866-09-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">South Atlantic Squadron, Flagship
                                 Brooklyn,</hi>
-                            <hi rendition="#italic">Rio de Janeiro,</hi></placeName>
+                            <hi rendition="#italic">Rio de Janeiro</hi></placeName>,
                         <date calendar="gregorian" when="1866-09-16"><hi rendition="#italic"
                                 >September</hi> 16, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have to acknowledge the receipt of your

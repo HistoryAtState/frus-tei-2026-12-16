@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department for Foreign
-                        Affairs</hi></placeName>
-                    <date calendar="japanese-nengō" when="1889-12-18"><hi rendition="#italic"
-                            >The</hi> 18<hi rendition="#italic">th day, the</hi> 12<hi
-                            rendition="#italic">th month, the</hi> 22<hi rendition="#italic">d year
-                            of Meiji</hi></date>
+                    <placeName>Department for Foreign Affairs</placeName>
+                    <date calendar="japanese-nengō" when="1889-12-18">The 18th day, the 12th month,
+                        the 22d year of Meiji</date>
                     <date notAfter="1889-12-18T23:59:59-05:00" notBefore="1889-12-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Harbor-Master’s Office,</hi>
-                        <hi rendition="#italic">Hong Kong,</hi></placeName>
-                    <date calendar="gregorian" when="1862-04-04"><hi rendition="#italic">April</hi>
-                        4, 1862.</date>
+                    <placeName>Harbor-Master’s Office, Hong Kong</placeName>
+                    <date calendar="gregorian" when="1862-04-04">April 4, 1862.</date>
                     <date notAfter="1862-04-04T23:59:59-05:00" notBefore="1862-04-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <seg rendition="#float-left">No. 3.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Harbor-Master’s Office,</hi>
-                            <hi rendition="#italic">Hong Kong,</hi></placeName>
+                            <hi rendition="#italic">Hong Kong</hi></placeName>,
                         <date calendar="gregorian" when="1862-04-04"><hi rendition="#italic"
                                 >April</hi> 4, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to enclose a proclamation

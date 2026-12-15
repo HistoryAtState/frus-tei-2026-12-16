@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States</hi>, <hi
-                            rendition="#italic">City of Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1867-03-09"><hi rendition="#italic">March</hi>
-                        9, 1867</date>
+                    <placeName>Consulate of the United States, City of Mexico</placeName>
+                    <date calendar="gregorian" when="1867-03-09">March 9, 1867</date>
                     <date notAfter="1867-03-09T23:59:59-05:00" notBefore="1867-03-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 14.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States</hi>,
-                                <hi rendition="#italic">City of Mexico,</hi></placeName>
+                                <hi rendition="#italic">City of Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1867-03-09"><hi rendition="#italic"
                                 >March</hi> 9, 1867</date>.</dateline>
                 </opener>

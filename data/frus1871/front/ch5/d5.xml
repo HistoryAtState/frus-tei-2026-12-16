@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of the Interior</hi>, <hi
-                            rendition="#italic">Washington, D. C.</hi></placeName>
-                    <date calendar="gregorian" when="1871-10-31"><hi rendition="#italic"
-                            >October</hi> 31, 1871.</date>
+                    <placeName>Department of the Interior, Washington, D. C.</placeName>
+                    <date calendar="gregorian" when="1871-10-31">October 31, 1871.</date>
                     <date notAfter="1871-10-31T23:59:59-05:00" notBefore="1871-10-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

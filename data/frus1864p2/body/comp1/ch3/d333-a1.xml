@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Navy Department</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-04-01"><hi rendition="#italic">April</hi>
-                        1, 1864.</date>
+                    <placeName>Navy Department</placeName>
+                    <date calendar="gregorian" when="1864-04-01">April 1, 1864.</date>
                     <date notAfter="1864-04-01T23:59:59-05:00" notBefore="1864-04-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Welles to Mr. Seward.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Navy Department</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Navy Department</hi></placeName>,
                         <date calendar="gregorian" when="1864-04-01"><hi rendition="#italic"
                                 >April</hi> 1, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Argentine Legation in the United
-                            States</hi>,<lb/><hi rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1877-07-25"><hi rendition="#italic">July</hi>
-                        25, 1877</date>
+                    <placeName>Argentine Legation in the United States, New York</placeName>
+                    <date calendar="gregorian" when="1877-07-25">July 25, 1877</date>
                     <date notAfter="1877-07-25T23:59:59-05:00" notBefore="1877-07-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

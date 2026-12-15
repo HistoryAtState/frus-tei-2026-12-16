@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Admiralty,</hi></placeName>
-                    <date calendar="gregorian" when="1870-05-09"><hi rendition="#italic">May</hi> 9,
-                        1870.</date>
+                    <placeName>Admiralty</placeName>
+                    <date calendar="gregorian" when="1870-05-09">May 9, 1870.</date>
                     <date notAfter="1870-05-09T23:59:59-05:00" notBefore="1870-05-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>Mr. Lushington to Mr. Hammond.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Admiralty,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Admiralty</hi></placeName>,
                         <date calendar="gregorian" when="1870-05-09"><hi rendition="#italic"
                                 >May</hi> 9, 1870.</date></dateline></opener>
                 <p>S<hi rendition="#small-caps">ir</hi>: In reply to your letter of this day

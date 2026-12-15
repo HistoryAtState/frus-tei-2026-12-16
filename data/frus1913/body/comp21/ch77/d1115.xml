@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Legation</hi>, <lb/>
-                        <hi rendition="#italic">Montevideo</hi></placeName>
-                    <date calendar="gregorian" when="1913-12-16T23:00:00-03:44">
-                        <hi rendition="#italic">December 16, 1913—11 p.m.</hi>
-                    </date>
+                    <placeName>American Legation, Montevideo</placeName>
+                    <date calendar="gregorian" when="1913-12-16T23:00:00-03:44">December 16, 1913—11
+                        p.m.</date>
                     <date notAfter="1913-12-16T21:44:00-05:00" notBefore="1913-12-16T21:44:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

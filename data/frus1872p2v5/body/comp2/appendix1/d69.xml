@@ -30,8 +30,8 @@
             <settingDesc>
                 <setting>
                     <placeName/>
-                    <date calendar="gregorian" when="1846-09-19"><hi rendition="#italic">Nineteenth
-                            day of September,</hi> 1846</date>
+                    <date calendar="gregorian" when="1846-09-19">Nineteenth day of September,
+                        1846</date>
                     <date notAfter="1846-09-19T23:59:59-05:00" notBefore="1846-09-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

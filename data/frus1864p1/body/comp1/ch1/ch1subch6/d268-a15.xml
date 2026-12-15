@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">“Dacotah,” Halifax, Nova
-                        Scotia,</hi></placeName>
-                    <date calendar="gregorian" when="1863-12-18"><hi rendition="#italic"
-                            >December</hi> 18, 1863.</date>
+                    <placeName>“Dacotah,” Halifax, Nova Scotia</placeName>
+                    <date calendar="gregorian" when="1863-12-18">December 18, 1863.</date>
                     <date notAfter="1863-12-18T23:59:59-05:00" notBefore="1863-12-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">“Dacotah,” Halifax, Nova
-                            Scotia,</hi></placeName>
+                            Scotia</hi></placeName>,
                         <date calendar="gregorian" when="1863-12-18"><hi rendition="#italic"
                                 >December</hi> 18, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I beg to acknowledge the receipt of your

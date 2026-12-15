@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Baranquilla, U. S. of Colombia,</hi></placeName>
-                    <date calendar="gregorian" when="1867-05-29"><hi rendition="#italic">May</hi>
-                        29, 1867.</date>
+                    <placeName>Legation of the United States, Baranquilla, U. S. of
+                        Colombia</placeName>
+                    <date calendar="gregorian" when="1867-05-29">May 29, 1867.</date>
                     <date notAfter="1867-05-29T23:59:59-05:00" notBefore="1867-05-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <opener><seg rendition="#float-left">No. 5.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Baranquilla, U. S. of Colombia,</hi></placeName>
+                            <hi rendition="#italic">Baranquilla, U. S. of Colombia</hi></placeName>,
                         <date calendar="gregorian" when="1867-05-29"><hi rendition="#italic"
                                 >May</hi> 29, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Inclosed are copies of correspondence, Nos.

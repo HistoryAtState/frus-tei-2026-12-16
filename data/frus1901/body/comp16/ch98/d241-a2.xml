@@ -31,12 +31,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps"><placeName type="venue">Government
-                                Palace</placeName>,<lb/>Ministry of Finance and Public
-                            Credit</hi>,<lb/><placeName type="city"><hi rendition="#italic"
-                                >Guatemala</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1898-10-17"><hi rendition="#italic">October 17,
-                            1898</hi></date>
+                    <placeName><placeName type="venue">Government Palace</placeName>, Ministry of
+                        Finance and Public Credit, <placeName
+                        type="city">Guatemala</placeName></placeName>
+                    <date calendar="gregorian" when="1898-10-17">October 17, 1898</date>
                     <date notAfter="1898-10-17T23:59:59-05:00" notBefore="1898-10-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Baghdad</hi></placeName>
+                    <placeName>Baghdad</placeName>
                     <date calendar="gregorian" when="1942-01-09T16:00:00+03:00">January 9, 1942—4
                         p.m.</date>
                     <date notAfter="1942-01-09T08:00:00-05:00" notBefore="1942-01-09T08:00:00-05:00"

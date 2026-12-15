@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tokyo</hi>
-                    </placeName>
+                    <placeName>Tokyo</placeName>
                     <date ana="#date_imprecise-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1951-02-02T09:30:00+09:00"
                         notBefore="1951-02-01T10:00:00+09:00" when="1951">1951</date>

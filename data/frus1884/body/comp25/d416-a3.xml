@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs</hi>,<lb/><hi
-                            rendition="#italic">Sublime Porte</hi></placeName>
-                    <date calendar="gregorian" when="1883-12-19"><hi rendition="#italic"
-                            >December</hi> 19, 1883</date>
+                    <placeName>Ministry of Foreign Affairs, Sublime Porte</placeName>
+                    <date calendar="gregorian" when="1883-12-19">December 19, 1883</date>
                     <date notAfter="1883-12-19T23:59:59-05:00" notBefore="1883-12-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                        States,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-07"><hi rendition="#italic">Madrid,
-                            early morning of the</hi> 7<hi rendition="#italic">th February,</hi>
-                        1865.</date>
+                    <placeName>Legation of the United States</placeName>
+                    <date calendar="gregorian" when="1865-02-07">Madrid, early morning of the 7th
+                        February, 1865.</date>
                     <date notAfter="1865-02-07T23:59:59-05:00" notBefore="1865-02-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 163.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United
-                            States,</hi></placeName>
+                            States</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-07"><hi rendition="#italic">Madrid,
                                 early morning of the</hi> 7<hi rendition="#italic">th February,</hi>
                             1865.</date></dateline></opener>

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Commandancy of Marine and Captaincy of
-                            the Port of Santiago de Cuba</hi>,<lb/><hi rendition="#italic"
-                        >Cuba</hi></placeName>
-                    <date calendar="gregorian" when="1896-04-09"><hi rendition="#italic">April 9,
-                            1896</hi></date>
+                    <placeName>Commandancy of Marine and Captaincy of the Port of Santiago de Cuba,
+                        Cuba</placeName>
+                    <date calendar="gregorian" when="1896-04-09">April 9, 1896</date>
                     <date notAfter="1896-04-09T23:59:59-05:00" notBefore="1896-04-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

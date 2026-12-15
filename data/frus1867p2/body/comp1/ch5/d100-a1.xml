@@ -159,7 +159,7 @@
                     <signed>BARTOLOME MITRE.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Headquarters Tuyuti,</hi></placeName>
+                                >Headquarters Tuyuti</hi></placeName>,
                         <date calendar="gregorian" when="1867-02-09"><hi rendition="#italic"
                                 >February</hi> 9, 1867</date>.</dateline>
                 </closer>

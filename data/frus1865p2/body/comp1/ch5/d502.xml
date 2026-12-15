@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial Legation of Russia to the United
-                            States,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="julian" when="1864-12-25"><hi rendition="#italic">November</hi>
-                            25—<hi rendition="#italic">December</hi> 7, 1864.</date>
+                    <placeName>Imperial Legation of Russia to the United States,
+                        Washington</placeName>
+                    <date calendar="julian" when="1864-12-25">November 25—December 7, 1864.</date>
                     <date notAfter="1864-12-25T23:59:59-05:00" notBefore="1864-12-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Imperial Legation of Russia to the
                                 United States,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="julian" when="1864-12-25"><hi rendition="#italic"
                                 >November</hi> 25—<hi rendition="#italic">December</hi> 7,
                             1864.</date></dateline></opener>

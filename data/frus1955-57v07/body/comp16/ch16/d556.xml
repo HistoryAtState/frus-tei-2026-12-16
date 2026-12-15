@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Montevideo</hi></placeName>
+                    <placeName>Montevideo</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date" when="1957-08-12"
                             ><hi rendition="#italic">August 12, 1957</hi></date>
                     <date notAfter="1957-08-12T23:59:59-05:00" notBefore="1957-08-12T00:00:00-05:00"

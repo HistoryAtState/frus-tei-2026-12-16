@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Hamilton, Ohio,</hi></placeName>
-                    <date calendar="gregorian" when="1866-11-02"><hi rendition="#italic">November
-                            2,</hi> 1866.</date>
+                    <placeName>Hamilton, Ohio</placeName>
+                    <date calendar="gregorian" when="1866-11-02">November 2, 1866.</date>
                     <date notAfter="1866-11-02T23:59:59-05:00" notBefore="1866-11-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>Mr. Campbell to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Hamilton, Ohio,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Hamilton, Ohio</hi></placeName>,
                         <date calendar="gregorian" when="1866-11-02"><hi rendition="#italic"
                                 >November 2,</hi> 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> After the hitch in regard to Mexican

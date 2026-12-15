@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters First Division Twenty-fifth
-                            Army Corps</hi>, <hi rendition="#italic">Brownsville, Texas,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1865-12-18"><hi rendition="#italic"
-                            >December</hi> 18, 1865.</date>
+                    <placeName>Headquarters First Division Twenty-fifth Army Corps, Brownsville,
+                        Texas</placeName>
+                    <date calendar="gregorian" when="1865-12-18">December 18, 1865.</date>
                     <date notAfter="1865-12-18T23:59:59-05:00" notBefore="1865-12-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,8 +55,8 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters First Division
                                 Twenty-fifth Army Corps</hi>, <hi rendition="#italic">Brownsville,
-                                Texas,</hi>
-                        </placeName>
+                                Texas</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1865-12-18"><hi rendition="#italic"
                                 >December</hi> 18, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to transmit herewith

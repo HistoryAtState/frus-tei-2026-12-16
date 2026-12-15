@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-07-17"><hi rendition="#italic">July</hi>
-                        17, 1861</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1861-07-17">July 17, 1861</date>
                     <date notAfter="1861-07-17T23:59:59-05:00" notBefore="1861-07-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <note rend="inline" type="source">[Translation.]</note>
                 <opener><dateline rendition="#float-right"><hi rendition="#small-caps">Legation of
                             Prussia</hi>,<lb/><placeName><hi rendition="#italic"
-                            >Washington</hi>,</placeName>
+                            >Washington</hi></placeName>,
                         <date calendar="gregorian" when="1861-07-17"><hi rendition="#italic"
                                 >July</hi> 17, 1861</date>.</dateline></opener>
                 <p>The undersigned, envoy extraordinary and minister plenipotentiary of his Majesty

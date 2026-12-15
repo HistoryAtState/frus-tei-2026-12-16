@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Liverpool,</hi> 22<hi rendition="#italic"
-                            > Water street,</hi></placeName>
-                    <date calendar="gregorian" when="1862-10-03"><hi rendition="#italic"
-                            >October</hi> 3, 1862.</date>
+                    <placeName>Liverpool, 22 Water street</placeName>
+                    <date calendar="gregorian" when="1862-10-03">October 3, 1862.</date>
                     <date notAfter="1862-10-03T23:59:59-05:00" notBefore="1862-10-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Liverpool,</hi> 22<hi
-                                rendition="#italic"> Water street,</hi></placeName>
+                                rendition="#italic"> Water street</hi></placeName>,
                         <date calendar="gregorian" when="1862-10-03"><hi rendition="#italic"
                                 >October</hi> 3, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Madam</hi>: Enclosed please find a money order,

@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate General</hi>, <hi
-                            rendition="#italic">Shanghai,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1866-07-11"><hi rendition="#italic">July</hi>
-                        11, 1866.</date>
+                    <placeName>United States Consulate General, Shanghai</placeName>
+                    <date calendar="gregorian" when="1866-07-11">July 11, 1866.</date>
                     <date notAfter="1866-07-11T23:59:59-05:00" notBefore="1866-07-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,8 +54,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate General</hi>,
-                                <hi rendition="#italic">Shanghai,</hi>
-                        </placeName>
+                                <hi rendition="#italic">Shanghai</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1866-07-11"><hi rendition="#italic"
                                 >July</hi> 11, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir and Colleague</hi>: I have to own the

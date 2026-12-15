@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British Legation</hi>, <hi
-                            rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-12-16"><hi rendition="#italic"
-                            >December</hi> 16, 1864.</date>
+                    <placeName>British Legation, Washington</placeName>
+                    <date calendar="gregorian" when="1864-12-16">December 16, 1864.</date>
                     <date notAfter="1864-12-16T23:59:59-05:00" notBefore="1864-12-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">British Legation</hi>, <hi
-                                rendition="#italic">Washington</hi>,</placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-16"><hi rendition="#italic"
                                 >December</hi> 16, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Dear Sir:</hi> I have just received a telegraphic

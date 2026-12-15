@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexico</hi></placeName>
+                    <placeName>Mexico</placeName>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
-                        when="1928-01-10"><hi rendition="#italic">undated</hi></date>
+                        when="1928-01-10">undated</date>
                     <date notAfter="1928-01-10T23:59:59-05:00" notBefore="1928-01-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

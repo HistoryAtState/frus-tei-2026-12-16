@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New Orleans,</hi></placeName>
-                    <date calendar="gregorian" when="1864-07-26"><hi rendition="#italic">July</hi>
-                        26, 1864.</date>
+                    <placeName>New Orleans</placeName>
+                    <date calendar="gregorian" when="1864-07-26">July 26, 1864.</date>
                     <date notAfter="1864-07-26T23:59:59-05:00" notBefore="1864-07-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Messrs. Brulaton &amp; Co. to the Consul of France</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New Orleans,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">New Orleans</hi></placeName>,
                         <date calendar="gregorian" when="1864-07-26"><hi rendition="#italic"
                                 >July</hi> 26, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: On the 28th April, 1864, we received, to us

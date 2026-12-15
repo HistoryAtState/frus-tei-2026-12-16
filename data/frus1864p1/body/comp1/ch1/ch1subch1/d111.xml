@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>11 <hi rendition="#small-caps">St. Helen’s Place,</hi><hi
-                            rendition="#italic"> London,</hi></placeName>
-                    <date calendar="gregorian" when="1864-02-03"><hi rendition="#italic"
-                            >February</hi> 3, 1864.</date>
+                    <placeName>11 St. Helen’s Place, London</placeName>
+                    <date calendar="gregorian" when="1864-02-03">February 3, 1864.</date>
                     <date notAfter="1864-02-03T23:59:59-05:00" notBefore="1864-02-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>11 <hi rendition="#small-caps">St. Helen’s Place,</hi><hi
-                                rendition="#italic"> London,</hi></placeName>
+                                rendition="#italic"> London</hi></placeName>,
                         <date calendar="gregorian" when="1864-02-03"><hi rendition="#italic"
                                 >February</hi> 3, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> With reference to the conversation Mr.

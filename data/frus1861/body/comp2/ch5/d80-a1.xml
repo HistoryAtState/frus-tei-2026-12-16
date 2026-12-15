@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Richmond</hi>, <hi rendition="#italic"
-                            >Virginia</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-07-30"><hi rendition="#italic">July</hi>
-                        30, 1861</date>
+                    <placeName>Richmond, Virginia</placeName>
+                    <date calendar="gregorian" when="1861-07-30">July 30, 1861</date>
                     <date notAfter="1861-07-30T23:59:59-05:00" notBefore="1861-07-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
 
                 <head><hi rendition="#italic">Mr. Baldwin to Mr. Adderley</hi>.</head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Richmond</hi>, <hi rendition="#italic">Virginia</hi>,</placeName>
+                                >Richmond</hi>, <hi rendition="#italic">Virginia</hi></placeName>,
                         <date calendar="gregorian" when="1861-07-30"><hi rendition="#italic"
                                 >July</hi> 30, 1861</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My Dear Adderley</hi>: The secretary of the navy of

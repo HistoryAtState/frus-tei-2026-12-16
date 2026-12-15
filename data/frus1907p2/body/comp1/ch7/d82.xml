@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Embassy of Mexico</hi>,<lb/><hi
-                            rendition="#italic">Freeport, N. Y.,</hi></placeName>
-                    <date calendar="gregorian" when="1907-08-21"><hi rendition="#italic">August 21,
-                            1907</hi></date>
+                    <placeName>Embassy of Mexico, Freeport, N. Y.</placeName>
+                    <date calendar="gregorian" when="1907-08-21">August 21, 1907</date>
                     <date notAfter="1907-08-21T23:59:59-05:00" notBefore="1907-08-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener><seg rendition="#center">[Translation.]</seg></opener>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >Embassy of Mexico</hi>,<lb/><hi rendition="#italic">Freeport, N.
-                                Y.,</hi></placeName>
+                                Y.</hi></placeName>,
                         <date calendar="gregorian" when="1907-08-21"><hi rendition="#italic">August
                                 21, 1907</hi></date>.</dateline>
                     <seg rendition="#float-left">No. 25.]</seg></opener>

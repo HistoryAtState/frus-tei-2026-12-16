@@ -31,9 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Venice</hi>
-                    </placeName>
+                    <placeName>Venice</placeName>
                     <date ana="#date_undated-inferred-from-sibling-dates" calendar="gregorian"
                         notAfter="1918-12-26T23:59:59+00:00" notBefore="1918-12-25T00:00:00+01:00"
                         >undated</date>

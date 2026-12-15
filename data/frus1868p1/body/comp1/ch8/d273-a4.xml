@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Tungchi,</hi> 7<hi rendition="#italic">th
-                            year intercalary,</hi> 4<hi rendition="#italic">th moon,</hi> 8<hi
-                            rendition="#italic">th day,</hi></placeName>
-                    <date calendar="gregorian" when="1868-05-29">(<hi rendition="#italic">May</hi>
-                        29, 1868.)</date>
+                    <placeName>Tungchi, 7th year intercalary, 4th moon, 8th day</placeName>
+                    <date calendar="gregorian" when="1868-05-29">(May 29, 1868.)</date>
                     <date notAfter="1868-05-29T23:59:59-05:00" notBefore="1868-05-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -60,7 +57,7 @@
                         <placeName><hi rendition="#small-caps">Tungchi,</hi> 7<hi
                                 rendition="#italic">th year intercalary,</hi> 4<hi
                                 rendition="#italic">th moon,</hi> 8<hi rendition="#italic">th
-                                day,</hi></placeName>
+                                day</hi></placeName>,
                         <date calendar="gregorian" when="1868-05-29">(<hi rendition="#italic"
                                 >May</hi> 29, 1868.)</date></dateline></opener>
                 <p>Prince Kung, chief secretary of state for foreign affairs, herewith makes a

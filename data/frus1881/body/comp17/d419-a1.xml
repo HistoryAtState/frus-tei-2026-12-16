@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United
-                            States</hi>,<lb/><hi rendition="#italic">Genoa</hi></placeName>
-                    <date calendar="gregorian" when="1881-02-05"><hi rendition="#italic"
-                            >February</hi> 5, 1881</date>
+                    <placeName>Consulate of the United States, Genoa</placeName>
+                    <date calendar="gregorian" when="1881-02-05">February 5, 1881</date>
                     <date notAfter="1881-02-05T23:59:59-05:00" notBefore="1881-02-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

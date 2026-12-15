@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Tours,</hi></placeName>
-                    <date calendar="gregorian" when="1870-10-09"><hi rendition="#italic"
-                            >October</hi> 9, 1870</date>
+                    <placeName>Tours</placeName>
+                    <date calendar="gregorian" when="1870-10-09">October 9, 1870</date>
                     <date notAfter="1870-10-09T23:59:59-05:00" notBefore="1870-10-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Lord Lyons to Earl Granville</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#italic">Tours,</hi></placeName>
+                        <placeName><hi rendition="#italic">Tours</hi></placeName>,
                         <date calendar="gregorian" when="1870-10-09"><hi rendition="#italic"
                                 >October</hi> 9, 1870</date>. (Received October
                     12.)</dateline></opener>

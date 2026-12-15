@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Berlin,</hi></placeName>
-                    <date calendar="gregorian" when="1870-12-17"><hi rendition="#italic"
-                            >December</hi> 17, 1870</date>
+                    <placeName>Legation of the United States, Berlin</placeName>
+                    <date calendar="gregorian" when="1870-12-17">December 17, 1870</date>
                     <date notAfter="1870-12-17T23:59:59-05:00" notBefore="1870-12-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 170.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Berlin,</hi></placeName>
+                                <hi rendition="#italic">Berlin</hi></placeName>,
                         <date calendar="gregorian" when="1870-12-17"><hi rendition="#italic"
                                 >December</hi> 17, 1870</date>. (Received January 7,
                         1871.)</dateline></opener>

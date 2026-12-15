@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Port-au-Prince</hi></placeName>
+                    <placeName>Port-au-Prince</placeName>
                     <date calendar="gregorian" when="1932-12-21T13:00:00-05:00">December 21, 1932—1
-                            [<hi rendition="#italic">3?</hi>] p.m.</date>
+                        [3?] p.m.</date>
                     <date notAfter="1932-12-21T13:00:00-05:00" notBefore="1932-12-21T13:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

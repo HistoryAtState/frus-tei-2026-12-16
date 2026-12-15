@@ -30,15 +30,11 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Washington</hi></placeName>
+                    <placeName>Washington</placeName>
                     <date><date calendar="gregorian" when="1948-09-04T11:00:00-04:00">September 4,
-                            1948—11 a. m.</date>
-                        <lb/>
-                        <placeName>
-                            <hi rendition="#small-caps">London</hi></placeName>, <date
-                            calendar="gregorian" when="1948-09-04T16:00:00-04:00">September 4,
-                            1948—4 p. m.</date></date>
+                        1948—11 a. m.</date> <placeName>London</placeName>, <date
+                        calendar="gregorian" when="1948-09-04T16:00:00-04:00">September 4, 1948—4 p.
+                        m.</date></date>
                     <date notAfter="1948-09-04T10:00:00-05:00" notBefore="1948-09-04T10:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

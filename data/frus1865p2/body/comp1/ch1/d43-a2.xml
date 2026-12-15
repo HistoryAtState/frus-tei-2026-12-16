@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Receiver General’s
-                        Office,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-13"><hi rendition="#italic"
-                            >December</hi> 13, 1864—1 p. m.</date>
+                    <placeName>Receiver General’s Office</placeName>
+                    <date calendar="gregorian" when="1864-12-13">December 13, 1864—1 p. m.</date>
                     <date notAfter="1864-12-13T23:59:59-05:00" notBefore="1864-12-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Receiver General’s
-                            Office,</hi></placeName>
+                            Office</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-13"><hi rendition="#italic"
                                 >December</hi> 13, 1864—1 p. m.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to report for your

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Hiogo,</hi></placeName>
-                    <date calendar="gregorian" when="1868-02-19"><hi rendition="#italic"
-                            >February</hi> 19, 1868.</date>
+                    <placeName>Legation of the United States in Japan, Hiogo</placeName>
+                    <date calendar="gregorian" when="1868-02-19">February 19, 1868.</date>
                     <date notAfter="1868-02-19T23:59:59-05:00" notBefore="1868-02-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Hiogo,</hi></placeName>
+                                Japan</hi>, <hi rendition="#italic">Hiogo</hi></placeName>,
                         <date calendar="gregorian" when="1868-02-19"><hi rendition="#italic"
                                 >February</hi> 19, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Having been officially informed of the

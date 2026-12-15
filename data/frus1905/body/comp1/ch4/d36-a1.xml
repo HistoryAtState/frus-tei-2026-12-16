@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName type="venue"><hi rendition="#small-caps">Buckingham
-                        Palace</hi></placeName>
-                    <date calendar="gregorian" when="1905-07-03"><hi rendition="#italic">July 3,
-                            1905</hi></date>
+                    <placeName type="venue">Buckingham Palace</placeName>
+                    <date calendar="gregorian" when="1905-07-03">July 3, 1905</date>
                     <date notAfter="1905-07-03T23:59:59-05:00" notBefore="1905-07-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

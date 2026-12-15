@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Lake Placid, New York</hi></placeName>
+                    <placeName>Lake Placid, New York</placeName>
                     <date calendar="gregorian" when="1949-09-01">September 1, 1949</date>
                     <date notAfter="1949-09-01T23:59:59-05:00" notBefore="1949-09-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

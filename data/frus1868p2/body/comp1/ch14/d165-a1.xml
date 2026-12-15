@@ -32,9 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Berne,</hi></placeName>
-                    <date calendar="gregorian" from="1868-08-17" to="1868-08-21"><hi
-                            rendition="#italic">August</hi> 17–21, 1868.</date>
+                    <placeName>Berne</placeName>
+                    <date calendar="gregorian" from="1868-08-17" to="1868-08-21">August 17–21,
+                        1868.</date>
                     <date notAfter="1868-08-21T23:59:59-05:00" notBefore="1868-08-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +54,7 @@
                 <head>The High Federal Council to Mr. Harrington.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Berne,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Berne</hi></placeName>,
                         <date calendar="gregorian" from="1868-08-17" to="1868-08-21"><hi
                                 rendition="#italic">August</hi> 17–21,
                     1868.</date></dateline></opener>

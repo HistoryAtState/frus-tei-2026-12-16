@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Monrovia</hi></placeName>
-                    <date calendar="gregorian" when="1922-04-15T19:00:00-00:44"><hi
-                            rendition="#italic">April 15, 1922—7 p.m.</hi></date>
+                    <placeName>Monrovia</placeName>
+                    <date calendar="gregorian" when="1922-04-15T19:00:00-00:44">April 15, 1922—7
+                        p.m.</date>
                     <date notAfter="1922-04-15T14:44:00-05:00" notBefore="1922-04-15T14:44:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

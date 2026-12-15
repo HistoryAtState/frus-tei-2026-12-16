@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Nanking</hi></placeName>
+                    <placeName>Nanking</placeName>
                     <date calendar="gregorian" when="1948-05-27T11:00:00+09:00">May 27, 1948—11 a.
                         m.</date>
                     <date notAfter="1948-05-26T21:00:00-05:00" notBefore="1948-05-26T21:00:00-05:00"

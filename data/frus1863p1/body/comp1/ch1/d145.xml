@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">London,</hi></placeName>
-                    <date calendar="gregorian" when="1863-04-07"><hi rendition="#italic">April</hi>
-                        7, 1863.</date>
+                    <placeName>Legation of the United States, London</placeName>
+                    <date calendar="gregorian" when="1863-04-07">April 7, 1863.</date>
                     <date notAfter="1863-04-07T23:59:59-05:00" notBefore="1863-04-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 366.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">London,</hi></placeName>
+                                <hi rendition="#italic">London</hi></placeName>,
                         <date calendar="gregorian" when="1863-04-07"><hi rendition="#italic"
                                 >April</hi> 7, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I send this note out of the ordinary

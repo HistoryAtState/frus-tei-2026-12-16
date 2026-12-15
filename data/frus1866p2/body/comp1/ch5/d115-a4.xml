@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Velletri,</hi></placeName>
-                    <date calendar="gregorian" when="1866-11-07"><hi rendition="#italic"
-                            >November</hi> 7, 1866</date>
+                    <placeName>Velletri</placeName>
+                    <date calendar="gregorian" when="1866-11-07">November 7, 1866</date>
                     <date notAfter="1866-11-07T23:59:59-05:00" notBefore="1866-11-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[Enclosure D.—Translation.]</head>
                 <opener><dateline rendition="#float-right"><hi rendition="#small-caps">Pontifical
                             Zouaves, Command of the Battalion No.</hi> 463,<lb/><placeName><hi
-                                rendition="#italic">Velletri,</hi></placeName>
+                                rendition="#italic">Velletri</hi></placeName>,
                         <date calendar="gregorian" when="1866-11-07"><hi rendition="#italic"
                                 >November</hi> 7, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">General</hi>: I have the honor to inform you that the

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Lima,</hi></placeName>
-                    <date calendar="gregorian" when="1866-03-12"><hi rendition="#italic">March</hi>
-                        12, 1866</date>
+                    <placeName>Lima</placeName>
+                    <date calendar="gregorian" when="1866-03-12">March 12, 1866</date>
                     <date notAfter="1866-03-12T23:59:59-05:00" notBefore="1866-03-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Conversation between General Prado and the United States Minister.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Lima,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Lima</hi></placeName>,
                         <date calendar="gregorian" when="1866-03-12"><hi rendition="#italic"
                                 >March</hi> 12, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to report that General

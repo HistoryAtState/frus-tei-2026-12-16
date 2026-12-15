@@ -32,12 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Consulate of the United States of America,</hi>
-                        <hi rendition="#italic">Guayaquill,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-02-23"><hi rendition="#italic"
-                            >February</hi> 23, 1867</date>
+                    <placeName>Consulate of the United States of America, Guayaquill</placeName>
+                    <date calendar="gregorian" when="1867-02-23">February 23, 1867</date>
                     <date notAfter="1867-02-23T23:59:59-05:00" notBefore="1867-02-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -59,8 +55,8 @@
                         <placeName>
                             <hi rendition="#small-caps">Consulate of the United States of
                                 America,</hi>
-                            <hi rendition="#italic">Guayaquill,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Guayaquill</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-02-23"><hi rendition="#italic"
                                 >February</hi> 23, 1867</date>.</dateline>
                 </opener>

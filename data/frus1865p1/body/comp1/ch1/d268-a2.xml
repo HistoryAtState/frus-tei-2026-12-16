@@ -33,9 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
-                    <date calendar="gregorian" when="1865-06-02"><hi rendition="#italic">June</hi>
-                        2, 1865</date>
+                    <placeName>Foreign Office</placeName>
+                    <date calendar="gregorian" when="1865-06-02">June 2, 1865</date>
                     <date notAfter="1865-06-02T23:59:59-05:00" notBefore="1865-06-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                     preceding note.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi></placeName>,
                         <date calendar="gregorian" when="1865-06-02"><hi rendition="#italic"
                                 >June</hi> 2, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I received, on the 25th ultimo, your

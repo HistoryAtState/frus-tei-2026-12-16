@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Rio de Janeiro,</hi></placeName>
-                    <date calendar="gregorian" when="1871-07-10"><hi rendition="#italic">June</hi>
-                        10, 1871</date>
+                    <placeName>Legation of the United States, Rio de Janeiro</placeName>
+                    <date calendar="gregorian" when="1871-07-10">June 10, 1871</date>
                     <date notAfter="1871-07-10T23:59:59-05:00" notBefore="1871-07-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <seg rendition="#float-left">No. 178.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Rio de Janeiro,</hi></placeName>
+                                <hi rendition="#italic">Rio de Janeiro</hi></placeName>,
                         <date calendar="gregorian" when="1871-07-10"><hi rendition="#italic"
                                 >June</hi> 10, 1871</date>. (Received July 14.)</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> Asking your reference to my dispatch No.

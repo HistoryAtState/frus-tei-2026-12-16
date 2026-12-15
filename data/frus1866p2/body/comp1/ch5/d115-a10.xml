@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Florence,</hi></placeName>
-                    <date calendar="gregorian" when="1866-11-17"><hi rendition="#italic"
-                            >November</hi> 17, 1866</date>
+                    <placeName>Legation of the United States, Florence</placeName>
+                    <date calendar="gregorian" when="1866-11-17">November 17, 1866</date>
                     <date notAfter="1866-11-17T23:59:59-05:00" notBefore="1866-11-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Florence,</hi></placeName>
+                            <hi rendition="#italic">Florence</hi></placeName>,
                         <date calendar="gregorian" when="1866-11-17"><hi rendition="#italic"
                                 >November</hi> 17, 1866</date>.</dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Minister</hi>: I have the honor to enclose

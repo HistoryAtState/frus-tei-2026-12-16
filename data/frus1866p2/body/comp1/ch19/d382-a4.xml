@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Quito,</hi></placeName>
-                    <date calendar="gregorian" when="1866-09-15"><hi rendition="#italic"
-                            >September</hi> 15, 1866</date>
+                    <placeName>Quito</placeName>
+                    <date calendar="gregorian" when="1866-09-15">September 15, 1866</date>
                     <date notAfter="1866-09-15T23:59:59-05:00" notBefore="1866-09-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <head>Mr. Bustamente to Mr. Coggeshall.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Quito,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Quito</hi></placeName>,
                         <date calendar="gregorian" when="1866-09-15"><hi rendition="#italic"
                                 >September</hi> 15, 1866</date>.</dateline></opener>
                 <p>Some days ago was received in this office a communication from your excellency

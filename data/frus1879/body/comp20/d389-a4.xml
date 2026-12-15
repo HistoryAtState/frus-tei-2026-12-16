@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>No. 24 <hi rendition="#small-caps">Calle be Cadena</hi>,<lb/><hi
-                            rendition="#italic">City of Mexico</hi></placeName>
-                    <date calendar="gregorian" when="1879-07-05"><hi rendition="#italic">July</hi>
-                        5, 1879</date>
+                    <placeName>No. 24 Calle be Cadena, City of Mexico</placeName>
+                    <date calendar="gregorian" when="1879-07-05">July 5, 1879</date>
                     <date notAfter="1879-07-05T23:59:59-05:00" notBefore="1879-07-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

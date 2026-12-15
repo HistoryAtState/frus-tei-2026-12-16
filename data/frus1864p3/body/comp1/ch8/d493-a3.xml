@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Kanagawa</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-06-11"><hi rendition="#italic">June</hi>
-                        11, 1864,</date>
+                    <placeName>Legation of the United States in Japan, Kanagawa</placeName>
+                    <date calendar="gregorian" when="1864-06-11">June 11, 1864</date>
                     <date notAfter="1864-06-11T23:59:59-05:00" notBefore="1864-06-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,9 +54,9 @@
                     <seg rendition="#float-left">No. 65.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Kanagawa</hi>,</placeName>
+                                Japan</hi>, <hi rendition="#italic">Kanagawa</hi></placeName>,
                         <date calendar="gregorian" when="1864-06-11"><hi rendition="#italic"
-                                >June</hi> 11, 1864,</date></dateline></opener>
+                                >June</hi> 11, 1864</date>,</dateline></opener>
                 <p>I have to acknowledge the receipt of your excellencies’ letter of the 7th day of
                     the 5th month, and to say, in reply, that it is entirely unsatisfactory, and
                     that I regard it as a final rejection of the claims I have been instructed to

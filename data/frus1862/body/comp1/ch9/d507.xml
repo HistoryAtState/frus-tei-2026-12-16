@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation,</hi>
-                        <hi rendition="#italic">The Hague,</hi></placeName>
-                    <date calendar="gregorian" when="1862-06-25"><hi rendition="#italic">June</hi>
-                        25, 1862.</date>
+                    <placeName>United States Legation, The Hague</placeName>
+                    <date calendar="gregorian" when="1862-06-25">June 25, 1862.</date>
                     <date notAfter="1862-06-25T23:59:59-05:00" notBefore="1862-06-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 52.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation,</hi>
-                            <hi rendition="#italic">The Hague,</hi></placeName>
+                            <hi rendition="#italic">The Hague</hi></placeName>,
                         <date calendar="gregorian" when="1862-06-25"><hi rendition="#italic"
                                 >June</hi> 25, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have had the honor to receive your

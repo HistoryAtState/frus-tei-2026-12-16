@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Exterior
-                            Relations,<lb/>Foreign Law Department</hi>,<lb/><hi rendition="#italic"
-                            >Caracas</hi></placeName>
-                    <date calendar="gregorian" when="1900-05-16"><hi rendition="#italic">May 16,
-                            1900</hi></date>
+                    <placeName>Ministry of Exterior Relations, Foreign Law Department,
+                        Caracas</placeName>
+                    <date calendar="gregorian" when="1900-05-16">May 16, 1900</date>
                     <date notAfter="1900-05-16T23:59:59-05:00" notBefore="1900-05-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

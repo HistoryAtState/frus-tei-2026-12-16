@@ -59,7 +59,7 @@
                     <signed>JUAN J. BAZ.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Mexico,</hi></placeName>
+                                >Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1867-06-21"><hi rendition="#italic"
                                 >June</hi> 21, 1867</date>.</dateline>
                 </closer>

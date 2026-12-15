@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate General,</hi>
-                        <hi rendition="#italic">Havana,</hi></placeName>
-                    <date calendar="gregorian" when="1864-07-01"><hi rendition="#italic">July</hi>
-                        1, 1864.</date>
+                    <placeName>United States Consulate General, Havana</placeName>
+                    <date calendar="gregorian" when="1864-07-01">July 1, 1864.</date>
                     <date notAfter="1864-07-01T23:59:59-05:00" notBefore="1864-07-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener><seg rendition="#float-left">No. 175.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate General,</hi>
-                            <hi rendition="#italic">Havana,</hi></placeName>
+                            <hi rendition="#italic">Havana</hi></placeName>,
                         <date calendar="gregorian" when="1864-07-01"><hi rendition="#italic"
                                 >July</hi> 1, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The steamers the Mail, <hi

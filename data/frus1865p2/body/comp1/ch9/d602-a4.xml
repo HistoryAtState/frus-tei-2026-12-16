@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Corunna,</hi></placeName>
-                    <date calendar="gregorian" when="1865-03-11"><hi rendition="#italic">March</hi>
-                        11, 1865.</date>
+                    <placeName>Corunna</placeName>
+                    <date calendar="gregorian" when="1865-03-11">March 11, 1865.</date>
                     <date notAfter="1865-03-11T23:59:59-05:00" notBefore="1865-03-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <opener>
                     <seg rendition="#center">[Telegram.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Corunna,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Corunna</hi></placeName>,
                         <date calendar="gregorian" when="1865-03-11"><hi rendition="#italic"
                                 >March</hi> 11, 1865.</date></dateline></opener>
                 <p>Hon. H. J. <hi rendition="#small-caps">Perry</hi>, <hi rendition="#italic"

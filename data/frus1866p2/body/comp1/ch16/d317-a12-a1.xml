@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Valparaiso,</hi></placeName>
-                    <date calendar="gregorian" when="1866-03-27"><hi rendition="#italic">March</hi>
-                        27, 1866</date>
+                    <placeName>Valparaiso</placeName>
+                    <date calendar="gregorian" when="1866-03-27">March 27, 1866</date>
                     <date notAfter="1866-03-27T23:59:59-05:00" notBefore="1866-03-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <pb facs="0474" n="400" sameAs="frus:frus1866p2/pg400"/>
 
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
-                                >Valparaiso,</hi></placeName>
+                                >Valparaiso</hi></placeName>,
                         <date calendar="gregorian" when="1866-03-27"><hi rendition="#italic"
                                 >March</hi> 27, 1866</date>.</dateline></opener>
                 <p>I, Nicolas C. Schuth, royal Danish consul general for the republic of Chili, do

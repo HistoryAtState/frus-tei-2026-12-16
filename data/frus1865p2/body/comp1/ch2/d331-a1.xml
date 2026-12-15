@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-05"><hi rendition="#italic"
-                            >December</hi> 5, 1864.</date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1864-12-05">December 5, 1864.</date>
                     <date notAfter="1864-12-05T23:59:59-05:00" notBefore="1864-12-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[From Galignani’s Messenger of December 5, 1864.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-05"><hi rendition="#italic"
                                 >December</hi> 5, 1864.</date></dateline></opener>
                 <p>The lamented death of Mr. Dayton, the United States representative, is touched on

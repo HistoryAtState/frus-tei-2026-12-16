@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">La Manigua</hi> (<hi
-                            rendition="#small-caps">the bush</hi>)</placeName>
-                    <date calendar="gregorian" when="1896-03-10"><hi rendition="#italic">March 10,
-                            1896</hi></date>
+                    <placeName>La Manigua (the bush)</placeName>
+                    <date calendar="gregorian" when="1896-03-10">March 10, 1896</date>
                     <date notAfter="1896-03-10T23:59:59-05:00" notBefore="1896-03-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

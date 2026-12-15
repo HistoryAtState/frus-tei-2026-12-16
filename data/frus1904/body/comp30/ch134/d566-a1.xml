@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the Republic of
-                            Panama</hi>,<lb/><hi rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1904-01-19"><hi rendition="#italic">Tuesday,
-                            January 19, 1904</hi></date>
+                    <placeName>Legation of the Republic of Panama, Washington</placeName>
+                    <date calendar="gregorian" when="1904-01-19">Tuesday, January 19, 1904</date>
                     <date notAfter="1904-01-19T23:59:59-05:00" notBefore="1904-01-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

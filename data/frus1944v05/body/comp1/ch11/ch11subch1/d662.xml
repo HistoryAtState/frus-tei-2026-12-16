@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Damascus</hi></placeName>
+                    <placeName>Damascus</placeName>
                     <date calendar="gregorian" when="1944-08-03T17:00:00+02:00">August 3, 1944—5
                         p.m.</date>
                     <date notAfter="1944-08-03T10:00:00-05:00" notBefore="1944-08-03T10:00:00-05:00"

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New York</hi>, <date calendar="gregorian"
-                            when="1865-04-07">April 7, 1865—26</date>
-                        <hi rendition="#italic">Lafayette Place.</hi></placeName>
+                    <placeName>New York, <date calendar="gregorian" when="1865-04-07">April 7,
+                        1865—26</date> Lafayette Place.</placeName>
                     <date/>
                     <date notAfter="1865-04-07T23:59:59-05:00" notBefore="1865-04-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

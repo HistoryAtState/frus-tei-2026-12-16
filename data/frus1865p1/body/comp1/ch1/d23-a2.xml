@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Liverpool,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-14"><hi rendition="#italic"
-                            >January</hi> 14, 1864</date>
+                    <placeName>Liverpool</placeName>
+                    <date calendar="gregorian" when="1864-01-14">January 14, 1864</date>
                     <date notAfter="1864-01-14T23:59:59-05:00" notBefore="1864-01-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head><hi rendition="#italic">Captain Bullock to Captain Morris</hi></head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Liverpool,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Liverpool</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-14"><hi rendition="#italic"
                                 >January</hi> 14, 1864</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Dear Morris</hi>: I received your letter of the 8th

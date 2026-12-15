@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Japanese Legation</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1904-02-06"><hi rendition="#italic">February 6,
-                            1904</hi></date>
+                    <placeName>Japanese Legation, Washington</placeName>
+                    <date calendar="gregorian" when="1904-02-06">February 6, 1904</date>
                     <date notAfter="1904-02-06T23:59:59-05:00" notBefore="1904-02-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

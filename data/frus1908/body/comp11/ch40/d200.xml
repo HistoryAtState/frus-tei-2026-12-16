@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">San Jose Costa Rica</hi></placeName>
-                    <date calendar="gregorian" when="1908-05-27"><hi rendition="#italic">May 27,
-                            1908</hi></date>
+                    <placeName>San Jose Costa Rica</placeName>
+                    <date calendar="gregorian" when="1908-05-27">May 27, 1908</date>
                     <date notAfter="1908-05-27T23:59:59-05:00" notBefore="1908-05-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

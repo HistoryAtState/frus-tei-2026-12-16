@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New York</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-11-07"><hi rendition="#italic"
-                            >November</hi> 7, 1866.</date>
+                    <placeName>New York</placeName>
+                    <date calendar="gregorian" when="1866-11-07">November 7, 1866.</date>
                     <date notAfter="1866-11-07T23:59:59-05:00" notBefore="1866-11-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Don Antonio Lopez de Santa Anna, jr., to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New York</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">New York</hi></placeName>,
                         <date calendar="gregorian" when="1866-11-07"><hi rendition="#italic"
                                 >November</hi> 7, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Dear Sir</hi>: I am the nephew of Santa Anna, the

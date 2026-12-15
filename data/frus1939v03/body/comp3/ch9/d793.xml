@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Canton</hi></placeName>
+                    <placeName>Canton</placeName>
                     <date calendar="gregorian" when="1939-12-31T16:00:00+08:00">December 31, 1939—4
                         p.m.</date>
                     <date notAfter="1939-12-31T03:00:00-05:00" notBefore="1939-12-31T03:00:00-05:00"

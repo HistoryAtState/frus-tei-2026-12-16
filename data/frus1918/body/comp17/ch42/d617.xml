@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tampico</hi></placeName>
-                    <date calendar="gregorian" when="1918-08-21T18:00:00-06:41">
-                        <hi rendition="#italic">August 21, 1918, 6 p.m.</hi>
-                    </date>
+                    <placeName>Tampico</placeName>
+                    <date calendar="gregorian" when="1918-08-21T18:00:00-06:41">August 21, 1918, 6
+                        p.m.</date>
                     <date notAfter="1918-08-21T19:41:00-05:00" notBefore="1918-08-21T19:41:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

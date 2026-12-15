@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States,<lb/>Guatemala and Honduras</hi>,<lb/><hi rendition="#italic"
-                            >Guatemala</hi></placeName>
-                    <date calendar="gregorian" when="1903-05-06"><hi rendition="#italic">May 6,
-                            1903</hi></date>
+                    <placeName>Legation of the United States, Guatemala and Honduras,
+                        Guatemala</placeName>
+                    <date calendar="gregorian" when="1903-05-06">May 6, 1903</date>
                     <date notAfter="1903-05-06T23:59:59-05:00" notBefore="1903-05-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

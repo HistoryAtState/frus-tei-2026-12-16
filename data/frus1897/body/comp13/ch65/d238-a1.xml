@@ -74,7 +74,7 @@
                 <closer><signed><hi rendition="#small-caps">John Sherman</hi></signed>. <lb/>
                     <dateline rendition="#float-left"><hi rendition="#small-caps">Department of
                             State</hi>,<lb/><placeName><hi rendition="#italic"
-                            >Washington</hi>,</placeName>
+                            >Washington</hi></placeName>,
                         <date calendar="gregorian" when="1897-12-17"><hi rendition="#italic"
                                 >December 17, 1897</hi></date>.</dateline>
                 </closer>

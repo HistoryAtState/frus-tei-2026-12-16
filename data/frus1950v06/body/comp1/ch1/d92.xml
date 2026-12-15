@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Singapore</hi></placeName>
+                    <placeName>Singapore</placeName>
                     <date calendar="gregorian" when="1950-12-16T12:00:00+07:30">December 16,
                         1950—noon.</date>
                     <date notAfter="1950-12-15T23:30:00-05:00" notBefore="1950-12-15T23:30:00-05:00"

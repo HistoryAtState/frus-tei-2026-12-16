@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Algiers</hi></placeName>
+                    <placeName>Algiers</placeName>
                     <date calendar="gregorian" when="1943-12-14T22:00:00+01:00">December 14, 1943—10
                         p.m.</date>
                     <date notAfter="1943-12-14T16:00:00-05:00" notBefore="1943-12-14T16:00:00-05:00"

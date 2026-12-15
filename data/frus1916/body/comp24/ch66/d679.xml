@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">War Department</hi>, <lb/>
-                        <hi rendition="#italic">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1916-04-30T23:59:00-05:00">
-                        <hi rendition="#italic">April 30, 1916, 11.59 p.m.</hi>
-                    </date>
+                    <placeName>War Department, Washington</placeName>
+                    <date calendar="gregorian" when="1916-04-30T23:59:00-05:00">April 30, 1916,
+                        11.59 p.m.</date>
                     <date notAfter="1916-04-30T23:59:00-05:00" notBefore="1916-04-30T23:59:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

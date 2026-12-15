@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Batavia</hi></placeName>
-                    <date calendar="gregorian" when="1948-04-21T09:00:00+07:30">April 21 [<hi
-                            rendition="#italic">22?</hi>], 1948—9 a. m.</date>
+                    <placeName>Batavia</placeName>
+                    <date calendar="gregorian" when="1948-04-21T09:00:00+07:30">April 21 [22?],
+                        1948—9 a. m.</date>
                     <date notAfter="1948-04-20T20:30:00-05:00" notBefore="1948-04-20T20:30:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

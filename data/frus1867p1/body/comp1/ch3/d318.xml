@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Peterhoff</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-08-10"><hi rendition="#italic">August</hi>
-                        10-31, 1865</date>
+                    <placeName>Peterhoff</placeName>
+                    <date calendar="gregorian" when="1865-08-10">August 10-31, 1865</date>
                     <date notAfter="1865-08-10T23:59:59-05:00" notBefore="1865-08-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head> Prince Gortchacou to Mr. de Stoeckl </head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Peterhoff</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Peterhoff</hi></placeName>,
                         <date calendar="gregorian" when="1865-08-10"><hi rendition="#italic"
                                 >August</hi> 10-31, 1865</date>.</dateline>
                 </opener>

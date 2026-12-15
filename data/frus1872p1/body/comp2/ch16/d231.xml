@@ -30,11 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United
-                            States</hi>,<lb/><hi rendition="#italic">Tegucigalpa,
-                        Honduras</hi></placeName>
-                    <date calendar="gregorian" when="1872-03-30"><hi rendition="#italic">March</hi>
-                        30, 1872</date>
+                    <placeName>Legation of the United States, Tegucigalpa, Honduras</placeName>
+                    <date calendar="gregorian" when="1872-03-30">March 30, 1872</date>
                     <date notAfter="1872-03-30T23:59:59-05:00" notBefore="1872-03-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

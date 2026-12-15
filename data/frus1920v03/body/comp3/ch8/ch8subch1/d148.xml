@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Vera Cruz</hi></placeName>
-                    <date calendar="gregorian" when="1920-04-26T13:00:00-06:36"><hi
-                            rendition="#italic">April 26, 1920—1 p.m.</hi></date>
+                    <placeName>Vera Cruz</placeName>
+                    <date calendar="gregorian" when="1920-04-26T13:00:00-06:36">April 26, 1920—1
+                        p.m.</date>
                     <date notAfter="1920-04-26T14:36:00-05:00" notBefore="1920-04-26T14:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

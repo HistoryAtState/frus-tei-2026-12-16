@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of U. S. of America for
-                            Newfoundland</hi>, <hi rendition="#italic">St. John;</hi></placeName>
-                    <date calendar="gregorian" when="1864-06-04"><hi rendition="#italic">June</hi>
-                        4, 1864.</date>
+                    <placeName>Consulate of U. S. of America for Newfoundland, St. John</placeName>
+                    <date calendar="gregorian" when="1864-06-04">June 4, 1864.</date>
                     <date notAfter="1864-06-04T23:59:59-05:00" notBefore="1864-06-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of U. S. of America for
                                 Newfoundland</hi>, <hi rendition="#italic">St.
-                            John;</hi></placeName>
+                            John</hi></placeName>;
                         <date calendar="gregorian" when="1864-06-04"><hi rendition="#italic"
                                 >June</hi> 4, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to inform you that the

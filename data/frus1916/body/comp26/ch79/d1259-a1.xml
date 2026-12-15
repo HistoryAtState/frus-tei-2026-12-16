@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Central American Court of Justice</hi>, <lb/>
-                        <hi rendition="#italic">San José, Costa Rica</hi></placeName>
-                    <date calendar="gregorian" when="1916-09-30T19:00:00-05:36">
-                        <hi rendition="#italic">7 o’clock p.m. of September 30, 1916</hi></date>
+                    <placeName>Central American Court of Justice, San José, Costa Rica</placeName>
+                    <date calendar="gregorian" when="1916-09-30T19:00:00-05:36">7 o’clock p.m. of
+                        September 30, 1916</date>
                     <date notAfter="1916-09-30T19:36:00-05:00" notBefore="1916-09-30T19:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the French Reception Committee
-                            of the State of New York</hi>,<lb/>69 <hi rendition="#italic">Bible
-                            House</hi></placeName>
-                    <date calendar="gregorian" when="1881-09-03"><hi rendition="#italic"
-                            >September</hi> 3, 1881</date>
+                    <placeName>Office of the French Reception Committee of the State of New York, 69
+                        Bible House</placeName>
+                    <date calendar="gregorian" when="1881-09-03">September 3, 1881</date>
                     <date notAfter="1881-09-03T23:59:59-05:00" notBefore="1881-09-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

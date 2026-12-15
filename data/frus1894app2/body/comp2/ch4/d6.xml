@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. Commercial Agency</hi>,<lb/><hi
-                            rendition="#italic">Oahu, Sandwich Islands</hi></placeName>
-                    <date calendar="gregorian" when="1843-03-07"><hi rendition="#italic">March 7,
-                            1843</hi></date>
+                    <placeName>U. S. Commercial Agency, Oahu, Sandwich Islands</placeName>
+                    <date calendar="gregorian" when="1843-03-07">March 7, 1843</date>
                     <date notAfter="1843-03-07T23:59:59-05:00" notBefore="1843-03-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Military District of
-                            Washington,</hi>
-                        <hi rendition="#italic">Washington, D. C.,</hi></placeName>
-                    <date calendar="gregorian" when="1863-06-15"><hi rendition="#italic">June</hi>
-                        15, 1863.</date>
+                    <placeName>Headquarters Military District of Washington, Washington, D.
+                        C.</placeName>
+                    <date calendar="gregorian" when="1863-06-15">June 15, 1863.</date>
                     <date notAfter="1863-06-15T23:59:59-05:00" notBefore="1863-06-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Military District of
                                 Washington,</hi>
-                            <hi rendition="#italic">Washington, D. C.,</hi></placeName>
+                            <hi rendition="#italic">Washington, D. C.</hi></placeName>,
                         <date calendar="gregorian" when="1863-06-15"><hi rendition="#italic"
                                 >June</hi> 15, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have been requested by the Secretary of

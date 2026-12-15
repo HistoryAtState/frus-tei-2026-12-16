@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1863-12-21"><hi rendition="#italic"
-                            >December</hi> 21, 1863.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1863-12-21">December 21, 1863.</date>
                     <date notAfter="1863-12-21T23:59:59-05:00" notBefore="1863-12-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head>Lord Lyons to Earl Russell.—(Received January 5, 1864.)</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1863-12-21"><hi rendition="#italic"
                                 >December</hi> 21, 1863.</date></dateline></opener>
                 <p>With reference to my despatch of the 15th instant, I have the honor to transmit

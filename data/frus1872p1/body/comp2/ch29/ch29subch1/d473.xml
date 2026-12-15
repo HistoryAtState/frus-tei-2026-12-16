@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United
-                            States</hi>,<lb/><hi rendition="#italic">Bucharest</hi></placeName>
-                    <date calendar="gregorian" when="1872-02-06"><hi rendition="#italic"
-                            >February</hi> 6, 1872</date>
+                    <placeName>Consulate of the United States, Bucharest</placeName>
+                    <date calendar="gregorian" when="1872-02-06">February 6, 1872</date>
                     <date notAfter="1872-02-06T23:59:59-05:00" notBefore="1872-02-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

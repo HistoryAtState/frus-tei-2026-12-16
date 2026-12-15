@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi><hi
-                            rendition="#italic"> Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1861-12-28"><hi rendition="#italic"
-                            >December</hi> 28, 1861. SIR: * * * * * * * *</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1861-12-28">December 28, 1861. SIR: * * * * * *
+                        * *</date>
                     <date notAfter="1861-12-28T23:59:59-05:00" notBefore="1861-12-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <opener><seg rendition="#float-left">No 95.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State,</hi><hi
-                                rendition="#italic"> Washington,</hi></placeName>
+                                rendition="#italic"> Washington</hi></placeName>,
                         <date calendar="gregorian" when="1861-12-28"><hi rendition="#italic"
                                 >December</hi> 28, 1861. SIR: * * * * * * *
                     *</date></dateline></opener>

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Bucharest</hi></placeName>
+                    <placeName>Bucharest</placeName>
                     <date calendar="gregorian" when="1948-07-16T15:00:00+02:00">July 16, 1948—3 p.
                         m.</date>
                     <date notAfter="1948-07-16T08:00:00-05:00" notBefore="1948-07-16T08:00:00-05:00"

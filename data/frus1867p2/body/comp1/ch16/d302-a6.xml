@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tacubaya,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-06-16"><hi rendition="#italic">June</hi>
-                        16, 1867—10 o’clock evening.</date>
+                    <placeName>Tacubaya</placeName>
+                    <date calendar="gregorian" when="1867-06-16">June 16, 1867—10 o’clock
+                        evening.</date>
                     <date notAfter="1867-06-16T23:59:59-05:00" notBefore="1867-06-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +54,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">Tacubaya,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">Tacubaya</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-06-16"><hi rendition="#italic"
                                 >June</hi> 16, 1867—10 o’clock evening.</date>
                     </dateline>

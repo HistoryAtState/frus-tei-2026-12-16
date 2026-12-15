@@ -32,12 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><placeName type="venue"><hi rendition="#small-caps">Winter
-                                Palace</hi></placeName>, <lb/>
-                        <placeName type="city"><hi rendition="#italic"
-                        >Peking</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1901-05-25"><hi rendition="#italic">May 25,
-                            1901</hi></date>
+                    <placeName><placeName type="venue">Winter Palace</placeName>, <placeName
+                        type="city">Peking</placeName></placeName>
+                    <date calendar="gregorian" when="1901-05-25">May 25, 1901</date>
                     <date notAfter="1901-05-25T23:59:59-05:00" notBefore="1901-05-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

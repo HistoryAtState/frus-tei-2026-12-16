@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">St. Petersburg</hi>,</placeName>
-                    <date><date calendar="gregorian" when="1860-12-31"><hi rendition="#italic"
-                                >December</hi> 31, 1860</date>, (<date calendar="gregorian"
-                            when="1861-01-12"><hi rendition="#italic">January</hi> 12,
-                        1861</date></date>
+                    <placeName>St. Petersburg</placeName>
+                    <date><date calendar="gregorian" when="1860-12-31">December 31, 1860</date>,
+                        (<date calendar="gregorian" when="1861-01-12">January 12, 1861</date></date>
                     <date notAfter="1860-12-31T23:59:59-05:00" notBefore="1860-12-31T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <seg rendition="#float-left">No. 12.]</seg>
                     <dateline rendition="#float-right"><hi rendition="#small-caps">Legation of the
                             United States</hi>,<lb/><placeName><hi rendition="#italic">St.
-                                Petersburg</hi>,</placeName>
+                                Petersburg</hi></placeName>,
                         <date calendar="gregorian" when="1860-12-31"><hi rendition="#italic"
                                 >December</hi> 31, 1860</date>, (<date calendar="gregorian"
                             when="1861-01-12"><hi rendition="#italic">January</hi> 12,

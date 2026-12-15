@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Welles Building</hi>,<lb/>18 <hi
-                            rendition="#italic">Broadway, New York</hi></placeName>
-                    <date calendar="gregorian" when="1887-12-01"><hi rendition="#italic"
-                            >December</hi> 1, 1887</date>
+                    <placeName>Welles Building, 18 Broadway, New York</placeName>
+                    <date calendar="gregorian" when="1887-12-01">December 1, 1887</date>
                     <date notAfter="1887-12-01T23:59:59-05:00" notBefore="1887-12-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

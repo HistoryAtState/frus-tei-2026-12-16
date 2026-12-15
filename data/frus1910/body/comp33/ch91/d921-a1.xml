@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office</hi>,<lb/><hi
-                            rendition="#italic">Lisbon</hi></placeName>
-                    <date calendar="gregorian" when="1910-01-27"><hi rendition="#italic">January 27,
-                            1910</hi></date>
+                    <placeName>Foreign Office, Lisbon</placeName>
+                    <date calendar="gregorian" when="1910-01-27">January 27, 1910</date>
                     <date notAfter="1910-01-27T23:59:59-05:00" notBefore="1910-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign Relations of
-                            Salvador</hi>,<lb/><hi rendition="#italic">San Salvador</hi></placeName>
-                    <date calendar="gregorian" when="1887-03-28"><hi rendition="#italic">March</hi>
-                        28, 1887</date>
+                    <placeName>Department of Foreign Relations of Salvador, San Salvador</placeName>
+                    <date calendar="gregorian" when="1887-03-28">March 28, 1887</date>
                     <date notAfter="1887-03-28T23:59:59-05:00" notBefore="1887-03-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

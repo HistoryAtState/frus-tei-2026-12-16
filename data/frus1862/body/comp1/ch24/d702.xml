@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Costa Rica, San Jos</hi>é</placeName>
-                    <date calendar="gregorian" when="1862-05-15"><hi rendition="#italic">May</hi>
-                        15, 1862.</date>
+                    <placeName>Legation of the United States of America, Costa Rica, San
+                        José</placeName>
+                    <date calendar="gregorian" when="1862-05-15">May 15, 1862.</date>
                     <date notAfter="1862-05-15T23:59:59-05:00" notBefore="1862-05-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

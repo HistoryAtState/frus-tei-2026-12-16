@@ -73,7 +73,7 @@
                         <hi rendition="#italic">United States Consul.</hi></signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Melbourne,</hi></placeName>
+                                >Melbourne</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-16"><hi rendition="#italic"
                                 >February</hi> 16, 1865</date>.</dateline>
                 </closer>

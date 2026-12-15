@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U. S. Revenue Steamer Rush, Behring
-                            Sea</hi>,<lb/><hi rendition="#italic">Latitude</hi> 56° 22′ <hi
-                            rendition="#italic">N., longitude</hi> 170° 25′ <hi rendition="#italic"
-                            >W.</hi></placeName>
-                    <date calendar="gregorian" when="1889-07-11"><hi rendition="#italic">July</hi>
-                        11, 1889</date>
+                    <placeName>U. S. Revenue Steamer Rush, Behring Sea, Latitude 56° 22′ N.,
+                        longitude 170° 25′ W.</placeName>
+                    <date calendar="gregorian" when="1889-07-11">July 11, 1889</date>
                     <date notAfter="1889-07-11T23:59:59-05:00" notBefore="1889-07-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

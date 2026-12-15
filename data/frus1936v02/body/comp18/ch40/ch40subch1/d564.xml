@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Berlin</hi></placeName>
+                    <placeName>Berlin</placeName>
                     <date calendar="gregorian" when="1936-12-29T09:00:00+01:00">December 29, 1936—9
                         a.m.</date>
                     <date notAfter="1936-12-29T03:00:00-05:00" notBefore="1936-12-29T03:00:00-05:00"

@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Universal Alliance, English
-                        Branch</hi>,<lb/>41 <hi rendition="#italic">Pall Mall,
-                        London</hi></placeName>
-                    <date calendar="gregorian" when="1874-12-12"><hi rendition="#italic"
-                            >December</hi> 12, 1874</date>
+                    <placeName>Universal Alliance, English Branch, 41 Pall Mall, London</placeName>
+                    <date calendar="gregorian" when="1874-12-12">December 12, 1874</date>
                     <date notAfter="1874-12-12T23:59:59-05:00" notBefore="1874-12-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

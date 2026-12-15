@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Attorney General’s Office,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1856-11-11"><hi rendition="#italic"
-                            >November</hi> 11, 1856</date>
+                    <placeName>Attorney General’s Office</placeName>
+                    <date calendar="gregorian" when="1856-11-11">November 11, 1856</date>
                     <date notAfter="1856-11-11T23:59:59-05:00" notBefore="1856-11-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +53,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">Attorney General’s Office,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">Attorney General’s Office</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1856-11-11"><hi rendition="#italic"
                                 >November</hi> 11, 1856</date>.</dateline>
                 </opener>

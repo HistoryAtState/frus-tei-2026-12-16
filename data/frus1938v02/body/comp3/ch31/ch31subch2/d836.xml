@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Princeton, N. J.</hi></placeName>
+                    <placeName>Princeton, N. J.</placeName>
                     <date calendar="gregorian" when="1938-03-07">March 7, 1938</date>
                     <date notAfter="1938-03-07T23:59:59-05:00" notBefore="1938-03-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

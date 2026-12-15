@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Le Comité d’Ordre Public</hi>,<lb/><hi
-                            rendition="#italic">Port au Prince</hi></placeName>
-                    <date calendar="gregorian" when="1879-07-19"><hi rendition="#italic">July 19,
-                            1879</hi></date>
+                    <placeName>Le Comité d’Ordre Public, Port au Prince</placeName>
+                    <date calendar="gregorian" when="1879-07-19">July 19, 1879</date>
                     <date notAfter="1879-07-19T23:59:59-05:00" notBefore="1879-07-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

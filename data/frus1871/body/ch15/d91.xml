@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Quito, Ecuador</hi></placeName>
-                    <date calendar="gregorian" when="1871-02-15"><hi rendition="#italic"
-                            >February</hi> 15, 1871</date>
+                    <placeName>Legation of the United States, Quito, Ecuador</placeName>
+                    <date calendar="gregorian" when="1871-02-15">February 15, 1871</date>
                     <date notAfter="1871-02-15T23:59:59-05:00" notBefore="1871-02-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

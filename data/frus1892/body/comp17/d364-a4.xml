@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Board of Hawaiian Evangelical
-                            Association</hi>,<lb/><hi rendition="#italic">Honolulu, Hawaiian
-                            Islands</hi></placeName>
-                    <date calendar="gregorian" when="1890-10-02"><hi rendition="#italic">October 2,
-                            1890</hi></date>
+                    <placeName>Board of Hawaiian Evangelical Association, Honolulu, Hawaiian
+                        Islands</placeName>
+                    <date calendar="gregorian" when="1890-10-02">October 2, 1890</date>
                     <date notAfter="1890-10-02T23:59:59-05:00" notBefore="1890-10-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Catholic Herald Office</hi>,<lb/><hi
-                            rendition="#italic">Lawrence, Mass.</hi></placeName>
-                    <date calendar="gregorian" when="1882-01-26"><hi rendition="#italic"
-                            >January</hi> 26, 1882</date>
+                    <placeName>Catholic Herald Office, Lawrence, Mass.</placeName>
+                    <date calendar="gregorian" when="1882-01-26">January 26, 1882</date>
                     <date notAfter="1882-01-26T23:59:59-05:00" notBefore="1882-01-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Cordova, Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1865-11-12"><hi rendition="#italic"
-                            >November</hi> 12, 1865.</date>
+                    <placeName>Cordova, Mexico</placeName>
+                    <date calendar="gregorian" when="1865-11-12">November 12, 1865.</date>
                     <date notAfter="1865-11-12T23:59:59-05:00" notBefore="1865-11-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[Enclosure,]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Cordova, Mexico,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Cordova, Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1865-11-12"><hi rendition="#italic"
                                 >November</hi> 12, 1865.</date></dateline></opener>
                 <p>I lingered near Grenada, endeavoring to arrange some business matters, until the

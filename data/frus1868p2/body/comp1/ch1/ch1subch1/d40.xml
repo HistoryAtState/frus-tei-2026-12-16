@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Spain in Washington,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1868-11-24"><hi rendition="#italic"
-                            >November</hi> 24, 1868.</date>
+                    <placeName>Legation of Spain in Washington, Washington</placeName>
+                    <date calendar="gregorian" when="1868-11-24">November 24, 1868.</date>
                     <date notAfter="1868-11-24T23:59:59-05:00" notBefore="1868-11-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of Spain in Washington,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1868-11-24"><hi rendition="#italic"
                                 >November</hi> 24, 1868.</date></dateline></opener>
                 <p>At one of the latest conferences in relation to the monitors Catawba and Oneota,

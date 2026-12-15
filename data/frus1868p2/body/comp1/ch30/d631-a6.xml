@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States of Colombia, Office of the
-                            Interior and Foreign Relations,</hi>
-                        <hi rendition="#italic">Bogota,</hi></placeName>
-                    <date calendar="gregorian" when="1867-07-05"><hi rendition="#italic">July</hi>
-                        5, 1867,</date>
+                    <placeName>United States of Colombia, Office of the Interior and Foreign
+                        Relations, Bogota</placeName>
+                    <date calendar="gregorian" when="1867-07-05">July 5, 1867</date>
                     <date notAfter="1867-07-05T23:59:59-05:00" notBefore="1867-07-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,9 +56,9 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States of Colombia, Office of
                                 the Interior and Foreign Relations,</hi>
-                            <hi rendition="#italic">Bogota,</hi></placeName>
+                            <hi rendition="#italic">Bogota</hi></placeName>,
                         <date calendar="gregorian" when="1867-07-05"><hi rendition="#italic"
-                                >July</hi> 5, 1867,</date></dateline></opener>
+                                >July</hi> 5, 1867</date>,</dateline></opener>
                 <p>The undersigned, secretary of the interior and foreign relations, has received
                     instructions from the citizen President of the United States of Colombia to
                     apply to <pb facs="1088" n="1028" xml:id="pg1028"/> his-excellency the envoy

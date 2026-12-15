@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi>
-                        <hi rendition="#italic">Washington,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1865-09-01"><hi rendition="#italic"
-                            >September</hi> 1, 1865.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1865-09-01">September 1, 1865.</date>
                     <date notAfter="1865-09-01T23:59:59-05:00" notBefore="1865-09-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +53,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State,</hi>
-                            <hi rendition="#italic">Washington,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Washington</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1865-09-01"><hi rendition="#italic"
                                 >September</hi> 1, 1865.</date></dateline></opener>
                 <p>His Excellency the <hi rendition="#small-caps">Governor of the State of</hi>——: </p>

@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation de Costa Rica</hi>,<lb/><hi
-                            rendition="#italic">Liege</hi></placeName>
-                    <date calendar="gregorian" when="1887-07-25"><hi rendition="#italic">July</hi>
-                        25, 1887</date>
+                    <placeName>Legation de Costa Rica, Liege</placeName>
+                    <date calendar="gregorian" when="1887-07-25">July 25, 1887</date>
                     <date notAfter="1887-07-25T23:59:59-05:00" notBefore="1887-07-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

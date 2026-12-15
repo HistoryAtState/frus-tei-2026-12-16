@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">H. B. M.’s Consulate, Hiogo and
-                            Osaka</hi></placeName>
-                    <date calendar="gregorian" when="1882-09-15"><hi rendition="#italic"
-                            >September</hi> 15, 1882</date>
+                    <placeName>H. B. M.’s Consulate, Hiogo and Osaka</placeName>
+                    <date calendar="gregorian" when="1882-09-15">September 15, 1882</date>
                     <date notAfter="1882-09-15T23:59:59-05:00" notBefore="1882-09-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

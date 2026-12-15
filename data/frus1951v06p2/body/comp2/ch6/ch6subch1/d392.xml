@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Colombo</hi></placeName>
+                    <placeName>Colombo</placeName>
                     <date calendar="gregorian" when="1951-08-09T20:00:00+05:30">August 9, 1951—8 p.
                         m.</date>
                     <date notAfter="1951-08-09T09:30:00-05:00" notBefore="1951-08-09T09:30:00-05:00"

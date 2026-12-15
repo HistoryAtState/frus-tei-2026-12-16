@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Yedo</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-01-10"><hi rendition="#italic"
-                            >January</hi> 10, 1863.</date>
+                    <placeName>Legation of the United States in Japan, Yedo</placeName>
+                    <date calendar="gregorian" when="1863-01-10">January 10, 1863.</date>
                     <date notAfter="1863-01-10T23:59:59-05:00" notBefore="1863-01-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 1.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Yedo</hi>,</placeName>
+                                Japan</hi>, <hi rendition="#italic">Yedo</hi></placeName>,
                         <date calendar="gregorian" when="1863-01-10"><hi rendition="#italic"
                                 >January</hi> 10, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have to inform you that while on a visit

@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Riyadh</hi></placeName>
+                    <placeName>Riyadh</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date" when="1956-08-24"
                             ><hi rendition="#italic">August 24, 1956</hi></date>
                     <date notAfter="1956-08-24T23:59:59-05:00" notBefore="1956-08-24T00:00:00-05:00"

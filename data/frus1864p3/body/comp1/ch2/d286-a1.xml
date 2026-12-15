@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">War Department, Adjutant General’s
-                            Office,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1864-08-20"><hi rendition="#italic">August</hi>
-                        20, 1864.</date>
+                    <placeName>War Department, Adjutant General’s Office, Washington</placeName>
+                    <date calendar="gregorian" when="1864-08-20">August 20, 1864.</date>
                     <date notAfter="1864-08-20T23:59:59-05:00" notBefore="1864-08-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">War Department, Adjutant General’s
                                 Office,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1864-08-20"><hi rendition="#italic"
                                 >August</hi> 20, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: In reply to the letter of the honorable

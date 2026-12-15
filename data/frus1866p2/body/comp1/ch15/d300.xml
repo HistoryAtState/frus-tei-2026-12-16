@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Cochabamba, Bolivia,</hi></placeName>
-                    <date calendar="gregorian" when="1866-08-07"><hi rendition="#italic">August</hi>
-                        7, 1866</date>
+                    <placeName>Legation of the United States, Cochabamba, Bolivia</placeName>
+                    <date calendar="gregorian" when="1866-08-07">August 7, 1866</date>
                     <date notAfter="1866-08-07T23:59:59-05:00" notBefore="1866-08-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 59.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Cochabamba, Bolivia,</hi></placeName>
+                            <hi rendition="#italic">Cochabamba, Bolivia</hi></placeName>,
                         <date calendar="gregorian" when="1866-08-07"><hi rendition="#italic"
                                 >August</hi> 7, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have had the honor to receive your

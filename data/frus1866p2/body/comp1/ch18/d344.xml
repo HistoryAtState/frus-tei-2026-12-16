@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States, Costa
-                            Rica,</hi>
-                        <hi rendition="#italic">San José,</hi></placeName>
-                    <date calendar="gregorian" when="1866-03-10"><hi rendition="#italic">March</hi>
-                        10, 1866</date>
+                    <placeName>Legation of the United States, Costa Rica, San José</placeName>
+                    <date calendar="gregorian" when="1866-03-10">March 10, 1866</date>
                     <date notAfter="1866-03-10T23:59:59-05:00" notBefore="1866-03-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +52,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States, Costa
                                 Rica,</hi>
-                            <hi rendition="#italic">San José,</hi></placeName>
+                            <hi rendition="#italic">San José</hi></placeName>,
                         <date calendar="gregorian" when="1866-03-10"><hi rendition="#italic"
                                 >March</hi> 10, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> On the 24th of last month Mr. Volio

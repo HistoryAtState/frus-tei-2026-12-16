@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Indian Service, Fort Peck,
-                            Indian Agency</hi>,<lb/><hi rendition="#italic">Fort Buford,
-                        Dak.</hi></placeName>
-                    <date calendar="gregorian" when="1879-10-25"><hi rendition="#italic"
-                            >October</hi> 25, 1879</date>
+                    <placeName>United States Indian Service, Fort Peck, Indian Agency, Fort Buford,
+                        Dak.</placeName>
+                    <date calendar="gregorian" when="1879-10-25">October 25, 1879</date>
                     <date notAfter="1879-10-25T23:59:59-05:00" notBefore="1879-10-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

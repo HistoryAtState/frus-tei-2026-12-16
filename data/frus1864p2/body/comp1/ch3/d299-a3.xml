@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>U<hi rendition="#small-caps">nited States Marshal’s Office</hi>, <hi
-                            rendition="#italic">Southern District of New York, N.
-                        Y.</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-03-01"><hi rendition="#italic">March</hi>
-                        1, 1864</date>
+                    <placeName>United States Marshal’s Office, Southern District of New York, N.
+                        Y.</placeName>
+                    <date calendar="gregorian" when="1864-03-01">March 1, 1864</date>
                     <date notAfter="1864-03-01T23:59:59-05:00" notBefore="1864-03-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName>U<hi rendition="#small-caps">nited States Marshal’s Office</hi>,
                                 <hi rendition="#italic">Southern District of New York, N.
-                            Y.</hi>,</placeName>
+                            Y.</hi></placeName>,
                         <date calendar="gregorian" when="1864-03-01"><hi rendition="#italic"
                                 >March</hi> 1, 1864</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to acknowledge the receipt

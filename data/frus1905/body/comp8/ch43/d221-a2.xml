@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Immigration Service, Office of the
-                            Commissioner</hi>,<lb/><hi rendition="#italic">San Francisco,
-                        Cal.</hi></placeName>
-                    <date calendar="gregorian" when="1905-07-17"><hi rendition="#italic">July 17,
-                            1905</hi></date>
+                    <placeName>Immigration Service, Office of the Commissioner, San Francisco,
+                        Cal.</placeName>
+                    <date calendar="gregorian" when="1905-07-17">July 17, 1905</date>
                     <date notAfter="1905-07-17T23:59:59-05:00" notBefore="1905-07-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

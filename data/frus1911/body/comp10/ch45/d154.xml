@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation</hi>,<lb/><hi
-                            rendition="#italic">Habana</hi></placeName>
-                    <date calendar="gregorian" when="1911-02-11"><hi rendition="#italic">February
-                            11, 1911</hi></date>
+                    <placeName>American Legation, Habana</placeName>
+                    <date calendar="gregorian" when="1911-02-11">February 11, 1911</date>
                     <date notAfter="1911-02-11T23:59:59-05:00" notBefore="1911-02-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

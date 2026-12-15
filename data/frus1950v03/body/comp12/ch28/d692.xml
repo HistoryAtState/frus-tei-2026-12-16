@@ -30,12 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi></placeName>
-                    <date calendar="gregorian" when="1950-11-25">November 25, 1950.<note n="1"
-                            xml:id="d692fn1">The precise date on which this paper was transmitted is
-                            uncertain. A notation on the bottom of page 1 reads “prob. post Nov.
-                            25.”</note>
-                    </date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1950-11-25">November 25, 1950.</date>
                     <date notAfter="1950-11-25T23:59:59-05:00" notBefore="1950-11-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

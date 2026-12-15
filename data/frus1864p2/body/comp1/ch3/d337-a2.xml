@@ -34,9 +34,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">St. John</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-03-11"><hi rendition="#italic">March</hi>
-                        11, 1864.</date>
+                    <placeName>St. John</placeName>
+                    <date calendar="gregorian" when="1864-03-11">March 11, 1864.</date>
                     <date notAfter="1864-03-11T23:59:59-05:00" notBefore="1864-03-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
 
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">St. John</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">St. John</hi></placeName>,
                         <date calendar="gregorian" when="1864-03-11"><hi rendition="#italic"
                                 >March</hi> 11, 1864.</date></dateline></opener>
                 <p>The memorial of the Chamber of Commerce of the city of St. John, in the province

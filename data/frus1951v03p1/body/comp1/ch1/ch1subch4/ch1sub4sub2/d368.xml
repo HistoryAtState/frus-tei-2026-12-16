@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Ottawa</hi></placeName>
+                    <placeName>Ottawa</placeName>
                     <date calendar="gregorian" when="1951-09-18T03:51:00-04:00">September 18,
                         1951—3:51 a. m.</date>
                     <date notAfter="1951-09-18T02:51:00-05:00" notBefore="1951-09-18T02:51:00-05:00"

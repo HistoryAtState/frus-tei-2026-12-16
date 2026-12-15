@@ -29,12 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Mexico,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1862-07-11"><hi rendition="#italic">July</hi>
-                        11, 1862.</date>
+                    <placeName>Legation of the United States of America, Mexico</placeName>
+                    <date calendar="gregorian" when="1862-07-11">July 11, 1862.</date>
                     <date notAfter="1862-07-11T23:59:59-05:00" notBefore="1862-07-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +52,8 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States of
                                 America,</hi>
-                            <hi rendition="#italic">Mexico,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Mexico</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1862-07-11"><hi rendition="#italic"
                                 >July</hi> 11, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> When my despatch of the 28th of June was

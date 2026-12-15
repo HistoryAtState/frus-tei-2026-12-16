@@ -33,8 +33,8 @@
             <settingDesc>
                 <setting>
                     <placeName/>
-                    <date calendar="gregorian" when="1865-05-09"><hi rendition="#italic">An imperial
-                            edict, published May</hi> 9, 1865.</date>
+                    <date calendar="gregorian" when="1865-05-09">An imperial edict, published May 9,
+                        1865.</date>
                     <date notAfter="1865-05-09T23:59:59-05:00" notBefore="1865-05-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

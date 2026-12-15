@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">H. M. S. Miranda</hi>,<lb/><hi
-                            rendition="#italic">Apia, Samoa</hi></placeName>
-                    <date calendar="gregorian" when="1886-09-05"><hi rendition="#italic"
-                            >September</hi> 5, 1886</date>
+                    <placeName>H. M. S. Miranda, Apia, Samoa</placeName>
+                    <date calendar="gregorian" when="1886-09-05">September 5, 1886</date>
                     <date notAfter="1886-09-05T23:59:59-05:00" notBefore="1886-09-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

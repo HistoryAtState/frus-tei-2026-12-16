@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Relations, Worship,
-                            and Colonization</hi>,<lb/><hi rendition="#italic"
-                        >Santiago</hi></placeName>
-                    <date calendar="gregorian" when="1905-07-22"><hi rendition="#italic">July 22,
-                            1905</hi></date>
+                    <placeName>Ministry of Foreign Relations, Worship, and Colonization,
+                        Santiago</placeName>
+                    <date calendar="gregorian" when="1905-07-22">July 22, 1905</date>
                     <date notAfter="1905-07-22T23:59:59-05:00" notBefore="1905-07-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

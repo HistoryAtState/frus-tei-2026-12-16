@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Government and Military Commandancy of
-                            the State of Sinaloa</hi>, <hi rendition="#italic"
-                        >Concordia</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-12-24"><hi rendition="#italic"
-                            >December</hi> 24, 1865.</date>
+                    <placeName>Government and Military Commandancy of the State of Sinaloa,
+                        Concordia</placeName>
+                    <date calendar="gregorian" when="1865-12-24">December 24, 1865.</date>
                     <date notAfter="1865-12-24T23:59:59-05:00" notBefore="1865-12-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Government and Military Commandancy
                                 of the State of Sinaloa</hi>, <hi rendition="#italic"
-                            >Concordia</hi>,</placeName>
+                            >Concordia</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-24"><hi rendition="#italic"
                                 >December</hi> 24, 1865.</date></dateline></opener>
                 <p>I have the honor to acknowledge the receipt from your department of the circulars

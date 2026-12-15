@@ -30,9 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Monrovia</hi>
-                    </placeName>
+                    <placeName>Monrovia</placeName>
                     <date calendar="gregorian" when="1918-12-05T11:00:00-00:43">December 5, 1918—11
                         a.m.</date>
                     <date notAfter="1918-12-05T06:43:00-05:00" notBefore="1918-12-05T06:43:00-05:00"

@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Admiralty,</hi></placeName>
-                    <date calendar="gregorian" when="1862-08-28"><hi rendition="#italic">August</hi>
-                        28, 1862.</date>
+                    <placeName>Admiralty</placeName>
+                    <date calendar="gregorian" when="1862-08-28">August 28, 1862.</date>
                     <date notAfter="1862-08-28T23:59:59-05:00" notBefore="1862-08-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Admiralty,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Admiralty</hi></placeName>,
                         <date calendar="gregorian" when="1862-08-28"><hi rendition="#italic"
                                 >August</hi> 28, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> With reference to your letters of the 5th

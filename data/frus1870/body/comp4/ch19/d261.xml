@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1870-06-11"><hi rendition="#italic">June</hi>
-                        11, 1870</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1870-06-11">June 11, 1870</date>
                     <date notAfter="1870-06-11T23:59:59-05:00" notBefore="1870-06-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. Thornton to Mr. Fish.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1870-06-11"><hi rendition="#italic"
                                 >June</hi> 11, 1870</date>. (Received June 13.)</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I had the honor to receive yesterday your

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Constitutional Army</hi>,<lb/><hi
-                            rendition="#small-caps">Headquarters of the Line of the
-                            North</hi>,<lb/><hi rendition="#italic">Monterey</hi></placeName>
-                    <date calendar="gregorian" when="1877-06-30"><hi rendition="#italic">June</hi>
-                        30, 1877</date>
+                    <placeName>Constitutional Army, Headquarters of the Line of the North,
+                        Monterey</placeName>
+                    <date calendar="gregorian" when="1877-06-30">June 30, 1877</date>
                     <date notAfter="1877-06-30T23:59:59-05:00" notBefore="1877-06-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

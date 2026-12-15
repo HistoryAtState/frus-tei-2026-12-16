@@ -147,7 +147,7 @@
                     <signed>FERNANDO GUZMAN.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Masaya,</hi></placeName>
+                                >Masaya</hi></placeName>,
                         <date calendar="gregorian" when="1867-03-01"><hi rendition="#italic"
                                 >March</hi> 1, 1867</date>.</dateline>
                 </closer>

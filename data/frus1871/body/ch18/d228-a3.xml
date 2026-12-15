@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">South Kensington Hotel</hi>, <hi
-                            rendition="#italic">Queen’s Gate Terrace,</hi></placeName>
-                    <date calendar="gregorian" when="1871-06-29"><hi rendition="#italic">June</hi>
-                        29, 1871.</date>
+                    <placeName>South Kensington Hotel, Queen’s Gate Terrace</placeName>
+                    <date calendar="gregorian" when="1871-06-29">June 29, 1871.</date>
                     <date notAfter="1871-06-29T23:59:59-05:00" notBefore="1871-06-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">South Kensington Hotel</hi>, <hi
-                                rendition="#italic">Queen’s Gate Terrace,</hi></placeName>
+                                rendition="#italic">Queen’s Gate Terrace</hi></placeName>,
                         <date calendar="gregorian" when="1871-06-29"><hi rendition="#italic"
                                 >June</hi> 29, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Dear Lord Granville:</hi> Many thanks for your

@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Bible Society, Levant Agency,
-                            Bible House</hi>,<lb/><hi rendition="#italic"
-                        >Constantinople</hi></placeName>
-                    <date calendar="gregorian" when="1888-05-01"><hi rendition="#italic">May</hi> 1,
-                        1888</date>
+                    <placeName>American Bible Society, Levant Agency, Bible House,
+                        Constantinople</placeName>
+                    <date calendar="gregorian" when="1888-05-01">May 1, 1888</date>
                     <date notAfter="1888-05-01T23:59:59-05:00" notBefore="1888-05-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

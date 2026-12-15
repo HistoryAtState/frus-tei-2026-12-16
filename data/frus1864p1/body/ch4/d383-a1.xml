@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Department of the Gulf,</hi>
-                        <hi rendition="#italic">Mobile, Alabama,</hi></placeName>
-                    <date calendar="gregorian" when="1863-06-07"><hi rendition="#italic">June</hi>
-                        7, 1863.</date>
+                    <placeName>Headquarters Department of the Gulf, Mobile, Alabama</placeName>
+                    <date calendar="gregorian" when="1863-06-07">June 7, 1863.</date>
                     <date notAfter="1863-06-07T23:59:59-05:00" notBefore="1863-06-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Department of the
                                 Gulf,</hi>
-                            <hi rendition="#italic">Mobile, Alabama,</hi></placeName>
+                            <hi rendition="#italic">Mobile, Alabama</hi></placeName>,
                         <date calendar="gregorian" when="1863-06-07"><hi rendition="#italic"
                                 >June</hi> 7, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The major general commanding directs me to

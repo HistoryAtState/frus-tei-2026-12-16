@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Panamá</hi></placeName>
+                    <placeName>Panamá</placeName>
                     <date calendar="gregorian" when="1945-06-02T17:00:00-05:00">June 55, 1945—5
                         p.m.</date>
                     <date notAfter="1945-06-02T17:00:00-05:00" notBefore="1945-06-02T17:00:00-05:00"

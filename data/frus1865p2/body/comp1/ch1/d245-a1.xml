@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Bahama Islands, New
-                        Providence</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-04-12"><hi rendition="#italic">On the</hi>
-                            12<hi rendition="#italic">th and</hi> 13<hi rendition="#italic">th days
-                            of April,</hi> 1865.</date>
+                    <placeName>Bahama Islands, New Providence</placeName>
+                    <date calendar="gregorian" when="1865-04-12">On the 12th and 13th days of April,
+                        1865.</date>
                     <date notAfter="1865-04-12T23:59:59-05:00" notBefore="1865-04-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Bahama Islands, New
-                            Providence</hi>,</placeName>
+                            Providence</hi></placeName>,
                         <date calendar="gregorian" when="1865-04-12"><hi rendition="#italic">On
                                 the</hi> 12<hi rendition="#italic">th and</hi> 13<hi
                                 rendition="#italic">th days of April,</hi>

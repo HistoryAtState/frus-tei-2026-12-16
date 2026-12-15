@@ -32,8 +32,7 @@
                     <placeName/>
                     <date ana="#date_undated-inferred-from-document-head" calendar="gregorian"
                         notAfter="1902-09-15T11:45:00+00:19" notBefore="1902-09-15T06:00:00+00:19"
-                        when="1902-09-15"><hi rendition="#italic">15 septembre 1902</hi> (<hi
-                            rendition="#italic">matin</hi>)</date>
+                        when="1902-09-15">15 septembre 1902 (matin)</date>
                     <date notAfter="1902-09-15T06:26:00-05:00" notBefore="1902-09-15T00:41:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

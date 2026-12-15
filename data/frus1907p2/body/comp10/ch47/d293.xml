@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">American Legation to Costa
-                            Rica,<lb/>Nicaragua, and San Salvador</hi>,<lb/><hi rendition="#italic"
-                            >San Jose, Costa Rica,</hi></placeName>
-                    <date calendar="gregorian" when="1907-08-24"><hi rendition="#italic">August 24,
-                            1907</hi></date>
+                    <placeName>American Legation to Costa Rica, Nicaragua, and San Salvador, San
+                        Jose, Costa Rica</placeName>
+                    <date calendar="gregorian" when="1907-08-24">August 24, 1907</date>
                     <date notAfter="1907-08-24T23:59:59-05:00" notBefore="1907-08-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >American Legation to Costa Rica,<lb/>Nicaragua, and San
                                 Salvador</hi>,<lb/><hi rendition="#italic">San Jose, Costa
-                                Rica,</hi></placeName>, <date calendar="gregorian" when="1907-08-24"
+                                Rica</hi></placeName>,, <date calendar="gregorian" when="1907-08-24"
                                 ><hi rendition="#italic">August 24, 1907</hi></date>.</dateline>
                     <seg rendition="#float-left">No. 4.]</seg></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to forward herewith

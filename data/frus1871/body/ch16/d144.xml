@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1871-04-14"><hi rendition="#italic">April</hi>
-                        14, 1871</date>
+                    <placeName>Legation of the United States, Paris</placeName>
+                    <date calendar="gregorian" when="1871-04-14">April 14, 1871</date>
                     <date notAfter="1871-04-14T23:59:59-05:00" notBefore="1871-04-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 418.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Paris,</hi></placeName>
+                                <hi rendition="#italic">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1871-04-14"><hi rendition="#italic"
                                 >April</hi> 14, 1871</date>. (Received April
                     27.)</dateline></opener>

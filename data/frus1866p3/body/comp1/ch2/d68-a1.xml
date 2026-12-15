@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Depot of Foreign Relations and
-                            Government</hi>, <hi rendition="#italic">Paso del
-                        Norte</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-03-30"><hi rendition="#italic">March</hi>
-                        30, 1866.</date>
+                    <placeName>Depot of Foreign Relations and Government, Paso del Norte</placeName>
+                    <date calendar="gregorian" when="1866-03-30">March 30, 1866.</date>
                     <date notAfter="1866-03-30T23:59:59-05:00" notBefore="1866-03-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -59,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Depot of Foreign Relations and
                                 Government</hi>, <hi rendition="#italic">Paso del
-                            Norte</hi>,</placeName>
+                            Norte</hi></placeName>,
                         <date calendar="gregorian" when="1866-03-30"><hi rendition="#italic"
                                 >March</hi> 30, 1866.</date></dateline></opener>
                 <p>In the supplement to No. 13 of the official paper of the government which I send,

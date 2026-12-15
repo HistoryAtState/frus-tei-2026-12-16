@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Montevideo</hi></placeName>
+                    <placeName>Montevideo</placeName>
                     <date calendar="gregorian" when="1942-07-19T16:00:00-03:00">July 19, 1942—4
                         p.m.</date>
                     <date notAfter="1942-07-19T14:00:00-05:00" notBefore="1942-07-19T14:00:00-05:00"

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Monrovia</hi></placeName>
+                    <placeName>Monrovia</placeName>
                     <date calendar="gregorian" when="1945-10-24T17:00:00-00:44">October 24, 1945—5
                         p.m.</date>
                     <date notAfter="1945-10-24T12:44:00-05:00" notBefore="1945-10-24T12:44:00-05:00"

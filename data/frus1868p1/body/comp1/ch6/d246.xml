@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Department of the
-                            Columbia</hi>, <hi rendition="#italic">Portland,
-                        Oregon,</hi></placeName>
-                    <date calendar="gregorian" when="1867-12-05"><hi rendition="#italic"
-                            >December</hi> 5, 1867.</date>
+                    <placeName>Headquarters Department of the Columbia, Portland, Oregon</placeName>
+                    <date calendar="gregorian" when="1867-12-05">December 5, 1867.</date>
                     <date notAfter="1867-12-05T23:59:59-05:00" notBefore="1867-12-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +51,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters Department of the
                                 Columbia</hi>, <hi rendition="#italic">Portland,
-                            Oregon,</hi></placeName>
+                            Oregon</hi></placeName>,
                         <date calendar="gregorian" when="1867-12-05"><hi rendition="#italic"
                                 >December</hi> 5, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to report that, on the

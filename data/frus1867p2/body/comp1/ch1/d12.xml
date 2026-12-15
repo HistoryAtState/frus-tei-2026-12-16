@@ -29,12 +29,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">Constantinople,</hi></placeName>
+                    <placeName>Legation of the United States of America, Constantinople</placeName>
                     <date ana="#date_imprecise-inferred-from-date-rules" calendar="gregorian"
                         notAfter="1867-08-31T23:59:59+01:55" notBefore="1867-08-01T00:00:00+01:55"
-                        when="1867-08"><hi rendition="#italic">August,</hi> 1867</date>
+                        when="1867-08">August, 1867</date>
                     <date notAfter="1867-08-31T17:04:59-05:00" notBefore="1867-07-31T17:05:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <seg rendition="#float-left">No. 224.]</seg>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >Legation of the United States of America,</hi>
-                            <hi rendition="#italic">Constantinople,</hi></placeName>
+                            <hi rendition="#italic">Constantinople</hi></placeName>,
                         <date ana="#date_imprecise-inferred-from-date-rules" calendar="gregorian"
                             notAfter="1867-08-31T23:59:59+01:55"
                             notBefore="1867-08-01T00:00:00+01:55" when="1867-08"><hi

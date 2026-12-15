@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1868-06-16"><hi rendition="#italic">June</hi>
-                        16, 1868.</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1868-06-16">June 16, 1868.</date>
                     <date notAfter="1868-06-16T23:59:59-05:00" notBefore="1868-06-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Señor Romero to Mr. Hunter,.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Washington</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1868-06-16"><hi rendition="#italic"
                                 >June</hi> 16, 1868.</date></dateline></opener>
                 <p>Mr. Romero presents his respects to Mr. William Hunter, and has the honor to

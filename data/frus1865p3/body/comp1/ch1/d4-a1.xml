@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Vienna,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-07"><hi rendition="#italic"
-                            >December</hi> 7, 1864.</date>
+                    <placeName>Vienna</placeName>
+                    <date calendar="gregorian" when="1864-12-07">December 7, 1864.</date>
                     <date notAfter="1864-12-07T23:59:59-05:00" notBefore="1864-12-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Count Mensdorff to Mr. Motley</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Vienna,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Vienna</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-07"><hi rendition="#italic"
                                 >December</hi> 7, 1864.</date></dateline></opener>
                 <p>The undersigned, minister of the imperial household and of foreign affairs, has

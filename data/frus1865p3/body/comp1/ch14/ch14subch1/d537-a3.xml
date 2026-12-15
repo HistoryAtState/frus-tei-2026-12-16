@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of The Mexican Express
-                            Company</hi>, <hi rendition="#italic">No.</hi> 5 <hi rendition="#italic"
-                            >New Street, New York,</hi></placeName>
-                    <date calendar="gregorian" when="1865-10-23"><hi rendition="#italic"
-                            >October</hi> 23, 1865.</date>
+                    <placeName>Office of The Mexican Express Company, No. 5 New Street, New
+                        York</placeName>
+                    <date calendar="gregorian" when="1865-10-23">October 23, 1865.</date>
                     <date notAfter="1865-10-23T23:59:59-05:00" notBefore="1865-10-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Office of The Mexican Express
                                 Company</hi>, <hi rendition="#italic">No.</hi> 5 <hi
-                                rendition="#italic">New Street, New York,</hi></placeName>
+                                rendition="#italic">New Street, New York</hi></placeName>,
                         <date calendar="gregorian" when="1865-10-23"><hi rendition="#italic"
                                 >October</hi> 23, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The New York journals of this morning

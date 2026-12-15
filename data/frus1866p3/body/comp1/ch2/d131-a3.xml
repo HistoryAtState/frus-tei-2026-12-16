@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Republic, San Felipe del
-                            Agua</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-10-11"><hi rendition="#italic"
-                            >October</hi> 11, 1866.</date>
+                    <placeName>Mexican Republic, San Felipe del Agua</placeName>
+                    <date calendar="gregorian" when="1866-10-11">October 11, 1866.</date>
                     <date notAfter="1866-10-11T23:59:59-05:00" notBefore="1866-10-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Mexican Republic, San Felipe del
-                                Agua</hi>,</placeName>
+                                Agua</hi></placeName>,
                         <date calendar="gregorian" when="1866-10-11"><hi rendition="#italic"
                                 >October</hi> 11, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Esteemed Comrade</hi>: Under date of the 4th instant

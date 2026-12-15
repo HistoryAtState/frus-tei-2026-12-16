@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Havana</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-07-23"><hi rendition="#italic">July</hi>
-                        23, 1862.</date>
+                    <placeName>Havana</placeName>
+                    <date calendar="gregorian" when="1862-07-23">July 23, 1862.</date>
                     <date notAfter="1862-07-23T23:59:59-05:00" notBefore="1862-07-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                         Company.</hi></head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Havana</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Havana</hi></placeName>,
                         <date calendar="gregorian" when="1862-07-23"><hi rendition="#italic"
                                 >July</hi> 23, 1862.</date></dateline></opener>
                 <p>Amount of damages which, according to the notes of expenses presented by the

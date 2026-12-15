@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>1 <hi rendition="#small-caps">Somerset Street,
-                        Boston</hi></placeName>
-                    <date calendar="gregorian" when="1884-10-17"><hi rendition="#italic"
-                            >October</hi> 17, 1884</date>
+                    <placeName>1 Somerset Street, Boston</placeName>
+                    <date calendar="gregorian" when="1884-10-17">October 17, 1884</date>
                     <date notAfter="1884-10-17T23:59:59-05:00" notBefore="1884-10-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

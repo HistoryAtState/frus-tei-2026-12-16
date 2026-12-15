@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Austin, Texas</hi></placeName>
-                    <date calendar="gregorian" when="1915-11-02T12:15:00-06:00">
-                        <hi rendition="#italic">November 2, 1915—12.15 p.m.</hi>
-                    </date>
+                    <placeName>Austin, Texas</placeName>
+                    <date calendar="gregorian" when="1915-11-02T12:15:00-06:00">November 2,
+                        1915—12.15 p.m.</date>
                     <date notAfter="1915-11-02T13:15:00-05:00" notBefore="1915-11-02T13:15:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

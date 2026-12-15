@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Caracas</hi></placeName>
+                    <placeName>Caracas</placeName>
                     <date calendar="gregorian" when="1943-03-08">March 8, 1943</date>
                     <date notAfter="1943-03-08T23:59:59-05:00" notBefore="1943-03-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

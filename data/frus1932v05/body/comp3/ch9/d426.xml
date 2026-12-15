@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Rio de Janeiro</hi></placeName>
+                    <placeName>Rio de Janeiro</placeName>
                     <date calendar="gregorian" when="1932-07-18T16:00:00-03:00">July 18, 1932—4
                         p.m.</date>
                     <date notAfter="1932-07-18T14:00:00-05:00" notBefore="1932-07-18T14:00:00-05:00"

@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Mexico in the United
-                            States</hi>,<lb/><hi rendition="#italic">New York</hi></placeName>
-                    <date calendar="gregorian" when="1882-08-14"><hi rendition="#italic">August</hi>
-                        14, 1882</date>
+                    <placeName>Legation of Mexico in the United States, New York</placeName>
+                    <date calendar="gregorian" when="1882-08-14">August 14, 1882</date>
                     <date notAfter="1882-08-14T23:59:59-05:00" notBefore="1882-08-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

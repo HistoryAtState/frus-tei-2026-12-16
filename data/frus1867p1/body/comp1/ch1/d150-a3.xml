@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">State of New York</hi>, <hi
-                            rendition="#italic">City and County of <placeName type="city">New
-                                York</placeName>, ss:</hi></placeName>
+                    <placeName>State of New York, City and County of <placeName type="city">New
+                        York</placeName>, ss</placeName>
                     <date/>
                     <date ana="#date_undated-inferred-from-parent-document"
                         notAfter="1867-09-24T23:59:59-05:00" notBefore="1867-09-24T00:00:00-05:00"
@@ -57,7 +56,7 @@
                     <dateline rendition="#float-left">
                         <placeName><hi rendition="#small-caps">State of New York</hi>, <hi
                                 rendition="#italic">City and County of <placeName type="city">New
-                                    York</placeName>, ss:</hi></placeName></dateline>
+                                    York</placeName>, ss</hi></placeName>:</dateline>
                 </opener>
                 <p>I, William C. Conner, clerk of the city and county of New York, and also clerk of
                     the supreme court for the said city and county, being a court of record, do

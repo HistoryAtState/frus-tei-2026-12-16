@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Consulate,</hi>
-                        <hi rendition="#italic">Liverpool,</hi></placeName>
-                    <date calendar="gregorian" when="1862-03-22"><hi rendition="#italic">March</hi>
-                        22, 1862.</date>
+                    <placeName>United States Consulate, Liverpool</placeName>
+                    <date calendar="gregorian" when="1862-03-22">March 22, 1862.</date>
                     <date notAfter="1862-03-22T23:59:59-05:00" notBefore="1862-03-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Consulate,</hi>
-                            <hi rendition="#italic">Liverpool,</hi></placeName>
+                            <hi rendition="#italic">Liverpool</hi></placeName>,
                         <date calendar="gregorian" when="1862-03-22"><hi rendition="#italic"
                                 >March</hi> 22, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The Oreto is still in the river. A flatboat

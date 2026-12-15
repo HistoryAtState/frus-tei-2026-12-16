@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ligue des Patriotes</hi>,<lb/>22 <hi
-                            rendition="#italic">Hue St. Augustin, Paris</hi></placeName>
-                    <date calendar="gregorian" when="1887-08-19"><hi rendition="#italic">August</hi>
-                        19, 1887</date>
+                    <placeName>Ligue des Patriotes, 22 Hue St. Augustin, Paris</placeName>
+                    <date calendar="gregorian" when="1887-08-19">August 19, 1887</date>
                     <date notAfter="1887-08-19T23:59:59-05:00" notBefore="1887-08-19T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

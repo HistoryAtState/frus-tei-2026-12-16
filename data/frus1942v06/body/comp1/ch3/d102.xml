@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Santiago</hi></placeName>
+                    <placeName>Santiago</placeName>
                     <date calendar="gregorian" when="1942-08-31T17:30:00-04:00">August 31, 1942—5:30
                         p.m.</date>
                     <date notAfter="1942-08-31T16:30:00-05:00" notBefore="1942-08-31T16:30:00-05:00"

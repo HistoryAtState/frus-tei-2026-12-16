@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>7 <hi rendition="#small-caps">Sweeting Street, Dale Street,</hi>
-                        <hi rendition="#italic">Liverpool,</hi></placeName>
-                    <date calendar="gregorian" when="1864-08-07"><hi rendition="#italic">August</hi>
-                        7, 1864.</date>
+                    <placeName>7 Sweeting Street, Dale Street, Liverpool</placeName>
+                    <date calendar="gregorian" when="1864-08-07">August 7, 1864.</date>
                     <date notAfter="1864-08-07T23:59:59-05:00" notBefore="1864-08-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>7 <hi rendition="#small-caps">Sweeting Street, Dale Street,</hi>
-                            <hi rendition="#italic">Liverpool,</hi></placeName>
+                            <hi rendition="#italic">Liverpool</hi></placeName>,
                         <date calendar="gregorian" when="1864-08-07"><hi rendition="#italic"
                                 >August</hi> 7, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord</hi>: Referring to my letter to your lordship

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">San José,</hi></placeName>
-                    <date calendar="gregorian" when="1868-04-20"><hi rendition="#italic">April</hi>
-                        20, 1868.</date>
+                    <placeName>San José</placeName>
+                    <date calendar="gregorian" when="1868-04-20">April 20, 1868.</date>
                     <date notAfter="1868-04-20T23:59:59-05:00" notBefore="1868-04-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Captain Kinderling to Mr. Lahmann.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">San José,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">San José</hi></placeName>,
                         <date calendar="gregorian" when="1868-04-20"><hi rendition="#italic"
                                 >April</hi> 20, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Hon Sir:</hi> I have the honor to make the following

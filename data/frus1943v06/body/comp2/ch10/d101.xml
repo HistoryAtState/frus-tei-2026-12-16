@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">San José</hi></placeName>
+                    <placeName>San José</placeName>
                     <date calendar="gregorian" when="1943-03-12T12:00:00-06:00">March 12,
                         1943—noon</date>
                     <date notAfter="1943-03-12T13:00:00-05:00" notBefore="1943-03-12T13:00:00-05:00"

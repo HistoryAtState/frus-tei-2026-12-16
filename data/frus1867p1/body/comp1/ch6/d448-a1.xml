@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Interior Department, Sanitary
-                            Division</hi>, <hi rendition="#italic">Madrid</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-01-09"><hi rendition="#italic"
-                            >January</hi> 9, 1867</date>
+                    <placeName>Interior Department, Sanitary Division, Madrid</placeName>
+                    <date calendar="gregorian" when="1867-01-09">January 9, 1867</date>
                     <date notAfter="1867-01-09T23:59:59-05:00" notBefore="1867-01-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Interior Department, Sanitary
-                                Division</hi>, <hi rendition="#italic">Madrid</hi>,</placeName>
+                                Division</hi>, <hi rendition="#italic">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1867-01-09"><hi rendition="#italic"
                                 >January</hi> 9, 1867</date>.</dateline>
                 </opener>

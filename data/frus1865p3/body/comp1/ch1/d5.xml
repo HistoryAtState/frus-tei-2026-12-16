@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Vienna,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-13"><hi rendition="#italic"
-                            >February</hi> 13, 1865.</date>
+                    <placeName>Legation of the United States, Vienna</placeName>
+                    <date calendar="gregorian" when="1865-02-13">February 13, 1865.</date>
                     <date notAfter="1865-02-13T23:59:59-05:00" notBefore="1865-02-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                     <seg rendition="#float-left">No. 87.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Vienna,</hi></placeName>
+                            <hi rendition="#italic">Vienna</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-13"><hi rendition="#italic"
                                 >February</hi> 13, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>:* * * * * * * * * * * *</p>

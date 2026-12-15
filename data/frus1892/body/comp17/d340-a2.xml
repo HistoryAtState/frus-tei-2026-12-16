@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ponape</hi></placeName>
-                    <date calendar="gregorian" when="1887-06-05"><hi rendition="#italic">June 5,
-                            1887</hi></date>
+                    <placeName>Ponape</placeName>
+                    <date calendar="gregorian" when="1887-06-05">June 5, 1887</date>
                     <date notAfter="1887-06-05T23:59:59-05:00" notBefore="1887-06-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

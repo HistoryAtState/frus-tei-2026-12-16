@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">San José</hi></placeName>
+                    <placeName>San José</placeName>
                     <date calendar="gregorian" when="1947-09-20T20:00:00-06:00">September 20, 1947—8
                         p.m.</date>
                     <date notAfter="1947-09-20T21:00:00-05:00" notBefore="1947-09-20T21:00:00-05:00"

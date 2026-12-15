@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Council of State, Cabinet of the
-                            Vice-President</hi>, <hi rendition="#italic">Paris</hi>,</placeName>
-                    <date calendar="gregorian" when="1867-05-07"><hi rendition="#italic">May</hi> 7,
-                        1867</date>
+                    <placeName>Council of State, Cabinet of the Vice-President, Paris</placeName>
+                    <date calendar="gregorian" when="1867-05-07">May 7, 1867</date>
                     <date notAfter="1867-05-07T23:59:59-05:00" notBefore="1867-05-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -61,7 +59,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Council of State, Cabinet of the
-                                Vice-President</hi>, <hi rendition="#italic">Paris</hi>,</placeName>
+                                Vice-President</hi>, <hi rendition="#italic">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1867-05-07"><hi rendition="#italic"
                                 >May</hi> 7, 1867</date>.</dateline>
                 </opener>

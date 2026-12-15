@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters United States Forces on the
-                            Rio Grande</hi>, <hi rendition="#italic">Brownsville,
-                        Texas</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-01-24"><hi rendition="#italic"
-                            >January</hi> 24, 1864.</date>
+                    <placeName>Headquarters United States Forces on the Rio Grande, Brownsville,
+                        Texas</placeName>
+                    <date calendar="gregorian" when="1864-01-24">January 24, 1864.</date>
                     <date notAfter="1864-01-24T23:59:59-05:00" notBefore="1864-01-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters United States Forces on
                                 the Rio Grande</hi>, <hi rendition="#italic">Brownsville,
-                            Texas</hi>,</placeName>
+                            Texas</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-24"><hi rendition="#italic"
                                 >January</hi> 24, 1864.</date></dateline></opener>
                 <p>Permission is merely granted the brigantine Scylla, Captain Loud, master, to

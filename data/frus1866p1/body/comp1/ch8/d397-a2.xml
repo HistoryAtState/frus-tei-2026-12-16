@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States</hi>, <hi
-                            rendition="#italic">Niuchwang,</hi></placeName>
-                    <date calendar="gregorian" when="1866-04-08"><hi rendition="#italic">April</hi>
-                        8, 1866.</date>
+                    <placeName>Consulate of the United States, Niuchwang</placeName>
+                    <date calendar="gregorian" when="1866-04-08">April 8, 1866.</date>
                     <date notAfter="1866-04-08T23:59:59-05:00" notBefore="1866-04-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States</hi>,
-                                <hi rendition="#italic">Niuchwang,</hi></placeName>
+                                <hi rendition="#italic">Niuchwang</hi></placeName>,
                         <date calendar="gregorian" when="1866-04-08"><hi rendition="#italic"
                                 >April</hi> 8, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Eight days having elapsed since the two

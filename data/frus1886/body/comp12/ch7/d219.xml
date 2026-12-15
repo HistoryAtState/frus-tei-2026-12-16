@@ -30,9 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName type="venue"><hi rendition="#small-caps">Balmoral</hi></placeName>
-                    <date calendar="gregorian" when="1886-09-03T14:30:00+00:00"><hi
-                            rendition="#italic">September</hi> 3, 1886, 2.30 p.m.</date>
+                    <placeName type="venue">Balmoral</placeName>
+                    <date calendar="gregorian" when="1886-09-03T14:30:00+00:00">September 3, 1886,
+                        2.30 p.m.</date>
                     <date notAfter="1886-09-03T09:30:00-05:00" notBefore="1886-09-03T09:30:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State for Foreign
-                            Relations,<lb/>Republic of Haiti</hi>,<lb/><hi rendition="#italic">Port
-                            au Prince, Haiti</hi></placeName>
-                    <date calendar="gregorian" when="1899-08-03"><hi rendition="#italic">August 3,
-                            1899</hi></date>
+                    <placeName>Department of State for Foreign Relations, Republic of Haiti, Port au
+                        Prince, Haiti</placeName>
+                    <date calendar="gregorian" when="1899-08-03">August 3, 1899</date>
                     <date notAfter="1899-08-03T23:59:59-05:00" notBefore="1899-08-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

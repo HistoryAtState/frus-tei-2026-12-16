@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Harpoot, Turkey</hi></placeName>
-                    <date calendar="gregorian" when="1895-12-18"><hi rendition="#italic">December
-                            18, 1895</hi></date>
+                    <placeName>Harpoot, Turkey</placeName>
+                    <date calendar="gregorian" when="1895-12-18">December 18, 1895</date>
                     <date notAfter="1895-12-18T23:59:59-05:00" notBefore="1895-12-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

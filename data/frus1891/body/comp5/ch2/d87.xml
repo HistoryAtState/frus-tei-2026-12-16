@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs</hi>,<lb/><hi
-                            rendition="#italic">San Salvador</hi></placeName>
+                    <placeName>Ministry of Foreign Affairs, San Salvador</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1891-08-09T23:59:59-05:56"
                         notBefore="1891-08-08T00:00:00-05:56">undated</date>

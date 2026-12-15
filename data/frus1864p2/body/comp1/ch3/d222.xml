@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi>
-                        <hi rendition="#italic">Washington,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1864-01-05"><hi rendition="#italic"
-                            >January</hi> 5, 1864.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1864-01-05">January 5, 1864.</date>
                     <date notAfter="1864-01-05T23:59:59-05:00" notBefore="1864-01-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,8 +50,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State,</hi>
-                            <hi rendition="#italic">Washington,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Washington</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1864-01-05"><hi rendition="#italic"
                                 >January</hi> 5, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord</hi>: The frequency with which applications

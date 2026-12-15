@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Florence,</hi></placeName>
-                    <date calendar="gregorian" when="1866-08-27"><hi rendition="#italic">August</hi>
-                        27, 1866</date>
+                    <placeName>Legation of the United States, Florence</placeName>
+                    <date calendar="gregorian" when="1866-08-27">August 27, 1866</date>
                     <date notAfter="1866-08-27T23:59:59-05:00" notBefore="1866-08-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#float-left">No. 157.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Florence,</hi></placeName>
+                            <hi rendition="#italic">Florence</hi></placeName>,
                         <date calendar="gregorian" when="1866-08-27"><hi rendition="#italic"
                                 >August</hi> 27, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: By a telegram from Berlin we learn that a

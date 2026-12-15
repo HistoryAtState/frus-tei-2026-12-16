@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Berne</hi></placeName>
-                    <date calendar="gregorian" when="1871-08-03"><hi rendition="#italic">August</hi>
-                        3, 1871</date>
+                    <placeName>Legation of the United States, Berne</placeName>
+                    <date calendar="gregorian" when="1871-08-03">August 3, 1871</date>
                     <date notAfter="1871-08-03T23:59:59-05:00" notBefore="1871-08-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -87,7 +85,7 @@
                     <pb facs="1098" n="884" xml:id="pg884"/>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Berne,</hi></placeName>
+                                <hi rendition="#italic">Berne</hi></placeName>,
                         <date calendar="gregorian" when="1871-08-03"><hi rendition="#italic"
                                 >August</hi> 3, 1871.</date></dateline></closer>
                 <postscript>

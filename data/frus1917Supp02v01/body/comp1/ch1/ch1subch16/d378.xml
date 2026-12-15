@@ -30,14 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Jassy</hi></placeName>
-                    <date calendar="gregorian" when="1917-12-02T22:00:00+00:00">
-                        <hi rendition="#italic">December 2</hi> [?],<note n="1" xml:id="d378fn1"
-                            >Note dates of telegrams quoted in preceding document and referred to
-                            herein.</note>
-                        <hi rendition="#italic">1917, 10 p.m.</hi>
-                    </date>
+                    <placeName>Jassy</placeName>
+                    <date calendar="gregorian" when="1917-12-02T22:00:00+00:00">December 2 [?],
+                        1917, 10 p.m.</date>
                     <date notAfter="1917-12-02T17:00:00-05:00" notBefore="1917-12-02T17:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

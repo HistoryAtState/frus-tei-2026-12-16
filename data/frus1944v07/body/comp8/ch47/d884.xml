@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Habana</hi></placeName>
+                    <placeName>Habana</placeName>
                     <date calendar="gregorian" when="1944-10-02T14:25:00-05:00">October 2, 1944—2:25
                         p.m.</date>
                     <date notAfter="1944-10-02T14:25:00-05:00" notBefore="1944-10-02T14:25:00-05:00"

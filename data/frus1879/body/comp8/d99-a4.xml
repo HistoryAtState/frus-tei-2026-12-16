@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States of America
-                            at Valparaiso</hi></placeName>
-                    <date calendar="gregorian" when="1879-03-22"><hi rendition="#italic">March</hi>
-                        22, 1879</date>
+                    <placeName>Consulate of the United States of America at Valparaiso</placeName>
+                    <date calendar="gregorian" when="1879-03-22">March 22, 1879</date>
                     <date notAfter="1879-03-22T23:59:59-05:00" notBefore="1879-03-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

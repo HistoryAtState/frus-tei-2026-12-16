@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paso de la Piedad</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-07-29"><hi rendition="#italic">July</hi>
-                        29, 1866.</date>
+                    <placeName>Paso de la Piedad</placeName>
+                    <date calendar="gregorian" when="1866-07-29">July 29, 1866.</date>
                     <date notAfter="1866-07-29T23:59:59-05:00" notBefore="1866-07-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>[Letter omitted.]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paso de la Piedad</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Paso de la Piedad</hi></placeName>,
                         <date calendar="gregorian" when="1866-07-29"><hi rendition="#italic"
                                 >July</hi> 29, 1866.</date></dateline></opener>
                 <p>To Messrs. <hi rendition="#small-caps">Auza</hi> and V<hi rendition="#small-caps"

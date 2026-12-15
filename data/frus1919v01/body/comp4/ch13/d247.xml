@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">U.S.S. “George
-                        Washington,”</hi></placeName>
-                    <date calendar="gregorian" when="1919-09-29T21:35:00-04:00"><hi
-                            rendition="#italic">September 29, 1919,9.35 p.m.</hi></date>
+                    <placeName>U.S.S. “George Washington,”</placeName>
+                    <date calendar="gregorian" when="1919-09-29T21:35:00-04:00">September 29,
+                        1919,9.35 p.m.</date>
                     <date notAfter="1919-09-29T20:35:00-05:00" notBefore="1919-09-29T20:35:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

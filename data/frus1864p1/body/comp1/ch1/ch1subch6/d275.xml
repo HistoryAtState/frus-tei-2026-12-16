@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Government House, Halifax,</hi>
-                        <hi rendition="#italic">Nova Scotia,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-06"><hi rendition="#italic"
-                            >January</hi> 6, 1864.</date>
+                    <placeName>Government House, Halifax, Nova Scotia</placeName>
+                    <date calendar="gregorian" when="1864-01-06">January 6, 1864.</date>
                     <date notAfter="1864-01-06T23:59:59-05:00" notBefore="1864-01-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Government House, Halifax,</hi>
-                            <hi rendition="#italic">Nova Scotia,</hi></placeName>
+                            <hi rendition="#italic">Nova Scotia</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-06"><hi rendition="#italic"
                                 >January</hi> 6, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord Duke:</hi> On the 24th ultimo I had the honor

@@ -70,7 +70,7 @@
                 </table>
                 <closer>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Mexico,</hi></placeName>
+                                >Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1868-03-10"><hi rendition="#italic"
                                 >March</hi> 10, 1868</date>.</dateline>
                     <lb/>

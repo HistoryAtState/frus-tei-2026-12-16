@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Buenos Ayres,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-14"><hi rendition="#italic"
-                            >December</hi> 14, 1865</date>
+                    <placeName>Buenos Ayres</placeName>
+                    <date calendar="gregorian" when="1865-12-14">December 14, 1865</date>
                     <date notAfter="1865-12-14T23:59:59-05:00" notBefore="1865-12-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Washburn to Admiral Godon.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Buenos Ayres,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Buenos Ayres</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-14"><hi rendition="#italic"
                                 >December</hi> 14, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My Dear Sir:</hi> You see by the date of this that I

@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Guatemala</hi></placeName>
+                    <placeName>Guatemala</placeName>
                     <date calendar="gregorian" when="1948-10-28T06:00:00-06:00">October 28, 1948—6
                         a. m.</date>
                     <date notAfter="1948-10-28T07:00:00-05:00" notBefore="1948-10-28T07:00:00-05:00"

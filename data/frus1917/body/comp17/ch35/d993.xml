@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Legation</hi>, <lb/>
-                        <hi rendition="#italic">Port au Prince</hi></placeName>
-                    <date calendar="gregorian" when="1917-02-26T17:00:00-05:00">
-                        <hi rendition="#italic">February 26, 1917, 5 p.m.</hi>
-                    </date>
+                    <placeName>American Legation, Port au Prince</placeName>
+                    <date calendar="gregorian" when="1917-02-26T17:00:00-05:00">February 26, 1917, 5
+                        p.m.</date>
                     <date notAfter="1917-02-26T17:00:00-05:00" notBefore="1917-02-26T17:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

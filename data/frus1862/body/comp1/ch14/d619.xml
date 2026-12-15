@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Copenhagen,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1862-11-04"><hi rendition="#italic"
-                            >November</hi> 4, 1862.</date>
+                    <placeName>Legation of the United States, Copenhagen</placeName>
+                    <date calendar="gregorian" when="1862-11-04">November 4, 1862.</date>
                     <date notAfter="1862-11-04T23:59:59-05:00" notBefore="1862-11-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,8 +51,8 @@
                 <opener><seg rendition="#float-left">No. 82.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Copenhagen,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Copenhagen</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1862-11-04"><hi rendition="#italic"
                                 >November</hi> 4, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> A. Dudley Mann, the confederate

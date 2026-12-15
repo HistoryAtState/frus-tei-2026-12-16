@@ -29,9 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Grankulla</hi> (<hi rendition="#small-caps"
-                            >Helsinki</hi>)</placeName>
+                    <placeName>Grankulla (Helsinki)</placeName>
                     <date calendar="gregorian" when="1940-01-18T10:00:00+02:00">January 18, 1940—10
                         a.m.</date>
                     <date notAfter="1940-01-18T03:00:00-05:00" notBefore="1940-01-18T03:00:00-05:00"

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">San Antonio de las
-                        Huertas,</hi></placeName>
-                    <date calendar="gregorian" when="1866-06-07"><hi rendition="#italic">June</hi>
-                        7, 1866.</date>
+                    <placeName>San Antonio de las Huertas</placeName>
+                    <date calendar="gregorian" when="1866-06-07">June 7, 1866.</date>
                     <date notAfter="1866-06-07T23:59:59-05:00" notBefore="1866-06-07T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">San Antonio de las
-                            Huertas,</hi></placeName>
+                            Huertas</hi></placeName>,
                         <date calendar="gregorian" when="1866-06-07"><hi rendition="#italic"
                                 >June</hi> 7, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> In reply to your two very acceptable

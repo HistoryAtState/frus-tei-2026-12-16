@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris</hi></placeName>
+                    <placeName>Paris</placeName>
                     <date ana="#date_imprecise-inferred-from-document-content" calendar="gregorian"
                         notAfter="1953-10-08T23:59:59+01:00" notBefore="1953-10-01T00:00:00+01:00"
                         when="1953-10">October ?, 1953</date>

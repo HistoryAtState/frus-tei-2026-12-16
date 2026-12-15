@@ -29,13 +29,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Consulate</hi>, <lb/>
-                        <hi rendition="#italic">Hermosillo</hi></placeName>
+                    <placeName>American Consulate, Hermosillo</placeName>
                     <date ana="#date_undated-inferred-from-document-content-and-sibling-dates"
                         calendar="gregorian" notAfter="1915-05-21T11:50:00-05:00"
-                        notBefore="1915-05-06T00:00:00-05:00"><hi rendition="#italic">not
-                        dated</hi></date>
+                        notBefore="1915-05-06T00:00:00-05:00">not dated</date>
                     <date notAfter="1915-05-21T11:50:00-05:00" notBefore="1915-05-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

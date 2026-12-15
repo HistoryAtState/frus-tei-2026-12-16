@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Secretary of the Interior
-                            and Foreign Relations,</hi>
-                        <hi rendition="#italic">Bogota,</hi></placeName>
-                    <date calendar="gregorian" when="1867-12-03"><hi rendition="#italic"
-                            >December</hi> 3, 1867.</date>
+                    <placeName>Office of the Secretary of the Interior and Foreign Relations,
+                        Bogota</placeName>
+                    <date calendar="gregorian" when="1867-12-03">December 3, 1867.</date>
                     <date notAfter="1867-12-03T23:59:59-05:00" notBefore="1867-12-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -59,7 +57,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Office of the Secretary of the
                                 Interior and Foreign Relations,</hi>
-                            <hi rendition="#italic">Bogota,</hi></placeName>
+                            <hi rendition="#italic">Bogota</hi></placeName>,
                         <date calendar="gregorian" when="1867-12-03"><hi rendition="#italic"
                                 >December</hi> 3, 1867.</date></dateline></opener>
                 <p>Mr. <hi rendition="#small-caps">Minister:</hi> I had the honor duly to receive

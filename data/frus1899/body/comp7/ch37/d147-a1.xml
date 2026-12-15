@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate-General of China</hi>,<lb/><hi
-                            rendition="#italic">Habana</hi></placeName>
-                    <date calendar="gregorian" when="1898-12-12"><hi rendition="#italic">December
-                            12, 1898</hi></date>
+                    <placeName>Consulate-General of China, Habana</placeName>
+                    <date calendar="gregorian" when="1898-12-12">December 12, 1898</date>
                     <date notAfter="1898-12-12T23:59:59-05:00" notBefore="1898-12-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

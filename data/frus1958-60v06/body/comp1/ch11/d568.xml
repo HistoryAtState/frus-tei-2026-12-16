@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Ottawa</hi></placeName>
+                    <placeName>Ottawa</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date" when="1960-07-28"
                             ><hi rendition="#italic">July 28, 1960</hi></date>
                     <date notAfter="1960-07-28T23:59:59-05:00" notBefore="1960-07-28T00:00:00-05:00"

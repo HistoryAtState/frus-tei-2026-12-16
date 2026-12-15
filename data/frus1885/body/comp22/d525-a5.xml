@@ -31,10 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Intendancy-General of the Treasury of the
-                            Island of Cuba</hi>,<lb/><hi rendition="#italic">Havana</hi></placeName>
-                    <date calendar="gregorian" when="1885-02-04"><hi rendition="#italic"
-                            >February</hi> 4, 1885</date>
+                    <placeName>Intendancy-General of the Treasury of the Island of Cuba,
+                        Havana</placeName>
+                    <date calendar="gregorian" when="1885-02-04">February 4, 1885</date>
                     <date notAfter="1885-02-04T23:59:59-05:00" notBefore="1885-02-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

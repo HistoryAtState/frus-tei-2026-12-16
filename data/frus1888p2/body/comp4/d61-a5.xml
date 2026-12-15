@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate-General of United States of
-                            America</hi>,<lb/><hi rendition="#italic">Matamoros</hi></placeName>
-                    <date calendar="gregorian" when="1887-11-30"><hi rendition="#italic"
-                            >November</hi> 30, 1887</date>
+                    <placeName>Consulate-General of United States of America, Matamoros</placeName>
+                    <date calendar="gregorian" when="1887-11-30">November 30, 1887</date>
                     <date notAfter="1887-11-30T23:59:59-05:00" notBefore="1887-11-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Port au Prince</hi></placeName>
-                    <date calendar="gregorian" when="1926-05-07T10:00:00-05:00"><hi
-                            rendition="#italic">May 7, 1926—10 a.m.</hi></date>
+                    <placeName>Port au Prince</placeName>
+                    <date calendar="gregorian" when="1926-05-07T10:00:00-05:00">May 7, 1926—10
+                        a.m.</date>
                     <date notAfter="1926-05-07T10:00:00-05:00" notBefore="1926-05-07T10:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

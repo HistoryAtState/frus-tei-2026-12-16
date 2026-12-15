@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Kunming</hi></placeName>
+                    <placeName>Kunming</placeName>
                     <date calendar="gregorian" when="1949-09-06T10:00:00+07:00">September 6, 1949—10
                         a. m.</date>
                     <date notAfter="1949-09-05T22:00:00-05:00" notBefore="1949-09-05T22:00:00-05:00"

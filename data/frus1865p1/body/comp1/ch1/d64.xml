@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State</hi>. <hi
-                            rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1865-01-24"><hi rendition="#italic"
-                            >January</hi> 24, 1865</date>
+                    <placeName>Department of State. Washington</placeName>
+                    <date calendar="gregorian" when="1865-01-24">January 24, 1865</date>
                     <date notAfter="1865-01-24T23:59:59-05:00" notBefore="1865-01-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 1246.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State</hi>. <hi
-                                rendition="#italic">Washington,</hi></placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-01-24"><hi rendition="#italic"
                                 >January</hi> 24, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>. Fort Fisher, with its subsidiary works,

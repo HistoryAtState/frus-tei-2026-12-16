@@ -29,7 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ottawa</hi></placeName>
+                    <placeName>Ottawa</placeName>
                     <date calendar="gregorian" when="1928-03-29">March 29, 1928</date>
                     <date notAfter="1928-03-29T23:59:59-05:00" notBefore="1928-03-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

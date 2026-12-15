@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Peiping</hi></placeName>
+                    <placeName>Peiping</placeName>
                     <date calendar="gregorian" when="1949-10-17T01:00:00+08:00">October 17, 1949—1
                         a. m.</date>
                     <date notAfter="1949-10-16T12:00:00-05:00" notBefore="1949-10-16T12:00:00-05:00"

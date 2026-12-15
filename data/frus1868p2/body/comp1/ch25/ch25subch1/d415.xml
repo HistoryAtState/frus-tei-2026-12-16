@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Luque,</hi></placeName>
-                    <date calendar="gregorian" when="1868-06-23"><hi rendition="#italic">June</hi>
-                        23, 1868.</date>
+                    <placeName>Luque</placeName>
+                    <date calendar="gregorian" when="1868-06-23">June 23, 1868.</date>
                     <date notAfter="1868-06-23T23:59:59-05:00" notBefore="1868-06-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Señor Benitez to Mr. Washburn.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Luque,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Luque</hi></placeName>,
                         <date calendar="gregorian" when="1868-06-23"><hi rendition="#italic"
                                 >June</hi> 23, 1868.</date></dateline></opener>
                 <p>Gumesindo Benitez, first official in charge of the department of foreign affairs,

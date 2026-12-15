@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Brussels,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-10"><hi rendition="#italic"
-                            >December</hi> 10, 1865</date>
+                    <placeName>Brussels</placeName>
+                    <date calendar="gregorian" when="1865-12-10">December 10, 1865</date>
                     <date notAfter="1865-12-10T23:59:59-05:00" notBefore="1865-12-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                         10.]</seg></opener>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Brussels,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Brussels</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-10"><hi rendition="#italic"
                                 >December</hi> 10, 1865</date>.</dateline></opener>
                 <p>An immediate mourning is about to spread over Belgium.</p>

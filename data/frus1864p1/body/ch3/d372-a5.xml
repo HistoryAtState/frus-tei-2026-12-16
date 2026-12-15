@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters 26th Virginia
-                            Battalion,</hi>
-                        <hi rendition="#italic">Hundley’s Hill,</hi></placeName>
-                    <date calendar="gregorian" when="1863-05-25"><hi rendition="#italic">May</hi>
-                        25, 1863.</date>
+                    <placeName>Headquarters 26th Virginia Battalion, Hundley’s Hill</placeName>
+                    <date calendar="gregorian" when="1863-05-25">May 25, 1863.</date>
                     <date notAfter="1863-05-25T23:59:59-05:00" notBefore="1863-05-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters 26th Virginia
                                 Battalion,</hi>
-                            <hi rendition="#italic">Hundley’s Hill,</hi></placeName>
+                            <hi rendition="#italic">Hundley’s Hill</hi></placeName>,
                         <date calendar="gregorian" when="1863-05-25"><hi rendition="#italic"
                                 >May</hi> 25, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Captain:</hi> The communication from the secretary of

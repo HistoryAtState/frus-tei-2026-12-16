@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamer Susquehanna, at
-                            anchor off Verde Island, outside Port of Vera Cruz,</hi></placeName>
-                    <date calendar="gregorian" when="1866-12-01"><hi rendition="#italic"
-                            >December</hi> 1, 1866.</date>
+                    <placeName>United States Steamer Susquehanna, at anchor off Verde Island,
+                        outside Port of Vera Cruz</placeName>
+                    <date calendar="gregorian" when="1866-12-01">December 1, 1866.</date>
                     <date notAfter="1866-12-01T23:59:59-05:00" notBefore="1866-12-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                     <seg rendition="#float-left">No. 4 ]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Steamer Susquehanna, at
-                                anchor off Verde Island, outside Port of Vera Cruz,</hi></placeName>
+                                anchor off Verde Island, outside Port of Vera Cruz</hi></placeName>,
                         <date calendar="gregorian" when="1866-12-01"><hi rendition="#italic"
                                 >December</hi> 1, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to report my arrival at

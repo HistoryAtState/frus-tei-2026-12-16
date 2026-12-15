@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Steamer Iroquois,</hi>
-                        <hi rendition="#italic">Downs, England,</hi></placeName>
-                    <date calendar="gregorian" when="1864-09-14"><hi rendition="#italic"
-                            >September</hi> 14, 1864.</date>
+                    <placeName>United States Steamer Iroquois, Downs, England</placeName>
+                    <date calendar="gregorian" when="1864-09-14">September 14, 1864.</date>
                     <date notAfter="1864-09-14T23:59:59-05:00" notBefore="1864-09-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Steamer Iroquois,</hi>
-                            <hi rendition="#italic">Downs, England,</hi></placeName>
+                            <hi rendition="#italic">Downs, England</hi></placeName>,
                         <date calendar="gregorian" when="1864-09-14"><hi rendition="#italic"
                                 >September</hi> 14, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I would most respectfully call your

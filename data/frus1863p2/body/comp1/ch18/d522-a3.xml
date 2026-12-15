@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United States</hi>, <hi
-                            rendition="#italic">Bahia</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-04-29"><hi rendition="#italic">April</hi>
-                        29, 1863.</date>
+                    <placeName>Consulate of the United States, Bahia</placeName>
+                    <date calendar="gregorian" when="1863-04-29">April 29, 1863.</date>
                     <date notAfter="1863-04-29T23:59:59-05:00" notBefore="1863-04-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate of the United States</hi>,
-                                <hi rendition="#italic">Bahia</hi>,</placeName>
+                                <hi rendition="#italic">Bahia</hi></placeName>,
                         <date calendar="gregorian" when="1863-04-29"><hi rendition="#italic"
                                 >April</hi> 29, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have this moment learned that the pirate

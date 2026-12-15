@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of the Mayor of the City of
-                            Philadelphia,</hi></placeName>
-                    <date calendar="gregorian" when="1866-10-23"><hi rendition="#italic"
-                            >October</hi> 23, 1866</date>
+                    <placeName>Office of the Mayor of the City of Philadelphia</placeName>
+                    <date calendar="gregorian" when="1866-10-23">October 23, 1866</date>
                     <date notAfter="1866-10-23T23:59:59-05:00" notBefore="1866-10-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Office of the Mayor of the City of
-                                Philadelphia,</hi></placeName>
+                                Philadelphia</hi></placeName>,
                         <date calendar="gregorian" when="1866-10-23"><hi rendition="#italic"
                                 >October</hi> 23, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir</hi>: I am directed by the mayor to forward

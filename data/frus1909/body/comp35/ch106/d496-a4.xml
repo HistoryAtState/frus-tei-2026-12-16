@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><placeName type="venue"><hi rendition="#small-caps">Executive
-                                Palace</hi></placeName>, <lb/>
-                        <placeName type="city"><hi rendition="#italic">San
-                        Salvador</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1908-04-14"><hi rendition="#italic">April 14,
-                            1908</hi></date>
+                    <placeName><placeName type="venue">Executive Palace</placeName>, <placeName
+                        type="city">San Salvador</placeName></placeName>
+                    <date calendar="gregorian" when="1908-04-14">April 14, 1908</date>
                     <date notAfter="1908-04-14T23:59:59-05:00" notBefore="1908-04-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

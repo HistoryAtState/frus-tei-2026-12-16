@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                            rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-08-16"><hi rendition="#italic">August</hi>
-                        16, 1866.</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1866-08-16">August 16, 1866.</date>
                     <date notAfter="1866-08-16T23:59:59-05:00" notBefore="1866-08-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State</hi>, <hi
-                                rendition="#italic">Washington</hi>,</placeName>
+                                rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1866-08-16"><hi rendition="#italic"
                                 >August</hi> 16, 1866.</date></dateline></opener>
                 <p>The Secretary of State has had the honor to receive from General de Santa Anna,

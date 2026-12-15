@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">The Hague</hi></placeName>
+                    <placeName>The Hague</placeName>
                     <date calendar="gregorian" when="1950-09-01T17:00:00+01:00">September 1, 1950—5
                         p. m.</date>
                     <date notAfter="1950-09-01T11:00:00-05:00" notBefore="1950-09-01T11:00:00-05:00"

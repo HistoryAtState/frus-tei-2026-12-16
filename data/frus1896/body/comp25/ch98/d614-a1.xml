@@ -31,9 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Boston, Mass.</hi></placeName>
-                    <date calendar="gregorian" when="1896-02-25"><hi rendition="#italic">February
-                            25, 1896</hi></date>
+                    <placeName>Boston, Mass.</placeName>
+                    <date calendar="gregorian" when="1896-02-25">February 25, 1896</date>
                     <date notAfter="1896-02-25T23:59:59-05:00" notBefore="1896-02-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

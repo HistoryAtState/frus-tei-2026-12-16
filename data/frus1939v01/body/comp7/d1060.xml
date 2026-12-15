@@ -30,17 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Helsinki</hi></placeName>
+                    <placeName>Helsinki</placeName>
                     <date calendar="gregorian" when="1939-10-11T15:00:00+02:00">October 11, 1939—3
-                            p.m.<note n="40" xml:id="d1060fn40">The following note by the Chief of
-                            the Division of European Affairs was penned upon this telegram: “This
-                            telegram was sent Wed[nesday] morning (Washington time) some seven hours
-                            before our 194 to Moscow [<hi rendition="#italic">infra</hi>] was
-                            despatched. The inference is inevitable that the Finnish Minister here
-                            made a report that was none too accurate following his talk with the
-                            P[residen]t Tuesday night. P[ierrepont] M[offat].”</note>
-                    </date>
+                        p.m.</date>
                     <date notAfter="1939-10-11T08:00:00-05:00" notBefore="1939-10-11T08:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

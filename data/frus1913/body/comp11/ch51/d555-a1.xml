@@ -31,12 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Presidency of the Committee on Sewerage and
-                            Water Supply</hi>, <lb/>
-                        <hi rendition="#italic">Guayaquil</hi></placeName>
-                    <date calendar="gregorian" when="1913-07-11">
-                        <hi rendition="#italic">July 11, 1913</hi></date>
+                    <placeName>Presidency of the Committee on Sewerage and Water Supply,
+                        Guayaquil</placeName>
+                    <date calendar="gregorian" when="1913-07-11">July 11, 1913</date>
                     <date notAfter="1913-07-11T23:59:59-05:00" notBefore="1913-07-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

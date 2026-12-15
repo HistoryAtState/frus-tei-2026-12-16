@@ -32,7 +32,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Rome,</hi></placeName>
+                    <placeName>Rome</placeName>
                     <date calendar="gregorian" type="conversation-or-meeting-date" when="1954-09-18"
                         >18 September 1954</date>
                     <date notAfter="1954-09-18T23:59:59-05:00" notBefore="1954-09-18T00:00:00-05:00"
@@ -74,7 +74,7 @@
                 <opener>
                     <seg rendition="#float-left"><hi rendition="#small-caps">top secret</hi></seg>
                     <dateline rendition="#float-right">[<placeName><hi rendition="#small-caps"
-                                >Rome,</hi></placeName>] <date calendar="gregorian"
+                                >Rome</hi></placeName>,] <date calendar="gregorian"
                             type="conversation-or-meeting-date" when="1954-09-18">18 September
                             1954</date>.</dateline>
                 </opener>

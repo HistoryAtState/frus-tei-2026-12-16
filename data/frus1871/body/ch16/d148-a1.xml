@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Versailles Mantreuil,</hi> 2 <hi
-                            rendition="#italic">Old Church Street,</hi></placeName>
-                    <date calendar="gregorian" when="1871-04-18"><hi rendition="#italic">April</hi>
-                        18, 1871.</date>
+                    <placeName>Versailles Mantreuil, 2 Old Church Street</placeName>
+                    <date calendar="gregorian" when="1871-04-18">April 18, 1871.</date>
                     <date notAfter="1871-04-18T23:59:59-05:00" notBefore="1871-04-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Versailles Mantreuil,</hi> 2 <hi
-                                rendition="#italic">Old Church Street,</hi></placeName>
+                                rendition="#italic">Old Church Street</hi></placeName>,
                         <date calendar="gregorian" when="1871-04-18"><hi rendition="#italic"
                                 >April</hi> 18, 1871.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Mr. Minister and Dear Colleague:</hi> Permit me to

@@ -33,11 +33,8 @@
             <settingDesc>
                 <setting>
                     <placeName/>
-                    <date calendar="chinese-era chinese-lunisolar                         gregorian"
-                        when="1866-04-20"><hi rendition="#small-caps">April</hi> 20, 1866, (<hi
-                            rendition="#small-caps">Tungchi</hi>, 5<hi rendition="#italic">th
-                            year</hi>, 3<hi rendition="#italic">d moon</hi>, 6<hi
-                            rendition="#italic">th day</hi>.)</date>
+                    <date calendar="chinese-era chinese-lunisolar gregorian" when="1866-04-20">April
+                        20, 1866, (Tungchi, 5th year, 3d moon, 6th day.)</date>
                     <date notAfter="1866-04-20T23:59:59-05:00" notBefore="1866-04-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

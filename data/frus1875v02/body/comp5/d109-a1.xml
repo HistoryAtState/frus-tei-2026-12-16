@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation United States of
-                            America</hi>,<lb/><hi rendition="#italic">Acapulco</hi></placeName>
-                    <date calendar="gregorian" when="1875-01-27"><hi rendition="#italic"
-                            >January</hi> 27</date>
+                    <placeName>Legation United States of America, Acapulco</placeName>
+                    <date calendar="gregorian" when="1875-01-27">January 27</date>
                     <date notAfter="1875-01-27T23:59:59-05:00" notBefore="1875-01-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

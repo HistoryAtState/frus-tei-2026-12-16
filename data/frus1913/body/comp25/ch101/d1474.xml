@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Legation</hi>, <lb/>
-                        <hi rendition="#italic">Panama</hi></placeName>
-                    <date calendar="gregorian" when="1913-11-24">
-                        <hi rendition="#italic">November 24, 1913</hi></date>
+                    <placeName>American Legation, Panama</placeName>
+                    <date calendar="gregorian" when="1913-11-24">November 24, 1913</date>
                     <date notAfter="1913-11-24T23:59:59-05:00" notBefore="1913-11-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">St. James Square,</hi></placeName>
-                    <date calendar="gregorian" when="1865-05-06"><hi rendition="#italic">May</hi> 6,
-                        1865</date>
+                    <placeName>St. James Square</placeName>
+                    <date calendar="gregorian" when="1865-05-06">May 6, 1865</date>
                     <date notAfter="1865-05-06T23:59:59-05:00" notBefore="1865-05-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>The Chancellor of Oxford to Mr. Adams</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">St. James Square,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">St. James Square</hi></placeName>,
                         <date calendar="gregorian" when="1865-05-06"><hi rendition="#italic"
                                 >May</hi> 6, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir: As</hi> chancellor of the University of Oxford,

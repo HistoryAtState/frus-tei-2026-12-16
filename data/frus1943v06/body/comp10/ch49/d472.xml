@@ -30,7 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">México</hi>, D. F.</placeName>
+                    <placeName>México, D. F.</placeName>
                     <date calendar="gregorian" when="1943-07-20">July 20, 1943</date>
                     <date notAfter="1943-07-20T23:59:59-05:00" notBefore="1943-07-20T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

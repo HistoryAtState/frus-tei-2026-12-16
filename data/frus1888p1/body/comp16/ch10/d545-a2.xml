@@ -34,11 +34,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Government Schooner F. E.
-                            Conrad</hi>,<lb/><hi rendition="#italic">Souris, Prince Edward
-                            Island</hi></placeName>
-                    <date calendar="gregorian" when="1886-10-05"><hi rendition="#italic"
-                            >October</hi> 5, 1886</date>
+                    <placeName>Government Schooner F. E. Conrad, Souris, Prince Edward
+                        Island</placeName>
+                    <date calendar="gregorian" when="1886-10-05">October 5, 1886</date>
                     <date notAfter="1886-10-05T23:59:59-05:00" notBefore="1886-10-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

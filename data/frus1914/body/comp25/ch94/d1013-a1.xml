@@ -32,14 +32,10 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <placeName type="venue"><hi rendition="#small-caps">National
-                            Palace</hi></placeName>, <lb/>
-                        <placeName type="city"><hi rendition="#italic"
-                        >Mexico</hi></placeName></placeName>
-                    <date calendar="gregorian" when="1914-12-10T17:00:00-06:36">
-                        <hi rendition="#italic">December 10, 1914, 5 p.m.</hi>
-                    </date>
+                    <placeName><placeName type="venue">National Palace</placeName>, <placeName
+                        type="city">Mexico</placeName></placeName>
+                    <date calendar="gregorian" when="1914-12-10T17:00:00-06:36">December 10, 1914, 5
+                        p.m.</date>
                     <date notAfter="1914-12-10T18:36:00-05:00" notBefore="1914-12-10T18:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

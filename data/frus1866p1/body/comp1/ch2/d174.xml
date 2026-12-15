@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate United States of America</hi>,
-                            <hi rendition="#italic">Toronto</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-05-25"><hi rendition="#italic">May</hi>
-                        25, 1865.</date>
+                    <placeName>Consulate United States of America, Toronto</placeName>
+                    <date calendar="gregorian" when="1865-05-25">May 25, 1865.</date>
                     <date notAfter="1865-05-25T23:59:59-05:00" notBefore="1865-05-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 35.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Consulate United States of
-                                America</hi>, <hi rendition="#italic">Toronto</hi>,</placeName>
+                                America</hi>, <hi rendition="#italic">Toronto</hi></placeName>,
                         <date calendar="gregorian" when="1865-05-25"><hi rendition="#italic"
                                 >May</hi> 25, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have the honor to inform you that in

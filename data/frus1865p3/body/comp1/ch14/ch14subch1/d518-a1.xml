@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexican Republic, Department of Interior
-                            and Foreign Relations National Palace, Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1861-06-22"><hi rendition="#italic">June</hi>
-                        22, 1861.</date>
+                    <placeName>Mexican Republic, Department of Interior and Foreign Relations
+                        National Palace, Mexico</placeName>
+                    <date calendar="gregorian" when="1861-06-22">June 22, 1861.</date>
                     <date notAfter="1861-06-22T23:59:59-05:00" notBefore="1861-06-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Mexican Republic, Department of
                                 Interior and Foreign Relations National Palace,
-                            Mexico,</hi></placeName>
+                            Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1861-06-22"><hi rendition="#italic"
                                 >June</hi> 22, 1861.</date></dateline></opener>
                 <p>As the consequence of your note relative to the permission that government asks

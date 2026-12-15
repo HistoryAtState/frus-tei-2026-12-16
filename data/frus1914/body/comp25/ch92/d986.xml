@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Embassy</hi>, <lb/>
-                        <hi rendition="#italic">Mexico</hi></placeName>
-                    <date calendar="gregorian" when="1914-04-22T00:00:00-06:36">
-                        <hi rendition="#italic">April 22, 1914, midnight</hi></date>
+                    <placeName>American Embassy, Mexico</placeName>
+                    <date calendar="gregorian" when="1914-04-22T00:00:00-06:36">April 22, 1914,
+                        midnight</date>
                     <date notAfter="1914-04-22T01:36:00-05:00" notBefore="1914-04-22T01:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

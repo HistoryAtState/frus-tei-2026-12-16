@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">French Legation</hi>,<lb/><hi
-                            rendition="#italic">Caracas</hi></placeName>
-                    <date calendar="gregorian" when="1908-06-21"><hi rendition="#italic">June 21,
-                            1908</hi></date>
+                    <placeName>French Legation, Caracas</placeName>
+                    <date calendar="gregorian" when="1908-06-21">June 21, 1908</date>
                     <date notAfter="1908-06-21T23:59:59-05:00" notBefore="1908-06-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

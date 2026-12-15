@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Boston, Mass.</hi></placeName>
-                    <date calendar="gregorian" when="1917-03-08T13:10:00-05:00">
-                        <hi rendition="#italic">March 8, 1917—1:10 p. m.</hi>
-                    </date>
+                    <placeName>Boston, Mass.</placeName>
+                    <date calendar="gregorian" when="1917-03-08T13:10:00-05:00">March 8, 1917—1:10
+                        p. m.</date>
                     <date notAfter="1917-03-08T13:10:00-05:00" notBefore="1917-03-08T13:10:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

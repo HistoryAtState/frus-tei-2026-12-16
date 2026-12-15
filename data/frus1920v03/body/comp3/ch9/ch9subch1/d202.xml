@@ -29,9 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexico</hi></placeName>
-                    <date calendar="gregorian" when="1920-05-28T13:00:00-06:36"><hi
-                            rendition="#italic">May 28, 1920—1 p.m.</hi></date>
+                    <placeName>Mexico</placeName>
+                    <date calendar="gregorian" when="1920-05-28T13:00:00-06:36">May 28, 1920—1
+                        p.m.</date>
                     <date notAfter="1920-05-28T14:36:00-05:00" notBefore="1920-05-28T14:36:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

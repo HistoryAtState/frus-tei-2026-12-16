@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
-                    <date calendar="gregorian" when="1864-02-05"><hi rendition="#italic"
-                            >February</hi> 5, 1864.</date>
+                    <placeName>Foreign Office</placeName>
+                    <date calendar="gregorian" when="1864-02-05">February 5, 1864.</date>
                     <date notAfter="1864-02-05T23:59:59-05:00" notBefore="1864-02-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Mr. Hammond to Mr. Elliot.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Foreign Office,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Foreign Office</hi></placeName>,
                         <date calendar="gregorian" when="1864-02-05"><hi rendition="#italic"
                                 >February</hi> 5, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I am directed by Earl Russell to transmit

@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Ecuador, Treasury
-                            Department,</hi>
-                        <hi rendition="#italic">Quito,</hi></placeName>
-                    <date calendar="gregorian" when="1866-04-25"><hi rendition="#italic">April</hi>
-                        25, 1866</date>
+                    <placeName>Republic of Ecuador, Treasury Department, Quito</placeName>
+                    <date calendar="gregorian" when="1866-04-25">April 25, 1866</date>
                     <date notAfter="1866-04-25T23:59:59-05:00" notBefore="1866-04-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Republic of Ecuador, Treasury
                                 Department,</hi>
-                            <hi rendition="#italic">Quito,</hi></placeName>
+                            <hi rendition="#italic">Quito</hi></placeName>,
                         <date calendar="gregorian" when="1866-04-25"><hi rendition="#italic"
                                 >April</hi> 25, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: The claim made upon this department for the

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Republic of Colombia,<lb/>Ministry for
-                            Foreign Affairs</hi>,<lb/><hi rendition="#italic"
-                        >Bogotá</hi></placeName>
-                    <date calendar="gregorian" when="1905-07-24"><hi rendition="#italic">July 24,
-                            1905</hi></date>
+                    <placeName>Republic of Colombia, Ministry for Foreign Affairs,
+                        Bogotá</placeName>
+                    <date calendar="gregorian" when="1905-07-24">July 24, 1905</date>
                     <date notAfter="1905-07-24T23:59:59-05:00" notBefore="1905-07-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

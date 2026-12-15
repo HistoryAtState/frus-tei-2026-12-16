@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Nagasaki</hi></placeName>
+                    <placeName>Nagasaki</placeName>
                     <date/>
                     <date notAfter="1916-02-23T08:15:00-05:00" notBefore="1916-02-17T10:00:00-05:00"
                         type="frus-doc-dateTime"/>

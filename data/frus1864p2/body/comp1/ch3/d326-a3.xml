@@ -33,10 +33,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Her Majesty’s Steamer Jason</hi>, <hi
-                            rendition="#italic">Off the mouth of the Rio Grande</hi>,</placeName>
-                    <date calendar="gregorian" when="1864-02-15"><hi rendition="#italic"
-                            >February</hi> 15, 1864.</date>
+                    <placeName>Her Majesty’s Steamer Jason, Off the mouth of the Rio
+                        Grande</placeName>
+                    <date calendar="gregorian" when="1864-02-15">February 15, 1864.</date>
                     <date notAfter="1864-02-15T23:59:59-05:00" notBefore="1864-02-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +57,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Her Majesty’s Steamer Jason</hi>, <hi
                                 rendition="#italic">Off the mouth of the Rio
-                            Grande</hi>,</placeName>
+                            Grande</hi></placeName>,
                         <date calendar="gregorian" when="1864-02-15"><hi rendition="#italic"
                                 >February</hi> 15, 1864.</date></dateline></opener>
                 <p>Francis Deuty Hamilton, British subject, and master mariner, certificate of the

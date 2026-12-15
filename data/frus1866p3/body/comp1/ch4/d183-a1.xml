@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Bogota</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-06-09"><hi rendition="#italic">June</hi>
-                        9, 1866.</date>
+                    <placeName>Bogota</placeName>
+                    <date calendar="gregorian" when="1866-06-09">June 9, 1866.</date>
                     <date notAfter="1866-06-09T23:59:59-05:00" notBefore="1866-06-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                         Interior and Foreign Relations–National Executive Power, Section
                         first–Number 11–Department of Foreign Affairs.</seg></opener>
                 <opener><dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Bogota</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Bogota</hi></placeName>,
                         <date calendar="gregorian" when="1866-06-09"><hi rendition="#italic"
                                 >June</hi> 9, 1866.</date></dateline></opener>
                 <p>In consequence of the deplorable events on the coast of the Pacific by reason of

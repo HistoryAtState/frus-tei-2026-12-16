@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States of America</hi>, <hi
-                            rendition="#italic">Department of State</hi></placeName>
+                    <placeName>United States of America, Department of State</placeName>
                     <date/>
                     <date notAfter="1900-09-13T23:59:59-05:00" notBefore="1900-09-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

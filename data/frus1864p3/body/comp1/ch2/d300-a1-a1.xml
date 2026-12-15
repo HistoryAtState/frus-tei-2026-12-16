@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters District of Baton Rouge and
-                            Port Hudson,</hi>
-                        <hi rendition="#italic">Baton Rouge, Louisiana,</hi></placeName>
-                    <date calendar="gregorian" when="1864-09-24"><hi rendition="#italic"
-                            >September</hi> 24, 1864.</date>
+                    <placeName>Headquarters District of Baton Rouge and Port Hudson, Baton Rouge,
+                        Louisiana</placeName>
+                    <date calendar="gregorian" when="1864-09-24">September 24, 1864.</date>
                     <date notAfter="1864-09-24T23:59:59-05:00" notBefore="1864-09-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters District of Baton Rouge
                                 and Port Hudson,</hi>
-                            <hi rendition="#italic">Baton Rouge, Louisiana,</hi></placeName>
+                            <hi rendition="#italic">Baton Rouge, Louisiana</hi></placeName>,
                         <date calendar="gregorian" when="1864-09-24"><hi rendition="#italic"
                                 >September</hi> 24, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Colonel</hi>: The letter of Hon. W. H. Seward,

@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of Foreign Relations and
-                            Government, Office of Relations, American Section, Paso del
-                        Norte,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-26"><hi rendition="#italic"
-                            >December</hi> 26, 1865.</date>
+                    <placeName>Department of Foreign Relations and Government, Office of Relations,
+                        American Section, Paso del Norte</placeName>
+                    <date calendar="gregorian" when="1865-12-26">December 26, 1865.</date>
                     <date notAfter="1865-12-26T23:59:59-05:00" notBefore="1865-12-26T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of Foreign Relations and
                                 Government, Office of Relations, American Section, Paso del
-                                Norte,</hi></placeName>
+                                Norte</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-26"><hi rendition="#italic"
                                 >December</hi> 26, 1865.</date></dateline></opener>
                 <p>In your notes numbered 503, 516, 520, 523, 526, and 527, dated the 17th, 21st,

@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Royal Consulate of Italy</hi>,<lb/><hi
-                            rendition="#italic">New Orleans</hi></placeName>
-                    <date calendar="gregorian" when="1891-11-13"><hi rendition="#italic">November
-                            13, 1890</hi>.</date>
+                    <placeName>Royal Consulate of Italy, New Orleans</placeName>
+                    <date calendar="gregorian" when="1891-11-13">November 13, 1890.</date>
                     <date notAfter="1891-11-13T23:59:59-05:00" notBefore="1891-11-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

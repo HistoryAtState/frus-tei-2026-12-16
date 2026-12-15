@@ -30,9 +30,8 @@
             <settingDesc>
                 <setting>
                     <placeName/>
-                    <date calendar="gregorian" when="1944-10-07T10:35:00">
-                        <hi rendition="#small-caps">October</hi> 7, 1944, 10:35 a.m.–11:10
-                        a.m.</date>
+                    <date calendar="gregorian" when="1944-10-07T10:35:00">October 7, 1944, 10:35
+                        a.m.–11:10 a.m.</date>
                     <date notAfter="1944-10-07T10:35:00-05:00" notBefore="1944-10-07T10:35:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

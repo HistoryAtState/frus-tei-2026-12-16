@@ -29,11 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of the Interior and Foreign
-                            Relations, United States of Colombia</hi>, <hi rendition="#italic"
-                            >Bogota,</hi></placeName>
-                    <date calendar="gregorian" when="1867-05-23"><hi rendition="#italic">May</hi>
-                        23,1867</date>
+                    <placeName>Department of the Interior and Foreign Relations, United States of
+                        Colombia, Bogota</placeName>
+                    <date calendar="gregorian" when="1867-05-23">May 23,1867</date>
                     <date notAfter="1867-05-23T23:59:59-05:00" notBefore="1867-05-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of the Interior and
                                 Foreign Relations, United States of Colombia</hi>, <hi
-                                rendition="#italic">Bogota,</hi></placeName>
+                                rendition="#italic">Bogota</hi></placeName>,
                         <date calendar="gregorian" when="1867-05-23"><hi rendition="#italic"
                                 >May</hi> 23,1867</date>.</dateline>
                 </opener>

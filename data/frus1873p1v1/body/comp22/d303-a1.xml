@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Molino del Norte Hacienda de
-                            Sardinas</hi>,<lb/><hi rendition="#italic">Coabueld,
-                        Mexico</hi></placeName>
-                    <date calendar="gregorian" when="1871-12-16"><hi rendition="#italic"
-                            >December</hi> 16, 1871</date>
+                    <placeName>Molino del Norte Hacienda de Sardinas, Coabueld, Mexico</placeName>
+                    <date calendar="gregorian" when="1871-12-16">December 16, 1871</date>
                     <date notAfter="1871-12-16T23:59:59-05:00" notBefore="1871-12-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

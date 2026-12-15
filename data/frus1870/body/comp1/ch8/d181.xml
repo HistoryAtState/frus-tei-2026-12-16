@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the North German
-                            Union,</hi><hi rendition="#italic"> Washington</hi></placeName>
-                    <date calendar="gregorian" when="1870-10-12"><hi rendition="#italic"
-                            >October</hi> 12, 1870</date>
+                    <placeName>Legation of the North German Union, Washington</placeName>
+                    <date calendar="gregorian" when="1870-10-12">October 12, 1870</date>
                     <date notAfter="1870-10-12T23:59:59-05:00" notBefore="1870-10-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

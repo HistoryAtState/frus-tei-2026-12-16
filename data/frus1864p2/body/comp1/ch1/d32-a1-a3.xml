@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Downing Street,</hi></placeName>
-                    <date calendar="gregorian" when="1863-10-06"><hi rendition="#italic"
-                            >October</hi> 6, 1863.</date>
+                    <placeName>Downing Street</placeName>
+                    <date calendar="gregorian" when="1863-10-06">October 6, 1863.</date>
                     <date notAfter="1863-10-06T23:59:59-05:00" notBefore="1863-10-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Downing Street,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Downing Street</hi></placeName>,
                         <date calendar="gregorian" when="1863-10-06"><hi rendition="#italic"
                                 >October</hi> 6, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir;</hi> Doubts having been expressed as to whether,

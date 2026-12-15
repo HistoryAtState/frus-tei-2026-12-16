@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Department of State, Washington,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-07-27"><hi rendition="#italic">July</hi>
-                            27<hi rendition="#italic">,</hi> 1867</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1867-07-27">July 27, 1867</date>
                     <date notAfter="1867-07-27T23:59:59-05:00" notBefore="1867-07-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,8 +50,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>
-                            <hi rendition="#small-caps">Department of State, Washington,</hi>
-                        </placeName>
+                            <hi rendition="#small-caps">Department of State, Washington</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-07-27"><hi rendition="#italic"
                                 >July</hi> 27<hi rendition="#italic">,</hi> 1867</date>.</dateline>
                 </opener>

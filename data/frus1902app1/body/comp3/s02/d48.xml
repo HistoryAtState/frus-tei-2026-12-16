@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Custom Service, Port of San
-                            Francisco,<lb/>Collector’s Office</hi>,</placeName>
-                    <date calendar="gregorian" when="1900-03-29"><hi rendition="#italic">March 29,
-                            1900</hi></date>
+                    <placeName>United States Custom Service, Port of San Francisco, Collector’s
+                        Office</placeName>
+                    <date calendar="gregorian" when="1900-03-29">March 29, 1900</date>
                     <date notAfter="1900-03-29T23:59:59-05:00" notBefore="1900-03-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>EXHIBIT A.</head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >United States Custom Service, Port of San
-                                Francisco,<lb/>Collector’s Office</hi>,</placeName><lb/><date
+                                Francisco,<lb/>Collector’s Office</hi></placeName>,<lb/><date
                             calendar="gregorian" when="1900-03-29"><hi rendition="#italic">March 29,
                                 1900</hi></date>.</dateline></opener>
                 <p rendition="#center"><hi rendition="#italic">Certificate of ownership of

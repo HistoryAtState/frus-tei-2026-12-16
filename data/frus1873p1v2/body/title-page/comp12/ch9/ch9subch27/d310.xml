@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">British Legation</hi>, <hi
-                            rendition="#small-caps">Copenhagen</hi></placeName>
+                    <placeName>British Legation, Copenhagen</placeName>
                     <date calendar="gregorian" when="1868-07-30">July 30, 1868</date>
                     <date notAfter="1868-07-30T23:59:59-05:00" notBefore="1868-07-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

@@ -32,7 +32,7 @@
                 <setting>
                     <placeName/>
                     <date ana="#date_undated-inferred-from-document-content" calendar="gregorian"
-                        when="1898-01-14"><hi rendition="#italic">January 14, 1898</hi></date>
+                        when="1898-01-14">January 14, 1898</date>
                     <date notAfter="1898-01-14T23:59:59-05:00" notBefore="1898-01-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

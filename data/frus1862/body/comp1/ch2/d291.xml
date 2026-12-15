@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1862-06-23"><hi rendition="#italic">June</hi>
-                        23, 1862.</date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1862-06-23">June 23, 1862.</date>
                     <date notAfter="1862-06-23T23:59:59-05:00" notBefore="1862-06-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <opener>
                     <seg rendition="#float-left">No. 163.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1862-06-23"><hi rendition="#italic"
                                 >June</hi> 23, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> The receipt of despatches Nos. 161 and 162

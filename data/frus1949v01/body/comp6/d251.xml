@@ -30,8 +30,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Annecy</hi></placeName>
+                    <placeName>Annecy</placeName>
                     <date calendar="gregorian" when="1949-05-11T14:00:00+01:00">May 11, 1949—2 p.
                         m.</date>
                     <date notAfter="1949-05-11T08:00:00-05:00" notBefore="1949-05-11T08:00:00-05:00"

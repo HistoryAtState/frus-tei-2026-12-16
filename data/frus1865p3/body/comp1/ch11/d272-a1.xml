@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Constantinople,</hi></placeName>
-                    <date calendar="gregorian" when="1865-04-05"><hi rendition="#italic">April</hi>
-                        5, 1865.</date>
+                    <placeName>Constantinople</placeName>
+                    <date calendar="gregorian" when="1865-04-05">April 5, 1865.</date>
                     <date notAfter="1865-04-05T23:59:59-05:00" notBefore="1865-04-05T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Washburn to Mr. Morris</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Constantinople,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Constantinople</hi></placeName>,
                         <date calendar="gregorian" when="1865-04-05"><hi rendition="#italic"
                                 >April</hi> 5, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I beg to acknowledge, with thanks, the

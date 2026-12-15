@@ -84,7 +84,7 @@
                     <signed>T. C. DE MOSQUERA.</signed>
                     <lb/>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Bogota,</hi></placeName>
+                                >Bogota</hi></placeName>,
                         <date calendar="gregorian" when="1867-08-01"><hi rendition="#italic"
                                 >August</hi> 1, 1867</date>.</dateline>
                 </closer>

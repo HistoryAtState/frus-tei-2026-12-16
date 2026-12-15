@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters District of Michigan,</hi>
-                        <hi rendition="#italic">Detroit, Mich.,</hi></placeName>
-                    <date calendar="gregorian" when="1864-12-03"><hi rendition="#italic"
-                            >December</hi> 3, 1864</date>
+                    <placeName>Headquarters District of Michigan, Detroit, Mich.</placeName>
+                    <date calendar="gregorian" when="1864-12-03">December 3, 1864</date>
                     <date notAfter="1864-12-03T23:59:59-05:00" notBefore="1864-12-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters District of
                                 Michigan,</hi>
-                            <hi rendition="#italic">Detroit, Mich.,</hi></placeName>
+                            <hi rendition="#italic">Detroit, Mich.</hi></placeName>,
                         <date calendar="gregorian" when="1864-12-03"><hi rendition="#italic"
                                 >December</hi> 3, 1864</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have the honor to report that, from

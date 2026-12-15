@@ -34,9 +34,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1865-04-27"><hi rendition="#italic">April</hi>
-                        27, 1865.</date>
+                    <placeName>Madrid</placeName>
+                    <date calendar="gregorian" when="1865-04-27">April 27, 1865.</date>
                     <date notAfter="1865-04-27T23:59:59-05:00" notBefore="1865-04-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
 
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Madrid,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1865-04-27"><hi rendition="#italic"
                                 >April</hi> 27, 1865.</date></dateline></opener>
                 <p>President Lincoln has been assassinated. Vice-President Johnson has taken

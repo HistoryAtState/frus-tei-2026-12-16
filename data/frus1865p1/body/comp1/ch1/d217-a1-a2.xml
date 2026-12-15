@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">London,</hi></placeName>
-                    <date calendar="gregorian" when="1865-05-11"><hi rendition="#italic">May</hi> 11
-                        1865,</date>
+                    <placeName>Legation of the United States, London</placeName>
+                    <date calendar="gregorian" when="1865-05-11">May 11 1865</date>
                     <date notAfter="1865-05-11T23:59:59-05:00" notBefore="1865-05-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,9 +53,9 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">London,</hi></placeName>
+                            <hi rendition="#italic">London</hi></placeName>,
                         <date calendar="gregorian" when="1865-05-11"><hi rendition="#italic"
-                                >May</hi> 11 1865,</date></dateline></opener>
+                                >May</hi> 11 1865</date>,</dateline></opener>
                 <p>The minister of the United States has received from Mr. Chadwick a note covering
                     what purports to be a series of resolutions adopted by “the executive committee
                     of the Southern Independence Association for the recognition of the Confederate

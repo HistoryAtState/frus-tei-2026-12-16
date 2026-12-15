@@ -31,10 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Government of the
-                        Province</hi></placeName>
-                    <date calendar="gregorian" when="1880-06-23T08:00:00-03:53"><hi
-                            rendition="#italic">June</hi> 23, 1880—8 a.m.</date>
+                    <placeName>Government of the Province</placeName>
+                    <date calendar="gregorian" when="1880-06-23T08:00:00-03:53">June 23, 1880—8
+                        a.m.</date>
                     <date notAfter="1880-06-23T06:53:00-05:00" notBefore="1880-06-23T06:53:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

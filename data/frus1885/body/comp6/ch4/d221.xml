@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Cape May, N. J.</hi></placeName>
-                    <date calendar="gregorian" when="1885-08-28"><hi rendition="#italic">August</hi>
-                        28, 1885</date>
+                    <placeName>Cape May, N. J.</placeName>
+                    <date calendar="gregorian" when="1885-08-28">August 28, 1885</date>
                     <date notAfter="1885-08-28T23:59:59-05:00" notBefore="1885-08-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

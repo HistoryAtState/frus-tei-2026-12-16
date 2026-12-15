@@ -30,9 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Customs, Liverpool,</hi></placeName>
-                    <date calendar="gregorian" when="1863-10-09"><hi rendition="#italic"
-                            >October</hi> 9, 1863.</date>
+                    <placeName>Customs, Liverpool</placeName>
+                    <date calendar="gregorian" when="1863-10-09">October 9, 1863.</date>
                     <date notAfter="1863-10-09T23:59:59-05:00" notBefore="1863-10-09T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                     Brothers.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Customs, Liverpool,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Customs, Liverpool</hi></placeName>,
                         <date calendar="gregorian" when="1863-10-09"><hi rendition="#italic"
                                 >October</hi> 9, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Gentlemen:</hi> I hereby beg to give you notice that

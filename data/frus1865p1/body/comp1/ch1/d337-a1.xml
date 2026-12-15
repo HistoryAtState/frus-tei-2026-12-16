@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>27 <hi rendition="#small-caps">New Broad Street, E. C</hi>,<hi
-                            rendition="#italic">London,</hi></placeName>
-                    <date calendar="gregorian" when="1865-09-01"><hi rendition="#italic"
-                            >September</hi> 1, 1865</date>
+                    <placeName>27 New Broad Street, E. C,London</placeName>
+                    <date calendar="gregorian" when="1865-09-01">September 1, 1865</date>
                     <date notAfter="1865-09-01T23:59:59-05:00" notBefore="1865-09-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +56,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName>27 <hi rendition="#small-caps">New Broad Street, E. C</hi>,<hi
-                                rendition="#italic">London,</hi></placeName>
+                                rendition="#italic">London</hi></placeName>,
                         <date calendar="gregorian" when="1865-09-01"><hi rendition="#italic"
                                 >September</hi> 1, 1865</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: The committee of the British and. Foreign

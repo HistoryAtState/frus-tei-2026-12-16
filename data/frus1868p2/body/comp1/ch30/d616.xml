@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Baranquilla, United States of
-                            Colombia,</hi></placeName>
-                    <date calendar="gregorian" when="1867-05-29"><hi rendition="#italic">May</hi>
-                        29, 1867.</date>
+                    <placeName>Baranquilla, United States of Colombia</placeName>
+                    <date calendar="gregorian" when="1867-05-29">May 29, 1867.</date>
                     <date notAfter="1867-05-29T23:59:59-05:00" notBefore="1867-05-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Baranquilla, United States of
-                                Colombia,</hi></placeName>
+                                Colombia</hi></placeName>,
                         <date calendar="gregorian" when="1867-05-29"><hi rendition="#italic"
                                 >May</hi> 29, 1867.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Dear Sir:</hi> I thank you from my heart for the warm

@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters Department of
-                            Texas,<lb/>Assistant Adjutant-General’s Office</hi>,<lb/><hi
-                            rendition="#italic">San Antonio Tex.</hi></placeName>
-                    <date calendar="gregorian" when="1893-05-15"><hi rendition="#italic">May 15,
-                            1893</hi></date>
+                    <placeName>Headquarters Department of Texas, Assistant Adjutant-General’s
+                        Office, San Antonio Tex.</placeName>
+                    <date calendar="gregorian" when="1893-05-15">May 15, 1893</date>
                     <date notAfter="1893-05-15T23:59:59-05:00" notBefore="1893-05-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

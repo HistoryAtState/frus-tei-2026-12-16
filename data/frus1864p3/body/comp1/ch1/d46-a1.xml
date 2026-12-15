@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
-                    <date calendar="gregorian" when="1864-02-08"><hi rendition="#italic"
-                            >February</hi> 8, 1864.</date>
+                    <placeName>Paris</placeName>
+                    <date calendar="gregorian" when="1864-02-08">February 8, 1864.</date>
                     <date notAfter="1864-02-08T23:59:59-05:00" notBefore="1864-02-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>M. Drouyn de l’Huys to M. Ministre of Marine</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Paris,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Paris</hi></placeName>,
                         <date calendar="gregorian" when="1864-02-08"><hi rendition="#italic"
                                 >February</hi> 8, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have received the letter which you did me

@@ -31,11 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry for Foreign
-                            Affairs</hi>,<lb/><hi rendition="#italic">Port au
-                        Prince</hi></placeName>
-                    <date calendar="gregorian" when="1893-01-06"><hi rendition="#italic">January 6,
-                            1893</hi></date>
+                    <placeName>Ministry for Foreign Affairs, Port au Prince</placeName>
+                    <date calendar="gregorian" when="1893-01-06">January 6, 1893</date>
                     <date notAfter="1893-01-06T23:59:59-05:00" notBefore="1893-01-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State,</hi>
-                        <hi rendition="#italic">Washington,</hi></placeName>
-                    <date calendar="gregorian" when="1866-06-27"><hi rendition="#italic">June</hi>
-                        27, 1866</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1866-06-27">June 27, 1866</date>
                     <date notAfter="1866-06-27T23:59:59-05:00" notBefore="1866-06-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 171.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Department of State,</hi>
-                            <hi rendition="#italic">Washington,</hi></placeName>
+                            <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1866-06-27"><hi rendition="#italic"
                                 >June</hi> 27, 1866</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> On the 8th day of February last, Charles A.

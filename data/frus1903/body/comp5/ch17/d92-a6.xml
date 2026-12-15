@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Commander in Chief’s Office,<lb/>United
-                            States Asiatic Fleet, Flagship Kentucky</hi>,<lb/><hi
-                            rendition="#italic">Chefoo, China</hi></placeName>
-                    <date calendar="gregorian" when="1903-07-30"><hi rendition="#italic">July 30,
-                            1903</hi></date>
+                    <placeName>Commander in Chief’s Office, United States Asiatic Fleet, Flagship
+                        Kentucky, Chefoo, China</placeName>
+                    <date calendar="gregorian" when="1903-07-30">July 30, 1903</date>
                     <date notAfter="1903-07-30T23:59:59-05:00" notBefore="1903-07-30T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

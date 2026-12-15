@@ -31,7 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>Washington,</placeName>
+                    <placeName>Washington</placeName>
                     <date calendar="gregorian" when="1969-04-18T17:25:00+00:00">April 18, 1969,
                         1725Z</date>
                     <date notAfter="1969-04-18T12:25:00-05:00" notBefore="1969-04-18T12:25:00-05:00"
@@ -78,7 +78,7 @@
 
                 <head>22. Telegram From the Department of State to the Embassy in the Soviet Union
                     and the Mission to the United Nations<anchor n="1" xml:id="d22-f1"/></head>
-                <opener><dateline rendition="#float-right"><placeName>Washington,</placeName>
+                <opener><dateline rendition="#float-right"><placeName>Washington</placeName>,
                         <date calendar="gregorian" when="1969-04-18T17:25:00+00:00">April 18, 1969,
                             1725Z</date>.</dateline></opener>
                 <p>59898. Subject: April 17 Sisco-Dobrynin Meeting on Middle East.</p>

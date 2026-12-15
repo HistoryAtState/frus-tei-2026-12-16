@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Rio de Janeiro</hi>,</placeName>
-                    <date calendar="gregorian" when="1871-03-24"><hi rendition="#italic">March</hi>
-                        24, 1871</date>
+                    <placeName>Legation of the United States, Rio de Janeiro</placeName>
+                    <date calendar="gregorian" when="1871-03-24">March 24, 1871</date>
                     <date notAfter="1871-03-24T23:59:59-05:00" notBefore="1871-03-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                     <seg rendition="#float-left">No. 167.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Rio de Janeiro</hi>,</placeName>
+                                <hi rendition="#italic">Rio de Janeiro</hi></placeName>,
                         <date calendar="gregorian" when="1871-03-24"><hi rendition="#italic"
                                 >March</hi> 24, 1871</date>. (Received April
                     24.)</dateline></opener>

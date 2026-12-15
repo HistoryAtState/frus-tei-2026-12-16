@@ -30,9 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Deckertown, N. J</hi>.</placeName>
-                    <date calendar="gregorian" when="1873-09-29"><hi rendition="#italic"
-                            >September</hi> 29, 1873</date>
+                    <placeName>Deckertown, N. J.</placeName>
+                    <date calendar="gregorian" when="1873-09-29">September 29, 1873</date>
                     <date notAfter="1873-09-29T23:59:59-05:00" notBefore="1873-09-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

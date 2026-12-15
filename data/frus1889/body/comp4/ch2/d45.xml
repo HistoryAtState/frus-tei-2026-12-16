@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">White Sulphur Springs, W.
-                        Va.</hi></placeName>
-                    <date calendar="gregorian" when="1889-07-18"><hi rendition="#italic">July</hi>
-                        18, 1889</date>
+                    <placeName>White Sulphur Springs, W. Va.</placeName>
+                    <date calendar="gregorian" when="1889-07-18">July 18, 1889</date>
                     <date notAfter="1889-07-18T23:59:59-05:00" notBefore="1889-07-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -33,9 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Court of Accounts,</hi></placeName>
-                    <date calendar="gregorian" when="1864-11-03"><hi rendition="#italic">Sitting of
-                            November</hi> 3, 1864</date>
+                    <placeName>Court of Accounts</placeName>
+                    <date calendar="gregorian" when="1864-11-03">Sitting of November 3, 1864</date>
                     <date notAfter="1864-11-03T23:59:59-05:00" notBefore="1864-11-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
 
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Court of Accounts,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Court of Accounts</hi></placeName>,
                         <date calendar="gregorian" when="1864-11-03"><hi rendition="#italic">Sitting
                                 of November</hi> 3, 1864</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Gentlemen</hi>: At the moment when a new judicial

@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">War Department,</hi>
-                        <hi rendition="#italic">Washington City,</hi></placeName>
-                    <date calendar="gregorian" when="1864-11-28"><hi rendition="#italic"
-                            >November</hi> 28, 1864.</date>
+                    <placeName>War Department, Washington City</placeName>
+                    <date calendar="gregorian" when="1864-11-28">November 28, 1864.</date>
                     <date notAfter="1864-11-28T23:59:59-05:00" notBefore="1864-11-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +53,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">War Department,</hi>
-                            <hi rendition="#italic">Washington City,</hi></placeName>
+                            <hi rendition="#italic">Washington City</hi></placeName>,
                         <date calendar="gregorian" when="1864-11-28"><hi rendition="#italic"
                                 >November</hi> 28, 1864.</date></dateline></opener>
                 <p>Referring to your letter of the 16th of September last, with its enclosed copy of

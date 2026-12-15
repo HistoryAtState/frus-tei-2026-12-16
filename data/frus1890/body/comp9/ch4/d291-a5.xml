@@ -31,9 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Verone</hi></placeName>
-                    <date calendar="julian gregorian" when="1822-11-23"><hi rendition="#italic"
-                            >le</hi> 11 (23) <hi rendition="#italic">Novembre</hi>, 1822</date>
+                    <placeName>Verone</placeName>
+                    <date calendar="julian gregorian" when="1822-11-23">le 11 (23) Novembre,
+                        1822</date>
                     <date notAfter="1822-11-23T23:59:59-05:00" notBefore="1822-11-23T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

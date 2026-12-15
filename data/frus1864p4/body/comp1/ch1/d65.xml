@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States</hi>, <hi
-                            rendition="#italic">Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1864-08-06"><hi rendition="#italic">August</hi>
-                        6, 1864</date>
+                    <placeName>Legation of the United States, Madrid</placeName>
+                    <date calendar="gregorian" when="1864-08-06">August 6, 1864</date>
                     <date notAfter="1864-08-06T23:59:59-05:00" notBefore="1864-08-06T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#float-left">No. 119.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States</hi>,
-                                <hi rendition="#italic">Madrid,</hi></placeName>
+                                <hi rendition="#italic">Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1864-08-06"><hi rendition="#italic"
                                 >August</hi> 6, 1864</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi>Your instructions to Mr. Koerner, Nos. 112

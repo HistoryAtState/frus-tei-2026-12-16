@@ -31,10 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Imperial Customs</hi>,<lb/><hi
-                            rendition="#italic">Nagasaki</hi></placeName>
-                    <date calendar="gregorian" when="1898-05-14"><hi rendition="#italic">14th day,
-                            Fifth Month, 31st year</hi></date>
+                    <placeName>Imperial Customs, Nagasaki</placeName>
+                    <date calendar="gregorian" when="1898-05-14">14th day, Fifth Month, 31st
+                        year</date>
                     <date notAfter="1898-05-14T23:59:59-05:00" notBefore="1898-05-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

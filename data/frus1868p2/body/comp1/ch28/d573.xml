@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Caracas,</hi></placeName>
-                    <date calendar="gregorian" when="1868-07-21"><hi rendition="#italic">July</hi>
-                        21, 1868.</date>
+                    <placeName>Legation of the United States, Caracas</placeName>
+                    <date calendar="gregorian" when="1868-07-21">July 21, 1868.</date>
                     <date notAfter="1868-07-21T23:59:59-05:00" notBefore="1868-07-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 12.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Caracas,</hi></placeName>
+                            <hi rendition="#italic">Caracas</hi></placeName>,
                         <date calendar="gregorian" when="1868-07-21"><hi rendition="#italic"
                                 >July</hi> 21, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: In dispatch No. 7, dated July 8, 1868,

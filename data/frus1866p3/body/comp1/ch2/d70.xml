@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Elizabethport,</hi></placeName>
-                    <date calendar="gregorian" when="1866-05-21"><hi rendition="#italic">May</hi>
-                        21, 1866.</date>
+                    <placeName>Elizabethport</placeName>
+                    <date calendar="gregorian" when="1866-05-21">May 21, 1866.</date>
                     <date notAfter="1866-05-21T23:59:59-05:00" notBefore="1866-05-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Señor de Santa Anna to Mr. Seward</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Elizabethport,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Elizabethport</hi></placeName>,
                         <date calendar="gregorian" when="1866-05-21"><hi rendition="#italic"
                                 >May</hi> 21, 1866.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: Upon arriving in the United States of

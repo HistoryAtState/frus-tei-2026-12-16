@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">South Atlantic Squadron,</hi> U. S. <hi
-                            rendition="#small-caps">Flag-ship Brooklyn,</hi> (2d rate,) <hi
-                            rendition="#italic">Harbor of Montevideo,</hi></placeName>
-                    <date calendar="gregorian" when="1867-03-01"><hi rendition="#italic">March</hi>
-                        1, 1867</date>
+                    <placeName>South Atlantic Squadron, U. S. Flag-ship Brooklyn, (2d rate,) Harbor
+                        of Montevideo</placeName>
+                    <date calendar="gregorian" when="1867-03-01">March 1, 1867</date>
                     <date notAfter="1867-03-01T23:59:59-05:00" notBefore="1867-03-01T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">South Atlantic Squadron,</hi> U. S.
                                 <hi rendition="#small-caps">Flag-ship Brooklyn,</hi> (2d rate,) <hi
-                                rendition="#italic">Harbor of Montevideo,</hi></placeName>
+                                rendition="#italic">Harbor of Montevideo</hi></placeName>,
                         <date calendar="gregorian" when="1867-03-01"><hi rendition="#italic"
                                 >March</hi> 1, 1867</date>.</dateline>
                 </opener>

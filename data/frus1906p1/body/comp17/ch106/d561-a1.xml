@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">House of Representatives,<lb/>Committee
-                            on Arts and Expositions</hi>,<lb/><hi rendition="#italic">Washington, D.
-                            C,</hi></placeName>
-                    <date calendar="gregorian" when="1906-01-18"><hi rendition="#italic">January 18,
-                            1906</hi></date>
+                    <placeName>House of Representatives, Committee on Arts and Expositions,
+                        Washington, D. C</placeName>
+                    <date calendar="gregorian" when="1906-01-18">January 18, 1906</date>
                     <date notAfter="1906-01-18T23:59:59-05:00" notBefore="1906-01-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >House of Representatives,<lb/>Committee on Arts and
                                 Expositions</hi>,<lb/><hi rendition="#italic">Washington, D.
-                            C,</hi></placeName>, <date calendar="gregorian" when="1906-01-18"><hi
+                            C</hi></placeName>,, <date calendar="gregorian" when="1906-01-18"><hi
                                 rendition="#italic">January 18,
                     1906</hi></date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Dear Mr. Secretary</hi>: I spoke to you to-day about

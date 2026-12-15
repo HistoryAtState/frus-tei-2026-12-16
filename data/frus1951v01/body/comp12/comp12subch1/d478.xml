@@ -30,10 +30,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Torquay</hi></placeName>
-                    <date calendar="gregorian" when="1951-03-18T21:00:00+00:00">March 18 [<hi
-                            rendition="#italic">17?</hi>], 1951—9 p. m.</date>
+                    <placeName>Torquay</placeName>
+                    <date calendar="gregorian" when="1951-03-18T21:00:00+00:00">March 18 [17?],
+                        1951—9 p. m.</date>
                     <date notAfter="1951-03-18T16:00:00-05:00" notBefore="1951-03-18T16:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

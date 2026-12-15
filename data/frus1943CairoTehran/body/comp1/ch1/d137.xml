@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Aboard the</hi> U. S. S. “<hi
-                            rendition="#small-caps">Iowa</hi>”</placeName>
+                    <placeName>Aboard the U. S. S. “Iowa”</placeName>
                     <date calendar="gregorian" when="1943-11-17">17 Nov[ember 19]43</date>
                     <date notAfter="1943-11-17T23:59:59-05:00" notBefore="1943-11-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>

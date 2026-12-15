@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Government of the Province of
-                            Guipuzcoa,</hi></placeName>
-                    <date calendar="gregorian" when="1868-09-22"><hi rendition="#italic"
-                            >September</hi> 22, 1868.</date>
+                    <placeName>Government of the Province of Guipuzcoa</placeName>
+                    <date calendar="gregorian" when="1868-09-22">September 22, 1868.</date>
                     <date notAfter="1868-09-22T23:59:59-05:00" notBefore="1868-09-22T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Government of the Province of
-                                Guipuzcoa,</hi></placeName>
+                                Guipuzcoa</hi></placeName>,
                         <hi rendition="#italic">Tuesday,</hi>
                         <date calendar="gregorian" when="1868-09-22"><hi rendition="#italic"
                                 >September</hi> 22, 1868.</date></dateline></opener>

@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan,</hi>
-                        <hi rendition="#italic">Yedo,</hi></placeName>
-                    <date calendar="gregorian" when="1865-08-15"><hi rendition="#italic">August</hi>
-                        15, 1865.</date>
+                    <placeName>Legation of the United States in Japan, Yedo</placeName>
+                    <date calendar="gregorian" when="1865-08-15">August 15, 1865.</date>
                     <date notAfter="1865-08-15T23:59:59-05:00" notBefore="1865-08-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -58,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
                                 Japan,</hi>
-                            <hi rendition="#italic">Yedo,</hi></placeName>
+                            <hi rendition="#italic">Yedo</hi></placeName>,
                         <date calendar="gregorian" when="1865-08-15"><hi rendition="#italic"
                                 >August</hi> 15, 1865.</date></dateline></opener>
                 <p>I have the honor to inform your excellency that I received this day a letter from

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">St. Amand’s</hi>,</placeName>
-                    <date calendar="gregorian" when="1866-10-03"><hi rendition="#italic"
-                            >October</hi> 3, 1866.</date>
+                    <placeName>St. Amand’s</placeName>
+                    <date calendar="gregorian" when="1866-10-03">October 3, 1866.</date>
                     <date notAfter="1866-10-03T23:59:59-05:00" notBefore="1866-10-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Wilson to Mr. Seijas</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">St. Amand’s</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">St. Amand’s</hi></placeName>,
                         <date calendar="gregorian" when="1866-10-03"><hi rendition="#italic"
                                 >October</hi> 3, 1866.</date></dateline></opener>
                 <p>Mr. James Wilson presents his compliments to the honorable Rafael Seijas,

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Boston,</hi></placeName>
-                    <date calendar="gregorian" when="1864-04-25"><hi rendition="#italic">April</hi>
-                        25, 1864.</date>
+                    <placeName>Boston</placeName>
+                    <date calendar="gregorian" when="1864-04-25">April 25, 1864.</date>
                     <date notAfter="1864-04-25T23:59:59-05:00" notBefore="1864-04-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Boston,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Boston</hi></placeName>,
                         <date calendar="gregorian" when="1864-04-25"><hi rendition="#italic"
                                 >April</hi> 25, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Gentlemen</hi>: I beg to refer to you the within

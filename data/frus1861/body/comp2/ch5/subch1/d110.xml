@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1861-10-24"><hi rendition="#italic"
-                            >October</hi> 24, 1861</date>
+                    <placeName>Washington</placeName>
+                    <date calendar="gregorian" when="1861-10-24">October 24, 1861</date>
                     <date notAfter="1861-10-24T23:59:59-05:00" notBefore="1861-10-24T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head><hi rendition="#italic">Mr. Seward to Lord Lyons</hi>.</head>
                 <opener><dateline rendition="#float-right"><hi rendition="#small-caps">Department of
                             State</hi>,<lb/><placeName><hi rendition="#italic"
-                            >Washington</hi>,</placeName>
+                            >Washington</hi></placeName>,
                         <date calendar="gregorian" when="1861-10-24"><hi rendition="#italic"
                                 >October</hi> 24, 1861</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">My Lord</hi>: Your letter of the 11th of October

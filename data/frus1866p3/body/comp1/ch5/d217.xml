@@ -105,7 +105,7 @@
                 <closer>
                     <signed>EUSTORJIO SALGAR.</signed>
                     <dateline rendition="#float-left">
-                        <placeName><hi rendition="#small-caps">Washington</hi>, </placeName>
+                        <placeName><hi rendition="#small-caps">Washington</hi> </placeName>,
                         <date calendar="gregorian" when="1866-03-16"><hi rendition="#italic"
                                 >March</hi> 16, 1866.</date></dateline></closer>
             </div>

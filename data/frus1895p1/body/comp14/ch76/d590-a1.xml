@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Danish Legation</hi>,<lb/><hi
-                            rendition="#italic">London</hi></placeName>
-                    <date calendar="gregorian" when="1895-07-03"><hi rendition="#italic">July 3,
-                            1895</hi></date>
+                    <placeName>Danish Legation, London</placeName>
+                    <date calendar="gregorian" when="1895-07-03">July 3, 1895</date>
                     <date notAfter="1895-07-03T23:59:59-05:00" notBefore="1895-07-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

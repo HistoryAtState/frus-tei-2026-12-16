@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministerio dos Negorios
-                        Estrangeiros</hi>, <hi rendition="#italic">Rio de Janeiro</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-05-29"><hi rendition="#italic">May</hi>
-                        29, 1863.</date>
+                    <placeName>Ministerio dos Negorios Estrangeiros, Rio de Janeiro</placeName>
+                    <date calendar="gregorian" when="1863-05-29">May 29, 1863.</date>
                     <date notAfter="1863-05-29T23:59:59-05:00" notBefore="1863-05-29T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Ministerio dos Negorios
                                 Estrangeiros</hi>, <hi rendition="#italic">Rio de
-                            Janeiro</hi>,</placeName>
+                            Janeiro</hi></placeName>,
                         <date calendar="gregorian" when="1863-05-29"><hi rendition="#italic"
                                 >May</hi> 29, 1863.</date></dateline></opener>
                 <p>Fulfilling the duty of acknowledging the reception of the note, dated the 27th of

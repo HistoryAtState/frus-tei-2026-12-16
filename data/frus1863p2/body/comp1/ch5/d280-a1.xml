@@ -32,10 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Danish Legation</hi>, <hi
-                            rendition="#italic">New York</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-10-27"><hi rendition="#italic"
-                            >October</hi> 27, 1863.</date>
+                    <placeName>Danish Legation, New York</placeName>
+                    <date calendar="gregorian" when="1863-10-27">October 27, 1863.</date>
                     <date notAfter="1863-10-27T23:59:59-05:00" notBefore="1863-10-27T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Danish Legation</hi>, <hi
-                                rendition="#italic">New York</hi>,</placeName>
+                                rendition="#italic">New York</hi></placeName>,
                         <date calendar="gregorian" when="1863-10-27"><hi rendition="#italic"
                                 >October</hi> 27, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Mr. Secretary:</hi> The government of his Majesty the

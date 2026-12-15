@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Honduras</hi>,<lb/><hi
-                            rendition="#italic">Washington D. C.,</hi></placeName>
-                    <date calendar="gregorian" when="1907-08-18"><hi rendition="#italic">August 18,
-                            1907</hi>.</date>
+                    <placeName>Legation of Honduras, Washington D. C.</placeName>
+                    <date calendar="gregorian" when="1907-08-18">August 18, 1907.</date>
                     <date notAfter="1907-08-18T23:59:59-05:00" notBefore="1907-08-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +52,7 @@
                 <opener><seg rendition="#center">[Translation.]</seg></opener>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >Legation of Honduras</hi>,<lb/><hi rendition="#italic">Washington
-                                D. C.,</hi></placeName>, <date calendar="gregorian"
+                                D. C.</hi></placeName>,, <date calendar="gregorian"
                             when="1907-08-18"><hi rendition="#italic">August 18,
                         1907</hi>.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir</hi>: I have been instructed by my Government to

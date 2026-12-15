@@ -211,7 +211,7 @@
                     of my acts.</p>
                 <closer>
                     <dateline rendition="#float-left"><placeName><hi rendition="#small-caps"
-                                >Bogota,</hi></placeName>
+                                >Bogota</hi></placeName>,
                         <date calendar="gregorian" when="1868-02-01"><hi rendition="#italic"
                                 >February</hi> 1, 1868</date>.</dateline>
                     <lb/>

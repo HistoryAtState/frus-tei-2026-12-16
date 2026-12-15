@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">At the Government House</hi>,<lb/><hi
-                            rendition="#italic">Ottawa</hi></placeName>
-                    <date calendar="gregorian" when="1896-04-17"><hi rendition="#italic">April 17,
-                            1896</hi></date>
+                    <placeName>At the Government House, Ottawa</placeName>
+                    <date calendar="gregorian" when="1896-04-17">April 17, 1896</date>
                     <date notAfter="1896-04-17T23:59:59-05:00" notBefore="1896-04-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Lima,</hi></placeName>
-                    <date calendar="gregorian" when="1868-03-21"><hi rendition="#italic">March</hi>
-                        21, 1868.</date>
+                    <placeName>Lima</placeName>
+                    <date calendar="gregorian" when="1868-03-21">March 21, 1868.</date>
                     <date notAfter="1868-03-21T23:59:59-05:00" notBefore="1868-03-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -51,7 +50,7 @@
                 <head>Señor Polar to Señor Garcia.</head>
                 <opener><seg rendition="#float-left">No. 23.]</seg>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Lima,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Lima</hi></placeName>,
                         <date calendar="gregorian" when="1868-03-21"><hi rendition="#italic"
                                 >March</hi> 21, 1868.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I have received your note No. 37 of the

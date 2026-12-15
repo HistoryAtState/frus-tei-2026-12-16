@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation,
-                        London,</hi></placeName>
-                    <date calendar="gregorian" when="1870-11-03"><hi rendition="#italic"
-                            >November</hi> 3, 1870</date>
+                    <placeName>United States Legation, London</placeName>
+                    <date calendar="gregorian" when="1870-11-03">November 3, 1870</date>
                     <date notAfter="1870-11-03T23:59:59-05:00" notBefore="1870-11-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                 <opener><seg rendition="#center">[By cable.]</seg></opener>
                 <opener><dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">United States Legation,
-                            London,</hi></placeName>
+                            London</hi></placeName>,
                         <date calendar="gregorian" when="1870-11-03"><hi rendition="#italic"
                                 >November</hi> 3, 1870</date>. (Received November
                     3d.)</dateline></opener>

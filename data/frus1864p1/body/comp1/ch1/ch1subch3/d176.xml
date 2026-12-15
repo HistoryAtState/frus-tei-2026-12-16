@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Treasury Chambers,</hi></placeName>
-                    <date calendar="gregorian" when="1863-10-21"><hi rendition="#italic"
-                            >October</hi> 21, 1863.</date>
+                    <placeName>Treasury Chambers</placeName>
+                    <date calendar="gregorian" when="1863-10-21">October 21, 1863.</date>
                     <date notAfter="1863-10-21T23:59:59-05:00" notBefore="1863-10-21T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +51,7 @@
                 <note rend="inline" type="source">15,02321/10</note>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Treasury Chambers,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Treasury Chambers</hi></placeName>,
                         <date calendar="gregorian" when="1863-10-21"><hi rendition="#italic"
                                 >October</hi> 21, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Gentlemen:</hi> In reply to your letter of the 17th

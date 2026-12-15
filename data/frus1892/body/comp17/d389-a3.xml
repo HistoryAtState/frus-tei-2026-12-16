@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>173 <hi rendition="#small-caps">First Avenue, Cedar Rapids,
-                        Iowa</hi></placeName>
-                    <date calendar="gregorian" when="1892-04-11"><hi rendition="#italic">April 11,
-                            1892</hi></date>
+                    <placeName>173 First Avenue, Cedar Rapids, Iowa</placeName>
+                    <date calendar="gregorian" when="1892-04-11">April 11, 1892</date>
                     <date notAfter="1892-04-11T23:59:59-05:00" notBefore="1892-04-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

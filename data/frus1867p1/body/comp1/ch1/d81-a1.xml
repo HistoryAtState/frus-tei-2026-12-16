@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Law Office of James J. Rogers, No.</hi>
-                        10 <hi rendition="#italic">Wall street, New York,</hi></placeName>
-                    <date calendar="gregorian" when="1867-05-18"><hi rendition="#italic">May</hi>
-                        18, 1867</date>
+                    <placeName>Law Office of James J. Rogers, No. 10 Wall street, New
+                        York</placeName>
+                    <date calendar="gregorian" when="1867-05-18">May 18, 1867</date>
                     <date notAfter="1867-05-18T23:59:59-05:00" notBefore="1867-05-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Law Office of James J. Rogers,
                                 No.</hi> 10 <hi rendition="#italic">Wall street, New
-                            York,</hi></placeName>
+                            York</hi></placeName>,
                         <date calendar="gregorian" when="1867-05-18"><hi rendition="#italic"
                                 >May</hi> 18, 1867</date>.</dateline>
                 </opener>

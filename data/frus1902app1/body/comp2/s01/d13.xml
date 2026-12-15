@@ -29,11 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Ministry of Foreign Affairs,<lb/>Asiatic
-                            Department</hi></placeName>
-                    <date calendar="gregorian" when="1893-06-12"><hi rendition="#italic">June
-                            12</hi> (<hi rendition="#italic">24</hi>), <hi rendition="#italic"
-                            >1893.</hi></date>
+                    <placeName>Ministry of Foreign Affairs, Asiatic Department</placeName>
+                    <date calendar="gregorian" when="1893-06-12">June 12 (24), 1893.</date>
                     <date notAfter="1893-06-12T23:59:59-05:00" notBefore="1893-06-12T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

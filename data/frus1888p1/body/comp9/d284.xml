@@ -30,10 +30,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Department of State</hi>,<lb/><hi
-                            rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1888-04-28"><hi rendition="#italic">April</hi>
-                        28, 1888</date>
+                    <placeName>Department of State, Washington</placeName>
+                    <date calendar="gregorian" when="1888-04-28">April 28, 1888</date>
                     <date notAfter="1888-04-28T23:59:59-05:00" notBefore="1888-04-28T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -52,7 +50,7 @@
                 <head>No. 284.<lb/><hi rendition="#italic">Mr. Bayard to Mr. Walker.</hi></head>
                 <opener><dateline rendition="#float-right"><placeName><hi rendition="#small-caps"
                                 >Department of State</hi>,<lb/><hi rendition="#italic"
-                                >Washington</hi>,</placeName>
+                                >Washington</hi></placeName>,
                         <date calendar="gregorian" when="1888-04-28"><hi rendition="#italic"
                                 >April</hi> 28, 1888</date>.</dateline>
                     <seg rendition="#float-left">No. 78.]</seg></opener>

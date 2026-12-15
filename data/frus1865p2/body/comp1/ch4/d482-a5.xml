@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States of
-                            America,</hi>
-                        <hi rendition="#italic">St. Petersburg, Russia,</hi></placeName>
-                    <date calendar="gregorian" when="1865-01-04"><hi rendition="#italic"
-                            >January</hi> 4-16, 1865.</date>
+                    <placeName>Legation of the United States of America, St. Petersburg,
+                        Russia</placeName>
+                    <date calendar="gregorian" when="1865-01-04">January 4-16, 1865.</date>
                     <date notAfter="1865-01-04T23:59:59-05:00" notBefore="1865-01-04T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -59,7 +57,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States of
                                 America,</hi>
-                            <hi rendition="#italic">St. Petersburg, Russia,</hi></placeName>
+                            <hi rendition="#italic">St. Petersburg, Russia</hi></placeName>,
                         <date calendar="gregorian" when="1865-01-04"><hi rendition="#italic"
                                 >January</hi> 4-16, 1865.</date></dateline></opener>
                 <p>The undersigned, minister plenipotentiary, &amp;c, of the United States of

@@ -31,8 +31,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Kuibyshev</hi></placeName>
+                    <placeName>Kuibyshev</placeName>
                     <date calendar="gregorian" when="1942-06-18T12:00:00+04:00">June 18,
                         1942—noon</date>
                     <date notAfter="1942-06-18T03:00:00-05:00" notBefore="1942-06-18T03:00:00-05:00"

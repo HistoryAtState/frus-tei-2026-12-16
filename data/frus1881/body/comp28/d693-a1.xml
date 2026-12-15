@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Consulate of the United
-                            States</hi>,<lb/><hi rendition="#italic">Basle</hi></placeName>
-                    <date calendar="gregorian" when="1881-04-13"><hi rendition="#italic">April</hi>
-                        13, 1881</date>
+                    <placeName>Consulate of the United States, Basle</placeName>
+                    <date calendar="gregorian" when="1881-04-13">April 13, 1881</date>
                     <date notAfter="1881-04-13T23:59:59-05:00" notBefore="1881-04-13T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

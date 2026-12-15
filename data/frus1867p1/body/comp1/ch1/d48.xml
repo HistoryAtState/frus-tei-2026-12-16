@@ -29,13 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Headquarters Military Division of the
-                            Missouri,</hi>
-                        <hi rendition="#italic">Saint Louis,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1867-03-08"><hi rendition="#italic">March</hi>
-                        8, 1867</date>
+                    <placeName>Headquarters Military Division of the Missouri, Saint
+                        Louis</placeName>
+                    <date calendar="gregorian" when="1867-03-08">March 8, 1867</date>
                     <date notAfter="1867-03-08T23:59:59-05:00" notBefore="1867-03-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,8 +53,8 @@
                         <placeName>
                             <hi rendition="#small-caps">Headquarters Military Division of the
                                 Missouri,</hi>
-                            <hi rendition="#italic">Saint Louis,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Saint Louis</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1867-03-08"><hi rendition="#italic"
                                 >March</hi> 8, 1867</date>.</dateline>
                 </opener>

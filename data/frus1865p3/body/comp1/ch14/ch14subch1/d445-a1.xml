@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">New Orleans,</hi></placeName>
-                    <date calendar="gregorian" when="1865-08-18"><hi rendition="#italic">August</hi>
-                        18, 1865.</date>
+                    <placeName>New Orleans</placeName>
+                    <date calendar="gregorian" when="1865-08-18">August 18, 1865.</date>
                     <date notAfter="1865-08-18T23:59:59-05:00" notBefore="1865-08-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head>Mr. Lanzac to Mr. Hunter</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">New Orleans,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">New Orleans</hi></placeName>,
                         <date calendar="gregorian" when="1865-08-18"><hi rendition="#italic"
                                 >August</hi> 18, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In reply to yours of 31st July, concerning

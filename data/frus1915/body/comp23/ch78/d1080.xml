@@ -29,10 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#italic">Brownsville</hi></placeName>
-                    <date calendar="gregorian" when="1915-08-28T23:15:00-06:41">
-                        <hi rendition="#italic">August 28, 1915—11.15 p.m.</hi>
-                    </date>
+                    <placeName>Brownsville</placeName>
+                    <date calendar="gregorian" when="1915-08-28T23:15:00-06:41">August 28,
+                        1915—11.15 p.m.</date>
                     <date notAfter="1915-08-29T00:56:00-05:00" notBefore="1915-08-29T00:56:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

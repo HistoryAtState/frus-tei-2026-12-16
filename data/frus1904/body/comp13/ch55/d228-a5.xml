@@ -31,11 +31,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Dominican Republic,<lb/>Department of
-                            Foreign Relations</hi>,<lb/><hi rendition="#italic">Santo
-                        Domingo</hi></placeName>
-                    <date calendar="gregorian" when="1903-12-14"><hi rendition="#italic">December
-                            14, 1903</hi></date>
+                    <placeName>Dominican Republic, Department of Foreign Relations, Santo
+                        Domingo</placeName>
+                    <date calendar="gregorian" when="1903-12-14">December 14, 1903</date>
                     <date notAfter="1903-12-14T23:59:59-05:00" notBefore="1903-12-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

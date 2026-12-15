@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Tehran</hi></placeName>
+                    <placeName>Tehran</placeName>
                     <date calendar="gregorian" when="1939-10-23T22:00:00+03:25">October 23, 1939—10
                         p.m.</date>
                     <date notAfter="1939-10-23T13:35:00-05:00" notBefore="1939-10-23T13:35:00-05:00"

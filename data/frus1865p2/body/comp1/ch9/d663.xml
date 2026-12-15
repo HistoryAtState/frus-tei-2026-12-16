@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of Spain at Washington</hi>, <hi
-                            rendition="#italic">Washington</hi>,</placeName>
-                    <date calendar="gregorian" when="1865-08-11"><hi rendition="#italic">August</hi>
-                        11, 1865,</date>
+                    <placeName>Legation of Spain at Washington, Washington</placeName>
+                    <date calendar="gregorian" when="1865-08-11">August 11, 1865</date>
                     <date notAfter="1865-08-11T23:59:59-05:00" notBefore="1865-08-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,9 +51,9 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of Spain at Washington</hi>,
-                                <hi rendition="#italic">Washington</hi>,</placeName>
+                                <hi rendition="#italic">Washington</hi></placeName>,
                         <date calendar="gregorian" when="1865-08-11"><hi rendition="#italic"
-                                >August</hi> 11, 1865,</date></dateline></opener>
+                                >August</hi> 11, 1865</date>,</dateline></opener>
                 <p>The undersigned, minister plenipotentiary of her Catholic Majesty, has the honor
                     to state to the honorable Secretary of State of the United States that,
                     according to a communication he has received from the captain general of Cuba,

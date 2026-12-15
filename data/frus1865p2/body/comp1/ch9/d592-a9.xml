@@ -32,10 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States at
-                            Madrid,</hi></placeName>
-                    <date calendar="gregorian" when="1865-02-14"><hi rendition="#italic"
-                            >February</hi> 14, 1865—21/2 o’clock p. m.</date>
+                    <placeName>Legation of the United States at Madrid</placeName>
+                    <date calendar="gregorian" when="1865-02-14">February 14, 1865—21/2 o’clock p.
+                        m.</date>
                     <date notAfter="1865-02-14T23:59:59-05:00" notBefore="1865-02-14T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,7 +55,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States at
-                                Madrid,</hi></placeName>
+                                Madrid</hi></placeName>,
                         <date calendar="gregorian" when="1865-02-14"><hi rendition="#italic"
                                 >February</hi> 14, 1865—21/2 o’clock p.
                     m.</date></dateline></opener>

@@ -32,11 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Her Majesty’s Consulate,</hi>
-                        <hi rendition="#italic">Bostin,</hi>
-                    </placeName>
-                    <date calendar="gregorian" when="1863-12-10"><hi rendition="#italic"
-                            >December</hi> 10, 1863.</date>
+                    <placeName>Her Majesty’s Consulate, Bostin</placeName>
+                    <date calendar="gregorian" when="1863-12-10">December 10, 1863.</date>
                     <date notAfter="1863-12-10T23:59:59-05:00" notBefore="1863-12-10T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -56,8 +53,8 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Her Majesty’s Consulate,</hi>
-                            <hi rendition="#italic">Bostin,</hi>
-                        </placeName>
+                            <hi rendition="#italic">Bostin</hi>
+                        </placeName>,
                         <date calendar="gregorian" when="1863-12-10"><hi rendition="#italic"
                                 >December</hi> 10, 1863.</date></dateline></opener>
                 <p><hi rendition="#small-caps">My Lord:</hi> I took advantage yesterday of my visit

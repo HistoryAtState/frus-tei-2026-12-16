@@ -29,8 +29,7 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">Moscow</hi></placeName>
+                    <placeName>Moscow</placeName>
                     <date calendar="gregorian" when="1935-02-02T12:00:00+03:00">February 2,
                         1935—noon</date>
                     <date notAfter="1935-02-02T04:00:00-05:00" notBefore="1935-02-02T04:00:00-05:00"

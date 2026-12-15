@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Copenhagen,</hi></placeName>
-                    <date calendar="gregorian" when="1865-03-08"><hi rendition="#italic">March</hi>
-                        8, 1865.</date>
+                    <placeName>Copenhagen</placeName>
+                    <date calendar="gregorian" when="1865-03-08">March 8, 1865.</date>
                     <date notAfter="1865-03-08T23:59:59-05:00" notBefore="1865-03-08T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -54,7 +53,7 @@
                 <head>Mr. Blumhe to Mr. Wood</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Copenhagen,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Copenhagen</hi></placeName>,
                         <date calendar="gregorian" when="1865-03-08"><hi rendition="#italic"
                                 >March</hi> 8, 1865.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> In the note you have done me the honor to

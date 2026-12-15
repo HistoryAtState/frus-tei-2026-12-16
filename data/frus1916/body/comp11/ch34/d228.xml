@@ -29,12 +29,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName>
-                        <hi rendition="#small-caps">American Legation</hi>, <lb/>
-                        <hi rendition="#italic">Santo Domingo</hi></placeName>
-                    <date calendar="gregorian" when="1916-05-18T17:00:00-04:40">
-                        <hi rendition="#italic">May 18, 1916, 5 p.m.</hi>
-                    </date>
+                    <placeName>American Legation, Santo Domingo</placeName>
+                    <date calendar="gregorian" when="1916-05-18T17:00:00-04:40">May 18, 1916, 5
+                        p.m.</date>
                     <date notAfter="1916-05-18T16:40:00-05:00" notBefore="1916-05-18T16:40:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

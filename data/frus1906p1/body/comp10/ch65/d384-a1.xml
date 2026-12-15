@@ -463,7 +463,7 @@
                     <lb/>
                     <dateline rendition="#float-left"><hi rendition="#small-caps">United States
                             Legation</hi>,<lb/><placeName><hi rendition="#italic">Bogotá,
-                                Colombia,</hi></placeName>
+                                Colombia</hi></placeName>,
                         <date calendar="gregorian" when="1906-06-07"><hi rendition="#italic">June 7,
                                 1906</hi></date>.</dateline>
                 </closer>

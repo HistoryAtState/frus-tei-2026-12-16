@@ -31,10 +31,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">United States Legation</hi>,<lb/><hi
-                            rendition="#italic">Bluefields</hi></placeName>
-                    <date calendar="gregorian" when="1894-05-11"><hi rendition="#italic">May 11,
-                            1894</hi></date>
+                    <placeName>United States Legation, Bluefields</placeName>
+                    <date calendar="gregorian" when="1894-05-11">May 11, 1894</date>
                     <date notAfter="1894-05-11T23:59:59-05:00" notBefore="1894-05-11T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Mexico,</hi></placeName>
-                    <date calendar="gregorian" when="1865-12-17"><hi rendition="#italic"
-                            >December</hi> 17, 1865.</date>
+                    <placeName>Mexico</placeName>
+                    <date calendar="gregorian" when="1865-12-17">December 17, 1865.</date>
                     <date notAfter="1865-12-17T23:59:59-05:00" notBefore="1865-12-17T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +52,7 @@
                 <head ana="#head_untitled-missing-head-in-printed-volume">[Untitled]</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Mexico,</hi></placeName>
+                        <placeName><hi rendition="#small-caps">Mexico</hi></placeName>,
                         <date calendar="gregorian" when="1865-12-17"><hi rendition="#italic"
                                 >December</hi> 17, 1865.</date></dateline></opener>
                 <p>Although not in round numbers, on account of the danger of intrusting the exact

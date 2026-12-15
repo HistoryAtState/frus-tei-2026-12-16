@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Office of Postmaster General of the
-                            Mexican Republic, <hi rendition="#italic">San Antonio de
-                        Bexar</hi></hi></placeName>
-                    <date calendar="gregorian" when="1866-02-15"><hi rendition="#italic"
-                            >February</hi> 15, 1866.</date>
+                    <placeName>Office of Postmaster General of the Mexican Republic, San Antonio de
+                        Bexar</placeName>
+                    <date calendar="gregorian" when="1866-02-15">February 15, 1866.</date>
                     <date notAfter="1866-02-15T23:59:59-05:00" notBefore="1866-02-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>

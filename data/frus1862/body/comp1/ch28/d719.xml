@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                        <hi rendition="#italic">Quito, Ecuador,</hi></placeName>
-                    <date calendar="gregorian" when="1862-10-02"><hi rendition="#italic">October
-                            2,</hi> 1862.</date>
+                    <placeName>Legation of the United States, Quito, Ecuador</placeName>
+                    <date calendar="gregorian" when="1862-10-02">October 2, 1862.</date>
                     <date notAfter="1862-10-02T23:59:59-05:00" notBefore="1862-10-02T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 42.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States,</hi>
-                            <hi rendition="#italic">Quito, Ecuador,</hi></placeName>
+                            <hi rendition="#italic">Quito, Ecuador</hi></placeName>,
                         <date calendar="gregorian" when="1862-10-02"><hi rendition="#italic">October
                                 2,</hi> 1862.</date></dateline></opener>
                 <p>Mr. Benigno Malo, a citizen of Ecuador and resident of Cuenca, who owns extensive

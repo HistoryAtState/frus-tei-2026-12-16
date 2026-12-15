@@ -29,10 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Legation of the United States in
-                            Japan</hi>, <hi rendition="#italic">Yedo</hi>,</placeName>
-                    <date calendar="gregorian" when="1862-12-16"><hi rendition="#italic"
-                            >December</hi> 16, 1862.</date>
+                    <placeName>Legation of the United States in Japan, Yedo</placeName>
+                    <date calendar="gregorian" when="1862-12-16">December 16, 1862.</date>
                     <date notAfter="1862-12-16T23:59:59-05:00" notBefore="1862-12-16T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -53,7 +51,7 @@
                     <seg rendition="#float-left">No. 63.]</seg>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Legation of the United States in
-                                Japan</hi>, <hi rendition="#italic">Yedo</hi>,</placeName>
+                                Japan</hi>, <hi rendition="#italic">Yedo</hi></placeName>,
                         <date calendar="gregorian" when="1862-12-16"><hi rendition="#italic"
                                 >December</hi> 16, 1862.</date></dateline></opener>
                 <p><hi rendition="#small-caps">Sir:</hi> I regret to have to announce the total loss

@@ -32,9 +32,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Nassau, New Providence,</hi></placeName>
-                    <date calendar="gregorian" when="1816-07-03"><hi rendition="#italic">July</hi>
-                        3, 1862.</date>
+                    <placeName>Nassau, New Providence</placeName>
+                    <date calendar="gregorian" when="1816-07-03">July 3, 1862.</date>
                     <date notAfter="1816-07-03T23:59:59-05:00" notBefore="1816-07-03T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                 <opener>
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Nassau, New
-                            Providence,</hi></placeName>
+                            Providence</hi></placeName>,
                         <date calendar="gregorian" when="1816-07-03"><hi rendition="#italic"
                                 >July</hi> 3, 1862.</date></dateline></opener>
                 <p>Claim of George Alfred Trenholm, of Charleston, South Carolina, against the

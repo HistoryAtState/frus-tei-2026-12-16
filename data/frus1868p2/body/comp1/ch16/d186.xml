@@ -29,9 +29,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Gran Chaco,</hi></placeName>
-                    <date calendar="gregorian" when="1868-02-18"><hi rendition="#italic"
-                            >February</hi> 18</date>
+                    <placeName>Gran Chaco</placeName>
+                    <date calendar="gregorian" when="1868-02-18">February 18</date>
                     <date notAfter="1868-02-18T23:59:59-05:00" notBefore="1868-02-18T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -50,7 +49,7 @@
                 <head>The war in the north.</head>
                 <opener>
                     <dateline rendition="#float-right"><placeName><hi rendition="#small-caps">Gran
-                                Chaco,</hi></placeName>
+                                Chaco</hi></placeName>,
                         <date calendar="gregorian" when="1868-02-18"><hi rendition="#italic"
                                 >February</hi> 18</date>.</dateline></opener>
                 <p><hi rendition="#small-caps">Gentlemen:</hi> On the 13th I left Itapiru in one of

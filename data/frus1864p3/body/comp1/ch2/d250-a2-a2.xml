@@ -32,11 +32,9 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Headquarters United States Forces on the
-                            Rio Grande,</hi>
-                        <hi rendition="#italic">Brownsville, Texas,</hi></placeName>
-                    <date calendar="gregorian" when="1864-01-15"><hi rendition="#italic"
-                            >January</hi> 15, 1864.</date>
+                    <placeName>Headquarters United States Forces on the Rio Grande, Brownsville,
+                        Texas</placeName>
+                    <date calendar="gregorian" when="1864-01-15">January 15, 1864.</date>
                     <date notAfter="1864-01-15T23:59:59-05:00" notBefore="1864-01-15T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -57,7 +55,7 @@
                     <dateline rendition="#float-right">
                         <placeName><hi rendition="#small-caps">Headquarters United States Forces on
                                 the Rio Grande,</hi>
-                            <hi rendition="#italic">Brownsville, Texas,</hi></placeName>
+                            <hi rendition="#italic">Brownsville, Texas</hi></placeName>,
                         <date calendar="gregorian" when="1864-01-15"><hi rendition="#italic"
                                 >January</hi> 15, 1864.</date></dateline></opener>
                 <p><hi rendition="#small-caps">General</hi>: I have the honor to make the following

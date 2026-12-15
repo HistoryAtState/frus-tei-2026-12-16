@@ -33,9 +33,8 @@
         <profileDesc>
             <settingDesc>
                 <setting>
-                    <placeName><hi rendition="#small-caps">Brest</hi>,</placeName>
-                    <date calendar="gregorian" when="1863-08-25"><hi rendition="#italic">August</hi>
-                        25, 1863.</date>
+                    <placeName>Brest</placeName>
+                    <date calendar="gregorian" when="1863-08-25">August 25, 1863.</date>
                     <date notAfter="1863-08-25T23:59:59-05:00" notBefore="1863-08-25T00:00:00-05:00"
                         type="frus-doc-dateTime"/>
                 </setting>
@@ -55,7 +54,7 @@
                     captured and burned by the privateer Florida.</head>
                 <opener>
                     <dateline rendition="#float-right">
-                        <placeName><hi rendition="#small-caps">Brest</hi>,</placeName>
+                        <placeName><hi rendition="#small-caps">Brest</hi></placeName>,
                         <date calendar="gregorian" when="1863-08-25"><hi rendition="#italic"
                                 >August</hi> 25, 1863.</date></dateline></opener>
                 <p>On this 25th day of August, in the year of our Lord eighteen hundred and
